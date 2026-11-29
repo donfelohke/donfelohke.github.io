@@ -6,7 +6,7 @@
 
 ## Public hierarchy
 
-1. **Human author:** Felix Lwova · Don Feloh · @donfelohke · #HisGenjeness.
+1. **Founder and author:** Felix Lwova · Don Feloh · @donfelohke · #HisGenjeness.
 2. **Umbrella positioning:** BEAUTIFUL ROOTS. SOVEREIGN SYSTEMS. · GRACE · GRIT · GLORY.
 3. **NAKEBUSEN / GRACE:** natural loc care, beauty, heritage, craft and grounded enterprise; the only commercial transaction path.
 4. **WARENA / GRIT:** libre-first systems engineering, GNU/Linux, infrastructure and technical enablement; not a separate checkout.
@@ -98,7 +98,7 @@ Security guidance: do not send passwords, private keys, PINs or one-time codes i
 
 - **GRACE — NAKEBUSEN:** the enterprise; loc care, beauty, craft, heritage, dignity and professional service.
 - **GRIT — WARENA:** the infrastructure; libre computing, GNU/Linux, networks, engineering and digital sovereignty.
-- **GLORY — GENJE / GENJENESS:** creative greatness through Genge-rooted sound, movement, livecoding, choreography and creative technology. FELOH remains the human author.
+- **GLORY — GENJE / GENJENESS:** creative greatness through Genge-rooted sound, movement, livecoding, choreography and creative technology. FELOH remains the founder and author.
 
 The founder is introduced separately under **AUTHORSHIP · DON FELOH**. These identities are explained after the primary service and technical sections. They clarify the relationship without creating competing storefronts or new transaction points.
 
