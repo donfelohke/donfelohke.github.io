@@ -11,14 +11,14 @@ This repository publishes one bilingual, text-first static page. **NAKEBUSEN is 
 **GRACE · GRIT · GLORY | GENJE ZA WARENA**  
 **BEAUTIFUL ROOTS. SOVEREIGN SYSTEMS.**
 
-The homepage opens with the complete FELOH universe and routes visitors into its distinct practices. NAKEBUSEN remains the primary commercial entry and sole transaction point; WARENA provides technical capability, IKAI is research, GENJE is creative practice, and FELOH Corpus governs shared knowledge and provenance. Loc-care services and direct enquiry remain prominent within the page. “Sovereign Futures” is supporting horizon language, not a replacement for the master positioning.  
+The homepage is a NAKEBUSEN-first commercial entry: visitors should understand loc care in Eldoret, see the approved services and prices, and reach a direct enquiry path before exploring the wider FELOH ecosystem. WARENA provides technical capability; IKAI is reflective-computing research; GENJE is creative practice; FELOH is the human author; and FELOH Corpus governs shared knowledge and provenance. The wider practices remain visible as distinct secondary destinations. “Sovereign Futures” is supporting horizon language, not a replacement for the master positioning.  
 **@donfelohke · #HisGenjeness**
 
 - **GRACE → NAKEBUSEN:** beauty, heritage, craft, dignity and grounded enterprise.
 - **GRIT → WARENA:** libre-first systems, technology and infrastructure. **Freedom Is a System.**
 - **GLORY → GENJE / GENJENESS:** creative greatness through Genge-rooted sound, music, livecoding, movement and authored expression.
 - **GENJE:** Genge-rooted sound, livecoding, movement, choreography and embodied creative practice.
-- **IKAI:** reflective computing and research / work in progress. The founder-approved name meaning is “home”.
+- **IKAI:** reflective computing and research / work in progress. The founder-provided Turkana naming context associates the name with “home”; independent linguistic and community validation remains open.
 - **FELOH Corpus:** shared knowledge, governance and provenance record; not a fifth practice.
 
 **FELOH** — Human authorship · Founder · Intellectual work · Creative direction  
