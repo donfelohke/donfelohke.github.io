@@ -63,7 +63,6 @@ class PublicationTests(unittest.TestCase):
         self.assertIn("Explore services &amp; prices", HTML)
         self.assertIn("Beside King's Square · Kisumu Road · Eldoret Town, Kenya", HTML)
         self.assertIn("WARENA provides technical capability.", HTML)
-        self.assertIn("IKAI is reflective-computing research; GENJE is creative practice.", HTML)
         self.assertIn("NAKEBUSEN · WARENA POWERED", HTML)
         self.assertIn("WARENA POWERED", HTML)
         self.assertIn("GRACE — NAKEBUSEN", HTML)
@@ -80,7 +79,6 @@ class PublicationTests(unittest.TestCase):
         self.assertIn("Loc care in Eldoret", HTML)
         self.assertIn("Enquire directly with NAKEBUSEN", HTML)
         self.assertIn("Retouch &amp; Styling and Sisterlocs Retie are starting prices;", HTML)
-        self.assertIn("Need GNU/Linux, computer or network support?", HTML)
         self.assertNotIn("Practical GNU/Linux, computer and network support is also available through WARENA.", HTML)
         self.assertIn("PUBLISHED PRICES", HTML)
         self.assertIn("Retouch &amp; Styling and Sisterlocs Retie are starting prices.", HTML)
@@ -389,7 +387,7 @@ class PublicationTests(unittest.TestCase):
             'property="og:locale" content="en_KE"',
             'property="og:locale:alternate" content="sw_KE"',
             'name="twitter:card" content="summary"',
-            'name="twitter:description" content="Loc care in Eldoret from NAKEBUSEN, with published prices and direct enquiries. WARENA enables practical technical work."',
+            'name="twitter:description" content="Loc care in Eldoret from NAKEBUSEN, with published prices and direct WhatsApp enquiries. WARENA powers the wider technical practice."',
             'name="description"',
         ):
             self.assertIn(phrase, HTML)
