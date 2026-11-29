@@ -134,3 +134,8 @@ NAKEBUSEN began in Lodwar, Turkana County, Kenya; its loc-care practice continue
 ## Canonical alignment · 27 November 2026
 
 See [Canonical identity alignment](docs/FELOH-CANONICAL-ALIGNMENT-2026-11-27.md) for the dated cross-project definitions, evidence boundaries and repository-specific responsibilities.
+
+
+## Software freedom and licence provenance
+
+The ecosystem's binding software-freedom baseline is recorded in the [FELOH Corpus Software Freedom and GPL Governance Decision](https://github.com/donfelohke/feloh-corpus/blob/main/docs/decisions/DEC-2026-11-29-002-GPL-SOFTWARE-FREEDOM-GOVERNANCE.md). Preserve this repository's exact licence notices, upstream rights and component boundaries. This reference does not automatically relicense documentation, research, media, participant contributions, trademarks or third-party material; see the decision for scope and release checks.
