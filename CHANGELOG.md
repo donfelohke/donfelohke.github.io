@@ -23,6 +23,16 @@
 
 # Changelog
 
+## 2026-11-29 — NAKEBUSEN-first hero copy
+
+- Replaced the umbrella-first hero with a direct loc-care proposition: “Loc care in Eldoret.”
+- Made WhatsApp the primary action and services/prices the secondary action.
+- Moved the wider practice explanation out of the hero; WARENA, IKAI and GENJE retain their dedicated sections.
+- Kept the first-screen service prices and exact starting/fixed-price distinction unchanged.
+- Updated the approved copy record and structural tests.
+- This is a proposed release change on a review branch. Manual mobile, keyboard, screen-reader, contrast/reflow and human Kiswahili review remain required before production deployment.
+
+
 ## 2026-11-29 — Release record reconciliation
 
 - Correct the historical status of the 28 November NAKEBUSEN-first homepage change: PR #222 merged at commit `550e4297f548a8c5042033b343ab2f9af22193af`.

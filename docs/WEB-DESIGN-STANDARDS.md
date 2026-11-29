@@ -20,7 +20,7 @@ One human author; distinct practices. NAKEBUSEN leads the commercial experience,
 
 - Editorial Rooted Glass: forest-green hero and navigation, warm ivory reading surfaces, terracotta and ochre accents.
 - Cormorant Garamond for expressive headings; Inter/system sans-serif for reading; JetBrains Mono/system monospace for technical labels.
-- The hero uses a balanced two-column desktop composition and a single-column mobile layout. Its dark forest surface carries the identity through colour and typography while the H1, loc-care offer, prices and WhatsApp action remain primary.
+- The hero uses a balanced two-column desktop composition and a single-column mobile layout. Its dark forest surface carries the identity through colour and typography. The H1 names loc care in Eldoret; the primary action opens WhatsApp; the secondary action leads to services and prices; the first-screen price panel preserves the exact starting/fixed distinction. The full ecosystem explanation stays in its own sections.
 - The topbar names NAKEBUSEN first, with WARENA POWERED as a smaller endorsement and the loc-care locality as supporting information.
 - GRACE, GRIT and GLORY are mapped in the relevant service, infrastructure and founder sections; a compact three-pillar explanation appears after the founder biography. The full ceremonial lockup is reserved for the footer.
 - Restrained glass is used for the hero identity lockup, practice-architecture panel, topbar and floating dock. Solid opaque fallbacks are mandatory.

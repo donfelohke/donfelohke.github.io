@@ -2,7 +2,7 @@
 
 **Review date:** 27 November 2026  
 **Publication architecture:** One-page, text-first static website · English default / Kiswahili option  
-**Editorial direction:** Balanced introduction to the complete FELOH practice architecture. NAKEBUSEN remains the primary commercial entry and sole transaction interface; WARENA, IKAI and GENJE retain distinct technical, research and creative roles.
+**Editorial direction:** NAKEBUSEN-first commercial journey. The public page leads with loc care, published prices and direct WhatsApp enquiry; WARENA, IKAI and GENJE remain distinct secondary destinations with accurate maturity boundaries.
 
 ## Public hierarchy
 
@@ -15,41 +15,33 @@
 7. **FELOH Corpus:** shared identity, governance, evidence and provenance; not another practice domain.
 8. **Contact and footer:** NAKEBUSEN service enquiries, clear confirmation boundary, manual payment safeguards and separate voluntary support.
 
-## Hero — commercial-first, balanced identity direction
+## Hero — NAKEBUSEN-first commercial entry
 
-**Header lockup:** NAKEBUSEN · WARENA POWERED, with GRACE · GRIT · GLORY beneath it and Don Feloh retained as the visible human author.
+**Header lockup:** NAKEBUSEN · WARENA POWERED, with GRACE · GRIT · GLORY beneath it and @donfelohke · #HisGenjeness retained in the masthead.
 
-**Eyebrow:** NAKEBUSEN · WARENA POWERED  
-**H1:** Beautiful roots. Sovereign systems.  
-**Proposition:** One human author. A connected practice spanning loc care, practical systems engineering, reflective-computing research and creative expression.
+**Eyebrow:** NAKEBUSEN · LOCS · ELDORET, KENYA  
+**H1:** Loc care in Eldoret.  
+**Proposition:** Thoughtful loc care, reties and styling — shaped around your hair, your preferences and your way.
 
-**Practice summary:** NAKEBUSEN leads the enterprise. WARENA provides technical capability. IKAI is reflective-computing research; GENJE is creative practice.
+**Primary CTA:** Enquire on WhatsApp  
+**Secondary CTA:** Explore services & prices  
+**Location line:** Beside King's Square · Kisumu Road · Eldoret Town, Kenya.
 
-**Primary CTA:** See loc services & prices  
-**Secondary CTA:** Explore the whole work
-
-**Founder line:** Felix Lwova · Don Feloh · @donfelohke · #HisGenjeness
+**Kiswahili H1:** Utunzaji wa loc Eldoret.  
+**Kiswahili proposition:** Utunzaji wa loc, kukaza upya na mitindo — kwa umakini, kwa kuzingatia nywele zako na mapendeleo yako.  
+**Primary CTA:** Uliza kupitia WhatsApp  
+**Secondary CTA:** Tazama huduma na bei  
+**Location line:** Karibu na King's Square · Barabara ya Kisumu · Eldoret, Kenya.
 
 **First-screen price panel:** Retouch & Styling — KES 700+; Sisterlocs Retie — KES 1,500+; Artificial Locs Installation — KES 3,500.
 
 **Price note:** Retouch & Styling and Sisterlocs Retie are starting prices; Artificial Locs Installation is fixed at KES 3,500.
 
-**Direct enquiry CTA:** Enquire directly with NAKEBUSEN (WhatsApp).
+The first action opens a direct WhatsApp enquiry with NAKEBUSEN. The second moves to the service catalogue. The hero does not carry the full ecosystem explanation or technical-service pitch: WARENA is introduced in the dedicated Digital section; IKAI and GENJE remain in the research and creative-practice section. The wider page index remains available, but it does not compete with the loc-care customer journey.
 
-**WARENA supporting line:** Need GNU/Linux, computer or network support? Explore WARENA. Technical work is scoped and agreed through NAKEBUSEN.
+**NAKEBUSEN supporting line:** YOUR BEAUTY ° YOUR WAY. Keep this within the Locs section; it supports the service proposition without replacing the H1.
 
-The hero keeps the umbrella positioning and introduces the connected practices without displacing the commercial path. The first action takes visitors to NAKEBUSEN services and published prices; the wider body of work remains the secondary route. The price panel gives a direct enquiry path. This does not transfer commercial authority to FELOH, WARENA, IKAI or GENJE. **ONLY NAKEBUSEN TRANSACTS.**
-
-**NAKEBUSEN supporting line:** YOUR BEAUTY ° YOUR WAY. Use within the Locs section; it does not replace the master H1 or umbrella positioning.
-
-**Kiswahili H1:** Mizizi mizuri. Mifumo ya kujitawala.  
-**Kiswahili proposition:** Mwandishi mmoja. Shughuli zinazounganisha biashara, uhandisi wa mifumo, utafiti wa kompyuta tafakari na ubunifu wa kisanaa.  
-**Kiswahili practice summary:** NAKEBUSEN ndiyo biashara na njia ya huduma. WARENA huwezesha kazi za teknolojia. IKAI huchunguza kompyuta tafakari. GENJE huunganisha sauti, msimbo na mwendo.  
-**Primary CTA:** Tazama huduma za loc na bei  
-**Secondary CTA:** Chunguza kazi zote  
-**Direct enquiry CTA:** Ulizia NAKEBUSEN moja kwa moja.
-
-The Kiswahili hero is the current authored draft and remains subject to human editorial review; do not describe it as independently linguistically verified.
+The Kiswahili copy is a founder-directed draft and remains subject to fluent human editorial review before it is described as a verified translation.
 
 ## Services & prices
 
