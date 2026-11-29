@@ -23,6 +23,15 @@
 
 # Changelog
 
+## 2026-11-29 — Release record reconciliation
+
+- Correct the historical status of the 28 November NAKEBUSEN-first homepage change: PR #222 merged at commit `550e4297f548a8c5042033b343ab2f9af22193af`.
+- The GitHub Pages push workflow succeeded (run `46103125673`); static validation succeeded (run `46103125665`); the public page was subsequently inspected for the expected NAKEBUSEN-first content.
+- These records establish merged source and successful publication workflow, not complete accessibility or device conformance.
+- Manual mobile/device, keyboard, screen-reader, contrast/zoom/reflow and human Kiswahili review remain open release gates.
+- This entry corrects the earlier “prepared on a review branch” status; it does not rewrite the historical change description.
+
+
 This file records material changes to the published website and its operating documentation. Detailed implementation history, review discussion and exact diffs remain in Git commits and pull requests. A merged source change is not, by itself, proof of live deployment.
 
 ## 2026-11-24 — Opaque content surfaces across the page
