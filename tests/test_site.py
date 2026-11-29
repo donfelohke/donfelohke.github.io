@@ -87,7 +87,7 @@ class PublicationTests(unittest.TestCase):
         self.assertIn("KES 700", HTML)
         self.assertIn("KES 1,500", HTML)
         self.assertIn("KES 3,500", HTML)
-        self.assertIn("Utunzaji wa loc, kukaza upya na mitindo — kwa umakini, kwa kuzingatia nywele zako na mapendeleo yako.", HTML)
+        self.assertIn("Kazi inayoongozwa na binadamu inaunganisha utunzaji wa loc, uhandisi wa mifumo, utafiti tafakari na ubunifu.", HTML)
         self.assertIn("Uliza kupitia WhatsApp", HTML)
         self.assertIn("Practical GNU/Linux, computer and network support for individuals, homes, businesses and organisations.", HTML)
         self.assertEqual(1, HTML.count("ONLY NAKEBUSEN TRANSACTS."))
