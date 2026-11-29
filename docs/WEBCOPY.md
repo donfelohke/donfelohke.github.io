@@ -2,7 +2,7 @@
 
 **Review date:** 27 November 2026  
 **Publication architecture:** One-page, text-first static website · English default / Kiswahili option  
-**Editorial direction:** Balanced introduction to the complete FELOH practice architecture. NAKEBUSEN remains the primary commercial entry and sole transaction interface; WARENA, IKAI and GENJE retain distinct technical, research and creative roles.
+**Editorial direction:** NAKEBUSEN-first commercial journey. The public page leads with loc care, published prices and direct WhatsApp enquiry; WARENA, IKAI and GENJE remain distinct secondary destinations with accurate maturity boundaries.
 
 ## Public hierarchy
 
