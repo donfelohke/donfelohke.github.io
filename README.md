@@ -18,7 +18,7 @@ The homepage is a NAKEBUSEN-first commercial entry: visitors should understand l
 - **GRIT → WARENA:** libre-first systems, technology and infrastructure. **Freedom Is a System.**
 - **GLORY → GENJE / GENJENESS:** creative greatness through Genge-rooted sound, music, livecoding, movement and authored expression.
 - **GENJE:** Genge-rooted sound, livecoding, movement, choreography and embodied creative practice.
-- **IKAI:** reflective computing and research / work in progress. The founder-approved name meaning is “home”.
+- **IKAI:** reflective computing and research / work in progress. The founder-provided Turkana naming context associates the name with “home”; independent linguistic and community validation remains open.
 - **FELOH Corpus:** shared knowledge, governance and provenance record; not a fifth practice.
 
 **FELOH** — Human authorship · Founder · Intellectual work · Creative direction  
