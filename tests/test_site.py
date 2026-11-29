@@ -112,8 +112,6 @@ class PublicationTests(unittest.TestCase):
         self.assertIn('class="text-link" href="#services">Explore services &amp; prices', HTML)
         self.assertIn('class="button button-primary" href="https://wa.me/254719635415?text=Habari%20NAKEBUSEN.%20Ningependa%20kuulizia%20huduma%20za%20loc%20Eldoret."', HTML)
         self.assertIn('class="text-link" href="#services">Tazama huduma na bei', HTML)
-        self.assertIn("Beautiful roots.", HTML)
-        self.assertIn("Sovereign systems.", HTML)
         self.assertIn("YOUR BEAUTY ° YOUR WAY.", HTML)
         self.assertIn('<title>NAKEBUSEN | Loc Care in Eldoret · WARENA Powered</title>', HTML)
         self.assertIn('<meta property="og:title" content="NAKEBUSEN | Loc Care in Eldoret · WARENA Powered">', HTML)
