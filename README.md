@@ -11,7 +11,7 @@ This repository publishes one bilingual, text-first static page. **NAKEBUSEN is 
 **GRACE · GRIT · GLORY | GENJE ZA WARENA**  
 **BEAUTIFUL ROOTS. SOVEREIGN SYSTEMS.**
 
-The homepage is a NAKEBUSEN-first commercial entry: visitors should understand loc care in Eldoret, see the approved services and prices, and reach a direct enquiry path before exploring the wider FELOH ecosystem. WARENA and GENJE remain distinct secondary destinations. IKAI research is not presented on the public page. FELOH is the founder and author; FELOH Corpus governs shared knowledge and provenance. “Sovereign Futures” is supporting horizon language, not a replacement for the master positioning.  
+The homepage is a NAKEBUSEN-first commercial entry: visitors should understand loc care in Eldoret, see the approved services and prices, and reach a direct enquiry path before exploring the wider FELOH ecosystem. WARENA and GENJE remain distinct secondary destinations. IKAI appears in the research section as reflective-computing research / work in progress, not as a released product or commercial offer. FELOH is the founder and author; FELOH Corpus governs shared knowledge and provenance. “Sovereign Futures” is supporting horizon language, not a replacement for the master positioning.  
 **@donfelohke · #HisGenjeness**
 
 - **GRACE → NAKEBUSEN:** beauty, heritage, craft, dignity and grounded enterprise.
@@ -37,7 +37,7 @@ The current pillar mapping is **GRACE → NAKEBUSEN; GRIT → WARENA; GLORY → 
 
 Current pillar clarification: **GRACE → NAKEBUSEN · GRIT → WARENA · GLORY → GENJE / GENJENESS**. FELOH remains the founder and author. See [the 26 November identity clarification](docs/IDENTITY-CANONICAL-CLARIFICATION-2026-11-26.md).
 
-The current public page includes a concise GENJE creative-practice destination. IKAI remains separate research and is intentionally absent from the public page; detailed protocols remain in their owning repositories. This repository README may link to source research without making it a public homepage offer. Gallery remains a separately governed archive, not a practice domain.
+The current public page includes a concise GENJE creative-practice destination and a clearly labelled IKAI research / work-in-progress entry; detailed protocols remain in their owning repositories. IKAI is not presented as a released product or commercial offer. This repository README may link to source research without making it a public homepage offer. Gallery remains a separately governed archive, not a practice domain.
 
 - [NAKEBUSEN — Eldoret Loc-Care Operations and Regulatory Verification](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/ELDORET-LOC-CARE-OPERATIONS-AND-REGULATORY-VERIFICATION-2026-11-24.md).
 - [WARENA — Reproducible Systems and Real-Time I/O Validation](https://github.com/donfelohke/WARENA/blob/main/docs/REPRODUCIBLE-SYSTEMS-AND-REALTIME-IO-VALIDATION-2026-11-24.md).
