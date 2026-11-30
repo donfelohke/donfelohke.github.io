@@ -417,3 +417,98 @@ h2 em,h3 em{color:var(--clay);font-weight:400}
   .hero-terminal,.support-terminal{border:1px solid CanvasText;background:Canvas;color:CanvasText}
   .support-terminal .support-action{border:1px solid LinkText;color:LinkText}
 }
+
+
+/* Rooted Glass · Editorial Terminal refinement · 2026-11-30 */
+:root{
+  --forest:#174A34;
+  --forest-2:#0C2B1D;
+  --action:#E9BE58;
+  --ochre:#E9C66E;
+  --clay:#E7A17E;
+}
+.topbar{
+  border-color:rgba(233,198,110,.27);
+  background:rgba(5,16,10,.88);
+  box-shadow:0 18px 48px rgba(0,0,0,.38),inset 0 1px 0 rgba(255,255,255,.075);
+}
+.brand-name{font-family:var(--serif);font-size:1.25rem;letter-spacing:.11em}
+.hero{
+  background:
+    radial-gradient(ellipse at 83% 14%,rgba(233,198,110,.2),transparent 30%),
+    radial-gradient(ellipse at 3% 78%,rgba(31,126,77,.2),transparent 34%),
+    linear-gradient(135deg,#06110B 0%,#0D2A1B 54%,#17452F 100%);
+}
+.hero h1{max-width:11ch;font-size:clamp(4.4rem,10vw,9rem);letter-spacing:-.065em}
+.hero h1 em{color:var(--ochre)}
+.hero-proposition{max-width:42rem;font-size:clamp(1.45rem,2.7vw,2.05rem)}
+.hero-price-panel{
+  border:1px solid rgba(233,198,110,.36);
+  border-left:2px solid var(--ochre);
+  background:linear-gradient(145deg,rgba(255,255,255,.115),rgba(12,34,22,.62));
+  backdrop-filter:blur(18px) saturate(140%);-webkit-backdrop-filter:blur(18px) saturate(140%);
+}
+.hero-price-panel h2 em{color:var(--ochre)}
+.brand-story{
+  border-block:1px solid rgba(233,198,110,.3);
+  background:linear-gradient(90deg,rgba(17,57,37,.88),rgba(6,18,11,.98) 52%,rgba(17,57,37,.88));
+}
+.brand-story-copy p{letter-spacing:-.025em}
+.page-index-inner{
+  justify-content:space-between;gap:.3rem;
+  border-color:rgba(233,198,110,.2);
+  background:linear-gradient(120deg,rgba(15,37,24,.96),rgba(8,17,11,.97));
+  box-shadow:0 12px 34px rgba(0,0,0,.18),inset 0 1px 0 rgba(255,255,255,.05);
+}
+.page-index a{border:1px solid transparent}
+.page-index a:hover,.page-index a:focus-visible{
+  border-color:rgba(233,198,110,.25);background:rgba(233,198,110,.08);color:var(--ochre)
+}
+.service-card{
+  border-color:rgba(233,198,110,.17);
+  background:linear-gradient(155deg,rgba(22,45,30,.92),rgba(8,18,12,.98));
+  box-shadow:0 20px 48px rgba(0,0,0,.2),inset 0 1px 0 rgba(255,255,255,.045);
+}
+.service-card-featured{
+  border-color:rgba(233,198,110,.43);
+  background:linear-gradient(155deg,rgba(33,65,42,.95),rgba(12,26,17,.99));
+}
+.service-card:before{background:linear-gradient(90deg,#39A66A,var(--ochre))}
+.service-link{color:#E9C66E}
+.booking-panel{
+  border-color:rgba(233,198,110,.23);
+  background:linear-gradient(120deg,rgba(18,48,31,.92),rgba(9,19,12,.98));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.045);
+}
+.digital-panel{
+  border-color:rgba(91,190,125,.3);
+  background:linear-gradient(135deg,#0C291B,#16462F 62%,#0C2418);
+}
+.digital-principle{border-left-color:#61C98B}
+.digital-kicker{color:var(--ochre)}
+.support-terminal{
+  border-color:rgba(89,205,132,.42);
+  background:linear-gradient(145deg,rgba(13,48,29,.97),rgba(5,17,10,.99));
+  box-shadow:0 18px 48px rgba(0,0,0,.28),inset 0 1px 0 rgba(255,255,255,.075),0 0 32px rgba(35,155,83,.07);
+}
+.support-terminal .section-label{color:#8BE0A4}
+.support-terminal .support-action{
+  border-color:rgba(106,214,144,.4);
+  background:rgba(66,173,103,.12);
+  color:#A3E7B5;
+}
+.support-terminal .support-action:hover,.support-terminal .support-action:focus-visible{
+  border-color:#8BE0A4;background:rgba(66,173,103,.2);color:#F4F2E8;
+}
+@media(max-width:760px){
+  .page-index-inner{justify-content:flex-start}
+  .page-index-label{width:100%;padding:.2rem .5rem}
+  .page-index a{flex:1 1 auto;justify-content:center;padding-inline:.55rem}
+  .hero h1{font-size:clamp(4rem,15vw,6rem)}
+}
+@media(prefers-reduced-transparency:reduce){
+  .hero-price-panel,.topbar{backdrop-filter:none;-webkit-backdrop-filter:none;background:#0D2015}
+}
+@media(forced-colors:active){
+  .page-index-inner,.service-card,.booking-panel,.digital-panel{border:1px solid CanvasText}
+}
