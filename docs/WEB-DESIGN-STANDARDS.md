@@ -80,3 +80,14 @@ The fixed mobile dock remains three items: Locs, Digital and Visit. The in-page 
 - Digital engagements must describe discovery, scope, authorisation, testing and handover while keeping candidate capabilities individually assessed.
 - IKAI must remain RESEARCH / WORK IN PROGRESS; GENJE remains creative practice; the FELOH Corpus remains governance/provenance. Do not convert research into product or deployment claims.
 - Public payment copy must explain when to pay, what to verify and what not to share. Do not expose internal API/STK/automation implementation notes.
+
+
+## 2026-11-30 — Rooted Glass / Editorial Terminal refinement
+
+- The first screen uses a clear NAKEBUSEN loc-care proposition, one WhatsApp enquiry CTA and a service/pricing panel.
+- Terminal labels are decorative wayfinding, not instructions users must understand.
+- Glass surfaces remain restrained and high-contrast; body copy and service details must remain readable without blur effects.
+- Forest/near-black is the structural palette; gold is reserved for hierarchy and price emphasis; emerald is used for terminal and voluntary-support cues.
+- The service catalogue distinguishes two starting prices from the fixed Artificial Locs Installation price.
+- Voluntary support is linked from the page index and has a separate destination, copy block and CTA. It is never merged with service checkout or M-PESA instructions.
+- Preserve static HTML/CSS, bilingual content, keyboard focus, reduced-transparency fallback, reduced-motion behavior, and minimum touch target sizing.
