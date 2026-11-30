@@ -1,7 +1,8 @@
 # Public Website — Single-Page Architecture
 
-**Date:** 22 November 2026  
-**Status:** Approved architecture · implementation merged to main; correction release under review  
+**Original decision:** 22 November 2026  
+**Reconciled:** 30 November 2026  
+**Status:** Approved single-page architecture · documentation reconciled against the current public facts, site README and live source tree  
 **Public host:** https://donfelohke.github.io/  
 **Repository:** donfelohke/donfelohke.github.io
 
@@ -26,8 +27,8 @@ NAKEBUSEN is the only live commercial practice. LOCS and DIGITAL are customer-fa
 
 | Service | Public price |
 |---|---:|
-| Retouch & Styling | KES 700 |
-| Sisterlocs Retie | KES 1,500 |
+| Retouch & Styling | KES 700+ |
+| Sisterlocs Retie | KES 1,500+ |
 | Artificial Locs Installation | KES 3,500 |
 
 Location: Loc care · Eldoret Town / Karibu Mdosi · Uasin Gishu · Kenya.
@@ -44,8 +45,8 @@ WARENA is a distinct technical capability domain: libre-first systems engineerin
 
 Don Feloh is the human author. Public role line: Founder · CTO · Loctician · Creative Technologist.
 
-- GENJE: Genge-rooted sound and music, electronic African club music, livecoding, choreography, movement, choreohacking and embodied knowledge. Creative practice, not a separate commercial service.
-- IKAI: Turkana female name meaning “home”; reflective computing, mirror engineering, optics, displays, sensing and embodied environments. Research / WIP, not a released product. Governing principle: “a mirror, not a judge”; no identification, ranking, diagnosis, covert monitoring or hidden profiling.
+- GENJE: Genge-rooted sound and aesthetics, E-Genge, livecoding, music, movement, choreography, choreohacking and embodied practice. Creative practice, not a separate commercial service.
+- IKAI: separate reflective-computing research / WIP. It is intentionally absent from the public homepage; its name and research remain documented in the IKAI repository. Do not imply a released product or commercial offer.
 - FELOH Corpus: shared knowledge governance and provenance, not another practice domain or checkout.
 
 Gallery remains approval-controlled. No unapproved images, recordings or third-party works are published.
@@ -61,7 +62,7 @@ Gallery remains approval-controlled. No unapproved images, recordings or third-p
 
 ## 5. Repository and publication scope
 
-The public site remains the audience view. Canon, evidence and deeper research remain in the existing repositories: NAKEBUSEN, WARENA, Genje, Ikai and feloh-corpus. The site links to those sources contextually rather than duplicating their full contents. No new repository is introduced.
+The public site remains the audience view. Canon, evidence and deeper research remain in the existing repositories: NAKEBUSEN, WARENA, Genje, Ikai and feloh-corpus. The homepage presents NAKEBUSEN, WARENA and GENJE; IKAI remains a separate research repository and is intentionally not presented as a public homepage destination. The site links to public source repositories contextually rather than duplicating their full contents. No new repository is introduced.
 
 The former `/nakebusen/`, `/technical/` and `/creative/` page files are removed in this migration; their substantive approved content is consolidated at the root page. Historical links should be updated to the root page.
 
@@ -75,13 +76,15 @@ The former `/nakebusen/`, `/technical/` and `/creative/` page files are removed 
 6. Prices, contact information and payment details match the Public Facts Register and Service Catalogue.
 7. GitHub Pages workflow and live root page are checked after merge; do not claim deployment until observed.
 
-Canonical refrain: FELOH generates. NAKEBUSEN grounds. IKAI reflects. WARENA enables. GENJE embodies.
+Canonical relationship: NAKEBUSEN leads. WARENA powers. GENJE embodies. IKAI reflects. FELOH authors.
 
 Commercial boundary: ONLY NAKEBUSEN TRANSACTS.
 
-## Correction-release factual controls
+## Reconciled factual controls · 30 November 2026
 
-NAKEBUSEN began in Lodwar, Turkana County, Kenya; its loc-care practice continues in Eldoret. This business-history fact must not be attributed to the founder as personal roots, birthplace or ancestry. Retouch & Styling and Sisterlocs Retie are published prices displayed with plus signs; Artificial Locs Installation is KES 3,500 without a plus sign. Service descriptions must not promise washing, crochet or other unapproved inclusions. Service enquiry links must identify the selected service and must not imply a confirmed booking.
+NAKEBUSEN began in Lodwar, Turkana County, Kenya; its loc-care practice continues in Eldoret. This business-history fact must not be attributed to the founder as personal roots, birthplace or ancestry. Retouch & Styling starts at KES 700+; Sisterlocs Retie starts at KES 1,500+; Artificial Locs Installation is fixed at KES 3,500 without a plus sign. Service descriptions must not promise washing, crochet or other unapproved inclusions. Service enquiry links must identify the selected service and must not imply a confirmed booking.
+
+The current public platform lockup is **NAKEBUSEN · WARENA POWERED** with **GRACE · GRIT · GLORY | GENJE ZA WARENA**, **BEAUTIFUL ROOTS. SOVEREIGN SYSTEMS.** and **@donfelohke · #HisGenjeness**. The older “NAKEBUSEN Locs ° Powered by WARENA” phrase is historical and must not be reinstated as the master lockup.
 
 
 ## 2026-11-22 implementation alignment
