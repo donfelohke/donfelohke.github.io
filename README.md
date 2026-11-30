@@ -108,6 +108,7 @@ Source checks do not replace manual browser, keyboard, screen-reader, real-devic
 - [Current identity clarification](docs/IDENTITY-CANONICAL-CLARIFICATION-2026-11-26.md) — current GRACE / GRIT / GLORY mapping and the separate FELOH authorship role.
 
 - [NAKEBUSEN Page Design, Copy and Experience Research](research/NAKEBUSEN-PAGE-DESIGN-COPY-RESEARCH-2026-11-24.md) — approved source-based design direction, English copy rationale, page composition, navigation recommendation, content budget and validation plan. Production refinement is implemented in `index.html` and `assets/css/site.css`; remaining manual verification is tracked in the release record.
+- [NAKEBUSEN Page Design & Copy Audit Addendum](research/NAKEBUSEN-PAGE-DESIGN-COPY-AUDIT-2026-11-30.md) — source-level review of the 30 November homepage refinement, canonical hero alignment, opaque price-panel correction, evidence limits and next verification steps.
 - [Front-Page Portal — Initial Consolidated Research](research/FRONT-PAGE-PORTAL-DESIGN-COPY-AND-STANDARDS-2026-11-24.md) — earlier research record; its older hero-copy direction is superseded by the current source and the new proposal.
 - [Website Proposal and Discrepancy Disposition](research/WEBSITE-PROPOSAL-AND-DISCREPANCY-STATUS-2026-11-24.md) — current decisions, superseded proposals, discrepancy status and remaining verification.
 - [Design Research & Reference Audit](research/DESIGN-RESEARCH-AND-REFERENCE-AUDIT-2026-11-24.md) — task-based design, accessibility, mobile hierarchy and performance criteria.
