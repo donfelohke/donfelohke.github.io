@@ -46,7 +46,7 @@ WARENA is a distinct technical capability domain: libre-first systems engineerin
 Don Feloh is the human author. Public role line: Founder · CTO · Loctician · Creative Technologist.
 
 - GENJE: Genge-rooted sound and aesthetics, E-Genge, livecoding, music, movement, choreography, choreohacking and embodied practice. Creative practice, not a separate commercial service.
-- IKAI: separate reflective-computing research / WIP. It is intentionally absent from the public homepage; its name and research remain documented in the IKAI repository. Do not imply a released product or commercial offer.
+- IKAI: reflective-computing research / WIP, presented only in the homepage research section with an explicit maturity label. It is not a released product or commercial offer.
 - FELOH Corpus: shared knowledge governance and provenance, not another practice domain or checkout.
 
 Gallery remains approval-controlled. No unapproved images, recordings or third-party works are published.
@@ -62,7 +62,7 @@ Gallery remains approval-controlled. No unapproved images, recordings or third-p
 
 ## 5. Repository and publication scope
 
-The public site remains the audience view. Canon, evidence and deeper research remain in the existing repositories: NAKEBUSEN, WARENA, Genje, Ikai and feloh-corpus. The homepage presents NAKEBUSEN, WARENA and GENJE; IKAI remains a separate research repository and is intentionally not presented as a public homepage destination. The site links to public source repositories contextually rather than duplicating their full contents. No new repository is introduced.
+The public site remains the audience view. Canon, evidence and deeper research remain in the existing repositories: NAKEBUSEN, WARENA, Genje, Ikai and feloh-corpus. The homepage presents NAKEBUSEN as the commercial entry, WARENA as technical capability, GENJE as creative practice and IKAI as a clearly labelled research / work-in-progress entry. IKAI is not presented as a released product or commercial offer. The site links to public source repositories contextually rather than duplicating their full contents. No new repository is introduced.
 
 The former `/nakebusen/`, `/technical/` and `/creative/` page files are removed in this migration; their substantive approved content is consolidated at the root page. Historical links should be updated to the root page.
 
