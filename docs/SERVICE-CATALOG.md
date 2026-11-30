@@ -27,7 +27,8 @@ Retouch & Styling and Sisterlocs Retie are starting prices. The final amount dep
 
 ### Service boundaries
 
-- No braiding.
+- Braiding and nail care are available on demand by private enquiry; they are not publicly advertised and have no public prices.
+- Facials and general hair care are private enquiries subject to readiness confirmation; they are not public offers.
 - No shaving.
 - The founder does not cut clients' natural hair.
 - Loc-care home calls may be arranged within the wider Eldoret Town area. Confirm the customer's exact location, service suitability, availability and travel arrangements directly before confirming a visit. No fixed kilometre radius or universal coverage is promised.
