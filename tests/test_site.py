@@ -54,7 +54,7 @@ class PublicationTests(unittest.TestCase):
             "NAKEBUSEN", "WARENA POWERED", "GRACE · GRIT · GLORY",
             "GENJE ZA WARENA", "BEAUTIFUL ROOTS. SOVEREIGN SYSTEMS.",
             "@donfelohke · #HisGenjeness", "LOCS · LINUX · LIVE", "NAKEBUSEN · LOC CARE · ELDORET, KENYA",
-            "Loc care in Eldoret.", "Beautiful roots.", "Your way.", "More than a hairstyle.",
+            "Care for your locs, with your preferences at the centre.", "Beautiful roots.", "Your way.", "More than a hairstyle.",
             "Clear answers.", "Better conversations.", "GOOD TO KNOW",
         ):
             self.assertIn(phrase, HTML)

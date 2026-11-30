@@ -534,3 +534,61 @@ h2 em,h3 em{color:var(--clay);font-weight:400}
 @media(max-width:760px){.faq-heading{grid-template-columns:1fr;gap:.8rem}.faq-cta{align-items:stretch;flex-direction:column}.faq-cta .button{width:100%}}
 @media(prefers-reduced-transparency:reduce){.faq-cta{background:#10251A}}
 @media(forced-colors:active){.faq-list details,.faq-cta{border:1px solid CanvasText}}
+
+
+/* Editorial clarity pass · 2026-11-30
+   Stronger hierarchy and legibility; retains the static, local-first system. */
+.section-motto{
+  margin:.55rem 0 0;
+  color:var(--ochre);
+  font:750 .62rem/1.5 var(--mono);
+  letter-spacing:.16em;
+}
+.hero-proposition{
+  max-width:38rem;
+  color:var(--ink);
+  font-weight:600;
+}
+.hero-intro{
+  max-width:43rem;
+  font-size:.96rem;
+  line-height:1.75;
+}
+.hero-price-panel{
+  position:relative;
+  overflow:hidden;
+}
+.hero-price-panel:after{
+  content:"";
+  position:absolute;
+  inset:0 0 auto;
+  height:1px;
+  background:linear-gradient(90deg,transparent,rgba(233,198,110,.72),transparent);
+  pointer-events:none;
+}
+.service-card{
+  position:relative;
+  min-height:24rem;
+}
+.service-card p:not(.price){
+  max-width:34ch;
+  line-height:1.72;
+}
+.service-card h3{
+  max-width:16ch;
+  text-wrap:balance;
+}
+.service-link{
+  min-height:2.8rem;
+  border-top:1px solid rgba(243,240,232,.09);
+}
+.section-heading p{
+  line-height:1.75;
+}
+@media(max-width:600px){
+  .hero-intro{font-size:.9rem}
+  .service-card{min-height:0}
+}
+@media(prefers-reduced-transparency:reduce){
+  .hero-price-panel{background:#10251A}
+}
