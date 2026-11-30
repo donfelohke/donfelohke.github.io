@@ -23,8 +23,9 @@ Founder and author; distinct practices. NAKEBUSEN leads the commercial experienc
 - The hero uses a balanced two-column desktop composition and a single-column mobile layout. Its dark forest surface carries the identity through colour and typography. The H1 names loc care in Eldoret; the primary action opens WhatsApp; the secondary action leads to services and prices; the first-screen price panel preserves the exact starting/fixed distinction. The full ecosystem explanation stays in its own sections.
 - The topbar names NAKEBUSEN first, with WARENA POWERED as a smaller endorsement and the loc-care locality as supporting information.
 - GRACE, GRIT and GLORY are mapped in the relevant service, infrastructure and founder sections; a compact three-pillar explanation appears after the founder biography. The full ceremonial lockup is reserved for the footer.
-- Restrained glass is used for the hero identity lockup, practice-architecture panel, topbar and floating dock. Solid opaque fallbacks are mandatory.
-- Service cards, prices, booking information, contact details, payment instructions and support information remain opaque and readable.
+- Restrained glass is used for the hero terminal identity strip, hero price panel, topbar and floating dock. Solid opaque fallbacks are mandatory.
+- The voluntary-support destination may use a near-opaque glass-terminal panel with a clear terminal label and a direct enquiry action. It remains visually and semantically separate from service payment information; no unverified support payment reference is displayed.
+- Service cards, prices, booking information, contact details and payment instructions remain opaque and readable.
 - Text-first publication. No rendered images, SVG artwork, ornamental image assets, stock imagery, unapproved customer photography, remote fonts, analytics, trackers, JavaScript runtime, CMS or external runtime dependencies.
 
 ## Experience hierarchy
