@@ -101,7 +101,7 @@ a:focus-visible,label:focus-visible,summary:focus-visible{
 .hero-price-panel{
   padding:clamp(1.3rem,2.5vw,1.8rem);border:1px solid rgba(243,240,232,.2);
   border-left:3px solid var(--ochre);border-radius:var(--radius);
-  background:linear-gradient(145deg,rgba(255,255,255,.09),rgba(255,255,255,.025));
+  background:#10251A;
   box-shadow:0 24px 58px rgba(0,0,0,.24),inset 0 1px 0 rgba(255,255,255,.08)
 }
 .hero-price-panel h2{margin:.8rem 0 1.2rem;color:var(--ink);font:500 clamp(2.5rem,4.5vw,3.7rem)/.92 var(--serif);letter-spacing:-.055em}
