@@ -251,3 +251,6 @@ The current public page is loc-care-first. Public service cards are limited to R
 Braiding and nail care are private on-demand enquiries, not public offers. Facials and general hair care remain private enquiry categories subject to readiness confirmation. Do not name these services on the public page. Remove visible footnote blocks, numbered commentary and the “A Note on Discovery” paragraph. Keep the wider WARENA and GENJE destinations concise and distinct. IKAI does not appear on this public page.
 
 Kiswahili remains an editorial draft and should receive fluent human review; do not claim certification.
+
+
+The supporting founder signature **LOCS · LINUX · LIVE** appears in the founder/work section, not as a competing homepage headline. It connects NAKEBUSEN loc care, WARENA GNU/Linux capability and GENJE live creative practice. Preserve the primary public hierarchy and do not force the signature into every service heading.
