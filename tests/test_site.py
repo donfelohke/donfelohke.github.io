@@ -75,9 +75,10 @@ class PublicationTests(unittest.TestCase):
     def test_price_values_and_qualifications(self):
         for amount in ("KES 700", "KES 1,500", "KES 3,500"):
             self.assertIn(amount, HTML)
-        self.assertNotRegex(HTML, r"KES\\s?[0-9,]+\\+")
+        self.assertNotRegex(HTML, r"KES\s*[0-9,]+\+")
         self.assertNotIn("starts at KES", HTML)
         self.assertNotIn("ni za kuanzia", HTML)
+        self.assertNotIn("starting price", HTML.lower())
         self.assertIn("These are the published prices for the listed services.", HTML)
         self.assertIn("The published prices are KES 700 for Retouch &amp; Styling", HTML)
         self.assertIn("Bei zilizochapishwa ni KES 700 kwa Retouch &amp; Styling", HTML)
