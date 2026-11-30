@@ -91,3 +91,15 @@ The current founder-directed mapping is **GRACE → NAKEBUSEN; GRIT → WARENA; 
 For service names, prices and scope, the current [NAKEBUSEN service catalogue](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/service-catalogue.md) is the service-specific source of record. This register mirrors the approved public facts for publication. The current location description is King's Square / Kisumu Road; older references to Karibu Mdosi in this website repository are stale and must not be used as the current public location wording. The supplied Plus Code and map pin remain directions references, not proof of a street address.
 
 The live website and this register must be reconciled together when a source-of-record fact changes. A source merge or successful CI run does not alone prove that GitHub Pages has deployed or that a public-facing detail has been inspected live.
+
+## 2026-11-30 — Service availability clarification
+
+Owner-approved correction to the earlier public-facts boundary:
+
+- Braiding and nail care may be requested privately and are available on demand, subject to confirmation. They are not publicly advertised and have no approved public price in this register.
+- Facials and general hair care are private enquiry categories only. Their operational readiness must be confirmed before any acceptance or representation of availability.
+- None of these services belongs in the public loc-care catalogue, public price panel, homepage navigation or promotional copy.
+- The three public loc-care services and their approved price treatment remain unchanged: Retouch & Styling from KES 700; Sisterlocs Retie from KES 1,500; Artificial Locs Installation KES 3,500 fixed.
+- No historical nail price is current merely because it appears in an older record.
+
+This dated correction supersedes any older derivative statement that braiding is categorically not offered. It does not authorise public advertising or unverified service claims.
