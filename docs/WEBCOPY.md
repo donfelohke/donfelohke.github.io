@@ -242,3 +242,12 @@ The owner approved the Rooted Editorial Service Portal direction and the first p
 The English changes are reflected in the published page. Existing Kiswahili copy remains the current authored baseline; it has not been represented as newly human-reviewed or translated in this change. The three published prices, service boundaries, enquiry/booking terms, location, contact details and footer payment/support wording remain unchanged.
 
 The footer is deliberately outside the redesign scope. No payment automation, new runtime, remote font, analytics or new imagery was introduced. Browser/device, TalkBack/screen-reader, human Kiswahili and WCAG conformance checks remain outstanding and must not be described as completed.
+
+
+## 2026-11-30 publication amendment — clean public copy
+
+The current public page is loc-care-first. Public service cards are limited to Retouch & Styling, Sisterlocs Retie and Artificial Locs Installation. Retouch & Styling and Sisterlocs Retie are starting prices; Artificial Locs Installation is KES 3,500 fixed. The visible price qualification belongs beside the price panel; do not repeat it as a footnote.
+
+Braiding and nail care are private on-demand enquiries, not public offers. Facials and general hair care remain private enquiry categories subject to readiness confirmation. Do not name these services on the public page. Remove visible footnote blocks, numbered commentary and the “A Note on Discovery” paragraph. Keep the wider WARENA and GENJE destinations concise and distinct. IKAI does not appear on this public page.
+
+Kiswahili remains an editorial draft and should receive fluent human review; do not claim certification.
