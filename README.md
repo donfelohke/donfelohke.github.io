@@ -3,7 +3,7 @@
 **Website:** https://donfelohke.github.io/  
 **Founder & author:** Felix Lwova · Feloh Warena · Don Feloh · @donfelohke · #HisGenjeness
 
-This repository publishes one bilingual, text-first static page. **NAKEBUSEN is the primary customer-facing commercial entry and the only transaction point.** WARENA provides distinct technical capability; GENJE is creative and embodied practice; IKAI is reflective-computing research / work in progress; FELOH is the founder and author; FELOH Corpus records shared governance and provenance.
+This repository publishes one bilingual, text-first static page. **NAKEBUSEN is the primary customer-facing commercial entry and the only transaction point.** WARENA provides distinct technical capability; GENJE is creative and embodied practice; IKAI remains separate reflective-computing research and is not included on the public page; FELOH is the founder and author; FELOH Corpus records shared governance and provenance.
 
 ## Current public platform
 
@@ -11,7 +11,7 @@ This repository publishes one bilingual, text-first static page. **NAKEBUSEN is 
 **GRACE · GRIT · GLORY | GENJE ZA WARENA**  
 **BEAUTIFUL ROOTS. SOVEREIGN SYSTEMS.**
 
-The homepage is a NAKEBUSEN-first commercial entry: visitors should understand loc care in Eldoret, see the approved services and prices, and reach a direct enquiry path before exploring the wider FELOH ecosystem. WARENA provides technical capability; IKAI is reflective-computing research; GENJE is creative practice; FELOH is the founder and author; FELOH Corpus governs shared knowledge and provenance. The wider practices remain visible as distinct secondary destinations. “Sovereign Futures” is supporting horizon language, not a replacement for the master positioning.  
+The homepage is a NAKEBUSEN-first commercial entry: visitors should understand loc care in Eldoret, see the approved services and prices, and reach a direct enquiry path before exploring the wider FELOH ecosystem. WARENA and GENJE remain distinct secondary destinations. IKAI research is not presented on the public page. FELOH is the founder and author; FELOH Corpus governs shared knowledge and provenance. “Sovereign Futures” is supporting horizon language, not a replacement for the master positioning.  
 **@donfelohke · #HisGenjeness**
 
 - **GRACE → NAKEBUSEN:** beauty, heritage, craft, dignity and grounded enterprise.
@@ -37,7 +37,7 @@ The current pillar mapping is **GRACE → NAKEBUSEN; GRIT → WARENA; GLORY → 
 
 Current pillar clarification: **GRACE → NAKEBUSEN · GRIT → WARENA · GLORY → GENJE / GENJENESS**. FELOH remains the founder and author. See [the 26 November identity clarification](docs/IDENTITY-CANONICAL-CLARIFICATION-2026-11-26.md).
 
-The homepage Research & Creative Practice section contains three concise entries: IKAI, GENJE and FELOH Corpus. Detailed protocols remain in their owning repositories. These records do not imply completed implementation, deployment, certification or compliance. Gallery remains a separately governed archive, not a practice domain.
+The current public page includes a concise GENJE creative-practice destination. IKAI remains separate research and is intentionally absent from the public page; detailed protocols remain in their owning repositories. This repository README may link to source research without making it a public homepage offer. Gallery remains a separately governed archive, not a practice domain.
 
 - [NAKEBUSEN — Eldoret Loc-Care Operations and Regulatory Verification](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/ELDORET-LOC-CARE-OPERATIONS-AND-REGULATORY-VERIFICATION-2026-11-24.md).
 - [WARENA — Reproducible Systems and Real-Time I/O Validation](https://github.com/donfelohke/WARENA/blob/main/docs/REPRODUCIBLE-SYSTEMS-AND-REALTIME-IO-VALIDATION-2026-11-24.md).
@@ -53,9 +53,7 @@ The homepage Research & Creative Practice section contains three concise entries
 | LOCS | `#crown` | Services, prices and enquiry boundary |
 | DIGITAL / WARENA | `#code` | Practical GNU/Linux, computer and network capability |
 | Don Feloh | `#don-feloh` | Founder, authorship and biography |
-| IKAI | `#ikai` | Reflective-computing research / WIP |
 | GENJE | `#genje` | Creative and embodied practice |
-| FELOH Corpus | `#feloh-corpus` | Knowledge governance and provenance |
 | Connect | `#connect` | Location, contact and project links |
 | Footer | `#footer` | Manual payment information and voluntary support |
 
@@ -69,7 +67,7 @@ The mobile dock has three destinations: LOCS, DIGITAL and CONNECT. English is th
 | Sisterlocs Retie | KES 1,500+ |
 | Artificial Locs Installation | KES 3,500 |
 
-These are the approved public prices. Any additional work, materials or scope changes are discussed and agreed before work begins. No braiding or shaving is offered. The founder does not cut clients' natural hair. An enquiry does not confirm a booking.
+These are the approved public prices. Retouch & Styling and Sisterlocs Retie are starting prices; Artificial Locs Installation is fixed at KES 3,500. Any additional work, materials or scope changes are discussed and agreed before work begins. Braiding and nail care are available on demand by private enquiry and are not publicly advertised or priced. Facials and general hair care are private enquiries subject to readiness confirmation. Shaving is not offered. The founder does not cut clients' natural hair. An enquiry does not confirm a booking.
 
 **Location:** Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu · Kenya.  
 **Directions:** F743+R35, Eldoret, Kenya · [Open NAKEBUSEN map pin](https://maps.app.goo.gl/QE9MTjQAUSx4DXGe6).  

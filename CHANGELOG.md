@@ -134,3 +134,15 @@ This file records material changes to the published website and its operating do
 - That proposal was superseded later on 22 November by the consolidated single-page architecture above. It is retained here as decision history, not as the current site map.
 
 Earlier design, research and implementation history remains available in Git history and merged pull requests.
+
+
+## 2026-11-30 — Clear public copy and private service boundary
+
+- Keep the public NAKEBUSEN offer limited to three loc-care services.
+- Retain starting-price qualifications for Retouch & Styling and Sisterlocs Retie, and the fixed KES 3,500 Artificial Locs Installation price.
+- Remove the repeated service footnote block; the first-screen price panel carries the necessary qualification.
+- Remove the standalone “A Note on Discovery” commentary from the WARENA section.
+- Keep braiding and nail care available on demand by private enquiry, without public advertising or public prices.
+- Keep facials and general hair care private and subject to operational-readiness checks.
+- Preserve the static HTML/CSS, bilingual layout, enquiry/booking boundary, contact details and manual M-PESA safeguards.
+- Update publication tests to assert the current public boundary and absence of footnotes/commentary.
