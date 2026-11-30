@@ -54,7 +54,7 @@ class PublicationTests(unittest.TestCase):
             "NAKEBUSEN", "WARENA POWERED", "GRACE · GRIT · GLORY",
             "GENJE ZA WARENA", "BEAUTIFUL ROOTS. SOVEREIGN SYSTEMS.",
             "@donfelohke · #HisGenjeness", "LOCS · LINUX · LIVE", "LOCS · ELDORET, KENYA",
-            "Loc care in Eldoret.", "Your locs, your way.",
+            "Loc care in Eldoret.", "Beautiful roots.", "Your way.", "More than a hairstyle.",
         ):
             self.assertIn(phrase, HTML)
         self.assertEqual(1, HTML.count("ONLY NAKEBUSEN TRANSACTS."))
@@ -72,13 +72,13 @@ class PublicationTests(unittest.TestCase):
         self.assertNotIn("possibility-section", HTML)
 
     def test_price_values_and_qualifications(self):
-        for amount in ("KES 700", "KES 1,500", "KES 3,500"):
+        for amount in ("KES 700+", "KES 1,500+", "KES 3,500"):
             self.assertIn(amount, HTML)
-        for amount in ("KES 700+", "KES 1,500+", "KES 3,500+"):
-            self.assertIn(amount, HTML)
-        self.assertIn("All listed prices are starting prices.", HTML)
-        self.assertIn("Bei zote zilizoonyeshwa ni za kuanzia.", HTML)
-        self.assertNotIn("Artificial Locs Installation costs KES 3,500.", HTML)
+        self.assertNotIn("KES 3,500+</dd>", HTML)
+        self.assertIn("Retouch &amp; Styling and Sisterlocs Retie are starting prices.", HTML)
+        self.assertIn("Artificial Locs Installation is KES 3,500.", HTML)
+        self.assertIn("Bei za Retouch &amp; Styling na Sisterlocs Retie ni za kuanzia.", HTML)
+        self.assertIn("Uwekaji wa loc za bandia ni KES 3,500.", HTML)
 
     def test_enquiry_and_booking_boundaries(self):
         for phrase in (
@@ -93,7 +93,11 @@ class PublicationTests(unittest.TestCase):
         self.assertIn("loc-care --welcome", HTML)
         self.assertIn('class="support-section support-terminal"', HTML)
         self.assertIn("support --voluntary", HTML)
-        self.assertIn("Ask about voluntary support", HTML)
+        self.assertIn("Discuss voluntary support", HTML)
+        self.assertIn('id="support"', HTML)
+        self.assertIn("Start with a", HTML)
+        self.assertIn("Freedom is", HTML)
+        self.assertIn("More than a hairstyle.", HTML)
         self.assertIn("separate from NAKEBUSEN service payments", HTML)
         self.assertIn("tel:+254719635415", HTML)
         self.assertIn("mailto:mela9ine@proton.me", HTML)
@@ -117,6 +121,7 @@ class PublicationTests(unittest.TestCase):
         for phrase in (
             "prefers-reduced-motion:reduce", "prefers-reduced-transparency:reduce",
             "focus-visible", "min-height:44px", "@media(max-width:760px)",
+            "Rooted Glass · Editorial Terminal refinement",
         ):
             self.assertIn(phrase, CSS)
         self.assertNotIn("fonts.googleapis.com", CSS)
