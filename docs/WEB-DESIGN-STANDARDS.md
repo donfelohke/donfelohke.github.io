@@ -91,3 +91,13 @@ The fixed mobile dock remains three items: Locs, Digital and Visit. The in-page 
 - The service catalogue distinguishes two starting prices from the fixed Artificial Locs Installation price.
 - Voluntary support is linked from the page index and has a separate destination, copy block and CTA. It is never merged with service checkout or M-PESA instructions.
 - Preserve static HTML/CSS, bilingual content, keyboard focus, reduced-transparency fallback, reduced-motion behavior, and minimum touch target sizing.
+
+
+## 2026-11-30 — NAKEBUSEN 2.1 customer decision support
+
+- Add a bilingual native FAQ for price distinctions, appointment confirmation, home visits and client-image publication consent.
+- Keep WhatsApp as the primary conversion route and expose the telephone option as a secondary route.
+- Add a locally hosted SVG favicon; do not add stock or synthetic portfolio imagery.
+- Genuine portfolio photography requires separate, explicit permission from identifiable clients.
+- Native `details/summary` disclosures must remain keyboard accessible and work without JavaScript.
+- Keep the support destination and manual service-payment instructions separate.

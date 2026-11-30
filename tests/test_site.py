@@ -55,6 +55,7 @@ class PublicationTests(unittest.TestCase):
             "GENJE ZA WARENA", "BEAUTIFUL ROOTS. SOVEREIGN SYSTEMS.",
             "@donfelohke · #HisGenjeness", "LOCS · LINUX · LIVE", "NAKEBUSEN · LOC CARE · ELDORET, KENYA",
             "Loc care in Eldoret.", "Beautiful roots.", "Your way.", "More than a hairstyle.",
+            "Clear answers.", "Better conversations.", "GOOD TO KNOW",
         ):
             self.assertIn(phrase, HTML)
         self.assertEqual(1, HTML.count("ONLY NAKEBUSEN TRANSACTS."))
@@ -100,6 +101,12 @@ class PublicationTests(unittest.TestCase):
         self.assertIn("Freedom is", HTML)
         self.assertIn("More than a hairstyle.", HTML)
         self.assertIn("separate from NAKEBUSEN service payments", HTML)
+        self.assertIn('id="service-faq"', HTML)
+        self.assertEqual(8, HTML.count("<details>"))
+        self.assertIn("Identifiable client images require separate, explicit permission", HTML)
+        self.assertIn("Home visits are available by arrangement.", HTML)
+        self.assertIn("Prefer a call?", HTML)
+        self.assertIn('rel="icon" type="image/svg+xml"', HTML)
         self.assertIn("tel:+254719635415", HTML)
         self.assertIn("mailto:mela9ine@proton.me", HTML)
 
@@ -123,6 +130,8 @@ class PublicationTests(unittest.TestCase):
             "prefers-reduced-motion:reduce", "prefers-reduced-transparency:reduce",
             "focus-visible", "min-height:44px", "@media(max-width:760px)",
             "Rooted Glass · Editorial Terminal refinement",
+            "NAKEBUSEN 2.1 · Customer decision support",
+            "faq-list summary", "faq-cta",
         ):
             self.assertIn(phrase, CSS)
         self.assertNotIn("fonts.googleapis.com", CSS)

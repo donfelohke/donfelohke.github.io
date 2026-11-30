@@ -512,3 +512,25 @@ h2 em,h3 em{color:var(--clay);font-weight:400}
 @media(forced-colors:active){
   .page-index-inner,.service-card,.booking-panel,.digital-panel{border:1px solid CanvasText}
 }
+
+
+/* NAKEBUSEN 2.1 · Customer decision support */
+.hero-call{margin:.8rem 0 0;color:var(--muted);font-size:.85rem}
+.hero-call a{color:var(--ochre);font-weight:750;text-decoration-thickness:1px}
+.faq-heading{display:grid;grid-template-columns:minmax(0,1fr) minmax(16rem,.7fr);align-items:end;gap:2rem;margin:1.5rem 0 2rem}
+.faq-heading h2{margin:0;font:600 clamp(2.8rem,6vw,5rem)/.9 var(--serif);letter-spacing:-.055em}
+.faq-heading h2 em{color:var(--ochre);font-style:italic}
+.faq-heading p{max-width:28rem;margin:0 0 .35rem;color:var(--muted)}
+.faq-list{border-top:1px solid var(--line-strong)}
+.faq-list details{border-bottom:1px solid var(--line);padding:0}
+.faq-list summary{position:relative;min-height:3.75rem;display:flex;align-items:center;padding:1rem 3rem 1rem .15rem;color:var(--ink);font-weight:720;cursor:pointer;list-style:none}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary:after{content:"+";position:absolute;right:.4rem;top:50%;transform:translateY(-50%);color:var(--ochre);font:500 1.5rem/1 var(--sans)}
+.faq-list details[open] summary:after{content:"−"}
+.faq-list details p{max-width:68rem;margin:0;padding:0 2.5rem 1.2rem .15rem;color:var(--muted);line-height:1.75}
+.faq-cta{display:flex;align-items:center;justify-content:space-between;gap:1.25rem;margin-top:2rem;padding:1.2rem 1.35rem;border:1px solid rgba(233,198,110,.22);border-radius:var(--radius);background:linear-gradient(110deg,rgba(24,60,39,.55),rgba(9,20,13,.82))}
+.faq-cta p{max-width:35rem;margin:0;color:var(--muted)}
+.faq-cta .button{flex:0 0 auto}
+@media(max-width:760px){.faq-heading{grid-template-columns:1fr;gap:.8rem}.faq-cta{align-items:stretch;flex-direction:column}.faq-cta .button{width:100%}}
+@media(prefers-reduced-transparency:reduce){.faq-cta{background:#10251A}}
+@media(forced-colors:active){.faq-list details,.faq-cta{border:1px solid CanvasText}}
