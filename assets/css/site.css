@@ -293,3 +293,67 @@ h2 em,h3 em{color:var(--clay);font-weight:400}
   .topbar,.floating-dock,.hero-actions{display:none!important}
   .hero,.section,.site-footer{break-inside:avoid;background:#fff;color:#111}
 }
+
+
+/* Editorial refinement · NAKEBUSEN leads */
+:root{
+  --clay:#D98268;
+  --ochre:#E7C477;
+  --forest:#173D2E;
+  --line:rgba(243,240,232,.17);
+}
+.hero{
+  background:
+    radial-gradient(ellipse at 82% 18%,rgba(231,196,119,.2),transparent 29%),
+    radial-gradient(ellipse at 6% 78%,rgba(217,130,104,.13),transparent 31%),
+    linear-gradient(128deg,#08110C 0%,#10291D 53%,#1A4431 100%);
+}
+.hero:before{
+  content:"";position:absolute;z-index:-1;right:-8rem;top:7rem;width:min(47vw,39rem);
+  aspect-ratio:1;border:1px solid rgba(231,196,119,.16);border-radius:50%;
+  box-shadow:0 0 0 2.2rem rgba(231,196,119,.025),0 0 0 5.2rem rgba(231,196,119,.018),0 0 0 9rem rgba(231,196,119,.012);
+  pointer-events:none;
+}
+.hero h1{max-width:11ch;line-height:.84;letter-spacing:-.082em}
+.hero-price-panel{backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.hero-price-list dd{font-size:.88rem}
+.brand-story{
+  position:relative;overflow:hidden;padding:clamp(2rem,4.5vw,3.6rem) 0;
+  border-top:1px solid rgba(231,196,119,.17);border-bottom:1px solid rgba(231,196,119,.17);
+  background:linear-gradient(100deg,#121B14,#192B1F 54%,#101812);
+}
+.brand-story-inner{display:grid;grid-template-columns:5.5rem minmax(0,1fr) auto;align-items:center;gap:clamp(1.2rem,4vw,3rem)}
+.brand-story-mark{position:relative;width:5rem;height:5rem;display:grid;place-items:center}
+.brand-story-mark span{position:absolute;width:100%;height:100%;border:1px solid rgba(231,196,119,.65);border-radius:50%}
+.brand-story-mark span:nth-child(2){width:72%;height:72%;border-color:rgba(217,130,104,.8)}
+.brand-story-mark span:nth-child(3){width:42%;height:42%;border-color:rgba(231,196,119,.9)}
+.brand-story-mark i{width:.65rem;height:.65rem;display:block;background:var(--clay);transform:rotate(45deg)}
+.brand-story-kicker{margin:0 0 .45rem;color:var(--ochre);font:750 .62rem/1.4 var(--mono);letter-spacing:.14em}
+.brand-story-copy>p:not(.brand-story-kicker){margin:0;color:var(--ink);font:500 clamp(1.8rem,4.1vw,3.4rem)/.98 var(--serif);letter-spacing:-.045em}
+.brand-story-copy em{color:var(--clay);font-style:normal}
+.brand-story-location{display:block;margin-top:.65rem;color:var(--muted);font:700 .58rem/1.4 var(--mono);letter-spacing:.12em}
+.brand-story-side{display:flex;flex-direction:column;gap:.42rem;color:rgba(243,240,232,.65);font:700 .58rem/1.2 var(--mono);letter-spacing:.14em;text-align:right}
+.section-heading{margin-bottom:2.8rem}
+.service-card{transition:transform .2s ease,border-color .2s ease,background .2s ease}
+.service-card:hover{transform:translateY(-3px);border-color:rgba(231,196,119,.38)}
+.service-card-featured:after{content:"CARE WITH PRECISION";align-self:flex-start;order:-1;margin:-.1rem 0 .65rem;color:var(--ochre);font:700 .55rem/1.4 var(--mono);letter-spacing:.12em}
+.service-card-featured:before{display:none}
+.price{letter-spacing:-.075em}
+.booking-panel{border-color:rgba(231,196,119,.22);background:linear-gradient(120deg,#17251B,#101713)}
+.digital-section .section-label{color:var(--ochre)}
+.digital-panel{background:linear-gradient(128deg,#10291D,#183D2C 68%,#1B4834)}
+.contact-list a{transition:padding .18s ease,color .18s ease}
+.contact-list a:hover{padding-inline:.5rem;color:var(--ochre)}
+.floating-dock{border-color:rgba(231,196,119,.3)}
+@media(max-width:600px){
+  .hero:before{right:-13rem;top:8rem;width:27rem}
+  .brand-story{padding:1.7rem 0}
+  .brand-story-inner{grid-template-columns:3.7rem minmax(0,1fr);gap:1rem}
+  .brand-story-mark{width:3.5rem;height:3.5rem}
+  .brand-story-side{grid-column:2;flex-direction:row;justify-content:flex-start;gap:.8rem;text-align:left}
+  .brand-story-kicker{font-size:.54rem;letter-spacing:.1em}
+  .brand-story-copy>p:not(.brand-story-kicker){font-size:1.85rem}
+}
+@media(hover:none){
+  .service-card:hover{transform:none}
+}

@@ -74,11 +74,11 @@ class PublicationTests(unittest.TestCase):
     def test_price_values_and_qualifications(self):
         for amount in ("KES 700", "KES 1,500", "KES 3,500"):
             self.assertIn(amount, HTML)
-        self.assertIn("Retouch &amp; Styling and Sisterlocs Retie start at the prices shown.", HTML)
-        self.assertIn("Artificial Locs Installation costs KES 3,500.", HTML)
-        self.assertNotIn("KES 700+", HTML)
-        self.assertNotIn("KES 1,500+", HTML)
-        self.assertNotIn("KES 3,500+", HTML)
+        for amount in ("KES 700+", "KES 1,500+", "KES 3,500+"):
+            self.assertIn(amount, HTML)
+        self.assertIn("All listed prices are starting prices.", HTML)
+        self.assertIn("Bei zote zilizoonyeshwa ni za kuanzia.", HTML)
+        self.assertNotIn("Artificial Locs Installation costs KES 3,500.", HTML)
 
     def test_enquiry_and_booking_boundaries(self):
         for phrase in (
