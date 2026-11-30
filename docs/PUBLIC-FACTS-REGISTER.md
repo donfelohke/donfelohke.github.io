@@ -41,7 +41,7 @@ This register controls factual claims used on the website, service catalogue, pr
 | PF-018 | Sisterlocs Retie starting price KES 1,500+ | F1 | Current approved public starting price; final amount depends on agreed scope; canonical service label |
 | PF-019 | Artificial Locs Installation published price KES 3,500 | F1 | Current approved public price; do not append “+” |
 | PF-020 | Additional work, materials or changes in scope may affect the final amount | F1 | Discuss and agree any additional work and final scope directly before work begins; first two published prices are starting prices; Artificial Locs Installation is fixed |
-| PF-021 | No braiding | F1 | Do not advertise braiding |
+| PF-021 | Braiding and nail care are available on demand by private enquiry | F1 | Not publicly advertised; no public price; confirm scope, readiness and availability directly |
 | PF-022 | No shaving | F1 | Do not advertise shaving |
 | PF-023 | Loc-care home calls across the wider Eldoret Town service area | F1 | Confirm exact location, suitability, availability and travel costs directly; no fixed kilometre radius or universal coverage |
 | PF-024 | DIGITAL service areas include GNU/Linux, computer maintenance and networking | F3 | Scope and availability must be confirmed |
