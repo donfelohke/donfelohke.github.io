@@ -81,7 +81,7 @@ No change is authorised by this audit to the following:
 ### Source-level checks
 - One H1 containing “Loc care in Eldoret.”
 - The hero proposition and CTA match the current approved English copy.
-- The three published prices and their fixed/starting distinctions remain exact.
+- The three published prices remain exact: KES 700, KES 1,500 and KES 3,500, with no plus signs or starting-price language.
 - Hero price panel has an opaque forest background.
 - No new JavaScript, framework, remote font, analytics, tracker, third-party runtime or unapproved imagery.
 - EN/SW content remains present and correctly language-tagged.
