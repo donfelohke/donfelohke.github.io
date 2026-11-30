@@ -54,7 +54,7 @@ class PublicationTests(unittest.TestCase):
             "NAKEBUSEN", "WARENA POWERED", "GRACE · GRIT · GLORY",
             "GENJE ZA WARENA", "BEAUTIFUL ROOTS. SOVEREIGN SYSTEMS.",
             "@donfelohke · #HisGenjeness", "LOCS · LINUX · LIVE", "NAKEBUSEN · LOCS · ELDORET, KENYA",
-            "Loc care in Eldoret.", "Thoughtful loc care, reties and styling", "Beautiful roots.", "Your way.", "More than a hairstyle.",
+            "Loc care in Eldoret.", "From a fresh retouch to a Sisterlocs retie or artificial-loc installation", "Beautiful roots.", "Your way.", "More than a hairstyle.",
             "Clear answers.", "Better conversations.", "GOOD TO KNOW",
         ):
             self.assertIn(phrase, HTML)
@@ -85,14 +85,14 @@ class PublicationTests(unittest.TestCase):
 
     def test_enquiry_and_booking_boundaries(self):
         for phrase in (
-            "Enquire on WhatsApp", "Uliza kupitia WhatsApp",
+            "Start a WhatsApp enquiry", "Uliza kupitia WhatsApp",
             "An enquiry is not a booking.", "Kuulizia si kuweka miadi.",
             "before an appointment is confirmed.",
             "This page does not confirm a booking or payment.",
             "Pay only after the service and total amount have been agreed directly with NAKEBUSEN.",
         ):
             self.assertIn(phrase, HTML)
-        self.assertIn("Enquire on WhatsApp", HTML)
+        self.assertIn("Start a WhatsApp enquiry", HTML)
         self.assertIn("https://wa.me/254719635415", HTML)
         self.assertIn('class="hero-terminal"', HTML)
         self.assertIn("loc-care --welcome", HTML)
