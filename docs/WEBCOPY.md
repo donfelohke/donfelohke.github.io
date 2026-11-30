@@ -254,3 +254,54 @@ Kiswahili remains an editorial draft and should receive fluent human review; do 
 
 
 The supporting founder signature **LOCS · LINUX · LIVE** appears in the founder/work section, not as a competing homepage headline. It connects NAKEBUSEN loc care, WARENA GNU/Linux capability and GENJE live creative practice. Preserve the primary public hierarchy and do not force the signature into every service heading.
+
+
+## 2026-11-30 — Rooted Glass / Editorial Terminal copy and design update
+
+**Creative direction:** rooted glassmorphism with an editorial service-first hierarchy and restrained terminal details. Forest and near-black surfaces, warm gold typography, emerald terminal accents, heritage geometry and legible glass panels. The terminal is a visual language, not customer-facing jargon.
+
+**Hero**
+- Eyebrow: NAKEBUSEN · LOC CARE · ELDORET, KENYA
+- H1: BEAUTIFUL ROOTS. YOUR WAY.
+- Proposition: Loc care shaped around your roots, your preferences and your expression.
+- Supporting copy: Explore thoughtful loc care in Eldoret. Choose a service, tell us what you have in mind and agree the details directly with NAKEBUSEN.
+- Primary CTA: Start a WhatsApp enquiry.
+- Secondary CTA: Compare services & prices.
+
+**Price publication rule**
+- Retouch & Styling — KES 700+ (starting price).
+- Sisterlocs Retie — KES 1,500+ (starting price).
+- Artificial Locs Installation — KES 3,500 (fixed).
+Do not describe all three as starting prices. Preserve this distinction in the hero, service cards, Kiswahili copy and future campaign materials.
+
+**Service copy**
+- Retouch & Styling: upkeep and styling of existing locs; invite the customer to describe current condition and desired finish.
+- Sisterlocs Retie: retightening for an established installation; explicitly distinguish maintenance from a new installation.
+- Artificial Locs Installation: discuss preferred length, style and requirements before agreeing the work.
+- Enquiry: discuss suitability, exact work, availability and total price before confirming an appointment. An enquiry is not a booking.
+
+**WARENA**
+- Heading: Freedom is a system.
+- Copy: practical GNU/Linux, computer and network support; agree scope, access, cost and outcome before work begins.
+- Principle: Reuse first. Adapt second. Implement last. Keep systems understandable, maintainable and under user control.
+- Do not imply that every potential capability is always available; scope each engagement.
+
+**Visit**
+- Heading: Come through. Let's talk locs.
+- Keep King's Square, Kisumu Road, Eldoret, map pin, directions, home-visit conditions and all contact methods accurate.
+
+**Founder**
+- Identify Felix Lwova as Don Feloh; founder of NAKEBUSEN and WARENA.
+- Connect loc care, systems engineering and creative expression without collapsing the practices into one service.
+- NAKEBUSEN began in Lodwar and continues its loc-care practice in Eldoret.
+
+**Support**
+- Heading: Support independent work.
+- Describe voluntary support for independent creative, cultural and technology work.
+- State clearly that support is separate from NAKEBUSEN appointments and service payments.
+- Direct people to contact Don Feloh first to confirm the appropriate method and reference.
+- Never reuse or imply the service-payment till is the support route. No unverified payment instructions or QR codes.
+
+**Kiswahili:** Updated as an editorial draft in parallel with English. It remains subject to fluent human review; do not claim certification.
+
+**Architecture:** Static HTML/CSS, no JavaScript, framework, remote font, tracker or external runtime. Existing routes, contacts, location, payment safeguards and public service boundaries remain intact.

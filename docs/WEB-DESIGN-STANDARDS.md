@@ -23,8 +23,9 @@ Founder and author; distinct practices. NAKEBUSEN leads the commercial experienc
 - The hero uses a balanced two-column desktop composition and a single-column mobile layout. Its dark forest surface carries the identity through colour and typography. The H1 names loc care in Eldoret; the primary action opens WhatsApp; the secondary action leads to services and prices; the first-screen price panel preserves the exact starting/fixed distinction. The full ecosystem explanation stays in its own sections.
 - The topbar names NAKEBUSEN first, with WARENA POWERED as a smaller endorsement and the loc-care locality as supporting information.
 - GRACE, GRIT and GLORY are mapped in the relevant service, infrastructure and founder sections; a compact three-pillar explanation appears after the founder biography. The full ceremonial lockup is reserved for the footer.
-- Restrained glass is used for the hero identity lockup, practice-architecture panel, topbar and floating dock. Solid opaque fallbacks are mandatory.
-- Service cards, prices, booking information, contact details, payment instructions and support information remain opaque and readable.
+- Restrained glass is used for the hero terminal identity strip, hero price panel, topbar and floating dock. Solid opaque fallbacks are mandatory.
+- The voluntary-support destination may use a near-opaque glass-terminal panel with a clear terminal label and a direct enquiry action. It remains visually and semantically separate from service payment information; no unverified support payment reference is displayed.
+- Service cards, prices, booking information, contact details and payment instructions remain opaque and readable.
 - Text-first publication. No rendered images, SVG artwork, ornamental image assets, stock imagery, unapproved customer photography, remote fonts, analytics, trackers, JavaScript runtime, CMS or external runtime dependencies.
 
 ## Experience hierarchy
@@ -79,3 +80,14 @@ The fixed mobile dock remains three items: Locs, Digital and Visit. The in-page 
 - Digital engagements must describe discovery, scope, authorisation, testing and handover while keeping candidate capabilities individually assessed.
 - IKAI must remain RESEARCH / WORK IN PROGRESS; GENJE remains creative practice; the FELOH Corpus remains governance/provenance. Do not convert research into product or deployment claims.
 - Public payment copy must explain when to pay, what to verify and what not to share. Do not expose internal API/STK/automation implementation notes.
+
+
+## 2026-11-30 — Rooted Glass / Editorial Terminal refinement
+
+- The first screen uses a clear NAKEBUSEN loc-care proposition, one WhatsApp enquiry CTA and a service/pricing panel.
+- Terminal labels are decorative wayfinding, not instructions users must understand.
+- Glass surfaces remain restrained and high-contrast; body copy and service details must remain readable without blur effects.
+- Forest/near-black is the structural palette; gold is reserved for hierarchy and price emphasis; emerald is used for terminal and voluntary-support cues.
+- The service catalogue distinguishes two starting prices from the fixed Artificial Locs Installation price.
+- Voluntary support is linked from the page index and has a separate destination, copy block and CTA. It is never merged with service checkout or M-PESA instructions.
+- Preserve static HTML/CSS, bilingual content, keyboard focus, reduced-transparency fallback, reduced-motion behavior, and minimum touch target sizing.
