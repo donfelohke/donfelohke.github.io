@@ -101,7 +101,7 @@ a:focus-visible,label:focus-visible,summary:focus-visible{
 .hero-price-panel{
   padding:clamp(1.3rem,2.5vw,1.8rem);border:1px solid rgba(243,240,232,.2);
   border-left:3px solid var(--ochre);border-radius:var(--radius);
-  background:linear-gradient(145deg,rgba(255,255,255,.09),rgba(255,255,255,.025));
+  background:#10251A;
   box-shadow:0 24px 58px rgba(0,0,0,.24),inset 0 1px 0 rgba(255,255,255,.08)
 }
 .hero-price-panel h2{margin:.8rem 0 1.2rem;color:var(--ink);font:500 clamp(2.5rem,4.5vw,3.7rem)/.92 var(--serif);letter-spacing:-.055em}
@@ -110,7 +110,7 @@ a:focus-visible,label:focus-visible,summary:focus-visible{
 .hero-price-list>div{display:flex;align-items:baseline;justify-content:space-between;gap:.8rem;padding:.78rem 0}
 .hero-price-list>div+div{border-top:1px solid var(--line)}
 .hero-price-list dt{max-width:65%;color:rgba(243,240,232,.83);font-size:.78rem;line-height:1.35}
-.hero-price-list dd{flex:none;margin:0;color:var(--ochre);font:800 .82rem/1.2 var(--mono);white-space:nowrap}
+.hero-price-list dd{flex:none;margin:0;color:var(--ochre);font:800 .9rem/1.2 var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap}
 .hero-aside-note{margin:.9rem 0 0;color:var(--muted);font-size:.75rem;line-height:1.55}
 .hero-price-link{display:inline-flex;margin-top:.8rem;color:var(--ink);font-size:.77rem;font-weight:750;text-underline-offset:.2em}
 
@@ -445,8 +445,8 @@ h2 em,h3 em{color:var(--clay);font-weight:400}
 .hero-price-panel{
   border:1px solid rgba(233,198,110,.36);
   border-left:2px solid var(--ochre);
-  background:linear-gradient(145deg,rgba(255,255,255,.115),rgba(12,34,22,.62));
-  backdrop-filter:blur(18px) saturate(140%);-webkit-backdrop-filter:blur(18px) saturate(140%);
+  background:#10251A;
+  backdrop-filter:none;-webkit-backdrop-filter:none;
 }
 .hero-price-panel h2 em{color:var(--ochre)}
 .brand-story{

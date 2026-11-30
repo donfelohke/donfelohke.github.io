@@ -53,8 +53,8 @@ class PublicationTests(unittest.TestCase):
         for phrase in (
             "NAKEBUSEN", "WARENA POWERED", "GRACE · GRIT · GLORY",
             "GENJE ZA WARENA", "BEAUTIFUL ROOTS. SOVEREIGN SYSTEMS.",
-            "@donfelohke · #HisGenjeness", "LOCS · LINUX · LIVE", "NAKEBUSEN · LOC CARE · ELDORET, KENYA",
-            "Care for your locs, with your preferences at the centre.", "Beautiful roots.", "Your way.", "More than a hairstyle.",
+            "@donfelohke · #HisGenjeness", "LOCS · LINUX · LIVE", "NAKEBUSEN · LOCS · ELDORET, KENYA",
+            "Loc care in Eldoret.", "From a fresh retouch to a Sisterlocs retie or artificial-loc installation", "Beautiful roots.", "Your way.", "More than a hairstyle.",
             "Clear answers.", "Better conversations.", "GOOD TO KNOW",
         ):
             self.assertIn(phrase, HTML)
@@ -73,23 +73,26 @@ class PublicationTests(unittest.TestCase):
         self.assertNotIn("possibility-section", HTML)
 
     def test_price_values_and_qualifications(self):
-        for amount in ("KES 700+", "KES 1,500+", "KES 3,500"):
+        for amount in ("KES 700", "KES 1,500", "KES 3,500"):
             self.assertIn(amount, HTML)
-        self.assertNotIn("KES 3,500+</dd>", HTML)
-        self.assertIn("Retouch &amp; Styling and Sisterlocs Retie are starting prices.", HTML)
-        self.assertIn("Artificial Locs Installation is KES 3,500.", HTML)
-        self.assertIn("Bei za Retouch &amp; Styling na Sisterlocs Retie ni za kuanzia.", HTML)
-        self.assertIn("Uwekaji wa loc za bandia ni KES 3,500.", HTML)
+        self.assertNotRegex(HTML, r"KES\s*[0-9,]+\+")
+        self.assertNotIn("starts at KES", HTML)
+        self.assertNotIn("ni za kuanzia", HTML)
+        self.assertNotIn("starting price", HTML.lower())
+        self.assertIn("These are the published prices for the listed services.", HTML)
+        self.assertIn("The published prices are KES 700 for Retouch &amp; Styling", HTML)
+        self.assertIn("Bei zilizochapishwa ni KES 700 kwa Retouch &amp; Styling", HTML)
 
     def test_enquiry_and_booking_boundaries(self):
         for phrase in (
-            "Start a WhatsApp enquiry", "Anza mazungumzo WhatsApp",
+            "Start a WhatsApp enquiry", "Uliza kupitia WhatsApp",
             "An enquiry is not a booking.", "Kuulizia si kuweka miadi.",
             "before an appointment is confirmed.",
             "This page does not confirm a booking or payment.",
             "Pay only after the service and total amount have been agreed directly with NAKEBUSEN.",
         ):
             self.assertIn(phrase, HTML)
+        self.assertIn("Start a WhatsApp enquiry", HTML)
         self.assertIn("https://wa.me/254719635415", HTML)
         self.assertIn('class="hero-terminal"', HTML)
         self.assertIn("loc-care --welcome", HTML)

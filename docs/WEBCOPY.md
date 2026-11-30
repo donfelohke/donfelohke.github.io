@@ -33,9 +33,9 @@
 **Secondary CTA:** Tazama huduma na bei  
 **Location line:** Karibu na King's Square · Barabara ya Kisumu · Eldoret, Kenya.
 
-**First-screen price panel:** Retouch & Styling — KES 700+; Sisterlocs Retie — KES 1,500+; Artificial Locs Installation — KES 3,500.
+**First-screen price panel:** Retouch & Styling — KES 700; Sisterlocs Retie — KES 1,500; Artificial Locs Installation — KES 3,500.
 
-**Price note:** Retouch & Styling and Sisterlocs Retie are starting prices; Artificial Locs Installation is fixed at KES 3,500.
+**Price note:** All three are published exact prices for their listed service scopes: KES 700, KES 1,500 and KES 3,500 respectively. Any additional work or materials must be explained and agreed before proceeding.
 
 The first action opens a direct WhatsApp enquiry with NAKEBUSEN. The second moves to the service catalogue. The hero does not carry the full ecosystem explanation or technical-service pitch: WARENA is introduced in the dedicated Digital section; IKAI and GENJE remain in the research and creative-practice section. The wider page index remains available, but it does not compete with the loc-care customer journey.
 
@@ -49,13 +49,13 @@ The Kiswahili copy is a founder-directed draft and remains subject to fluent hum
 
 | Service | Published price |
 |---|---:|
-| Retouch & Styling | KES 700+ |
-| Sisterlocs Retie | KES 1,500+ |
+| Retouch & Styling | KES 700 |
+| Sisterlocs Retie | KES 1,500 |
 | Artificial Locs Installation | KES 3,500 |
 
-Retouch & Styling and Sisterlocs Retie are starting prices. Artificial Locs Installation is fixed at KES 3,500. Final scope and any additional costs are agreed directly before work begins.
+The published prices are KES 700 for Retouch & Styling, KES 1,500 for Sisterlocs Retie and KES 3,500 for Artificial Locs Installation. These prices apply to the listed service scopes. Any additional work or materials must be explained and agreed before proceeding.
 
-**Kiswahili:** Bei za Retouch & Styling na Sisterlocs Retie ni za kuanzia. Uwekaji wa Loc za Bandia una bei maalum ya KES 3,500. Kazi ya mwisho na gharama zozote za ziada hukubaliwa moja kwa moja kabla ya kuanza.
+**Kiswahili:** Bei zilizochapishwa ni KES 700 kwa Retouch & Styling, KES 1,500 kwa Sisterlocs Retie na KES 3,500 kwa uwekaji wa Artificial Locs. Kazi au vifaa vya ziada vitaelezwa na kukubaliwa kabla ya kuanza.
 
 - **Retouch & Styling:** For maintenance and styling of locs you already have. We’ll discuss their condition and the work needed before agreeing the scope.
 - **Sisterlocs Retie:** For retightening an established Sisterlocs installation. This is maintenance—not a new installation.
@@ -246,7 +246,7 @@ The footer is deliberately outside the redesign scope. No payment automation, ne
 
 ## 2026-11-30 publication amendment — clean public copy
 
-The current public page is loc-care-first. Public service cards are limited to Retouch & Styling, Sisterlocs Retie and Artificial Locs Installation. Retouch & Styling and Sisterlocs Retie are starting prices; Artificial Locs Installation is KES 3,500 fixed. The visible price qualification belongs beside the price panel; do not repeat it as a footnote.
+The current public page is loc-care-first. Public service cards are limited to Retouch & Styling, Sisterlocs Retie and Artificial Locs Installation. Retouch & Styling and Sisterlocs Retie are published prices; Artificial Locs Installation is KES 3,500 fixed. The visible price qualification belongs beside the price panel; do not repeat it as a footnote.
 
 Braiding and nail care are private on-demand enquiries, not public offers. Facials and general hair care remain private enquiry categories subject to readiness confirmation. Do not name these services on the public page. Remove visible footnote blocks, numbered commentary and the “A Note on Discovery” paragraph. Keep the wider WARENA and GENJE destinations concise and distinct. IKAI does not appear on this public page.
 
@@ -269,10 +269,10 @@ The supporting founder signature **LOCS · LINUX · LIVE** appears in the founde
 - Secondary CTA: Compare services & prices.
 
 **Price publication rule**
-- Retouch & Styling — KES 700+ (starting price).
-- Sisterlocs Retie — KES 1,500+ (starting price).
+- Retouch & Styling — KES 700 (published price).
+- Sisterlocs Retie — KES 1,500 (published price).
 - Artificial Locs Installation — KES 3,500 (fixed).
-Do not describe all three as starting prices. Preserve this distinction in the hero, service cards, Kiswahili copy and future campaign materials.
+Present all three as exact published prices. Preserve this distinction in the hero, service cards, Kiswahili copy and future campaign materials.
 
 **Service copy**
 - Retouch & Styling: upkeep and styling of existing locs; invite the customer to describe current condition and desired finish.
