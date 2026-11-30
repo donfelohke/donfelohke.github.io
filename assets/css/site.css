@@ -224,7 +224,7 @@ h2 em,h3 em{color:var(--clay);font-weight:400}
 .floating-dock a:hover,.floating-dock a:focus-visible{background:var(--panel-3);color:var(--ink)}
 
 /* Responsive behaviour and user preferences */
-@media(max-width:850px){
+@media(max-width:760px){
   .hero-grid{grid-template-columns:minmax(0,1fr);gap:2.3rem}
   .hero-main{max-width:48rem}
   .hero-price-panel{max-width:38rem}
