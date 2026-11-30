@@ -89,6 +89,12 @@ class PublicationTests(unittest.TestCase):
         ):
             self.assertIn(phrase, HTML)
         self.assertIn("https://wa.me/254719635415", HTML)
+        self.assertIn('class="hero-terminal"', HTML)
+        self.assertIn("loc-care --welcome", HTML)
+        self.assertIn('class="support-section support-terminal"', HTML)
+        self.assertIn("support --voluntary", HTML)
+        self.assertIn("Ask about voluntary support", HTML)
+        self.assertIn("separate from NAKEBUSEN service payments", HTML)
         self.assertIn("tel:+254719635415", HTML)
         self.assertIn("mailto:mela9ine@proton.me", HTML)
 
