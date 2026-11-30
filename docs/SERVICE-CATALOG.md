@@ -94,3 +94,16 @@ Any price or service-scope change must update this file, PUBLIC-FACTS-REGISTER.m
 ## NAKEBUSEN business history
 
 NAKEBUSEN began in Lodwar, Turkana County, Kenya. Its loc-care practice continues in Eldoret. This founder-supplied business-history fact is not a statement about the founder's birthplace, ancestry or personal roots.
+
+## 2026-11-30 — Owner-approved private beauty extras policy
+
+The public service catalogue remains LOCS-first and contains only the three approved loc-care entries above. The following policy supersedes older statements that braiding is not offered and older candidate nail-price rows:
+
+- **Braiding:** available on demand by private enquiry; do not advertise publicly or publish a price without a separately approved quote.
+- **Nail care:** available on demand by private enquiry; do not advertise publicly or carry forward historical candidate prices as current prices.
+- **Facials:** private enquiry only; readiness, practitioner competence, products, hygiene controls and suitability must be confirmed before accepting work.
+- **General hair care:** private enquiry only; define the requested work and confirm competence, tools, products, hygiene, availability and price before acceptance.
+
+These extras are not public service-card entries, homepage copy, navigation items, public price lines or promotional claims. Private availability is subject to actual readiness and direct agreement. Do not imply that every treatment is always available.
+
+The public page must not list these extras or use footnotes to advertise them. Internal records may retain the capability policy for enquiry handling.
