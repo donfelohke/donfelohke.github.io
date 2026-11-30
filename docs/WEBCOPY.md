@@ -305,3 +305,14 @@ Do not describe all three as starting prices. Preserve this distinction in the h
 **Kiswahili:** Updated as an editorial draft in parallel with English. It remains subject to fluent human review; do not claim certification.
 
 **Architecture:** Static HTML/CSS, no JavaScript, framework, remote font, tracker or external runtime. Existing routes, contacts, location, payment safeguards and public service boundaries remain intact.
+
+
+## 2026-11-30 — NAKEBUSEN 2.1 customer journey refinement
+
+**Decision support:** Add a bilingual, native-HTML FAQ covering price qualifications, enquiry versus confirmed appointment, home-visit arrangements and photo-publication consent. Answers must not invent service inclusions, durations or guaranteed availability. Keep the four disclosures keyboard-operable with native `details/summary`.
+
+**Contact:** Add a secondary telephone route beside the primary WhatsApp enquiry action. Keep service-specific WhatsApp prompts and the service-price comparison path.
+
+**Identity:** Add a small, locally hosted SVG favicon. Do not add stock or generated client-work imagery. A portfolio gallery requires genuine NAKEBUSEN work and separate, explicit client publication consent.
+
+**Accessibility:** FAQ disclosures remain native and script-free; keep visible focus, readable expanded content, 44px action sizing and responsive stacking. Validate on actual mobile browsers before release.
