@@ -3,7 +3,7 @@
 **Website:** https://donfelohke.github.io/  
 **Founder & author:** Felix Lwova · Feloh Warena · Don Feloh · @donfelohke · #HisGenjeness
 
-This repository publishes one bilingual, text-first static page. **NAKEBUSEN is the primary customer-facing commercial entry and the only transaction point.** WARENA provides distinct technical capability; GENJE is creative and embodied practice; IKAI appears only as a clearly labelled research / work-in-progress entry, not as a released product or commercial offer; FELOH is the founder and author; FELOH Corpus records shared governance and provenance.
+This repository publishes one bilingual, text-first static page. **NAKEBUSEN is the primary customer-facing commercial entry and the only transaction point.** WARENA provides distinct technical capability; GENJE is creative and embodied practice; IKAI remains separate reflective-computing research and is intentionally not included on the public page; FELOH is the founder and author; FELOH Corpus records shared governance and provenance.
 
 ## Current public platform
 
