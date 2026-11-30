@@ -23,8 +23,8 @@ The topbar carries the NAKEBUSEN · WARENA POWERED lockup, the @donfelohke · #H
 5. Visit & Contact — `#connect`
 6. Don Feloh — `#don-feloh`
 7. Thought & Reflection — `#thought`, within the author section
-8. Four practice domains — NAKEBUSEN / ROOT, WARENA / CAPABILITY, IKAI / MIRROR and GENJE / EXPRESSION
-9. Research & creative practice / FELOH Corpus — `#projects` / `#feloh-corpus`
+8. Public practice destinations — NAKEBUSEN / ROOT, WARENA / CAPABILITY and GENJE / EXPRESSION
+9. Research & creative practice / FELOH Corpus — `#projects` / `#feloh-corpus`; IKAI remains separate research and is intentionally absent from the public homepage
 10. Footer — `#footer`
 
 Thought & Reflection and Publications are editorial modules, not new practice domains or separate routes. FELOH Corpus is shared knowledge governance and provenance, not a fifth practice.
