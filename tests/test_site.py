@@ -55,7 +55,7 @@ class PublicationTests(unittest.TestCase):
             "GENJE ZA WARENA", "BEAUTIFUL ROOTS. SOVEREIGN SYSTEMS.",
             "@donfelohke · #HisGenjeness", "LOCS · LINUX · LIVE", "NAKEBUSEN · LOC CARE · ELDORET, KENYA",
             "Loc care in Eldoret.", "Beautiful roots.", "Your way.", "More than a hairstyle.",
-            "Clear answers.", "Better conversations.", "Good to know",
+            "Clear answers.", "Better conversations.", "GOOD TO KNOW",
         ):
             self.assertIn(phrase, HTML)
         self.assertEqual(1, HTML.count("ONLY NAKEBUSEN TRANSACTS."))
