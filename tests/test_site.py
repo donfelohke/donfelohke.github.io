@@ -53,7 +53,7 @@ class PublicationTests(unittest.TestCase):
         for phrase in (
             "NAKEBUSEN", "WARENA POWERED", "GRACE · GRIT · GLORY",
             "GENJE ZA WARENA", "BEAUTIFUL ROOTS. SOVEREIGN SYSTEMS.",
-            "@donfelohke · #HisGenjeness", "LOCS · LINUX · LIVE", "LOCS · ELDORET, KENYA",
+            "@donfelohke · #HisGenjeness", "LOCS · LINUX · LIVE", "NAKEBUSEN · LOC CARE · ELDORET, KENYA",
             "Loc care in Eldoret.", "Beautiful roots.", "Your way.", "More than a hairstyle.",
         ):
             self.assertIn(phrase, HTML)
