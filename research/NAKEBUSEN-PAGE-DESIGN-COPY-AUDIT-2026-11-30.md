@@ -58,8 +58,8 @@ Kiswahili remains a separately authored language state. The revised Kiswahili st
 
 No change is authorised by this audit to the following:
 
-- Retouch & Styling — **KES 700+**.
-- Sisterlocs Retie — **KES 1,500+**.
+- Retouch & Styling — **KES 700**.
+- Sisterlocs Retie — **KES 1,500**.
 - Artificial Locs Installation — **KES 3,500 fixed**; do not append “+”.
 - No public braiding or nail-care offers; no shaving.
 - An enquiry is not a booking. Availability and final terms are agreed directly.
@@ -101,3 +101,10 @@ No change is authorised by this audit to the following:
 ## 8. Release rule
 
 A passing source test is not visual QA. A merged commit is not proof of a successful Pages deployment. Record the workflow's build/deploy result and inspect the live page before marking this change **Released**.
+
+
+## Follow-up decision — exact published prices
+
+**User instruction:** Remove the plus sign from every published price and improve the page design and copy.
+
+**Implementation rule:** Display Retouch & Styling at **KES 700**, Sisterlocs Retie at **KES 1,500**, and Artificial Locs Installation at **KES 3,500**. Do not describe any of these as a starting price or use “from” language. These are the exact published prices for the listed service scopes. If a customer requests additional work or materials outside the listed scope, explain and obtain agreement before proceeding. Keep this distinction consistent in English, Kiswahili, the hero panel, service cards, FAQ, README and regression tests.
