@@ -82,8 +82,9 @@ class PublicationTests(unittest.TestCase):
 
     def test_enquiry_and_booking_boundaries(self):
         for phrase in (
-            "Enquire on WhatsApp", "Uliza kupitia WhatsApp",
-            "We will confirm availability and the total price before booking.",
+            "Start a WhatsApp enquiry", "Anza mazungumzo WhatsApp",
+            "An enquiry is not a booking.", "Kuulizia si kuweka miadi.",
+            "before an appointment is confirmed.",
             "This page does not confirm a booking or payment.",
             "Pay only after the service and total amount have been agreed directly with NAKEBUSEN.",
         ):
