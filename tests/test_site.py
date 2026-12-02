@@ -235,7 +235,7 @@ class PublicationTests(unittest.TestCase):
         self.assertIn("PF-040 is a founder-approved naming decision", FACTS)
         for anchor in ("#services", "#process", "#visit", "#enquire"):
             self.assertIn(anchor, NAVIGATION)
-        for gate in ("HOOK → LINE → SINKER", "KES 3,500 mid-back package", "screen-reader review"):
+        for gate in ("HOOK → LINE → SINKER", "KES 3,500 mid-back package", "Screen-reader landmarks and heading hierarchy."):
             self.assertIn(gate, RELEASE)
 
     def test_public_page_contains_no_unapproved_service_claims(self):
