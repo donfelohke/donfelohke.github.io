@@ -592,3 +592,55 @@ h2 em,h3 em{color:var(--clay);font-weight:400}
 @media(prefers-reduced-transparency:reduce){
   .hero-price-panel{background:#10251A}
 }
+
+
+/* NAKEBUSEN 2.2 · Clear navigation, location and footer */
+.topbar-nav{
+  display:flex;align-items:center;justify-content:center;gap:clamp(.8rem,2.2vw,1.8rem);
+  margin-inline:auto;
+}
+.topbar-nav a{
+  min-height:2.75rem;display:inline-flex;align-items:center;
+  color:var(--muted);font:750 .62rem/1.2 var(--mono);letter-spacing:.09em;
+  text-decoration:none;white-space:nowrap;
+}
+.topbar-nav a:hover,.topbar-nav a:focus-visible{color:var(--ochre)}
+@media(min-width:761px){
+  body{padding-bottom:0}
+  .floating-dock{display:none}
+}
+.footer-grid{grid-template-columns:repeat(3,minmax(0,1fr));align-items:start}
+.footer-contact-section h3{margin:.6rem 0;font:500 2rem/1 var(--serif)}
+.footer-contact-section p:not(.section-label){color:var(--muted);font-size:.78rem}
+.footer-contact-section a{
+  display:flex;width:fit-content;max-width:100%;margin:.55rem 0;
+  color:var(--ochre);font-size:.78rem;font-weight:750;text-decoration-thickness:1px;
+}
+.footer-contact-section .footer-location-note{
+  margin-top:1rem;padding-left:.75rem;border-left:2px solid var(--ochre);
+  font-size:.7rem!important;line-height:1.6;
+}
+.footer-socials{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.footer-socials .section-label{flex:none}
+.footer-social-links{display:flex;flex-wrap:wrap;gap:.7rem 1.5rem}
+.footer-social-links a{color:var(--muted);font:750 .66rem/1.5 var(--mono);text-decoration:none}
+.footer-social-links a:hover{color:var(--ochre)}
+@media(max-width:900px){
+  .footer-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .footer-contact-section{grid-column:1/-1}
+}
+@media(max-width:760px){
+  .topbar-nav{display:none}
+}
+@media(max-width:600px){
+  .footer-grid{grid-template-columns:1fr}
+  .footer-contact-section{grid-column:auto}
+  .footer-socials{align-items:flex-start;flex-direction:column;gap:.6rem}
+  .footer-social-links{gap:.6rem 1.1rem}
+}
+@media(prefers-reduced-transparency:reduce){
+  .topbar{background:#0D2015}
+}
+@media(forced-colors:active){
+  .topbar-nav a,.footer-social-links a{color:LinkText}
+}
