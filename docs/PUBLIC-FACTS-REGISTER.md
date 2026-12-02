@@ -37,8 +37,8 @@ This register controls factual claims used on the website, service catalogue, pr
 | PF-014 | Phone: +254 719 635 415 | F1 | Verify before campaigns |
 | PF-015 | WhatsApp: https://wa.me/254719635415 | F1 | Enquiry channel |
 | PF-016 | Email: mela9ine@proton.me | F1 | Verify before campaigns |
-| PF-017 | Retouch & Styling starting price KES 700+ | F1 | Current approved public starting price; final amount depends on agreed scope |
-| PF-018 | Sisterlocs Retie starting price KES 1,500+ | F1 | Current approved public starting price; final amount depends on agreed scope; canonical service label |
+| PF-017 | Retouch & Styling starting price KES 700 | F1 | Current approved public starting price; final amount depends on agreed scope |
+| PF-018 | Sisterlocs Retie starting price KES 1,500 | F1 | Current approved public starting price; final amount depends on agreed scope; canonical service label |
 | PF-019 | Artificial Locs Installation published price KES 3,500 | F1 | Current approved public price; do not append “+” |
 | PF-020 | Additional work, materials or changes in scope may affect the final amount | F1 | Discuss and agree any additional work and final scope directly before work begins; first two published prices are starting prices; Artificial Locs Installation is fixed |
 | PF-021 | Braiding and nail care are available on demand by private enquiry | F1 | Not publicly advertised; no public price; confirm scope, readiness and availability directly |
