@@ -51,13 +51,13 @@ The current public page includes a concise GENJE creative-practice destination. 
 |---|---|---|
 | NAKEBUSEN | `#nakebusen` | Identity and commercial entry |
 | LOCS | `#crown` | Services, prices and enquiry boundary |
-| DIGITAL / WARENA | `#code` | Practical GNU/Linux, computer and network capability |
+| WARENA | `#code` | Practical GNU/Linux, computer and network capability |
 | Don Feloh | `#don-feloh` | Founder, authorship and biography |
 | GENJE | `#genje` | Creative and embodied practice |
 | Connect | `#connect` | Location, contact and project links |
 | Footer | `#footer` | Manual payment information and voluntary support |
 
-The desktop masthead has four destinations: LOC CARE, DIGITAL, GENJE and CONTACT. The mobile dock has three destinations: LOCS, DIGITAL and CONNECT. English is the default; Kiswahili is available as a complete authored language state. Theme follows the operating-system preference; there is no independent theme control.
+The desktop masthead has four destinations: LOC CARE, WARENA, GENJE and CONTACT. The mobile dock has three destinations: LOCS, DIGITAL and CONNECT. English is the default; Kiswahili is available as a complete authored language state. Theme follows the operating-system preference; there is no independent theme control.
 
 ## NAKEBUSEN · LOCS · Eldoret
 
