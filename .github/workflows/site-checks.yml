@@ -1,0 +1,30 @@
+name: Site checks
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+    paths:
+      - index.html
+      - assets/css/**
+      - tests/**
+      - docs/**
+      - .github/workflows/site-checks.yml
+
+permissions:
+  contents: read
+
+jobs:
+  source-tests:
+    name: Static publication regression tests
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run dependency-free site tests
+        run: python -m unittest discover -s tests -v
