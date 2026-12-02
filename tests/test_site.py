@@ -168,6 +168,12 @@ class PublicationTests(unittest.TestCase):
         self.assertNotIn("@import", CSS)
         self.assertNotIn("googletagmanager", CSS.lower())
         self.assertFalse((ROOT / "package.json").exists())
+        self.assertEqual(1, len(re.findall(r"(?m)^:root\\s*\\{", CSS)))
+        for token in (
+            "--bg:#080B09", "--forest:#174A34", "--forest-2:#0C2B1D",
+            "--clay:#E7A17E", "--ochre:#E9C66E", "--action:#E9BE58",
+        ):
+            self.assertIn(token, CSS)
 
     def test_public_page_contains_no_unapproved_service_claims(self):
         self.assertNotIn("shaving", HTML.lower())
