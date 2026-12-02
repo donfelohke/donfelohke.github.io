@@ -49,15 +49,18 @@ The current public page includes a concise GENJE creative-practice destination. 
 
 | Destination | Anchor | Purpose |
 |---|---|---|
-| NAKEBUSEN | `#nakebusen` | Identity and commercial entry |
-| LOCS | `#crown` | Services, prices and enquiry boundary |
-| WARENA | `#code` | Practical GNU/Linux, computer and network capability |
-| Don Feloh | `#don-feloh` | Founder, authorship and biography |
-| GENJE | `#genje` | Creative and embodied practice |
-| Connect | `#connect` | Location, contact and project links |
-| Footer | `#footer` | Manual payment information and voluntary support |
+| Services | `#services` | Loc-care services and fixed prices |
+| Approach | `#approach` | Brand philosophy and craft |
+| Process | `#process` | Enquiry, agreement and appointment steps |
+| Trust / FAQ | `#service-faq` | Package boundaries and customer safeguards |
+| Visit | `#visit` | Location and contact routes |
+| Enquire | `#enquire` | Final WhatsApp conversion section |
+| WARENA | `#code` | Extended identity: technology and engineering |
+| Don Feloh | `#don-feloh` | Founder and authorship |
+| GENJE | `#genje` | Extended identity: creative practice |
+| Footer | `#footer` | Payment safeguards and voluntary support |
 
-The desktop masthead has four destinations: LOC CARE, WARENA, GENJE and CONTACT. The mobile dock has three destinations: LOCS, WARENA and CONNECT. English is the default; Kiswahili is available as a complete authored language state. Theme follows the operating-system preference; there is no independent theme control.
+The desktop masthead has four customer-journey destinations: SERVICES, HOW IT WORKS, VISIT and ENQUIRE. The mobile dock has three: SERVICES, PROCESS and ENQUIRE. WARENA and GENJE are introduced only after the final NAKEBUSEN enquiry section. English is the default; Kiswahili is available as a complete authored language state. Theme follows the operating-system preference; there is no independent theme control.
 
 ## NAKEBUSEN · LOCS · Eldoret
 

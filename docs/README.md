@@ -11,13 +11,14 @@ This index is the navigation layer for the public website's source, design, cont
 - [Content Governance](CONTENT-GOVERNANCE.md) — source precedence, approval and publication control.
 - [Brand Canon](BRAND-CANON.md) and [Brand Manual](BRAND-MANUAL.md) — NAKEBUSEN brand identity and visual system.
 - [Website Design Standards](WEB-DESIGN-STANDARDS.md) — responsive, accessibility, typography, colour and interaction standards.
-- [Navigation Structure](NAV-STRUCTURE.md) and [Architecture](ARCHITECTURE.md) — page information architecture and implementation boundaries.
+- [Navigation Structure](NAV-STRUCTURE.md) and [Architecture](ARCHITECTURE.md) — current customer-journey information architecture and implementation boundaries.
+- [Links and Navigation Audit · 3 December 2026](../research/NAKEBUSEN-LINKS-AND-NAVIGATION-AUDIT-2026-12-03.md) — link destinations, navigation hierarchy and verification boundaries.
 - [Website Acceptance Checklist](WEBSITE-ACCEPTANCE-CHECKLIST.md) and [Release Checklist](RELEASE-CHECKLIST.md) — validation and publication gates.
 - [Deployment](deployment.md) and [Recovery](recovery.md) — operational procedures.
 
 ## Research and design
 
-- [NAKEBUSEN Page Experience Refinement · 2 December 2026](../research/NAKEBUSEN-PAGE-EXPERIENCE-REFINEMENT-2026-12-02.md) — current hook, hero, navigation, localisation, internationalisation, trust and release gates.
+- [NAKEBUSEN Page Experience Refinement · 2 December 2026](../research/NAKEBUSEN-PAGE-EXPERIENCE-REFINEMENT-2026-12-02.md) — historical proposal, superseded by the 3 December HOOK → LINE → SINKER implementation.
 
 - [Website Revamp Research](../research/website-revamp-research-2026-11-24.md) — local market, brand, search and accessibility desk research.
 - [Design Research & Reference Audit](../research/DESIGN-RESEARCH-AND-REFERENCE-AUDIT-2026-11-24.md) — task-based hierarchy, interaction and accessibility criteria.

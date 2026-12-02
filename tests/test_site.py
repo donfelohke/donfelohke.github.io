@@ -8,6 +8,10 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 HTML = (ROOT / "index.html").read_text(encoding="utf-8")
 CSS = (ROOT / "assets/css/site.css").read_text(encoding="utf-8")
+FACTS = (ROOT / "docs/PUBLIC-FACTS-REGISTER.md").read_text(encoding="utf-8")
+NAVIGATION = (ROOT / "docs/NAV-STRUCTURE.md").read_text(encoding="utf-8")
+RELEASE = (ROOT / "docs/RELEASE-CHECKLIST.md").read_text(encoding="utf-8")
+LINK_AUDIT = (ROOT / "research/NAKEBUSEN-LINKS-AND-NAVIGATION-AUDIT-2026-12-03.md").read_text(encoding="utf-8")
 
 
 class PageParser(HTMLParser):
@@ -57,7 +61,7 @@ class PublicationTests(unittest.TestCase):
             "NAKEBUSEN", "WARENA POWERED", "GRACE · GRIT · GLORY",
             "GENJE ZA WARENA", "BEAUTIFUL ROOTS. SOVEREIGN SYSTEMS.",
             "@donfelohke · #HisGenjeness", "LOCS · LINUX · LIVE", "NAKEBUSEN · LOCS · ELDORET, KENYA",
-            "Loc care in Eldoret.", "Your locs are personal. Your care should be too.", "Whether you need routine maintenance, a Sisterlocs retie or artificial locs", "Compare the services and KES prices below.", "Clear advice. Agreed scope.", "YOUR BEAUTY ° YOUR WAY.", "More than a hairstyle.",
+            "Your locs.", "Your way.", "Beautiful roots. Personal care.", "Considered loc care in Eldoret", "fixed KES prices", "Ready to care", "YOUR BEAUTY ° YOUR WAY.", "Locs are more than a hairstyle.",
             "Clear answers.", "Better conversations.", "GOOD TO KNOW",
         ):
             self.assertIn(phrase, HTML)
@@ -96,18 +100,16 @@ class PublicationTests(unittest.TestCase):
             self.assertIn(phrase, HTML)
         self.assertIn("Start a WhatsApp enquiry", HTML)
         self.assertIn("https://wa.me/254719635415", HTML)
-        self.assertIn('class="hero-terminal"', HTML)
-        self.assertIn("loc-care --welcome", HTML)
         self.assertIn('class="support-section support-terminal"', HTML)
         self.assertIn("support --voluntary", HTML)
         self.assertIn("Discuss voluntary support", HTML)
         self.assertIn('id="support"', HTML)
-        self.assertIn("Start with a", HTML)
+        self.assertIn("Ready to care", HTML)
         self.assertIn("Freedom is", HTML)
-        self.assertIn("More than a hairstyle.", HTML)
+        self.assertIn("Locs are more than a hairstyle.", HTML)
         self.assertIn("separate from NAKEBUSEN service payments", HTML)
         self.assertIn('id="service-faq"', HTML)
-        self.assertEqual(8, HTML.count("<details>"))
+        self.assertEqual(10, HTML.count("<details>"))
         self.assertIn("Identifiable client images require separate, explicit permission", HTML)
         self.assertIn("Loc-care home visits may be arranged across the wider Eldoret Town service area.", HTML)
         self.assertIn("Huduma za loc nyumbani zinaweza kupangwa katika maeneo mbalimbali ya Eldoret Town.", HTML)
@@ -159,8 +161,8 @@ class PublicationTests(unittest.TestCase):
             "focus-visible", "min-height:44px", "@media(max-width:760px)",
             "Rooted Glass · Editorial Terminal refinement",
             "NAKEBUSEN 2.1 · Customer decision support",
-            "faq-list summary", "faq-cta", "topbar-nav",
-            "footer-contact-section", "footer-social-links", "@media(min-width:761px)",
+            "faq-list summary", "faq-cta", "topbar-nav", ".process-grid", ".final-enquiry",
+            "footer-grid", "footer-social-links", "@media(min-width:761px)",
             ".hero-hook", ".hero-sinker", ".footer-international-note",
         ):
             self.assertIn(phrase, CSS)
@@ -174,6 +176,67 @@ class PublicationTests(unittest.TestCase):
             "--clay:#E7A17E", "--ochre:#E9C66E", "--action:#E9BE58",
         ):
             self.assertIn(token, CSS)
+
+    def test_brand_journey_and_navigation_order(self):
+        required = (
+            '<h1><span class="lang-en" lang="en">Your locs.',
+            'id="services"', 'id="approach"', 'id="process"',
+            'id="service-faq"', 'id="visit"', 'id="enquire"',
+            'id="code"', 'id="don-feloh"', 'id="genje"',
+        )
+        for phrase in required:
+            self.assertIn(phrase, HTML)
+        positions = [
+            HTML.index('<section class="hero'),
+            HTML.index('<section class="section locs-section"'),
+            HTML.index('<section class="brand-story'),
+            HTML.index('<section class="section process-section"'),
+            HTML.index('<section class="section faq-section"'),
+            HTML.index('<section class="section connect-section"'),
+            HTML.index('<section class="section final-enquiry"'),
+            HTML.index('<section class="section digital-section"'),
+            HTML.index('<section class="section author-section"'),
+            HTML.index('<section class="section corpus-section"'),
+        ]
+        self.assertEqual(sorted(positions), positions)
+        self.assertIn('href="#process"', HTML)
+        self.assertIn('href="#visit"', HTML)
+        self.assertIn('href="#enquire"', HTML)
+        self.assertNotIn('href="#code">', HTML[:HTML.index('<main')])
+        self.assertNotIn('href="#genje">', HTML[:HTML.index('<main')])
+
+    def test_artificial_locs_package_is_exact_and_bilingual(self):
+        for phrase in (
+            "finished mid-back length",
+            "Required installation materials and installation labour are included",
+            "Longer lengths, non-standard specifications or additional work",
+            "urefu wa mwisho hadi mgongoni katikati",
+            "Vifaa vinavyohitajika kwa uwekaji pamoja na kazi ya uwekaji vimejumuishwa",
+            "The fixed KES 3,500 package covers a finished mid-back length",
+            "Kifurushi kisichobadilika cha KES 3,500",
+        ):
+            self.assertIn(phrase, HTML)
+        self.assertNotIn("preferred length and style", HTML)
+        self.assertNotIn("preferred style%2C%20materials", HTML)
+
+    def test_primary_navigation_is_customer_first(self):
+        for phrase in ("SERVICES", "HOW IT WORKS", "VISIT", "ENQUIRE", "PROCESS"):
+            self.assertIn(phrase, HTML)
+        self.assertNotIn('<a href="#code"><span class="lang-en" lang="en">WARENA', HTML)
+        self.assertNotIn('<a href="#genje"><span class="lang-en" lang="en">GENJE', HTML)
+
+    def test_navigation_documentation_and_fact_register_are_well_formed(self):
+        for document in (FACTS, NAVIGATION, RELEASE, LINK_AUDIT):
+            self.assertNotIn("\\n", document, "Literal backslash-n sequence found in documentation")
+        fact_ids = re.findall(r"(?m)^\| PF-(\d{3}) \|", FACTS)
+        self.assertEqual(len(fact_ids), len(set(fact_ids)))
+        self.assertEqual(list(range(1, len(fact_ids) + 1)), [int(value) for value in fact_ids])
+        self.assertIn("PF-024 | Artificial Locs Installation KES 3,500", FACTS)
+        self.assertIn("PF-040 is a founder-approved naming decision", FACTS)
+        for anchor in ("#services", "#process", "#visit", "#enquire"):
+            self.assertIn(anchor, NAVIGATION)
+        for gate in ("HOOK → LINE → SINKER", "KES 3,500 mid-back package", "Screen-reader landmarks and heading hierarchy."):
+            self.assertIn(gate, RELEASE)
 
     def test_public_page_contains_no_unapproved_service_claims(self):
         self.assertNotIn("shaving", HTML.lower())

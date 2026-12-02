@@ -44,22 +44,23 @@ This register controls factual claims used on the website, service catalogue, pr
 | PF-021 | Braiding and nail care are available on demand by private enquiry | F1 | Not publicly advertised; no public price; confirm scope, readiness and availability directly |
 | PF-022 | No shaving | F1 | Do not advertise shaving |
 | PF-023 | Loc-care home calls across the wider Eldoret Town service area | F1 | Confirm exact location, suitability, availability and travel costs directly; no fixed kilometre radius or universal coverage |
-| PF-024 | DIGITAL service areas include GNU/Linux, computer maintenance and networking | F3 | Scope and availability must be confirmed |
-| PF-025 | Local-first and offline-capable systems | F3 | Describe as service area; no blanket guarantees |
-| PF-026 | Reproducible development environments | F3 | Do not claim verified reproducibility without evidence |
-| PF-027 | Founder display name Felix Lwova — Don Feloh | F4 | Provisional public treatment; do not infer legal-name or registration status |
-| PF-028 | Copyright holder | F4 | Confirm before changing legal attribution |
-| PF-029 | Opening hours and street address | F5 | Do not invent |
-| PF-030 | Appointment availability | F5 | An enquiry is not a confirmed booking |
-| PF-031 | Public role line: Founder, NAKEBUSEN · Founder & CTO, WARENA · Loctician · Creative Technologist | F2 | Approved role attribution; not a certification claim |
-| PF-032 | M-PESA Buy Goods Till: 3511456; account / merchant name: FELIX LWOVA | F1 | Published payment details; changes require re-verification of merchant authority and payment purpose |
-| PF-033 | Payment is due only after the service and total amount are agreed directly with NAKEBUSEN | F1 | Confirm displayed merchant name and amount before entering a PIN; never request or share a PIN or one-time code |
-| PF-034 | NAKEBUSEN began in Lodwar, Turkana County, Kenya; its loc-care practice continues in Eldoret | F1 | Founder-supplied business-history fact; keep distinct from founder biography, birthplace and ancestry |
-| PF-035 | Owner-supplied shared Google Maps location reference: https://maps.app.goo.gl/wAYL1wGaq2jzgAtz7?g_st=ac | F1 | Orientation reference only: the short link's destination is not independently resolved and is not proof of the exact shop entrance. Do not publish unverified coordinates or a property Plus Code as NAKEBUSEN's business location. The previously used F743+R35 and QE9 map link are superseded. |
-| PF-036 | Loc-care home calls may be arranged across the wider Eldoret Town service area | F1 | Confirm exact location, suitability, availability and travel costs directly before confirming a visit |
-| PF-037 | Master identity: DON FELOH / @donfelohke · GRACE · GRIT · GLORY · GENJE ZA WARENA | F2 | Canonical identity system; see FELOH Corpus identity constitution |
-| PF-038 | GRACE → NAKEBUSEN; GRIT → WARENA; GLORY → GENJE / GENJENESS | F2 | Current founder-directed pillar mapping; FELOH remains the human author and decision-maker |
-| PF-039 | IKAI is a Turkana female name meaning “home” | F2 | Founder-approved canonical name/identity meaning. This records the adopted identity; it is not a claim that independent linguistic research or community usage has been verified |
+| PF-024 | Artificial Locs Installation KES 3,500 fixed package covers finished mid-back length; required installation materials and labour included | F1 | Owner-confirmed package scope; longer lengths, non-standard specifications or additional work separately priced and approved before work; do not claim wash or styling included |
+| PF-025 | DIGITAL service areas include GNU/Linux, computer maintenance and networking | F3 | Scope and availability must be confirmed |
+| PF-026 | Local-first and offline-capable systems | F3 | Describe as service area; no blanket guarantees |
+| PF-027 | Reproducible development environments | F3 | Do not claim verified reproducibility without evidence |
+| PF-028 | Founder display name Felix Lwova — Don Feloh | F4 | Provisional public treatment; do not infer legal-name or registration status |
+| PF-029 | Copyright holder | F4 | Confirm before changing legal attribution |
+| PF-030 | Opening hours and street address | F5 | Do not invent |
+| PF-031 | Appointment availability | F5 | An enquiry is not a confirmed booking |
+| PF-032 | Public role line: Founder, NAKEBUSEN · Founder & CTO, WARENA · Loctician · Creative Technologist | F2 | Approved role attribution; not a certification claim |
+| PF-033 | M-PESA Buy Goods Till: 3511456; account / merchant name: FELIX LWOVA | F1 | Published payment details; changes require re-verification of merchant authority and payment purpose |
+| PF-034 | Payment is due only after the service and total amount are agreed directly with NAKEBUSEN | F1 | Confirm displayed merchant name and amount before entering a PIN; never request or share a PIN or one-time code |
+| PF-035 | NAKEBUSEN began in Lodwar, Turkana County, Kenya; its loc-care practice continues in Eldoret | F1 | Founder-supplied business-history fact; keep distinct from founder biography, birthplace and ancestry |
+| PF-036 | Owner-supplied shared Google Maps location reference: https://maps.app.goo.gl/wAYL1wGaq2jzgAtz7?g_st=ac | F1 | Orientation reference only: the short link's destination is not independently resolved and is not proof of the exact shop entrance. Do not publish unverified coordinates or a property Plus Code as NAKEBUSEN's business location. The previously used F743+R35 and QE9 map link are superseded. |
+| PF-037 | Loc-care home calls may be arranged across the wider Eldoret Town service area | F1 | Confirm exact location, suitability, availability and travel costs directly before confirming a visit |
+| PF-038 | Master identity: DON FELOH / @donfelohke · GRACE · GRIT · GLORY · GENJE ZA WARENA | F2 | Canonical identity system; see FELOH Corpus identity constitution |
+| PF-039 | GRACE → NAKEBUSEN; GRIT → WARENA; GLORY → GENJE / GENJENESS | F2 | Current founder-directed pillar mapping; FELOH remains the human author and decision-maker |
+| PF-040 | IKAI is a Turkana female name meaning “home” | F2 | Founder-approved canonical name/identity meaning. This records the adopted identity; it is not a claim that independent linguistic research or community usage has been verified |
 
 ## Location status register — 2026-12-02
 
@@ -80,8 +81,8 @@ The public address may remain **Beside King's Square · Kisumu Road · Eldoret T
 
 1. Prices, contact details and published M-PESA payment details must match this register and SERVICE-CATALOG. Re-verify the Till/merchant pairing before any change or paid campaign.
 2. Digital capability must be labelled according to actual availability.
-3. Linguistic interpretations must retain their evidence class and qualification. PF-039 is a founder-approved naming decision, not independent linguistic certification.
-4. Founder display-name and copyright attribution must not be silently changed; PF-027 and PF-028 remain subject to their stated evidence classes.
+3. Linguistic interpretations must retain their evidence class and qualification. PF-040 is a founder-approved naming decision, not independent linguistic certification.
+4. Founder display-name and copyright attribution must not be silently changed; PF-028 and PF-029 remain subject to their stated evidence classes.
 5. The approved public role line does not establish external certification, registration or professional accreditation.
 6. No testimonials, customer names, portfolio claims or certifications without evidence and permission.
 7. Re-verify prices and contacts before paid campaigns.

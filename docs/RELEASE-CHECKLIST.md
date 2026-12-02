@@ -8,7 +8,11 @@ A specification or passing source test is not proof of deployment. This checklis
 
 - [ ] Python standard-library tests pass.
 - [ ] One public HTML document; no JavaScript files, scripts or Node dependencies.
-- [ ] Internal anchors and local assets resolve.
+- [ ] Internal anchors and local assets resolve; no duplicate IDs or stale fragment links.
+- [ ] Desktop masthead and mobile dock follow the SERVICES → PROCESS / VISIT → ENQUIRE customer journey.
+- [ ] Page order is HOOK → LINE → SINKER → extended identity; WARENA and GENJE do not interrupt the NAKEBUSEN journey.
+- [ ] All external links have an approved destination and purpose; test WhatsApp, telephone, email, map and project links.
+- [ ] Artificial Locs Installation copy states the fixed KES 3,500 mid-back package and included installation materials/labour in both languages.
 - [ ] Public prices, location, contacts and payment instructions match the facts register and service-specific source catalogue.
 - [ ] Research maturity and commercial boundaries are accurate.
 - [ ] English/Kiswahili content parity and en_KE / sw_KE social metadata match implementation.

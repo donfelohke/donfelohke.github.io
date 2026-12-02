@@ -21,9 +21,9 @@
 |---|---:|---|
 | Retouch & Styling | **700** | Wash, retouch and styling for existing locs; fixed for this listed scope |
 | Sisterlocs Retie | **1,500** | Wash, crochet retie and styling for an established Sisterlocs installation; fixed for this listed scope |
-| Artificial Locs Installation | **3,500** | Discuss preferred style, materials and installation requirements before work |
+| Artificial Locs Installation | **3,500** | Fixed mid-back package; required installation materials and installation labour included |
 
-All three prices are fixed for their listed service scopes: Retouch & Styling — KES 700; Sisterlocs Retie — KES 1,500; Artificial Locs Installation — KES 3,500. Work outside a listed scope must be explained and agreed separately before proceeding. Do not use plus signs or starting-price wording.
+All three prices are fixed for their listed service scopes: Retouch & Styling — KES 700; Sisterlocs Retie — KES 1,500; Artificial Locs Installation — KES 3,500. The Artificial Locs Installation package covers a finished mid-back length and includes required installation materials and installation labour. Longer lengths, non-standard specifications or additional work must be explained, separately priced and approved before work begins. Do not claim washing or styling is included. Do not use plus signs or starting-price wording.
 
 ### Service boundaries
 
