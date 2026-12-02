@@ -10,7 +10,7 @@
 2. **WARENA:** engineering, GNU/Linux, computing infrastructure and technical capability; not a separate checkout.
 3. **GENJE ZA WARENA:** Genge-rooted sound, E-Genge, livecoding, movement, choreography, performance and creative technology.
 4. **IKAI:** integration of NAKEBUSEN's Beauty/embodied-care context with WARENA's engineering capability; reflective-computing R&D / WIP. It is not a released product or public service and remains outside the homepage offer.
-5. **FELOH / @donfelohke:** founder, human authorship and creative/technical direction.
+5. **FELOH / @donfelohke:** founder, author and creative/technical direction.
 6. **FELOH Corpus:** shared canon, governance, evidence and provenance—not a commercial brand or practice domain.
 
 **Commercial boundary: ONLY NAKEBUSEN TRANSACTS.**
