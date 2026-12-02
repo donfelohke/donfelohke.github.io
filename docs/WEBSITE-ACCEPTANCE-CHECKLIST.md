@@ -17,8 +17,8 @@ Mark an item only after the check is performed against a named commit.
 - [ ] English default; Kiswahili content is complete, readable and reviewed against canonical copy.
 
 ## Services and trust
-- [ ] Retouch & Styling — KES 700+ (starting price).
-- [ ] Sisterlocs Retie — KES 1,500+ (starting price).
+- [ ] Retouch & Styling — KES 700 (published price(s)).
+- [ ] Sisterlocs Retie — KES 1,500 (published price(s)).
 - [ ] Artificial Locs Installation — KES 3,500 (fixed price).
 - [ ] Location matches the facts register.
 - [ ] Enquiry-not-booking disclosure is visible.
