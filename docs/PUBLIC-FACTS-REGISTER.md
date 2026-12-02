@@ -37,8 +37,8 @@ This register controls factual claims used on the website, service catalogue, pr
 | PF-014 | Phone: +254 719 635 415 | F1 | Verify before campaigns |
 | PF-015 | WhatsApp: https://wa.me/254719635415 | F1 | Enquiry channel |
 | PF-016 | Email: mela9ine@proton.me | F1 | Verify before campaigns |
-| PF-017 | Retouch & Styling starting price KES 700 | F1 | Current approved public starting price; final amount depends on agreed scope |
-| PF-018 | Sisterlocs Retie starting price KES 1,500 | F1 | Current approved public starting price; final amount depends on agreed scope; canonical service label |
+| PF-017 | Retouch & Styling starting price KES 700+ | F1 | Current approved public starting price; final amount depends on agreed scope |
+| PF-018 | Sisterlocs Retie starting price KES 1,500+ | F1 | Current approved public starting price; final amount depends on agreed scope; canonical service label |
 | PF-019 | Artificial Locs Installation published price KES 3,500 | F1 | Current approved public price; do not append “+” |
 | PF-020 | Additional work, materials or changes in scope may affect the final amount | F1 | Discuss and agree any additional work and final scope directly before work begins; first two published prices are starting prices; Artificial Locs Installation is fixed |
 | PF-021 | Braiding and nail care are available on demand by private enquiry | F1 | Not publicly advertised; no public price; confirm scope, readiness and availability directly |
@@ -91,11 +91,11 @@ The public address may remain **Beside King's Square · Kisumu Road · Eldoret T
 
 ## Constitutional alignment — 2026-11-20
 
-The four practice domains are NAKEBUSEN / ROOT, IKAI / MIRROR, GENJE / EXPRESSION and WARENA / CAPABILITY. F3L0H is the overarching human authorship identity, not a fifth domain. **ONLY NAKEBUSEN TRANSACTS.** Historical descriptions of NAKEBUSEN as the parent enterprise or WARENA as a sub-brand are superseded by PF-001, PF-003 and PF-011.
+The three principal practices are NAKEBUSEN / ROOT, WARENA / CAPABILITY and GENJE / EXPRESSION. IKAI is the integration of NAKEBUSEN + WARENA through reflective-computing R&D / WIP, not a separate practice or transaction domain. F3L0H is the overarching human authorship identity. **ONLY NAKEBUSEN TRANSACTS.** Historical descriptions of NAKEBUSEN as the parent enterprise or WARENA as a sub-brand are superseded by PF-001, PF-003 and PF-011.
 
 ## Master identity update — 2026-11-23
 
-The master public identity is **NAKEBUSEN · WARENA POWERED · GRACE · GRIT · GLORY | GENJE ZA WARENA**. GRACE maps to NAKEBUSEN; GRIT maps to WARENA; GLORY maps to GENJE / GENJENESS as creative expression and greatness. FELOH remains the human author and decision-maker. IKAI remains reflective research. **ONLY NAKEBUSEN TRANSACTS.**
+The master public identity is **NAKEBUSEN · WARENA POWERED · GRACE · GRIT · GLORY | GENJE ZA WARENA**. GRACE maps to NAKEBUSEN; GRIT maps to WARENA; GLORY maps to GENJE / GENJENESS as creative expression and greatness. FELOH remains the human author and decision-maker. IKAI integrates NAKEBUSEN + WARENA through reflective-computing R&D / WIP. **ONLY NAKEBUSEN TRANSACTS.**
 
 ## Current identity clarification — 2026-11-26
 
@@ -103,7 +103,7 @@ The current founder-directed mapping is **GRACE → NAKEBUSEN; GRIT → WARENA; 
 
 ## Source precedence and conflict resolution — 2026-11-24
 
-For service names, prices and scope, the current [NAKEBUSEN service catalogue](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/service-catalogue.md) is the service-specific source of record. This register mirrors the approved public facts for publication. The current location description is King's Square / Kisumu Road; older references to Karibu Mdosi in this website repository are stale and must not be used as the current public location wording. The supplied Plus Code and map pin remain directions references, not proof of a street address.
+For service names, prices and scope, the current [NAKEBUSEN service catalogue](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/service-catalogue.md) is the service-specific source of record. This register mirrors the approved public facts for publication. The current location description is Beside King's Square on Kisumu Road, Eldoret Town, Uasin Gishu County, Kenya. The owner-supplied shared Google Maps link is an orientation reference only; its exact destination and the shop entrance are not independently verified. Do not publish the former property Plus Code or invent a street address.
 
 The live website and this register must be reconciled together when a source-of-record fact changes. A source merge or successful CI run does not alone prove that GitHub Pages has deployed or that a public-facing detail has been inspected live.
 
@@ -114,7 +114,7 @@ Owner-approved correction to the earlier public-facts boundary:
 - Braiding and nail care may be requested privately and are available on demand, subject to confirmation. They are not publicly advertised and have no approved public price in this register.
 - Facials and general hair care are private enquiry categories only. Their operational readiness must be confirmed before any acceptance or representation of availability.
 - None of these services belongs in the public loc-care catalogue, public price panel, homepage navigation or promotional copy.
-- The three public loc-care services and their approved price treatment remain unchanged: Retouch & Styling from KES 700; Sisterlocs Retie from KES 1,500; Artificial Locs Installation KES 3,500 fixed.
+- The three public loc-care services and their approved price treatment remain: Retouch & Styling from KES 700+; Sisterlocs Retie from KES 1,500+; Artificial Locs Installation KES 3,500 fixed.
 - No historical nail price is current merely because it appears in an older record.
 
 This dated correction supersedes any older derivative statement that braiding is categorically not offered. It does not authorise public advertising or unverified service claims.
