@@ -43,7 +43,7 @@ This register controls factual claims used on the website, service catalogue, pr
 | PF-020 | Work outside a listed service scope is explained and agreed separately | F1 | All three listed prices are fixed for their published scopes; agree out-of-scope work separately before proceeding |
 | PF-021 | Braiding and nail care are available on demand by private enquiry | F1 | Not publicly advertised; no public price; confirm scope, readiness and availability directly |
 | PF-022 | No shaving | F1 | Do not advertise shaving |
-| PF-023 | Loc-care home calls across the wider Eldoret Town service area | F1 | Confirm exact location, suitability, availability and travel costs directly; no fixed kilometre radius or universal coverage |
+| PF-023 | Loc-care home calls across the wider Eldoret Town service area | F1 | Confirm exact location, suitability, availability and travel costs directly; no fixed kilometre radius or universal coverage |\n| PF-024 | Artificial Locs Installation KES 3,500 fixed package covers finished mid-back length; required installation materials and labour included | F1 | Owner-confirmed package scope; longer lengths, non-standard specifications or additional work separately priced and approved before work; do not claim wash or styling included |
 | PF-024 | DIGITAL service areas include GNU/Linux, computer maintenance and networking | F3 | Scope and availability must be confirmed |
 | PF-025 | Local-first and offline-capable systems | F3 | Describe as service area; no blanket guarantees |
 | PF-026 | Reproducible development environments | F3 | Do not claim verified reproducibility without evidence |
