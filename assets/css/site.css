@@ -9,13 +9,13 @@
   --ink:#F3F0E8;
   --muted:#B9C0B7;
   --soft:#89958A;
-  --line:rgba(243,240,232,.15);
+  --line:rgba(243,240,232,.17);
   --line-strong:rgba(243,240,232,.25);
-  --forest:#173D2E;
-  --forest-2:#0E2A20;
-  --clay:#E58A74;
-  --ochre:#E2C16F;
-  --action:#E2C16F;
+  --forest:#174A34;
+  --forest-2:#0C2B1D;
+  --clay:#E7A17E;
+  --ochre:#E9C66E;
+  --action:#E9BE58;
   --action-ink:#17251D;
   --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
   --sans:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
@@ -296,12 +296,6 @@ h2 em,h3 em{color:var(--clay);font-weight:400}
 
 
 /* Editorial refinement · NAKEBUSEN leads */
-:root{
-  --clay:#D98268;
-  --ochre:#E7C477;
-  --forest:#173D2E;
-  --line:rgba(243,240,232,.17);
-}
 .hero{
   background:
     radial-gradient(ellipse at 82% 18%,rgba(231,196,119,.2),transparent 29%),
@@ -420,13 +414,6 @@ h2 em,h3 em{color:var(--clay);font-weight:400}
 
 
 /* Rooted Glass · Editorial Terminal refinement · 2026-11-30 */
-:root{
-  --forest:#174A34;
-  --forest-2:#0C2B1D;
-  --action:#E9BE58;
-  --ochre:#E9C66E;
-  --clay:#E7A17E;
-}
 .topbar{
   border-color:rgba(233,198,110,.27);
   background:rgba(5,16,10,.88);
