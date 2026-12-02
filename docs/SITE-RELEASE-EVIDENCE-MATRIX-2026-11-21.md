@@ -20,7 +20,7 @@ A green build does not prove the site was deployed. A deployment job does not pr
 ## 2. Source and content review
 
 - [ ] Locs remains the primary commercial path; Digital is secondary.
-- [ ] Public service names, scope and starting prices match the NAKEBUSEN source of record.
+- [ ] Public service names, scope and published fixed prices match the NAKEBUSEN source of record.
 - [ ] No braiding service is introduced.
 - [ ] Enquiry disclosure remains clear: an enquiry does not confirm a booking.
 - [ ] ONLY NAKEBUSEN TRANSACTS; IKAI, GENJE and WARENA are not alternative checkout surfaces.
