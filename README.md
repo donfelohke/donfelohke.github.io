@@ -3,7 +3,7 @@
 **Website:** https://donfelohke.github.io/  
 **Founder & author:** Felix Lwova · Feloh Warena · Don Feloh · @donfelohke · #HisGenjeness
 
-This repository publishes one bilingual, text-first static page. **NAKEBUSEN is the primary customer-facing commercial entry and the only transaction point.** WARENA provides distinct technical capability; GENJE is creative and embodied practice; IKAI remains separate reflective-computing research and is intentionally not included on the public page; FELOH is the founder and author; FELOH Corpus records shared governance and provenance.
+This repository publishes one bilingual, text-first static page. **NAKEBUSEN is the primary customer-facing commercial entry and the only transaction point.** WARENA provides distinct technical capability; GENJE is creative and embodied practice; IKAI integrates NAKEBUSEN's Beauty/embodied-care context with WARENA's engineering capability through reflective-computing R&D; it remains WIP and is intentionally not presented as a homepage service; FELOH is the founder and author; FELOH Corpus records shared governance and provenance.
 
 ## Current public platform
 
@@ -18,12 +18,12 @@ The homepage is a NAKEBUSEN-first commercial entry: visitors should understand l
 - **GRIT → WARENA:** libre-first systems, technology and infrastructure. **Freedom Is a System.**
 - **GLORY → GENJE / GENJENESS:** creative greatness through Genge-rooted sound, music, livecoding, movement and authored expression.
 - **GENJE:** Genge-rooted sound, livecoding, movement, choreography and embodied creative practice.
-- **IKAI:** reflective computing and research / work in progress. The founder-provided Turkana naming context associates the name with “home”; independent linguistic and community validation remains open.
+- **IKAI:** integration of NAKEBUSEN + WARENA through reflective computing; R&D / WIP, not a released product or separate transaction domain. The founder-provided Turkana naming context associates the name with “home”; independent linguistic and community validation remains open.
 - **FELOH Corpus:** shared knowledge, governance and provenance record; not a fifth practice.
 
 **FELOH** — Founder · Authorship · Intellectual work · Creative direction  
 **NAKEBUSEN** — Beauty · Heritage · Craft · Enterprise  
-**IKAI** — Reflective computing · Perception · Memory · Human experience  
+**IKAI** — NAKEBUSEN + WARENA integration · Reflective computing · Perception · Memory · Human experience (R&D / WIP)  
 **WARENA** — Libre technology · Infrastructure · Systems engineering · Digital sovereignty  
 **GENJE** — Music · Movement · Performance · Creative expression
 
@@ -31,13 +31,13 @@ The homepage is a NAKEBUSEN-first commercial entry: visitors should understand l
 
 ## Current identity and price clarification · 2026-11-27
 
-The current pillar mapping is **GRACE → NAKEBUSEN; GRIT → WARENA; GLORY → GENJE / GENJENESS**. FELOH remains the founder and author, with decision authority. Published loc-care prices: Retouch & Styling is KES 700; Sisterlocs Retie is KES 1,500; Artificial Locs Installation is fixed at KES 3,500. Final scope and any additional costs are agreed directly. GENJE's authored English interpretation is **GREATNESS**; WARENA's is **THE POWERFUL**. These are distinct authored interpretations, not literal translations or interchangeable synonyms.
+The current pillar mapping is **GRACE → NAKEBUSEN; GRIT → WARENA; GLORY → GENJE / GENJENESS**. FELOH remains the founder and author, with decision authority. Published loc-care prices: Retouch & Styling is fixed at KES 700; Sisterlocs Retie is fixed at KES 1,500; Artificial Locs Installation is fixed at KES 3,500. Final scope and any additional costs are agreed directly. GENJE's authored English interpretation is **GREATNESS**; WARENA's is **THE POWERFUL**. These are distinct authored interpretations, not literal translations or interchangeable synonyms.
 
 ## Current research integration · 2026-11-24
 
 Current pillar clarification: **GRACE → NAKEBUSEN · GRIT → WARENA · GLORY → GENJE / GENJENESS**. FELOH remains the founder and author. See [the 26 November identity clarification](docs/IDENTITY-CANONICAL-CLARIFICATION-2026-11-26.md).
 
-The current public page includes a concise GENJE creative-practice destination. IKAI remains separate research and is intentionally absent from the public page; detailed protocols remain in their owning repositories. This repository README may link to source research without making it a public homepage offer. Gallery remains a separately governed archive, not a practice domain.
+The current public page includes a concise GENJE creative-practice destination. IKAI remains integration R&D / WIP and is intentionally absent from the public service offer; detailed protocols remain in its owning repository. This repository README may link to source research without making it a public homepage offer. Gallery remains a separately governed archive, not a practice domain.
 
 - [NAKEBUSEN — Eldoret Loc-Care Operations and Regulatory Verification](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/ELDORET-LOC-CARE-OPERATIONS-AND-REGULATORY-VERIFICATION-2026-11-24.md).
 - [WARENA — Reproducible Systems and Real-Time I/O Validation](https://github.com/donfelohke/WARENA/blob/main/docs/REPRODUCIBLE-SYSTEMS-AND-REALTIME-IO-VALIDATION-2026-11-24.md).
@@ -57,7 +57,7 @@ The current public page includes a concise GENJE creative-practice destination. 
 | Connect | `#connect` | Location, contact and project links |
 | Footer | `#footer` | Manual payment information and voluntary support |
 
-The mobile dock has three destinations: LOCS, DIGITAL and CONNECT. English is the default; Kiswahili is available as a complete authored language state. Theme follows the operating-system preference; there is no independent theme control.
+The desktop masthead has four destinations: LOC CARE, DIGITAL, GENJE and CONTACT. The mobile dock has three destinations: LOCS, DIGITAL and CONNECT. English is the default; Kiswahili is available as a complete authored language state. Theme follows the operating-system preference; there is no independent theme control.
 
 ## NAKEBUSEN · LOCS · Eldoret
 
@@ -67,10 +67,10 @@ The mobile dock has three destinations: LOCS, DIGITAL and CONNECT. English is th
 | Sisterlocs Retie | KES 1,500 |
 | Artificial Locs Installation | KES 3,500 |
 
-These are the approved public prices. Retouch & Styling and Sisterlocs Retie are published prices; Artificial Locs Installation is fixed at KES 3,500. Any additional work, materials or scope changes are discussed and agreed before work begins. Braiding and nail care are available on demand by private enquiry and are not publicly advertised or priced. Facials and general hair care are private enquiries subject to readiness confirmation. Shaving is not offered. The founder does not cut clients' natural hair. An enquiry does not confirm a booking.
+These are the approved fixed public prices for the listed service scopes. Work outside a listed scope is explained and agreed separately before proceeding. All three prices are fixed for their listed service scopes. Any additional work, materials or scope changes are discussed and agreed before work begins. Braiding and nail care are available on demand by private enquiry and are not publicly advertised or priced. Facials and general hair care are private enquiries subject to readiness confirmation. Shaving is not offered. The founder does not cut clients' natural hair. An enquiry does not confirm a booking.
 
 **Location:** Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu · Kenya.  
-**Directions:** F743+R35, Eldoret, Kenya · [Open NAKEBUSEN map pin](https://maps.app.goo.gl/QE9MTjQAUSx4DXGe6).  
+**Directions:** [Open the owner-supplied Google Maps location reference](https://maps.app.goo.gl/wAYL1wGaq2jzgAtz7?g_st=ac). The exact destination and shop entrance have not been independently verified; contact NAKEBUSEN for the final arrival cue. Do not use an unverified property Plus Code as the business destination.  
 **Enquiry:** +254 719 635 415 · [WhatsApp](https://wa.me/254719635415) · mela9ine@proton.me.
 
 Loc-care home calls may be arranged across the wider Eldoret Town service area, subject to confirmation of exact location, suitability, availability and travel costs.
@@ -108,6 +108,7 @@ Source checks do not replace manual browser, keyboard, screen-reader, real-devic
 - [Current identity clarification](docs/IDENTITY-CANONICAL-CLARIFICATION-2026-11-26.md) — current GRACE / GRIT / GLORY mapping and the separate FELOH authorship role.
 
 - [NAKEBUSEN Page Design, Copy and Experience Research](research/NAKEBUSEN-PAGE-DESIGN-COPY-RESEARCH-2026-11-24.md) — approved source-based design direction, English copy rationale, page composition, navigation recommendation, content budget and validation plan. Production refinement is implemented in `index.html` and `assets/css/site.css`; remaining manual verification is tracked in the release record.
+- [NAKEBUSEN Page Experience Refinement](research/NAKEBUSEN-PAGE-EXPERIENCE-REFINEMENT-2026-12-02.md) — current hook, hero, navigation, language parity, international metadata, trust and release gates.
 - [NAKEBUSEN Page Design & Copy Audit Addendum](research/NAKEBUSEN-PAGE-DESIGN-COPY-AUDIT-2026-11-30.md) — source-level review of the 30 November homepage refinement, canonical hero alignment, opaque price-panel correction, evidence limits and next verification steps.
 - [Front-Page Portal — Initial Consolidated Research](research/FRONT-PAGE-PORTAL-DESIGN-COPY-AND-STANDARDS-2026-11-24.md) — earlier research record; its older hero-copy direction is superseded by the current source and the new proposal.
 - [Website Proposal and Discrepancy Disposition](research/WEBSITE-PROPOSAL-AND-DISCREPANCY-STATUS-2026-11-24.md) — current decisions, superseded proposals, discrepancy status and remaining verification.
@@ -138,3 +139,8 @@ See [Canonical identity alignment](docs/FELOH-CANONICAL-ALIGNMENT-2026-11-27.md)
 ## Software freedom and licence provenance
 
 The ecosystem's binding software-freedom baseline is recorded in the [FELOH Corpus Software Freedom and GPL Governance Decision](https://github.com/donfelohke/feloh-corpus/blob/main/docs/decisions/DEC-2026-11-29-002-GPL-SOFTWARE-FREEDOM-GOVERNANCE.md). Preserve this repository's exact licence notices, upstream rights and component boundaries. This reference does not automatically relicense documentation, research, media, participant contributions, trademarks or third-party material; see the decision for scope and release checks.
+
+
+## Internal ecosystem reference · 2 December 2026
+
+- [Beauty × Movement — Ecosystem Architecture](https://github.com/donfelohke/feloh-corpus/blob/main/docs/BEAUTY-MOVEMENT-ECOSYSTEM-ARCHITECTURE-2026-12-02.md) — internal canonical framework for the wider FELOH practice. This is a repository/documentation reference only; the public website remains NAKEBUSEN-first and does not become a general ecosystem portal or present IKAI as a customer offer.

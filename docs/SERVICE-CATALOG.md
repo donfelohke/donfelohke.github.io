@@ -9,8 +9,8 @@
 ## 1. LOCS · CROWN
 
 **Location:** Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu · Kenya  
-**Directions:** F743+R35, Eldoret, Kenya · [Open NAKEBUSEN in Google Maps](https://maps.app.goo.gl/QE9MTjQAUSx4DXGe6)  
-**From Eldoret CBD:** [Driving directions](https://www.google.com/maps/dir/?api=1&origin=Eldoret%20CBD%2C%20Eldoret%2C%20Kenya&destination=F743%2BR35%2C%20Eldoret%2C%20Kenya&travelmode=driving) · [Walking directions](https://www.google.com/maps/dir/?api=1&origin=Eldoret%20CBD%2C%20Eldoret%2C%20Kenya&destination=F743%2BR35%2C%20Eldoret%2C%20Kenya&travelmode=walking)  
+**Directions:** [Open the owner-supplied Google Maps location reference](https://maps.app.goo.gl/wAYL1wGaq2jzgAtz7?g_st=ac). The exact destination and shop entrance are not independently verified; contact NAKEBUSEN for the final arrival cue.  
+
 **Primary enquiry:** WhatsApp · **+254 719 635 415**  
 **WhatsApp:** https://wa.me/254719635415  
 **Secondary contact:** +254 719 635 415
@@ -19,11 +19,11 @@
 
 | Service | Published price (KES) | Scope note |
 |---|---:|---|
-| Retouch & Styling | **700+** | Refresh and maintain existing locs; discuss condition and any additional work before agreement |
-| Sisterlocs Retie | **1,500+** | Retightening for established Sisterlocs; confirm suitability and requirements before work |
+| Retouch & Styling | **700** | Wash, retouch and styling for existing locs; fixed for this listed scope |
+| Sisterlocs Retie | **1,500** | Wash, crochet retie and styling for an established Sisterlocs installation; fixed for this listed scope |
 | Artificial Locs Installation | **3,500** | Discuss preferred style, materials and installation requirements before work |
 
-Retouch & Styling and Sisterlocs Retie are starting prices. The final amount depends on agreed scope, hair condition and any additional work or materials. Artificial Locs Installation is a fixed published price of KES 3,500. Do not append “+” to Artificial Locs Installation.
+All three prices are fixed for their listed service scopes: Retouch & Styling — KES 700; Sisterlocs Retie — KES 1,500; Artificial Locs Installation — KES 3,500. Work outside a listed scope must be explained and agreed separately before proceeding. Do not use plus signs or starting-price wording.
 
 ### Service boundaries
 
@@ -108,3 +108,6 @@ The public service catalogue remains LOCS-first and contains only the three appr
 These extras are not public service-card entries, homepage copy, navigation items, public price lines or promotional claims. Private availability is subject to actual readiness and direct agreement. Do not imply that every treatment is always available.
 
 The public page must not list these extras or use footnotes to advertise them. Internal records may retain the capability policy for enquiry handling.
+
+
+**Owner pricing decision · 2 December 2026:** All three listed prices are fixed for their published service scopes. This supersedes earlier starting-price notation.

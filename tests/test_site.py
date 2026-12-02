@@ -48,13 +48,16 @@ class PublicationTests(unittest.TestCase):
         self.assertIn('id="language-sw"', HTML)
         self.assertIn('lang="en"', HTML)
         self.assertIn('lang="sw"', HTML)
+        self.assertIn('property="og:locale" content="en_KE"', HTML)
+        self.assertIn('property="og:locale:alternate" content="sw_KE"', HTML)
+        self.assertIn('name="author" content="Don Feloh · @donfelohke"', HTML)
 
     def test_public_identity_and_hierarchy(self):
         for phrase in (
             "NAKEBUSEN", "WARENA POWERED", "GRACE · GRIT · GLORY",
             "GENJE ZA WARENA", "BEAUTIFUL ROOTS. SOVEREIGN SYSTEMS.",
             "@donfelohke · #HisGenjeness", "LOCS · LINUX · LIVE", "NAKEBUSEN · LOCS · ELDORET, KENYA",
-            "Loc care in Eldoret.", "From a fresh retouch to a Sisterlocs retie or artificial-loc installation", "Beautiful roots.", "Your way.", "More than a hairstyle.",
+            "Loc care in Eldoret.", "Your locs are personal. Your care should be too.", "Whether you need routine maintenance, a Sisterlocs retie or artificial locs", "Compare the services and KES prices below.", "Clear advice. Agreed scope.", "YOUR BEAUTY ° YOUR WAY.", "More than a hairstyle.",
             "Clear answers.", "Better conversations.", "GOOD TO KNOW",
         ):
             self.assertIn(phrase, HTML)
@@ -76,12 +79,11 @@ class PublicationTests(unittest.TestCase):
         for amount in ("KES 700", "KES 1,500", "KES 3,500"):
             self.assertIn(amount, HTML)
         self.assertNotRegex(HTML, r"KES\s*[0-9,]+\+")
-        self.assertNotIn("starts at KES", HTML)
-        self.assertNotIn("ni za kuanzia", HTML)
         self.assertNotIn("starting price", HTML.lower())
-        self.assertIn("These are the published prices for the listed services.", HTML)
-        self.assertIn("The published prices are KES 700 for Retouch &amp; Styling", HTML)
-        self.assertIn("Bei zilizochapishwa ni KES 700 kwa Retouch &amp; Styling", HTML)
+        self.assertNotIn("huanzia", HTML.lower())
+        self.assertIn("All three prices are fixed for their listed service scopes.", HTML)
+        self.assertIn("The fixed prices are KES 700 for Retouch &amp; Styling", HTML)
+        self.assertIn("Bei zisizobadilika ni KES 700 kwa Retouch &amp; Styling", HTML)
 
     def test_enquiry_and_booking_boundaries(self):
         for phrase in (
@@ -111,15 +113,37 @@ class PublicationTests(unittest.TestCase):
         self.assertIn("Prefer a call?", HTML)
         self.assertIn('rel="icon" type="image/svg+xml"', HTML)
         self.assertIn("tel:+254719635415", HTML)
+        self.assertIn("+254 719 635 415", HTML)
         self.assertIn("mailto:mela9ine@proton.me", HTML)
+        self.assertIn("footer-international-note", HTML)
+        self.assertIn("Kenyan shillings (KES)", HTML)
+        self.assertIn("Huduma zilizoorodheshwa zinapatikana Eldoret, Kenya", HTML)
+
+    def test_secondary_practice_sections_are_bilingual_and_scoped(self):
+        for phrase in (
+            "WARENA develops and evaluates libre-first systems",
+            "WARENA hutafiti na kutathmini mifumo ya kompyuta",
+            "Sound. Code. Movement.",
+            "Sauti. Msimbo. Mwendo.",
+            "Explore the wider Beauty × Movement framework",
+            "Chunguza mfumo mpana wa Beauty × Movement",
+        ):
+            self.assertIn(phrase, HTML)
+        self.assertNotIn("IKAI", HTML)
+        self.assertIn("GENJE ZA WARENA", HTML)
 
     def test_location_and_payment_safeguards(self):
         for phrase in (
             "Beside King's Square", "Kisumu Road", "Eldoret Town",
+            "shared Google Maps reference", "wAYL1wGaq2jzgAtz7",
+            "exact shop entrance is not yet confirmed",
             "3511456", "FELIX LWOVA", "Never share your M-PESA PIN",
             "separate from NAKEBUSEN service payments",
         ):
             self.assertIn(phrase, HTML)
+        self.assertNotIn("QE9MTjQAUSx4DXGe6", HTML)
+        self.assertNotIn("F743%2BR35", HTML)
+        self.assertNotIn("F753+3C", HTML)
 
     def test_navigation_fragments_are_valid(self):
         ids = self.parser.ids
@@ -134,7 +158,9 @@ class PublicationTests(unittest.TestCase):
             "focus-visible", "min-height:44px", "@media(max-width:760px)",
             "Rooted Glass · Editorial Terminal refinement",
             "NAKEBUSEN 2.1 · Customer decision support",
-            "faq-list summary", "faq-cta",
+            "faq-list summary", "faq-cta", "topbar-nav",
+            "footer-contact-section", "footer-social-links", "@media(min-width:761px)",
+            ".hero-hook", ".hero-sinker", ".footer-international-note",
         ):
             self.assertIn(phrase, CSS)
         self.assertNotIn("fonts.googleapis.com", CSS)
