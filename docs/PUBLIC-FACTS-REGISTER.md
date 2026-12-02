@@ -1,7 +1,7 @@
 # NAKEBUSEN — Public Facts Register
 
 **Document ID:** NB-PFR-01  
-**Version:** M9 · 24 November 2026  
+**Version:** M10 · 2 December 2026  
 **Status:** Publication control · aligned to current FELOH identity constitution  
 **Authority:** @donfelohke
 
@@ -32,8 +32,8 @@ This register controls factual claims used on the website, service catalogue, pr
 | PF-009 | GENJE = GREATNESS; WARENA = THE POWERFUL; GENJE ZA WARENA expresses their creative/technical relationship | F4 | Distinct authored interpretations; not literal translation or verified dictionary meanings |
 | PF-010 | GENJE is creative and embodied practice, not a separate commercial division | F2 | Canonical |
 | PF-011 | WARENA is the distinct capability domain | F2 | Technical capability may support engagements; it is not a NAKEBUSEN sub-brand, parent enterprise or separate checkout |
-| PF-012 | IKAI is reflective-computing research / work in progress, not a released product | F2 | Label research / WIP; no purchase, booking or availability claim |
-| PF-013 | Loc-care locality: Beside King's Square on Kisumu Road · Eldoret Town · Uasin Gishu · Kenya | F1 | Founder-supplied location description; pair with supplied Plus Code and map pin. Do not invent a street address or coordinates |
+| PF-012 | IKAI = NAKEBUSEN + WARENA: an integration of the Beauty/embodied-care context and systems-engineering capability, investigated through reflective-computing R&D / WIP | F2 | Not a merger, released product, public service, booking or transaction interface; retain research maturity and participant-authority safeguards |
+| PF-013 | Loc-care locality: Beside King's Square on Kisumu Road · Eldoret Town · Uasin Gishu County · Kenya | F1 | Founder-supplied location description. The owner-supplied Google Maps link is an orientation reference; exact destination and shop entrance are not independently verified. Do not use the former property Plus Code or invent a street address or coordinates |
 | PF-014 | Phone: +254 719 635 415 | F1 | Verify before campaigns |
 | PF-015 | WhatsApp: https://wa.me/254719635415 | F1 | Enquiry channel |
 | PF-016 | Email: mela9ine@proton.me | F1 | Verify before campaigns |
@@ -118,3 +118,14 @@ Owner-approved correction to the earlier public-facts boundary:
 - No historical nail price is current merely because it appears in an older record.
 
 This dated correction supersedes any older derivative statement that braiding is categorically not offered. It does not authorise public advertising or unverified service claims.
+
+
+## Current publication clarifications · 2 December 2026
+
+- **Public price display:** Retouch & Styling — KES 700+; Sisterlocs Retie — KES 1,500+; Artificial Locs Installation — KES 3,500 fixed published offer. The first two are starting prices. The third must not be displayed with a plus sign.
+- **Localisation:** English is the default (en); Kiswahili is the alternate (sw). Public metadata uses en_KE and sw_KE. Prices remain in KES; service delivery remains based in Eldoret, Kenya.
+- **International contact:** show +254 719 635 415 and use tel:+254719635415 / https://wa.me/254719635415. International accessibility does not imply service delivery outside the stated local area.
+- **Map integrity:** use only the current owner-supplied shared map reference. Describe it as an orientation reference; do not state that it identifies the verified shop entrance.
+- **IKAI relationship:** IKAI is the integration of NAKEBUSEN's Beauty and embodied-care context with WARENA's systems engineering, explored as reflective-computing R&D / WIP. Keep it out of the NAKEBUSEN homepage service offer.
+- **WARENA MOVEMENT and GENJE:** WARENA MOVEMENT is a developing science/technology and performance-systems programme; GENJE ZA WARENA retains cultural, artistic, choreographic and expressive practice. Do not collapse the two.
+- **Publication maturity:** do not present proposed Beauty or Movement products, events, wholesale, manufacturing, shows, labs or hackathons as operating offers without a separately approved readiness, rights, safety, economic and regulatory review.
