@@ -92,7 +92,7 @@ Added `research/index.html` at `/research/`, with:
 
 ## Price notation supersession — 2026-11-27
 
-The 26 November fixed-price notation was superseded by the latest owner-approved public presentation: Retouch & Styling starts at KES 700+; Sisterlocs Retie starts at KES 1,500+; Artificial Locs Installation is fixed at KES 3,500. The historical correction below is retained as a dated record, not current publication guidance.
+The 26 November price notation is superseded by the 2 December owner-approved decision: Retouch & Styling — KES 700; Sisterlocs Retie — KES 1,500; Artificial Locs Installation — KES 3,500. Each price is fixed for its listed scope. The historical correction below is retained as a dated record, not current publication guidance.
 
 ## Verification still required
 
