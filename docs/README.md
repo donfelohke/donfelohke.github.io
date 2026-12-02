@@ -11,7 +11,8 @@ This index is the navigation layer for the public website's source, design, cont
 - [Content Governance](CONTENT-GOVERNANCE.md) — source precedence, approval and publication control.
 - [Brand Canon](BRAND-CANON.md) and [Brand Manual](BRAND-MANUAL.md) — NAKEBUSEN brand identity and visual system.
 - [Website Design Standards](WEB-DESIGN-STANDARDS.md) — responsive, accessibility, typography, colour and interaction standards.
-- [Navigation Structure](NAV-STRUCTURE.md) and [Architecture](ARCHITECTURE.md) — current customer-journey information architecture and implementation boundaries.\n- [Links and Navigation Audit · 3 December 2026](../research/NAKEBUSEN-LINKS-AND-NAVIGATION-AUDIT-2026-12-03.md) — link destinations, navigation hierarchy and verification boundaries.
+- [Navigation Structure](NAV-STRUCTURE.md) and [Architecture](ARCHITECTURE.md) — current customer-journey information architecture and implementation boundaries.
+- [Links and Navigation Audit · 3 December 2026](../research/NAKEBUSEN-LINKS-AND-NAVIGATION-AUDIT-2026-12-03.md) — link destinations, navigation hierarchy and verification boundaries.
 - [Website Acceptance Checklist](WEBSITE-ACCEPTANCE-CHECKLIST.md) and [Release Checklist](RELEASE-CHECKLIST.md) — validation and publication gates.
 - [Deployment](deployment.md) and [Recovery](recovery.md) — operational procedures.
 
