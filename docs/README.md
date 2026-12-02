@@ -17,6 +17,8 @@ This index is the navigation layer for the public website's source, design, cont
 
 ## Research and design
 
+- [NAKEBUSEN Page Experience Refinement · 2 December 2026](../research/NAKEBUSEN-PAGE-EXPERIENCE-REFINEMENT-2026-12-02.md) — current hook, hero, navigation, localisation, internationalisation, trust and release gates.
+
 - [Website Revamp Research](../research/website-revamp-research-2026-11-24.md) — local market, brand, search and accessibility desk research.
 - [Design Research & Reference Audit](../research/DESIGN-RESEARCH-AND-REFERENCE-AUDIT-2026-11-24.md) — task-based hierarchy, interaction and accessibility criteria.
 - [Copy & Content Research Audit](../research/COPY-AND-CONTENT-RESEARCH-AUDIT-2026-11-24.md) — content hierarchy, English/Kiswahili editorial questions and factual consistency.
