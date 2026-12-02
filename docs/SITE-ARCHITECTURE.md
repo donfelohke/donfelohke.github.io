@@ -67,7 +67,7 @@ The four-practice map is an orientation layer, not a replacement for the detaile
 - Retouch & Styling — KES 700 (fixed for the listed scope).
 - Sisterlocs Retie — KES 1,500 (fixed for the listed scope).
 - Artificial Locs Installation — fixed at KES 3,500.
-- Location: Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu · Kenya. F743+R35 is a directions reference, not a street-address claim.
+- Location: Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu · Kenya. The owner-supplied Google Maps link is orientation only; exact destination and entrance remain unverified. Former F743+R35 / QE9 references are superseded.
 - No braiding, shaving, invented street address, opening hours, appointment availability, testimonials or credentials.
 - DIGITAL areas are GNU/Linux, computer diagnostics/recovery/maintenance, Wi-Fi/router/LAN, small-office infrastructure, learning-space systems and local-first/reproducible environments where appropriate. They are not guaranteed availability or fixed-price offers.
 - M-PESA Buy Goods Till 3511456; account / merchant name FELIX LWOVA. Confirm service, total and displayed merchant before PIN entry. Never request a PIN or one-time code.

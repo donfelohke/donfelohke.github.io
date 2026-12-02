@@ -51,7 +51,7 @@ The fixed mobile dock remains three items: Locs, Digital and Visit. The in-page 
 - IKAI must remain labelled RESEARCH / WORK IN PROGRESS; GENJE remains creative practice/research; FELOH Corpus remains governance and provenance. A repository or research note is not proof of a deployed product or validated implementation.
 - Where a current, specific research record materially supports a public explanation, link the dated artefact directly and state its maturity beside the link. Proposed protocols must not be presented as completed tests, benchmarks or deployments. Keep the homepage selective; specialist repositories remain the full record.
 - Service payments and voluntary support are distinct. Preserve approved payment facts and manual verification safeguards; public payment copy must explain customer actions, not internal implementation.
-- Current location wording: Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu · Kenya. F743+R35 is a directions reference, not a street-address claim.
+- Current location wording: Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu · Kenya. The owner-supplied Google Maps link is orientation only; exact destination and entrance remain unverified. Former F743+R35 / QE9 references are superseded.
 - English is the default; Kiswahili is available through native controls. Mark language changes with correct lang attributes.
 - NAKEBUSEN's business history must remain distinct from the founder's personal biography.
 
