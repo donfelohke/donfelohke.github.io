@@ -57,7 +57,7 @@ class PublicationTests(unittest.TestCase):
             "NAKEBUSEN", "WARENA POWERED", "GRACE · GRIT · GLORY",
             "GENJE ZA WARENA", "BEAUTIFUL ROOTS. SOVEREIGN SYSTEMS.",
             "@donfelohke · #HisGenjeness", "LOCS · LINUX · LIVE", "NAKEBUSEN · LOCS · ELDORET, KENYA",
-            "Loc care in Eldoret.", "Your locs are personal. Your care should be too.", "Whether you need routine maintenance, a Sisterlocs retie or artificial locs", "Compare the services and KES prices below.", "Clear advice. Agreed scope.", "Your way.", "More than a hairstyle.",
+            "Loc care in Eldoret.", "Your locs are personal. Your care should be too.", "Whether you need routine maintenance, a Sisterlocs retie or artificial locs", "Compare the services and KES prices below.", "Clear advice. Agreed scope.", "YOUR BEAUTY ° YOUR WAY.", "More than a hairstyle.",
             "Clear answers.", "Better conversations.", "GOOD TO KNOW",
         ):
             self.assertIn(phrase, HTML)
