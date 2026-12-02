@@ -23,7 +23,7 @@ The homepage is a NAKEBUSEN-first commercial entry: visitors should understand l
 
 **FELOH** — Founder · Authorship · Intellectual work · Creative direction  
 **NAKEBUSEN** — Beauty · Heritage · Craft · Enterprise  
-**IKAI** — Reflective computing · Perception · Memory · Human experience  
+**IKAI** — NAKEBUSEN + WARENA integration · Reflective computing · Perception · Memory · Human experience (R&D / WIP)  
 **WARENA** — Libre technology · Infrastructure · Systems engineering · Digital sovereignty  
 **GENJE** — Music · Movement · Performance · Creative expression
 
@@ -31,13 +31,13 @@ The homepage is a NAKEBUSEN-first commercial entry: visitors should understand l
 
 ## Current identity and price clarification · 2026-11-27
 
-The current pillar mapping is **GRACE → NAKEBUSEN; GRIT → WARENA; GLORY → GENJE / GENJENESS**. FELOH remains the founder and author, with decision authority. Published loc-care prices: Retouch & Styling starts at KES 700; Sisterlocs Retie starts at KES 1,500; Artificial Locs Installation is fixed at KES 3,500. Final scope and any additional costs are agreed directly. GENJE's authored English interpretation is **GREATNESS**; WARENA's is **THE POWERFUL**. These are distinct authored interpretations, not literal translations or interchangeable synonyms.
+The current pillar mapping is **GRACE → NAKEBUSEN; GRIT → WARENA; GLORY → GENJE / GENJENESS**. FELOH remains the founder and author, with decision authority. Published loc-care prices: Retouch & Styling starts at KES 700+; Sisterlocs Retie starts at KES 1,500+; Artificial Locs Installation is fixed at KES 3,500. Final scope and any additional costs are agreed directly. GENJE's authored English interpretation is **GREATNESS**; WARENA's is **THE POWERFUL**. These are distinct authored interpretations, not literal translations or interchangeable synonyms.
 
 ## Current research integration · 2026-11-24
 
 Current pillar clarification: **GRACE → NAKEBUSEN · GRIT → WARENA · GLORY → GENJE / GENJENESS**. FELOH remains the founder and author. See [the 26 November identity clarification](docs/IDENTITY-CANONICAL-CLARIFICATION-2026-11-26.md).
 
-The current public page includes a concise GENJE creative-practice destination. IKAI remains separate research and is intentionally absent from the public page; detailed protocols remain in their owning repositories. This repository README may link to source research without making it a public homepage offer. Gallery remains a separately governed archive, not a practice domain.
+The current public page includes a concise GENJE creative-practice destination. IKAI remains integration R&D / WIP and is intentionally absent from the public service offer; detailed protocols remain in its owning repository. This repository README may link to source research without making it a public homepage offer. Gallery remains a separately governed archive, not a practice domain.
 
 - [NAKEBUSEN — Eldoret Loc-Care Operations and Regulatory Verification](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/ELDORET-LOC-CARE-OPERATIONS-AND-REGULATORY-VERIFICATION-2026-11-24.md).
 - [WARENA — Reproducible Systems and Real-Time I/O Validation](https://github.com/donfelohke/WARENA/blob/main/docs/REPRODUCIBLE-SYSTEMS-AND-REALTIME-IO-VALIDATION-2026-11-24.md).
