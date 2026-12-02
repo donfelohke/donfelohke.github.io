@@ -78,7 +78,7 @@ class PublicationTests(unittest.TestCase):
     def test_price_values_and_qualifications(self):
         for amount in ("KES 700", "KES 1,500", "KES 3,500"):
             self.assertIn(amount, HTML)
-        self.assertNotRegex(HTML, r"KES\\s*[0-9,]+\\+")
+        self.assertNotRegex(HTML, r"KES\s*[0-9,]+\+")
         self.assertNotIn("starting price", HTML.lower())
         self.assertNotIn("huanzia", HTML.lower())
         self.assertIn("All three prices are fixed for their listed service scopes.", HTML)
