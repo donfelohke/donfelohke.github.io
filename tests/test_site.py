@@ -8,6 +8,10 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 HTML = (ROOT / "index.html").read_text(encoding="utf-8")
 CSS = (ROOT / "assets/css/site.css").read_text(encoding="utf-8")
+FACTS = (ROOT / "docs/PUBLIC-FACTS-REGISTER.md").read_text(encoding="utf-8")
+NAVIGATION = (ROOT / "docs/NAV-STRUCTURE.md").read_text(encoding="utf-8")
+RELEASE = (ROOT / "docs/RELEASE-CHECKLIST.md").read_text(encoding="utf-8")
+LINK_AUDIT = (ROOT / "research/NAKEBUSEN-LINKS-AND-NAVIGATION-AUDIT-2026-12-03.md").read_text(encoding="utf-8")
 
 
 class PageParser(HTMLParser):
@@ -220,6 +224,19 @@ class PublicationTests(unittest.TestCase):
             self.assertIn(phrase, HTML)
         self.assertNotIn('<a href="#code"><span class="lang-en" lang="en">WARENA', HTML)
         self.assertNotIn('<a href="#genje"><span class="lang-en" lang="en">GENJE', HTML)
+
+    def test_navigation_documentation_and_fact_register_are_well_formed(self):
+        for document in (FACTS, NAVIGATION, RELEASE, LINK_AUDIT):
+            self.assertNotIn("\\n", document, "Literal backslash-n sequence found in documentation")
+        fact_ids = re.findall(r"(?m)^\\| PF-(\\d{3}) \\|", FACTS)
+        self.assertEqual(len(fact_ids), len(set(fact_ids)))
+        self.assertEqual(list(range(1, len(fact_ids) + 1)), [int(value) for value in fact_ids])
+        self.assertIn("PF-024 | Artificial Locs Installation KES 3,500", FACTS)
+        self.assertIn("PF-040 is a founder-approved naming decision", FACTS)
+        for anchor in ("#services", "#process", "#visit", "#enquire"):
+            self.assertIn(anchor, NAVIGATION)
+        for gate in ("HOOK → LINE → SINKER", "KES 3,500 mid-back package", "screen-reader review"):
+            self.assertIn(gate, RELEASE)
 
     def test_public_page_contains_no_unapproved_service_claims(self):
         self.assertNotIn("shaving", HTML.lower())
