@@ -44,7 +44,7 @@ An enquiry does not confirm a booking. Availability and final terms are agreed d
 
 NAKEBUSEN accepts enquiries for loc-care home calls within the wider Eldoret Town service area. Customers should share their location so the exact area, service suitability, availability and travel arrangements can be confirmed directly. This is a town-wide service area, not a published fixed-kilometre radius; do not promise every address or an unconfirmed visit.
 
-For customers travelling to the mapped location, use **F743+R35, Eldoret, Kenya** and the [Google Maps pin](https://maps.app.goo.gl/QE9MTjQAUSx4DXGe6). From Eldoret CBD, use live [driving](https://www.google.com/maps/dir/?api=1&origin=Eldoret%20CBD%2C%20Eldoret%2C%20Kenya&destination=F743%2BR35%2C%20Eldoret%2C%20Kenya&travelmode=driving) or [walking directions](https://www.google.com/maps/dir/?api=1&origin=Eldoret%20CBD%2C%20Eldoret%2C%20Kenya&destination=F743%2BR35%2C%20Eldoret%2C%20Kenya&travelmode=walking). Matatu passengers must confirm a suitable drop-off with the conductor; do not publish an unverified stage name.
+For customers travelling to NAKEBUSEN, use the approved locality: **Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu County · Kenya**. The [owner-supplied shared Google Maps link](https://maps.app.goo.gl/wAYL1wGaq2jzgAtz7?g_st=ac) is an orientation reference only; its exact destination and the shop entrance are not independently verified. The former F743+R35 Plus Code and QE9 map link are superseded and must not be used as the business destination. Do not publish inferred coordinates, street addresses or route directions. Confirm arrival details directly with NAKEBUSEN.
 
 ## 2. DIGITAL · WARENA
 
@@ -84,7 +84,7 @@ Technology services are quoted per engagement. Do not publish unsupported fixed 
 - WhatsApp URI: https://wa.me/254719635415
 - Email: mela9ine@proton.me
 - Location: Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu · Kenya
-- Directions reference: F743+R35, Eldoret, Kenya
+- Directions reference: owner-supplied shared Google Maps link as orientation only; exact destination and entrance unverified. Do not publish the former Plus Code or QE9 map link.
 
 Do not invent a street address, business hours, transit stage or map pin.
 
