@@ -10,7 +10,7 @@
 2. **WARENA:** engineering, GNU/Linux, computing infrastructure and technical capability; not a separate checkout.
 3. **GENJE ZA WARENA:** Genge-rooted sound, E-Genge, livecoding, movement, choreography, performance and creative technology.
 4. **IKAI:** integration of NAKEBUSEN's Beauty/embodied-care context with WARENA's engineering capability; reflective-computing R&D / WIP. It is not a released product or public service and remains outside the homepage offer.
-5. **FELOH / @donfelohke:** founder, human authorship and creative/technical direction.
+5. **FELOH / @donfelohke:** founder, author and creative/technical direction.
 6. **FELOH Corpus:** shared canon, governance, evidence and provenance—not a commercial brand or practice domain.
 
 **Commercial boundary: ONLY NAKEBUSEN TRANSACTS.**
@@ -65,6 +65,16 @@ Nails and braiding remain available only by private, on-demand enquiry; do not a
 - Invite customers to share a reference photo only when useful. An enquiry photo is not publication consent.
 - Do not fabricate testimonials, client results, portfolio images, opening hours, certifications or service guarantees.
 - Do not claim the map pin verifies the shop entrance. The owner-supplied map link is an orientation reference; visitors should contact NAKEBUSEN for the final arrival cue.
+
+## Home-visit FAQ copy
+
+**English question:** Can I arrange a home visit?
+
+**English answer:** Loc-care home visits may be arranged across the wider Eldoret Town service area. We first confirm your exact location, suitability, availability and any travel cost. Share your general location to start.
+
+**Kiswahili question:** Je, naweza kupanga huduma ya loc nyumbani?
+
+**Kiswahili answer:** Huduma za loc nyumbani zinaweza kupangwa katika maeneo mbalimbali ya Eldoret Town. Kwanza tutathibitisha eneo lako halisi, kufaa kwa huduma, upatikanaji na gharama zozote za usafiri. Tuma eneo lako la jumla ili tuanze.
 
 ## WARENA and GENJE context
 

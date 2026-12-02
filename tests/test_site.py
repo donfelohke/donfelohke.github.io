@@ -109,7 +109,8 @@ class PublicationTests(unittest.TestCase):
         self.assertIn('id="service-faq"', HTML)
         self.assertEqual(8, HTML.count("<details>"))
         self.assertIn("Identifiable client images require separate, explicit permission", HTML)
-        self.assertIn("Home visits are available by arrangement.", HTML)
+        self.assertIn("Loc-care home visits may be arranged across the wider Eldoret Town service area.", HTML)
+        self.assertIn("Huduma za loc nyumbani zinaweza kupangwa katika maeneo mbalimbali ya Eldoret Town.", HTML)
         self.assertIn("Prefer a call?", HTML)
         self.assertIn('rel="icon" type="image/svg+xml"', HTML)
         self.assertIn("tel:+254719635415", HTML)
@@ -167,6 +168,12 @@ class PublicationTests(unittest.TestCase):
         self.assertNotIn("@import", CSS)
         self.assertNotIn("googletagmanager", CSS.lower())
         self.assertFalse((ROOT / "package.json").exists())
+        self.assertEqual(1, len(re.findall(r"(?m)^:root\s*\{", CSS)))
+        for token in (
+            "--bg:#080B09", "--forest:#174A34", "--forest-2:#0C2B1D",
+            "--clay:#E7A17E", "--ochre:#E9C66E", "--action:#E9BE58",
+        ):
+            self.assertIn(token, CSS)
 
     def test_public_page_contains_no_unapproved_service_claims(self):
         self.assertNotIn("shaving", HTML.lower())

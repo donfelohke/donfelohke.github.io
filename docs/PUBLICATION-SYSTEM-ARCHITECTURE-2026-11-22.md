@@ -1,3 +1,5 @@
+> **Current publication correction — 2026-12-02:** The owner-approved NAKEBUSEN prices are fixed for their listed scopes: Retouch & Styling — KES 700; Sisterlocs Retie — KES 1,500; Artificial Locs Installation — KES 3,500. This dated architecture record is retained for design and implementation provenance; any older price notation below is superseded for current publication. Use the [NAKEBUSEN service catalogue](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/service-catalogue.md) and current website [Public Facts Register](PUBLIC-FACTS-REGISTER.md) for current facts.
+
 # Public Website — Single-Page Architecture
 
 **Original decision:** 22 November 2026  

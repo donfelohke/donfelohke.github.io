@@ -26,7 +26,7 @@ The service-card stylesheet intentionally avoids spatial movement and shadow esc
 ## Preserved invariants
 
 - NAKEBUSEN remains the commercial lead; **ONLY NAKEBUSEN TRANSACTS**.
-- Approved loc-care names and starting prices remain unchanged.
+- Approved loc-care names and published prices remain unchanged.
 - Enquiry does not imply booking or availability.
 - WARENA remains technical capability; IKAI and GENJE remain research/creative domains.
 - Published M-PESA details, payment safety copy and voluntary Support Us separation remain unchanged.

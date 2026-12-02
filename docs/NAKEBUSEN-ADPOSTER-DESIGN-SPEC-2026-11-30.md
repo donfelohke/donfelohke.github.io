@@ -50,8 +50,8 @@ WARENA is a distinct capability domain, not a separate checkout. GENJE ZA WARENA
 ## Approved service and copy facts
 | Service | Exact public price treatment |
 |---|---:|
-| Retouch & Styling | KES 700+ starting price |
-| Sisterlocs Retie | KES 1,500+ starting price |
+| Retouch & Styling | KES 700 fixed for the listed scope |
+| Sisterlocs Retie | KES 1,500 fixed for the listed scope |
 | Artificial Locs Installation | KES 3,500 fixed price |
 
 Braiding and nail care are private on-demand enquiries, not public offers or public price cards. Facials and general hair care are private enquiry categories subject to readiness confirmation. Do not advertise these. Do not advertise shaving. Do not append “+” to Artificial Locs Installation.
@@ -68,7 +68,7 @@ Beside King's Square · Kisumu Road · Eldoret Town
 Karibu NAKEBUSEN. Utunzaji wa loc, retouch na mitindo kwa kuzingatia nywele zako na mapendeleo yako.  
 Uliza kupitia WhatsApp.
 
-**Required booking disclosure:** An enquiry does not confirm a booking. Availability and final terms are agreed directly. If prices appear, Retouch & Styling and Sisterlocs Retie are starting prices; Artificial Locs Installation is fixed at KES 3,500. Final scope and any additional costs are agreed directly.
+**Required booking disclosure:** An enquiry does not confirm a booking. Availability and final terms are agreed directly. If prices appear, show Retouch & Styling at KES 700, Sisterlocs Retie at KES 1,500 and Artificial Locs Installation at KES 3,500; each is fixed for its listed scope. Final scope and any additional costs are agreed directly.
 
 ## CTA and payment rules
 Use https://wa.me/254719635415 as the primary CTA destination. The phone number must remain visible as text. Do not place M-PESA Till / merchant details, payment QR codes or payment-success language on an acquisition poster. Payment is a post-agreement step governed by the service catalogue and manual verification safeguards. No online checkout, STK push, queue management or AR service is implied.

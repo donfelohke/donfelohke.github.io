@@ -1,3 +1,12 @@
+## 2026-12-02 — Fixed-price decision and documentation reconciliation
+
+- Record the owner-approved fixed prices for the three public NAKEBUSEN loc-care services: Retouch & Styling — KES 700; Sisterlocs Retie — KES 1,500; Artificial Locs Installation — KES 3,500.
+- Clarify that each amount is fixed for its listed service scope; additional work or scope changes must be discussed and agreed before proceeding.
+- Reconcile active website specifications, acceptance criteria, brand guidance, research pointers and historical supersession notices with the current service catalogue.
+- Preserve dated historical research and PR records as provenance; mark superseded price statements rather than silently rewriting their original context.
+- No new services, discounts, payment routes, booking automation or deployment claims are introduced.
+- Clarify the bilingual home-visit FAQ as loc-care only within the wider Eldoret Town service area, with exact location, suitability, availability and travel costs confirmed first.
+
 ## 2026-11-28 — Commercial-first homepage refinement
 
 - Make the masthead NAKEBUSEN-first: **NAKEBUSEN · WARENA POWERED**, with GRACE · GRIT · GLORY beneath it and Don Feloh retained as the visible human author.

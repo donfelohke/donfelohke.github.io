@@ -94,11 +94,11 @@ Services and approved published prices:
 
 | Service | Published price |
 |---|---:|
-| Retouch & Styling | From KES 700+ |
-| Sisterlocs Retie | From KES 1,500+ |
+| Retouch & Styling | KES 700 fixed |
+| Sisterlocs Retie | KES 1,500 fixed |
 | Artificial Locs Installation | KES 3,500 fixed |
 
-Retouch & Styling and Sisterlocs Retie are starting prices. Artificial Locs Installation is fixed at KES 3,500. Final scope and any additional costs are agreed directly before work begins. No braiding or shaving. Do not promise unverified home visits or appointment availability.
+All three prices are fixed for their listed scopes. Artificial Locs Installation is fixed at KES 3,500. Final scope and any additional costs are agreed directly before work begins. No braiding or shaving. Do not promise unverified home visits or appointment availability.
 
 Primary enquiry: WhatsApp. Secondary: telephone.
 
