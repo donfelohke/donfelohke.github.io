@@ -67,7 +67,7 @@ The mobile dock has three destinations: LOCS, DIGITAL and CONNECT. English is th
 | Sisterlocs Retie | KES 1,500 |
 | Artificial Locs Installation | KES 3,500 |
 
-These are the approved public prices. Retouch & Styling and Sisterlocs Retie are published prices; Artificial Locs Installation is fixed at KES 3,500. Any additional work, materials or scope changes are discussed and agreed before work begins. Braiding and nail care are available on demand by private enquiry and are not publicly advertised or priced. Facials and general hair care are private enquiries subject to readiness confirmation. Shaving is not offered. The founder does not cut clients' natural hair. An enquiry does not confirm a booking.
+These are the approved fixed public prices for the listed service scopes. Any work outside a listed scope is explained and agreed separately before proceeding. Do not use plus signs or starting-price wording. Braiding and nail care are available on demand by private enquiry and are not publicly advertised or priced. Facials and general hair care are private enquiries subject to readiness confirmation. Shaving is not offered. The founder does not cut clients' natural hair. An enquiry does not confirm a booking.
 
 **Location:** Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu · Kenya.  
 **Directions:** F743+R35, Eldoret, Kenya · [Open NAKEBUSEN map pin](https://maps.app.goo.gl/QE9MTjQAUSx4DXGe6).  
