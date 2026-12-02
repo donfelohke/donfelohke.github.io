@@ -48,13 +48,16 @@ class PublicationTests(unittest.TestCase):
         self.assertIn('id="language-sw"', HTML)
         self.assertIn('lang="en"', HTML)
         self.assertIn('lang="sw"', HTML)
+        self.assertIn('property="og:locale" content="en_KE"', HTML)
+        self.assertIn('property="og:locale:alternate" content="sw_KE"', HTML)
+        self.assertIn('name="author" content="Don Feloh · @donfelohke"', HTML)
 
     def test_public_identity_and_hierarchy(self):
         for phrase in (
             "NAKEBUSEN", "WARENA POWERED", "GRACE · GRIT · GLORY",
             "GENJE ZA WARENA", "BEAUTIFUL ROOTS. SOVEREIGN SYSTEMS.",
             "@donfelohke · #HisGenjeness", "LOCS · LINUX · LIVE", "NAKEBUSEN · LOCS · ELDORET, KENYA",
-            "Loc care in Eldoret.", "From routine maintenance to a Sisterlocs retie or artificial-loc installation", "Compare the three services and their published prices below.", "Your way.", "More than a hairstyle.",
+            "Loc care in Eldoret.", "Your locs are personal. Your care should be too.", "Whether you need routine maintenance, a Sisterlocs retie or artificial locs", "Compare the services and KES prices below.", "Clear advice. Agreed scope.", "Your way.", "More than a hairstyle.",
             "Clear answers.", "Better conversations.", "GOOD TO KNOW",
         ):
             self.assertIn(phrase, HTML)
@@ -112,7 +115,11 @@ class PublicationTests(unittest.TestCase):
         self.assertIn("Prefer a call?", HTML)
         self.assertIn('rel="icon" type="image/svg+xml"', HTML)
         self.assertIn("tel:+254719635415", HTML)
+        self.assertIn("+254 719 635 415", HTML)
         self.assertIn("mailto:mela9ine@proton.me", HTML)
+        self.assertIn("footer-international-note", HTML)
+        self.assertIn("Kenyan shillings (KES)", HTML)
+        self.assertIn("Huduma zilizoorodheshwa zinapatikana Eldoret, Kenya", HTML)
 
     def test_location_and_payment_safeguards(self):
         for phrase in (
@@ -142,6 +149,7 @@ class PublicationTests(unittest.TestCase):
             "NAKEBUSEN 2.1 · Customer decision support",
             "faq-list summary", "faq-cta", "topbar-nav",
             "footer-contact-section", "footer-social-links", "@media(min-width:761px)",
+            ".hero-hook", ".hero-sinker", ".footer-international-note",
         ):
             self.assertIn(phrase, CSS)
         self.assertNotIn("fonts.googleapis.com", CSS)
