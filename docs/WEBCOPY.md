@@ -66,6 +66,16 @@ Nails and braiding remain available only by private, on-demand enquiry; do not a
 - Do not fabricate testimonials, client results, portfolio images, opening hours, certifications or service guarantees.
 - Do not claim the map pin verifies the shop entrance. The owner-supplied map link is an orientation reference; visitors should contact NAKEBUSEN for the final arrival cue.
 
+## Home-visit FAQ copy
+
+**English question:** Can I arrange a home visit?
+
+**English answer:** Loc-care home visits may be arranged across the wider Eldoret Town service area. We first confirm your exact location, suitability, availability and any travel cost. Share your general location to start.
+
+**Kiswahili question:** Je, naweza kupanga huduma ya loc nyumbani?
+
+**Kiswahili answer:** Huduma za loc nyumbani zinaweza kupangwa katika maeneo mbalimbali ya Eldoret Town. Kwanza tutathibitisha eneo lako halisi, kufaa kwa huduma, upatikanaji na gharama zozote za usafiri. Tuma eneo lako la jumla ili tuanze.
+
 ## WARENA and GENJE context
 
 **WARENA — Freedom Is a System.** Explain engineering and capability accurately. GNU/Linux, computer diagnostics and local networking are capability areas; each engagement requires a feasibility and scope agreement. Do not imply every capability is currently available on demand.
