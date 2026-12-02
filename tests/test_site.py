@@ -207,7 +207,7 @@ class PublicationTests(unittest.TestCase):
             "Required installation materials and installation labour are included",
             "Longer lengths, non-standard specifications or additional work",
             "urefu wa mwisho hadi mgongoni katikati",
-            "vifaa vinavyohitajika kwa uwekaji na kazi ya uwekaji vimejumuishwa",
+            "vifaa vinavyohitajika kwa uwekaji pamoja na kazi ya uwekaji vimejumuishwa",
             "The fixed KES 3,500 package covers a finished mid-back length",
             "Kifurushi kisichobadilika cha KES 3,500",
         ):
