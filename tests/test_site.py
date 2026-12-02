@@ -57,7 +57,7 @@ class PublicationTests(unittest.TestCase):
             "NAKEBUSEN", "WARENA POWERED", "GRACE · GRIT · GLORY",
             "GENJE ZA WARENA", "BEAUTIFUL ROOTS. SOVEREIGN SYSTEMS.",
             "@donfelohke · #HisGenjeness", "LOCS · LINUX · LIVE", "NAKEBUSEN · LOCS · ELDORET, KENYA",
-            "Your locs.", "Your way.", "Beautiful roots. Personal care.", "Considered loc care in Eldoret", "fixed KES prices", "Ready to care", "YOUR BEAUTY ° YOUR WAY.", "More than a hairstyle.",
+            "Your locs.", "Your way.", "Beautiful roots. Personal care.", "Considered loc care in Eldoret", "fixed KES prices", "Ready to care", "YOUR BEAUTY ° YOUR WAY.", "Locs are more than a hairstyle.",
             "Clear answers.", "Better conversations.", "GOOD TO KNOW",
         ):
             self.assertIn(phrase, HTML)
@@ -100,12 +100,12 @@ class PublicationTests(unittest.TestCase):
         self.assertIn("support --voluntary", HTML)
         self.assertIn("Discuss voluntary support", HTML)
         self.assertIn('id="support"', HTML)
-        self.assertIn("Start with a", HTML)
+        self.assertIn("Ready to care", HTML)
         self.assertIn("Freedom is", HTML)
-        self.assertIn("More than a hairstyle.", HTML)
+        self.assertIn("Locs are more than a hairstyle.", HTML)
         self.assertIn("separate from NAKEBUSEN service payments", HTML)
         self.assertIn('id="service-faq"', HTML)
-        self.assertEqual(8, HTML.count("<details>"))
+        self.assertEqual(10, HTML.count("<details>"))
         self.assertIn("Identifiable client images require separate, explicit permission", HTML)
         self.assertIn("Loc-care home visits may be arranged across the wider Eldoret Town service area.", HTML)
         self.assertIn("Huduma za loc nyumbani zinaweza kupangwa katika maeneo mbalimbali ya Eldoret Town.", HTML)
@@ -158,7 +158,7 @@ class PublicationTests(unittest.TestCase):
             "Rooted Glass · Editorial Terminal refinement",
             "NAKEBUSEN 2.1 · Customer decision support",
             "faq-list summary", "faq-cta", "topbar-nav", ".process-grid", ".final-enquiry",
-            "footer-contact-section", "footer-social-links", "@media(min-width:761px)",
+            "footer-grid", "footer-social-links", "@media(min-width:761px)",
             ".hero-hook", ".hero-sinker", ".footer-international-note",
         ):
             self.assertIn(phrase, CSS)
@@ -208,7 +208,7 @@ class PublicationTests(unittest.TestCase):
             "Longer lengths, non-standard specifications or additional work",
             "urefu wa mwisho hadi mgongoni katikati",
             "vifaa vinavyohitajika kwa uwekaji na kazi ya uwekaji vimejumuishwa",
-            "The KES 3,500 package covers a finished mid-back length",
+            "The fixed KES 3,500 package covers a finished mid-back length",
             "Kifurushi kisichobadilika cha KES 3,500",
         ):
             self.assertIn(phrase, HTML)
