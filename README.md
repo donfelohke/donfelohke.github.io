@@ -51,13 +51,13 @@ The current public page includes a concise GENJE creative-practice destination. 
 |---|---|---|
 | NAKEBUSEN | `#nakebusen` | Identity and commercial entry |
 | LOCS | `#crown` | Services, prices and enquiry boundary |
-| DIGITAL / WARENA | `#code` | Practical GNU/Linux, computer and network capability |
+| WARENA | `#code` | Practical GNU/Linux, computer and network capability |
 | Don Feloh | `#don-feloh` | Founder, authorship and biography |
 | GENJE | `#genje` | Creative and embodied practice |
 | Connect | `#connect` | Location, contact and project links |
 | Footer | `#footer` | Manual payment information and voluntary support |
 
-The desktop masthead has four destinations: LOC CARE, DIGITAL, GENJE and CONTACT. The mobile dock has three destinations: LOCS, DIGITAL and CONNECT. English is the default; Kiswahili is available as a complete authored language state. Theme follows the operating-system preference; there is no independent theme control.
+The desktop masthead has four destinations: LOC CARE, WARENA, GENJE and CONTACT. The mobile dock has three destinations: LOCS, DIGITAL and CONNECT. English is the default; Kiswahili is available as a complete authored language state. Theme follows the operating-system preference; there is no independent theme control.
 
 ## NAKEBUSEN · LOCS · Eldoret
 
@@ -148,3 +148,7 @@ The ecosystem's binding software-freedom baseline is recorded in the [FELOH Corp
 ## Portfolio-wide quality and navigation
 
 Use the [FELOH GitHub Portfolio — Experience, Documentation and Assurance Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-GITHUB-PORTFOLIO-QUALITY-AND-ASSURANCE-STANDARD-2026-12-02.md) for shared requirements covering navigation, design, copy, accessibility, working interactions, links, engagement, security and evidence-based release claims. This standard complements this repository's specialist README and documentation; it does not override the owning project's technical or commercial authority.
+
+## Project-specific quality and assurance
+
+- [Quality, documentation and release assurance review](docs/QUALITY-AND-ASSURANCE-2026-12-03.md) — current project-specific standards, priorities and evidence required for trustworthy publication or release.
