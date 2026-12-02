@@ -37,10 +37,10 @@ This register controls factual claims used on the website, service catalogue, pr
 | PF-014 | Phone: +254 719 635 415 | F1 | Verify before campaigns |
 | PF-015 | WhatsApp: https://wa.me/254719635415 | F1 | Enquiry channel |
 | PF-016 | Email: mela9ine@proton.me | F1 | Verify before campaigns |
-| PF-017 | Retouch & Styling starting price KES 700+ | F1 | Current approved public starting price; final amount depends on agreed scope |
-| PF-018 | Sisterlocs Retie starting price KES 1,500+ | F1 | Current approved public starting price; final amount depends on agreed scope; canonical service label |
+| PF-017 | Retouch & Styling fixed published price KES 700 | F1 | Fixed for the listed service scope; no plus sign or starting-price language |
+| PF-018 | Sisterlocs Retie fixed published price KES 1,500 | F1 | Fixed for the listed retie service scope; no plus sign or starting-price language; canonical service label |
 | PF-019 | Artificial Locs Installation published price KES 3,500 | F1 | Current approved public price; do not append “+” |
-| PF-020 | Additional work, materials or changes in scope may affect the final amount | F1 | Discuss and agree any additional work and final scope directly before work begins; first two published prices are starting prices; Artificial Locs Installation is fixed |
+| PF-020 | All three published loc-care prices are fixed for their listed service scopes | F1 | Retouch & Styling KES 700; Sisterlocs Retie KES 1,500; Artificial Locs Installation KES 3,500. Work outside a listed scope must be explained and separately agreed before proceeding; never describe any listed price as a starting price |
 | PF-021 | Braiding and nail care are available on demand by private enquiry | F1 | Not publicly advertised; no public price; confirm scope, readiness and availability directly |
 | PF-022 | No shaving | F1 | Do not advertise shaving |
 | PF-023 | Loc-care home calls across the wider Eldoret Town service area | F1 | Confirm exact location, suitability, availability and travel costs directly; no fixed kilometre radius or universal coverage |
@@ -99,7 +99,20 @@ Owner-approved correction to the earlier public-facts boundary:
 - Braiding and nail care may be requested privately and are available on demand, subject to confirmation. They are not publicly advertised and have no approved public price in this register.
 - Facials and general hair care are private enquiry categories only. Their operational readiness must be confirmed before any acceptance or representation of availability.
 - None of these services belongs in the public loc-care catalogue, public price panel, homepage navigation or promotional copy.
-- The three public loc-care services and their approved price treatment remain unchanged: Retouch & Styling from KES 700; Sisterlocs Retie from KES 1,500; Artificial Locs Installation KES 3,500 fixed.
+- The three public loc-care services retain fixed prices for their listed scopes: Retouch & Styling KES 700; Sisterlocs Retie KES 1,500; Artificial Locs Installation KES 3,500. No plus signs or starting-price language.
 - No historical nail price is current merely because it appears in an older record.
 
 This dated correction supersedes any older derivative statement that braiding is categorically not offered. It does not authorise public advertising or unverified service claims.
+
+
+## Owner pricing decision · 2 December 2026
+
+The owner explicitly confirmed that **all three NAKEBUSEN public loc-care prices are fixed** for the listed service scopes:
+
+| Service | Fixed public price |
+|---|---:|
+| Retouch & Styling | **KES 700** |
+| Sisterlocs Retie | **KES 1,500** |
+| Artificial Locs Installation | **KES 3,500** |
+
+This decision supersedes all earlier records describing Retouch & Styling or Sisterlocs Retie as starting prices. Do not use plus signs, “from”, “starting at”, “kuanzia” or equivalent variable-price wording for these listed service prices. If a customer requests work outside a listed scope, explain the separate scope and any additional amount and obtain agreement before proceeding. An enquiry is not a booking.
