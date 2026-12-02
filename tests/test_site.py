@@ -75,7 +75,7 @@ class PublicationTests(unittest.TestCase):
     def test_price_values_and_qualifications(self):
         for amount in ("KES 700+", "KES 1,500+", "KES 3,500"):
             self.assertIn(amount, HTML)
-        self.assertRegex(HTML, r"KES\\s*[0-9,]+\\+")
+        self.assertRegex(HTML, r"KES\s*[0-9,]+\+")
         self.assertIn("Retouch &amp; Styling and Sisterlocs Retie are starting prices.", HTML)
         self.assertIn("Retouch &amp; Styling starts at KES 700+", HTML)
         self.assertIn("Sisterlocs Retie starts at KES 1,500+", HTML)
