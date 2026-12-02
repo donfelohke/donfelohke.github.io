@@ -64,8 +64,8 @@ The four-practice map is an orientation layer, not a replacement for the detaile
 
 ## Publication invariants
 
-- Retouch & Styling — starts at KES 700+.
-- Sisterlocs Retie — starts at KES 1,500+.
+- Retouch & Styling — KES 700 (fixed for the listed scope).
+- Sisterlocs Retie — KES 1,500 (fixed for the listed scope).
 - Artificial Locs Installation — fixed at KES 3,500.
 - Location: Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu · Kenya. F743+R35 is a directions reference, not a street-address claim.
 - No braiding, shaving, invented street address, opening hours, appointment availability, testimonials or credentials.
