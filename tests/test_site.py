@@ -76,16 +76,14 @@ class PublicationTests(unittest.TestCase):
         self.assertNotIn("possibility-section", HTML)
 
     def test_price_values_and_qualifications(self):
-        for amount in ("KES 700+", "KES 1,500+", "KES 3,500"):
+        for amount in ("KES 700", "KES 1,500", "KES 3,500"):
             self.assertIn(amount, HTML)
-        self.assertRegex(HTML, r"KES\s*[0-9,]+\+")
-        self.assertIn("Retouch &amp; Styling and Sisterlocs Retie are starting prices.", HTML)
-        self.assertIn("Retouch &amp; Styling starts at KES 700+", HTML)
-        self.assertIn("Sisterlocs Retie starts at KES 1,500+", HTML)
-        self.assertIn("huanzia KES 700+", HTML)
-        self.assertIn("huanzia KES 1,500+", HTML)
-        self.assertIn("Artificial Locs Installation is KES 3,500", HTML)
-        self.assertIn("Artificial Locs", HTML)
+        self.assertNotRegex(HTML, r"KES\\s*[0-9,]+\\+")
+        self.assertNotIn("starting price", HTML.lower())
+        self.assertNotIn("huanzia", HTML.lower())
+        self.assertIn("All three prices are fixed for their listed service scopes.", HTML)
+        self.assertIn("The fixed prices are KES 700 for Retouch &amp; Styling", HTML)
+        self.assertIn("Bei zisizobadilika ni KES 700 kwa Retouch &amp; Styling", HTML)
 
     def test_enquiry_and_booking_boundaries(self):
         for phrase in (
