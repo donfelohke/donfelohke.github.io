@@ -37,10 +37,10 @@ This register controls factual claims used on the website, service catalogue, pr
 | PF-014 | Phone: +254 719 635 415 | F1 | Verify before campaigns |
 | PF-015 | WhatsApp: https://wa.me/254719635415 | F1 | Enquiry channel |
 | PF-016 | Email: mela9ine@proton.me | F1 | Verify before campaigns |
-| PF-017 | Retouch & Styling starting price KES 700+ | F1 | Current approved public starting price; final amount depends on agreed scope |
-| PF-018 | Sisterlocs Retie starting price KES 1,500+ | F1 | Current approved public starting price; final amount depends on agreed scope; canonical service label |
+| PF-017 | Retouch & Styling fixed price KES 700 | F1 | Owner-confirmed fixed price for the listed service scope, 2026-12-02 |
+| PF-018 | Sisterlocs Retie fixed price KES 1,500 | F1 | Owner-confirmed fixed price for the listed service scope, 2026-12-02; canonical service label |
 | PF-019 | Artificial Locs Installation published price KES 3,500 | F1 | Current approved public price; do not append “+” |
-| PF-020 | Additional work, materials or changes in scope may affect the final amount | F1 | Discuss and agree any additional work and final scope directly before work begins; first two published prices are starting prices; Artificial Locs Installation is fixed |
+| PF-020 | Work outside a listed service scope is explained and agreed separately | F1 | All three listed prices are fixed for their published scopes; agree out-of-scope work separately before proceeding |
 | PF-021 | Braiding and nail care are available on demand by private enquiry | F1 | Not publicly advertised; no public price; confirm scope, readiness and availability directly |
 | PF-022 | No shaving | F1 | Do not advertise shaving |
 | PF-023 | Loc-care home calls across the wider Eldoret Town service area | F1 | Confirm exact location, suitability, availability and travel costs directly; no fixed kilometre radius or universal coverage |
@@ -114,7 +114,7 @@ Owner-approved correction to the earlier public-facts boundary:
 - Braiding and nail care may be requested privately and are available on demand, subject to confirmation. They are not publicly advertised and have no approved public price in this register.
 - Facials and general hair care are private enquiry categories only. Their operational readiness must be confirmed before any acceptance or representation of availability.
 - None of these services belongs in the public loc-care catalogue, public price panel, homepage navigation or promotional copy.
-- The three public loc-care services and their approved price treatment remain: Retouch & Styling from KES 700+; Sisterlocs Retie from KES 1,500+; Artificial Locs Installation KES 3,500 fixed.
+- The three public loc-care services and their approved price treatment remain: Retouch & Styling KES 700 fixed; Sisterlocs Retie KES 1,500 fixed; Artificial Locs Installation KES 3,500 fixed.
 - No historical nail price is current merely because it appears in an older record.
 
 This dated correction supersedes any older derivative statement that braiding is categorically not offered. It does not authorise public advertising or unverified service claims.
@@ -122,10 +122,15 @@ This dated correction supersedes any older derivative statement that braiding is
 
 ## Current publication clarifications · 2 December 2026
 
-- **Public price display:** Retouch & Styling — KES 700+; Sisterlocs Retie — KES 1,500+; Artificial Locs Installation — KES 3,500 fixed published offer. The first two are starting prices. The third must not be displayed with a plus sign.
+- **Public price display:** Retouch & Styling — KES 700; Sisterlocs Retie — KES 1,500; Artificial Locs Installation — KES 3,500. All three are fixed prices for their listed service scopes; do not use plus signs or starting-price wording.
 - **Localisation:** English is the default (en); Kiswahili is the alternate (sw). Public metadata uses en_KE and sw_KE. Prices remain in KES; service delivery remains based in Eldoret, Kenya.
 - **International contact:** show +254 719 635 415 and use tel:+254719635415 / https://wa.me/254719635415. International accessibility does not imply service delivery outside the stated local area.
 - **Map integrity:** use only the current owner-supplied shared map reference. Describe it as an orientation reference; do not state that it identifies the verified shop entrance.
 - **IKAI relationship:** IKAI is the integration of NAKEBUSEN's Beauty and embodied-care context with WARENA's systems engineering, explored as reflective-computing R&D / WIP. Keep it out of the NAKEBUSEN homepage service offer.
 - **WARENA MOVEMENT and GENJE:** WARENA MOVEMENT is a developing science/technology and performance-systems programme; GENJE ZA WARENA retains cultural, artistic, choreographic and expressive practice. Do not collapse the two.
 - **Publication maturity:** do not present proposed Beauty or Movement products, events, wholesale, manufacturing, shows, labs or hackathons as operating offers without a separately approved readiness, rights, safety, economic and regulatory review.
+
+
+## Owner pricing decision · 2 December 2026
+
+The owner confirmed that Retouch & Styling is KES 700, Sisterlocs Retie is KES 1,500 and Artificial Locs Installation is KES 3,500, each fixed for its listed service scope. This dated decision supersedes earlier starting-price notation. Work outside a listed scope must be explained and agreed separately before proceeding.
