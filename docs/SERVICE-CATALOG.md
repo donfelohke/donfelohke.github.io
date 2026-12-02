@@ -19,11 +19,11 @@
 
 | Service | Published price (KES) | Scope note |
 |---|---:|---|
-| Retouch & Styling | **700+** | Refresh and maintain existing locs; discuss condition and any additional work before agreement |
-| Sisterlocs Retie | **1,500+** | Retightening for established Sisterlocs; confirm suitability and requirements before work |
+| Retouch & Styling | **700** | Refresh and maintain existing locs; discuss condition and any additional work before agreement |
+| Sisterlocs Retie | **1,500** | Retightening for established Sisterlocs; confirm suitability and requirements before work |
 | Artificial Locs Installation | **3,500** | Discuss preferred style, materials and installation requirements before work |
 
-Retouch & Styling and Sisterlocs Retie are starting prices. The final amount depends on agreed scope, hair condition and any additional work or materials. Artificial Locs Installation is a fixed published price of KES 3,500. Do not append “+” to Artificial Locs Installation.
+All three prices are fixed for their listed service scopes: Retouch & Styling — KES 700; Sisterlocs Retie — KES 1,500; Artificial Locs Installation — KES 3,500. Do not append “+” or use starting-price wording. Any work outside a listed scope must be explained and agreed separately before proceeding.
 
 ### Service boundaries
 
