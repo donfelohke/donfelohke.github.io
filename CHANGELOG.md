@@ -5,6 +5,7 @@
 - Reconcile active website specifications, acceptance criteria, brand guidance, research pointers and historical supersession notices with the current service catalogue.
 - Preserve dated historical research and PR records as provenance; mark superseded price statements rather than silently rewriting their original context.
 - No new services, discounts, payment routes, booking automation or deployment claims are introduced.
+- Clarify the bilingual home-visit FAQ as loc-care only within the wider Eldoret Town service area, with exact location, suitability, availability and travel costs confirmed first.
 
 ## 2026-11-28 — Commercial-first homepage refinement
 
