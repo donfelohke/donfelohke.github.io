@@ -49,11 +49,11 @@ The first screen retains the service prices. Do not replace the task-first H1 wi
 
 | Service | Public price | Scope |
 |---|---:|---|
-| Retouch & Styling | KES 700+ | Wash, retouch and styling for existing locs |
-| Sisterlocs Retie | KES 1,500+ | Wash, crochet retie and styling for an established Sisterlocs installation |
+| Retouch & Styling | KES 700 | Wash, retouch and styling for existing locs |
+| Sisterlocs Retie | KES 1,500 | Wash, crochet retie and styling for an established Sisterlocs installation |
 | Artificial Locs Installation | KES 3,500 | Published fixed-price offer; agree the preferred length, style, materials and exact scope before work |
 
-The first two prices are starting prices. Artificial Locs Installation is published at KES 3,500 without a plus sign. Explain and agree any additional work or materials before proceeding. Do not invent package tiers, length bands, discounts or guaranteed outcomes.
+All three prices are fixed for their listed service scopes. Explain and agree any work outside a listed scope before proceeding. Do not invent package tiers, length bands, discounts or guaranteed outcomes.
 
 Nails and braiding remain available only by private, on-demand enquiry; do not advertise or price them on the main page. Do not advertise shaving. The founder does not cut clients' natural hair.
 
