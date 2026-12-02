@@ -30,7 +30,7 @@ Status meanings: APPROVED = decision approved; IMPLEMENTED = code changed; TESTE
 - [x] The founder does not cut clients' natural hair.
 - [x] An enquiry does not confirm a booking; availability and final terms are agreed directly.
 - [x] Location wording: Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu · Kenya.
-- [x] F743+R35 and the supplied map pin are directions references, not a claim of an independently verified street address.
+- [x] Exclude the former F743+R35 Plus Code and QE9 map pin from public directions; retain the current owner-supplied Maps link as orientation only, with exact destination and entrance unverified.
 - [x] Loc-care home calls are subject to exact-location, suitability, availability and travel-cost confirmation.
 - [x] Digital service capability is scoped per engagement; no unsupported fixed prices, warranties, certifications, uptime or security guarantees.
 - [x] Manual M-PESA details and the voluntary Support Us distinction are preserved; changes require separate merchant-authority verification.
