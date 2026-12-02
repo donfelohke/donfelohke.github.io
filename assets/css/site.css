@@ -648,3 +648,42 @@ h2 em,h3 em{color:var(--clay);font-weight:400}
 @media(forced-colors:active){
   .topbar-nav a,.footer-social-links a{color:LinkText}
 }
+
+
+/* NAKEBUSEN brand and conversion refinement · 3 December 2026 */
+.hero h1 em{color:var(--clay);font-style:normal}
+.hero-hook{color:var(--ink);font-weight:600}
+.hero-proposition{max-width:34rem;font-size:clamp(1.2rem,2.2vw,1.55rem);line-height:1.3}
+.brand-story.section{scroll-margin-top:6rem}
+.brand-story-side{font-size:.62rem;letter-spacing:.14em}
+.process-section{background:linear-gradient(180deg,#101713,#0A100C)}
+.process-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:2.5rem 0 0;padding:0;list-style:none}
+.process-grid li{min-width:0;padding:1.5rem;border:1px solid var(--line);border-radius:1rem;background:linear-gradient(155deg,var(--panel-2),var(--panel))}
+.process-grid li>span{color:var(--ochre);font:800 .7rem/1 var(--mono);letter-spacing:.12em}
+.process-grid h3{margin:1.5rem 0 .6rem;color:var(--ink);font:500 clamp(1.55rem,2.5vw,2.1rem)/1.05 var(--serif)}
+.process-grid p{margin:0;color:var(--muted);font-size:.84rem;line-height:1.7}
+.final-enquiry{padding-block:clamp(4rem,8vw,7rem);background:radial-gradient(ellipse at 85% 10%,rgba(233,198,110,.13),transparent 30%),linear-gradient(135deg,#183A29,#0C1C13 75%)}
+.final-enquiry-inner{max-width:64rem;padding:clamp(1.5rem,5vw,3.5rem);border:1px solid rgba(243,240,232,.18);border-radius:1.2rem;background:rgba(6,13,9,.35);box-shadow:0 24px 60px rgba(0,0,0,.18)}
+.final-enquiry h2{max-width:12ch;margin:1rem 0;color:var(--ink);font-size:clamp(3.5rem,8vw,6.5rem)}
+.final-enquiry h2 em{color:var(--ochre);font-style:normal}
+.final-enquiry p:not(.section-label,.final-enquiry-note){max-width:38rem;color:var(--muted);font-size:.95rem}
+.final-enquiry .button{margin-top:.8rem}
+.final-enquiry-note{margin:1.3rem 0 0;color:var(--soft);font:.68rem/1.5 var(--mono)}
+.footer-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:760px){
+  .process-grid{grid-template-columns:1fr;gap:.75rem}
+  .process-grid li{padding:1.2rem}
+  .process-grid h3{margin:.9rem 0 .45rem}
+}
+@media(max-width:600px){
+  .brand-story-inner{grid-template-columns:3.5rem minmax(0,1fr);gap:1rem}
+  .brand-story-mark{width:3.4rem;height:3.4rem}
+  .brand-story-side{grid-column:2;display:flex;gap:.8rem;flex-wrap:wrap}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media(prefers-reduced-transparency:reduce){
+  .final-enquiry-inner{background:#0D2015}
+}
+@media(forced-colors:active){
+  .process-grid li,.final-enquiry-inner{border:1px solid CanvasText}
+}
