@@ -57,7 +57,7 @@ The current public page includes a concise GENJE creative-practice destination. 
 | Connect | `#connect` | Location, contact and project links |
 | Footer | `#footer` | Manual payment information and voluntary support |
 
-The desktop masthead has four destinations: LOC CARE, WARENA, GENJE and CONTACT. The mobile dock has three destinations: LOCS, DIGITAL and CONNECT. English is the default; Kiswahili is available as a complete authored language state. Theme follows the operating-system preference; there is no independent theme control.
+The desktop masthead has four destinations: LOC CARE, WARENA, GENJE and CONTACT. The mobile dock has three destinations: LOCS, WARENA and CONNECT. English is the default; Kiswahili is available as a complete authored language state. Theme follows the operating-system preference; there is no independent theme control.
 
 ## NAKEBUSEN · LOCS · Eldoret
 
