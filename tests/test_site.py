@@ -54,7 +54,7 @@ class PublicationTests(unittest.TestCase):
             "NAKEBUSEN", "WARENA POWERED", "GRACE · GRIT · GLORY",
             "GENJE ZA WARENA", "BEAUTIFUL ROOTS. SOVEREIGN SYSTEMS.",
             "@donfelohke · #HisGenjeness", "LOCS · LINUX · LIVE", "NAKEBUSEN · LOCS · ELDORET, KENYA",
-            "Loc care in Eldoret.", "From a fresh retouch to a Sisterlocs retie or artificial-loc installation", "Beautiful roots.", "Your way.", "More than a hairstyle.",
+            "Loc care in Eldoret.", "From routine maintenance to a Sisterlocs retie or artificial-loc installation", "Compare the three services and their published prices below.", "Your way.", "More than a hairstyle.",
             "Clear answers.", "Better conversations.", "GOOD TO KNOW",
         ):
             self.assertIn(phrase, HTML)
@@ -73,15 +73,16 @@ class PublicationTests(unittest.TestCase):
         self.assertNotIn("possibility-section", HTML)
 
     def test_price_values_and_qualifications(self):
-        for amount in ("KES 700", "KES 1,500", "KES 3,500"):
+        for amount in ("KES 700+", "KES 1,500+", "KES 3,500"):
             self.assertIn(amount, HTML)
-        self.assertNotRegex(HTML, r"KES\s*[0-9,]+\+")
-        self.assertNotIn("starts at KES", HTML)
-        self.assertNotIn("ni za kuanzia", HTML)
-        self.assertNotIn("starting price", HTML.lower())
-        self.assertIn("These are the published prices for the listed services.", HTML)
-        self.assertIn("The published prices are KES 700 for Retouch &amp; Styling", HTML)
-        self.assertIn("Bei zilizochapishwa ni KES 700 kwa Retouch &amp; Styling", HTML)
+        self.assertRegex(HTML, r"KES\\s*[0-9,]+\\+")
+        self.assertIn("Retouch &amp; Styling and Sisterlocs Retie are starting prices.", HTML)
+        self.assertIn("Retouch &amp; Styling starts at KES 700+", HTML)
+        self.assertIn("Sisterlocs Retie starts at KES 1,500+", HTML)
+        self.assertIn("huanzia KES 700+", HTML)
+        self.assertIn("huanzia KES 1,500+", HTML)
+        self.assertIn("Artificial Locs Installation is KES 3,500", HTML)
+        self.assertIn("Artificial Locs", HTML)
 
     def test_enquiry_and_booking_boundaries(self):
         for phrase in (
@@ -116,10 +117,15 @@ class PublicationTests(unittest.TestCase):
     def test_location_and_payment_safeguards(self):
         for phrase in (
             "Beside King's Square", "Kisumu Road", "Eldoret Town",
+            "shared Google Maps reference", "wAYL1wGaq2jzgAtz7",
+            "exact shop entrance is not yet confirmed",
             "3511456", "FELIX LWOVA", "Never share your M-PESA PIN",
             "separate from NAKEBUSEN service payments",
         ):
             self.assertIn(phrase, HTML)
+        self.assertNotIn("QE9MTjQAUSx4DXGe6", HTML)
+        self.assertNotIn("F743%2BR35", HTML)
+        self.assertNotIn("F753+3C", HTML)
 
     def test_navigation_fragments_are_valid(self):
         ids = self.parser.ids
@@ -134,7 +140,8 @@ class PublicationTests(unittest.TestCase):
             "focus-visible", "min-height:44px", "@media(max-width:760px)",
             "Rooted Glass · Editorial Terminal refinement",
             "NAKEBUSEN 2.1 · Customer decision support",
-            "faq-list summary", "faq-cta",
+            "faq-list summary", "faq-cta", "topbar-nav",
+            "footer-contact-section", "footer-social-links", "@media(min-width:761px)",
         ):
             self.assertIn(phrase, CSS)
         self.assertNotIn("fonts.googleapis.com", CSS)
