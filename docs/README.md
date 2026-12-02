@@ -59,3 +59,7 @@ This index is the navigation layer for the public website's source, design, cont
 - Keep the page static, text-first, accessible, bilingual and free of tracking or unnecessary external runtime dependencies.
 - Preserve manual payment instructions and verification safeguards; do not introduce API, STK push or automated payment-success claims.
 - Retain historical records for provenance and mark superseded material rather than silently deleting it.
+
+## Portfolio-wide quality standard
+
+- [FELOH GitHub Portfolio — Experience, Documentation and Assurance Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-GITHUB-PORTFOLIO-QUALITY-AND-ASSURANCE-STANDARD-2026-12-02.md) — shared expectations for navigation, copy, design, accessibility, working interactions, engagement, security, verification and release evidence.
