@@ -228,7 +228,7 @@ class PublicationTests(unittest.TestCase):
     def test_navigation_documentation_and_fact_register_are_well_formed(self):
         for document in (FACTS, NAVIGATION, RELEASE, LINK_AUDIT):
             self.assertNotIn("\\n", document, "Literal backslash-n sequence found in documentation")
-        fact_ids = re.findall(r"(?m)^\\| PF-(\\d{3}) \\|", FACTS)
+        fact_ids = re.findall(r"(?m)^\| PF-(\d{3}) \|", FACTS)
         self.assertEqual(len(fact_ids), len(set(fact_ids)))
         self.assertEqual(list(range(1, len(fact_ids) + 1)), [int(value) for value in fact_ids])
         self.assertIn("PF-024 | Artificial Locs Installation KES 3,500", FACTS)
