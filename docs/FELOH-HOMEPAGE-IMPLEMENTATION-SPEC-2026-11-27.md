@@ -176,8 +176,7 @@ Approved location wording:
 **Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu County · Kenya.**
 
 Directions reference:
-**F743+R35, Eldoret, Kenya** and the supplied Google Maps pin:
-https://maps.app.goo.gl/QE9MTjQAUSx4DXGe6
+Beside King's Square on Kisumu Road, Eldoret Town, Uasin Gishu County, Kenya. The owner-supplied shared Google Maps link is orientation only; exact destination and shop entrance are unverified. Do not use the former F743+R35 Plus Code or QE9 map link as the business destination.
 
 Approved contact:
 - Phone / WhatsApp: +254 719 635 415
