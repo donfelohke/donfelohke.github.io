@@ -59,6 +59,15 @@ Service-specific WhatsApp links must retain accurate, scope-specific message tex
 - Confirm the navigation order and page landmarks with keyboard and screen reader.
 - Source validation is not browser QA or proof of live deployment.
 
-## Source-level checks performed on the revision branch\n\n- 25 unique HTML IDs; no duplicate IDs.\n- All local fragment links resolve to an existing ID.\n- One page-level H1; no script tags.\n- The customer-facing section order matches HOOK → LINE → SINKER → extended identity.\n- The three external GitHub project/document destinations (WARENA, GENJE and the FELOH Corpus architecture document) resolve to existing repository files through the connected GitHub source.\n- The site icon and stylesheet paths exist in the repository.\n\n## Known verification boundary
+## Source-level checks performed on the revision branch
+
+- 25 unique HTML IDs; no duplicate IDs.
+- All local fragment links resolve to an existing ID.
+- One page-level H1; no script tags.
+- The customer-facing section order matches HOOK → LINE → SINKER → extended identity.
+- The three external GitHub project/document destinations (WARENA, GENJE and the FELOH Corpus architecture document) resolve to existing repository files through the connected GitHub source.
+- The site icon and stylesheet paths exist in the repository.
+
+## Known verification boundary
 
 This source-level review records the configured destination URLs and checks internal fragments. It does not establish that Google Maps resolves to the exact shop entrance, that social profiles are currently active, that external repositories are available to every visitor, or that WhatsApp/telephone/email handoffs work on every device. Those require live destination and device testing.
