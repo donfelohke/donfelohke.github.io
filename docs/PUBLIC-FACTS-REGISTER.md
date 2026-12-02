@@ -45,11 +45,11 @@ This register controls factual claims used on the website, service catalogue, pr
 | PF-022 | No shaving | F1 | Do not advertise shaving |
 | PF-023 | Loc-care home calls across the wider Eldoret Town service area | F1 | Confirm exact location, suitability, availability and travel costs directly; no fixed kilometre radius or universal coverage |\n| PF-024 | Artificial Locs Installation KES 3,500 fixed package covers finished mid-back length; required installation materials and labour included | F1 | Owner-confirmed package scope; longer lengths, non-standard specifications or additional work separately priced and approved before work; do not claim wash or styling included |
 | PF-024 | DIGITAL service areas include GNU/Linux, computer maintenance and networking | F3 | Scope and availability must be confirmed |
-| PF-025 | Local-first and offline-capable systems | F3 | Describe as service area; no blanket guarantees |
-| PF-026 | Reproducible development environments | F3 | Do not claim verified reproducibility without evidence |
-| PF-027 | Founder display name Felix Lwova — Don Feloh | F4 | Provisional public treatment; do not infer legal-name or registration status |
-| PF-028 | Copyright holder | F4 | Confirm before changing legal attribution |
-| PF-029 | Opening hours and street address | F5 | Do not invent |
+| PF-026 | Local-first and offline-capable systems | F3 | Describe as service area; no blanket guarantees |
+| PF-027 | Reproducible development environments | F3 | Do not claim verified reproducibility without evidence |
+| PF-028 | Founder display name Felix Lwova — Don Feloh | F4 | Provisional public treatment; do not infer legal-name or registration status |
+| PF-029 | Copyright holder | F4 | Confirm before changing legal attribution |
+| PF-030 | Opening hours and street address | F5 | Do not invent |
 | PF-030 | Appointment availability | F5 | An enquiry is not a confirmed booking |
 | PF-031 | Public role line: Founder, NAKEBUSEN · Founder & CTO, WARENA · Loctician · Creative Technologist | F2 | Approved role attribution; not a certification claim |
 | PF-032 | M-PESA Buy Goods Till: 3511456; account / merchant name: FELIX LWOVA | F1 | Published payment details; changes require re-verification of merchant authority and payment purpose |
@@ -81,7 +81,7 @@ The public address may remain **Beside King's Square · Kisumu Road · Eldoret T
 1. Prices, contact details and published M-PESA payment details must match this register and SERVICE-CATALOG. Re-verify the Till/merchant pairing before any change or paid campaign.
 2. Digital capability must be labelled according to actual availability.
 3. Linguistic interpretations must retain their evidence class and qualification. PF-039 is a founder-approved naming decision, not independent linguistic certification.
-4. Founder display-name and copyright attribution must not be silently changed; PF-027 and PF-028 remain subject to their stated evidence classes.
+4. Founder display-name and copyright attribution must not be silently changed; PF-028 and PF-029 remain subject to their stated evidence classes.
 5. The approved public role line does not establish external certification, registration or professional accreditation.
 6. No testimonials, customer names, portfolio claims or certifications without evidence and permission.
 7. Re-verify prices and contacts before paid campaigns.
