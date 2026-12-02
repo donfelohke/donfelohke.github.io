@@ -124,7 +124,7 @@ class PublicationTests(unittest.TestCase):
     def test_secondary_practice_sections_are_bilingual_and_scoped(self):
         for phrase in (
             "WARENA develops and evaluates libre-first systems",
-            "WARENA hufanyia kazi na kutathmini mifumo huru",
+            "WARENA hutafiti na kutathmini mifumo ya kompyuta",
             "Sound. Code. Movement.",
             "Sauti. Msimbo. Mwendo.",
             "Explore the wider Beauty × Movement framework",
