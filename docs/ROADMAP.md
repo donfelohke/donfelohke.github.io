@@ -1,6 +1,6 @@
 # Roadmap
 
-**Status date:** 24 November 2026
+**Status date:** 3 December 2026
 
 This roadmap distinguishes completed source work from testing, independent verification and release. A merged change or passing workflow is evidence of source/CI state, not proof of every live or real-device outcome.
 
@@ -17,7 +17,7 @@ This roadmap distinguishes completed source work from testing, independent verif
 ## Phase 1 — Stabilise the public offer
 
 - [x] Reconcile published loc-care prices against the NAKEBUSEN source catalogue.
-- [x] Align current location wording to King's Square / Kisumu Road and retain the supplied Plus Code/map pin as directions references.
+- [x] Align location wording to King's Square / Kisumu Road; retain the owner-supplied Google Maps link as an orientation reference only; exclude the former Plus Code and any unverified entrance/coordinates.
 - [x] Preserve contact, booking, service-scope and payment-safety boundaries in the publication records.
 - [ ] Review contrast, focus, headings, links, reduced motion and reduced transparency on current supported devices.
 - [ ] Complete manual screen-reader and keyboard review and record browser/device/assistive-technology versions.
