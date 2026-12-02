@@ -37,7 +37,7 @@ Language controls: EN / SW. English is the default; Kiswahili is a complete auth
 **Sinker:** Clear advice. Agreed scope. Your decision before we begin.  
 **Locality:** Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu County, Kenya.
 
-**Kiswahili hook:** Loc zako ni za kipekee. Utunzaji wake uzingatie mahitaji yako.  
+**Kiswahili hook:** Loc zako ni za kipekee. Utunzaji wake unapaswa kuzingatia mahitaji yako.  
 **Kiswahili proposition:** Uwe unahitaji matengenezo ya kawaida, Sisterlocs retie au uwekaji wa loc za bandia, tunaanza kwa kuelewa hali ya loc zako, mapendeleo yako na kazi inayohitajika.  
 **Kiswahili support:** Linganisha huduma na bei za KES hapa chini. Wasiliana na NAKEBUSEN ili kuthibitisha kama huduma inakufaa na inapatikana, kukubaliana kuhusu kazi na bei kamili kabla ya kuthibitisha miadi.  
 **Kiswahili CTA:** Uliza kupitia WhatsApp · Tazama huduma na bei  
