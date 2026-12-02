@@ -11,7 +11,7 @@ The first screen must answer, within seconds:
 1. What is this? Loc care.
 2. Where? Eldoret Town, Kenya.
 3. What can I choose? Three clearly named services.
-4. What will it cost? KES 700+, KES 1,500+, KES 3,500.
+4. What will it cost? KES 700, KES 1,500, KES 3,500 — each fixed for its listed scope.
 5. What next? Start a direct WhatsApp enquiry.
 
 The wider practice is secondary context. The page must not become a general portfolio, technology catalogue or unlaunched Beauty/Movement marketplace.
@@ -48,7 +48,7 @@ Retain the established forest/near-black/ivory/clay/ochre system, editorial seri
 ## Safeguards
 
 - Preserve only the three approved public loc-care services.
-- Retouch & Styling and Sisterlocs Retie are starting prices; Artificial Locs Installation remains KES 3,500.
+- All three listed prices are fixed for their service scopes: Retouch & Styling KES 700; Sisterlocs Retie KES 1,500; Artificial Locs Installation KES 3,500.
 - Nails and braiding are private on-demand capabilities, not homepage marketing.
 - An enquiry is not a booking.
 - Manual M-PESA service payments remain separate from voluntary support.
