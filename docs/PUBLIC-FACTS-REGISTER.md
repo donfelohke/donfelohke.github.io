@@ -55,11 +55,26 @@ This register controls factual claims used on the website, service catalogue, pr
 | PF-032 | M-PESA Buy Goods Till: 3511456; account / merchant name: FELIX LWOVA | F1 | Published payment details; changes require re-verification of merchant authority and payment purpose |
 | PF-033 | Payment is due only after the service and total amount are agreed directly with NAKEBUSEN | F1 | Confirm displayed merchant name and amount before entering a PIN; never request or share a PIN or one-time code |
 | PF-034 | NAKEBUSEN began in Lodwar, Turkana County, Kenya; its loc-care practice continues in Eldoret | F1 | Founder-supplied business-history fact; keep distinct from founder biography, birthplace and ancestry |
-| PF-035 | Public directions reference: F743+R35, Eldoret, Kenya; supplied Google Maps pin: https://maps.app.goo.gl/QE9MTjQAUSx4DXGe6 | F1 | Owner-supplied map reference; do not claim an independently verified street address, entrance, coordinates or transit stage |
+| PF-035 | Owner-supplied shared Google Maps location reference: https://maps.app.goo.gl/wAYL1wGaq2jzgAtz7?g_st=ac | F1 | Orientation reference only: the short link's destination is not independently resolved and is not proof of the exact shop entrance. Do not publish unverified coordinates or a property Plus Code as NAKEBUSEN's business location. The previously used F743+R35 and QE9 map link are superseded. |
 | PF-036 | Loc-care home calls may be arranged across the wider Eldoret Town service area | F1 | Confirm exact location, suitability, availability and travel costs directly before confirming a visit |
 | PF-037 | Master identity: DON FELOH / @donfelohke · GRACE · GRIT · GLORY · GENJE ZA WARENA | F2 | Canonical identity system; see FELOH Corpus identity constitution |
 | PF-038 | GRACE → NAKEBUSEN; GRIT → WARENA; GLORY → GENJE / GENJENESS | F2 | Current founder-directed pillar mapping; FELOH remains the human author and decision-maker |
 | PF-039 | IKAI is a Turkana female name meaning “home” | F2 | Founder-approved canonical name/identity meaning. This records the adopted identity; it is not a claim that independent linguistic research or community usage has been verified |
+
+## Location status register — 2026-12-02
+
+| Element | Status | Publication rule |
+|---|---|---|
+| Eldoret Town · Uasin Gishu County · Kenya | Confirmed public context | Publish as the business locality |
+| Kisumu Road | Provisional | Use as the working street-corridor description; do not invent a street number |
+| King's Square | Landmark only | Use for orientation; do not imply NAKEBUSEN operates inside the apartment complex |
+| Beside King's Square | Provisional public wording | Retain until the actual frontage / entrance is confirmed |
+| Owner-supplied Google Maps share link | Unverified destination · orientation reference | Link may be shown as the supplied location reference; do not label it a verified shop-door pin |
+| Inside / outside complex, shop door, gate or unit | Unverified | Do not publish a specific entrance instruction |
+| Business coordinates or Plus Code | Unverified | Do not infer from a nearby property or previous route link |
+| Airport and Eldoret–Kapsabet approaches | Secondary | Keep as regional directions, separate from the street address |
+
+The public address may remain **Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu County · Kenya**. Update the exact entrance wording, coordinates and directions only after the map destination is checked against the actual shop entrance.
 
 ## Publication controls
 
