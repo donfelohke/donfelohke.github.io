@@ -31,7 +31,7 @@ The homepage is a NAKEBUSEN-first commercial entry: visitors should understand l
 
 ## Current identity and price clarification · 2026-11-27
 
-The current pillar mapping is **GRACE → NAKEBUSEN; GRIT → WARENA; GLORY → GENJE / GENJENESS**. FELOH remains the founder and author, with decision authority. Published loc-care prices: Retouch & Styling is KES 700; Sisterlocs Retie is KES 1,500; Artificial Locs Installation is fixed at KES 3,500. Final scope and any additional costs are agreed directly. GENJE's authored English interpretation is **GREATNESS**; WARENA's is **THE POWERFUL**. These are distinct authored interpretations, not literal translations or interchangeable synonyms.
+The current pillar mapping is **GRACE → NAKEBUSEN; GRIT → WARENA; GLORY → GENJE / GENJENESS**. FELOH remains the founder and author, with decision authority. Published loc-care prices: Retouch & Styling starts at KES 700+; Sisterlocs Retie starts at KES 1,500+; Artificial Locs Installation is fixed at KES 3,500. Final scope and any additional costs are agreed directly. GENJE's authored English interpretation is **GREATNESS**; WARENA's is **THE POWERFUL**. These are distinct authored interpretations, not literal translations or interchangeable synonyms.
 
 ## Current research integration · 2026-11-24
 
@@ -63,14 +63,14 @@ The mobile dock has three destinations: LOCS, DIGITAL and CONNECT. English is th
 
 | Service | Published price |
 |---|---:|
-| Retouch & Styling | KES 700 |
-| Sisterlocs Retie | KES 1,500 |
+| Retouch & Styling | KES 700+ |
+| Sisterlocs Retie | KES 1,500+ |
 | Artificial Locs Installation | KES 3,500 |
 
-These are the approved public prices. Retouch & Styling and Sisterlocs Retie are published prices; Artificial Locs Installation is fixed at KES 3,500. Any additional work, materials or scope changes are discussed and agreed before work begins. Braiding and nail care are available on demand by private enquiry and are not publicly advertised or priced. Facials and general hair care are private enquiries subject to readiness confirmation. Shaving is not offered. The founder does not cut clients' natural hair. An enquiry does not confirm a booking.
+These are the approved public prices. Retouch & Styling and Sisterlocs Retie are starting prices; Artificial Locs Installation is fixed at KES 3,500. Any additional work, materials or scope changes are discussed and agreed before work begins. Braiding and nail care are available on demand by private enquiry and are not publicly advertised or priced. Facials and general hair care are private enquiries subject to readiness confirmation. Shaving is not offered. The founder does not cut clients' natural hair. An enquiry does not confirm a booking.
 
 **Location:** Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu · Kenya.  
-**Directions:** F743+R35, Eldoret, Kenya · [Open NAKEBUSEN map pin](https://maps.app.goo.gl/QE9MTjQAUSx4DXGe6).  
+**Directions:** [Open the owner-supplied Google Maps location reference](https://maps.app.goo.gl/wAYL1wGaq2jzgAtz7?g_st=ac). The exact destination and shop entrance have not been independently verified; contact NAKEBUSEN for the final arrival cue. Do not use an unverified property Plus Code as the business destination.  
 **Enquiry:** +254 719 635 415 · [WhatsApp](https://wa.me/254719635415) · mela9ine@proton.me.
 
 Loc-care home calls may be arranged across the wider Eldoret Town service area, subject to confirmation of exact location, suitability, availability and travel costs.
