@@ -43,7 +43,7 @@ The fixed mobile dock remains three items: Locs, Digital and Visit. The in-page 
 ## Business and editorial invariants
 
 - ONLY NAKEBUSEN TRANSACTS.
-- Retouch & Styling — starts at KES 700+; Sisterlocs Retie — starts at KES 1,500+; Artificial Locs Installation — fixed at KES 3,500.
+- Retouch & Styling — KES 700 (fixed for the listed scope); Sisterlocs Retie — KES 1,500 (fixed for the listed scope); Artificial Locs Installation — fixed at KES 3,500.
 - An enquiry does not confirm a booking. Availability and final terms are agreed directly.
 - No braiding or shaving claims. Do not invent availability, hours, credentials, testimonials, service inclusions, durations, preparation requirements or guarantees.
 - Distinguish Retouch & Styling (existing loc maintenance/styling), Sisterlocs Retie (retightening an established installation) and Artificial Locs Installation (new artificial loc installation); do not imply unapproved inclusions.
@@ -88,7 +88,7 @@ The fixed mobile dock remains three items: Locs, Digital and Visit. The in-page 
 - Terminal labels are decorative wayfinding, not instructions users must understand.
 - Glass surfaces remain restrained and high-contrast; body copy and service details must remain readable without blur effects.
 - Forest/near-black is the structural palette; gold is reserved for hierarchy and price emphasis; emerald is used for terminal and voluntary-support cues.
-- The service catalogue distinguishes two starting prices from the fixed Artificial Locs Installation price.
+- The service catalogue distinguishes two published price(s) from the fixed Artificial Locs Installation price.
 - Voluntary support is linked from the page index and has a separate destination, copy block and CTA. It is never merged with service checkout or M-PESA instructions.
 - Preserve static HTML/CSS, bilingual content, keyboard focus, reduced-transparency fallback, reduced-motion behavior, and minimum touch target sizing.
 
