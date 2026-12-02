@@ -121,6 +121,19 @@ class PublicationTests(unittest.TestCase):
         self.assertIn("Kenyan shillings (KES)", HTML)
         self.assertIn("Huduma zilizoorodheshwa zinapatikana Eldoret, Kenya", HTML)
 
+    def test_secondary_practice_sections_are_bilingual_and_scoped(self):
+        for phrase in (
+            "WARENA develops and evaluates libre-first systems",
+            "WARENA hufanyia kazi na kutathmini mifumo huru",
+            "Sound. Code. Movement.",
+            "Sauti. Msimbo. Mwendo.",
+            "Explore the wider Beauty × Movement framework",
+            "Chunguza mfumo mpana wa Beauty × Movement",
+        ):
+            self.assertIn(phrase, HTML)
+        self.assertNotIn("IKAI", HTML)
+        self.assertIn("GENJE ZA WARENA", HTML)
+
     def test_location_and_payment_safeguards(self):
         for phrase in (
             "Beside King's Square", "Kisumu Road", "Eldoret Town",
