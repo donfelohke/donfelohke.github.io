@@ -68,3 +68,6 @@ This index is the navigation layer for the public website's source, design, cont
 ## Quality and assurance
 
 - [Project-specific quality and assurance review](QUALITY-AND-ASSURANCE-2026-12-03.md) — validation, publication, maintenance and evidence requirements for this repository.
+
+## Portfolio technology programme · 6 December 2026
+- [FELOH Technology & Tooling Execution Register](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — cross-project technology map and ownership boundaries. Public claims remain governed by this repository's Public Facts Register and NAKEBUSEN source records.
