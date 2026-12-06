@@ -1,4 +1,4 @@
-> **Supersession notice — 27 November 2026:** This 21 November upgrade plan is retained as historical planning context. Its loc-care-first hero and “starting price” wording are superseded by the balanced FELOH ecosystem introduction and the current published pricing, fixed for each listed scope: Retouch & Styling KES 700; Sisterlocs Retie KES 1,500; Artificial Locs Installation KES 3,500. Current requirements are governed by [UI-UX-PRODUCT-SPEC.md](UI-UX-PRODUCT-SPEC.md), [WEBCOPY.md](WEBCOPY.md), [PUBLIC-FACTS-REGISTER.md](PUBLIC-FACTS-REGISTER.md) and [SERVICE-CATALOG.md](SERVICE-CATALOG.md). Preserve the historical implementation record below; do not treat it as a current task list without revalidation.
+> **Supersession notice — 6 December 2026:** This 21 November upgrade plan is retained as historical planning context. Its detailed implementation tasks require revalidation, but its NAKEBUSEN-first, loc-care-led public priority remains current. WARENA and GENJE are distinct secondary destinations; IKAI is research/WIP and is not a public service offer. The current published prices are fixed for their listed scopes: Retouch & Styling KES 700; Sisterlocs Retie KES 1,500; Artificial Locs Installation KES 3,500. Do not use starting-price wording or plus signs. Current requirements are governed by [UI-UX-PRODUCT-SPEC.md](UI-UX-PRODUCT-SPEC.md), [WEBCOPY.md](WEBCOPY.md), [PUBLIC-FACTS-REGISTER.md](PUBLIC-FACTS-REGISTER.md) and [SERVICE-CATALOG.md](SERVICE-CATALOG.md). Preserve the historical implementation record below; do not treat it as a current task list without revalidation.
 
 # Repository upgrade plan — 2026-11-21
 
@@ -11,7 +11,7 @@
 - NAKEBUSEN leads the public experience; WARENA is supporting technical capability.
 - **ONLY NAKEBUSEN TRANSACTS.** IKAI, WARENA and GENJE are not alternative checkout or booking surfaces.
 - Enquiry does not confirm a booking; availability and final terms are agreed directly.
-- Preserve the current approved service facts, starting prices, M-PESA Support Us footer treatment and manual confirmation language. No payment API, STK push, automated verification or fabricated success state.
+- Preserve the current approved service facts and fixed prices, M-PESA Support Us footer treatment and manual confirmation language. No payment API, STK push, automated verification or fabricated success state.
 - English remains the default; Kiswahili is an optional language path. Do not silently replace or auto-translate approved English copy.
 - Keep the site text-first; Gallery assets are linked, not embedded.
 
