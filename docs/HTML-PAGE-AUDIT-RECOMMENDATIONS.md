@@ -1,4 +1,4 @@
-> **Historical audit notice — 27 November 2026:** This 25 October proposal is retained for source-inspection provenance, not as the current design or implementation instruction. Its service-first hero and starting-price recommendations are superseded by the balanced FELOH ecosystem direction and exact published-price catalogue. Its scope mentions inline JavaScript; the current page source contains no script elements or inline event handlers. Use [UI-UX-PRODUCT-SPEC.md](UI-UX-PRODUCT-SPEC.md), [WEBCOPY.md](WEBCOPY.md), [PUBLIC-FACTS-REGISTER.md](PUBLIC-FACTS-REGISTER.md) and [SERVICE-CATALOG.md](SERVICE-CATALOG.md) for current direction. Manual rendered-browser checks remain outstanding.
+> **Historical audit notice — 6 December 2026:** This 25 October proposal is retained for source-inspection provenance, not as the current design or implementation instruction. Its detailed recommendations are historical; the current public entry is NAKEBUSEN-first and loc-care-led, with WARENA and GENJE as distinct secondary destinations and IKAI absent from the public service offer. The three published loc-care prices are fixed for their listed scopes: KES 700, KES 1,500 and KES 3,500. Do not use plus signs or starting-price wording. Its scope mentions inline JavaScript; the current page source contains no script elements or inline event handlers. Use [UI-UX-PRODUCT-SPEC.md](UI-UX-PRODUCT-SPEC.md), [WEBCOPY.md](WEBCOPY.md), [PUBLIC-FACTS-REGISTER.md](PUBLIC-FACTS-REGISTER.md) and [SERVICE-CATALOG.md](SERVICE-CATALOG.md) for current direction. Manual rendered-browser checks remain outstanding.
 
 # NAKEBUSEN HTML Page Audit and Step-by-Step Recommendations
 
@@ -121,7 +121,7 @@ Acceptance: no malformed structured data; canonical, robots, sitemap, title, and
 Keep the page organized around the visitor's decision, not the internal project taxonomy:
 
 1. Hero: what NAKEBUSEN does, where it serves, and the two main paths.
-2. Beauty / loc care: services, starting prices, what affects final cost, booking CTA.
+2. Beauty / loc care: services, fixed published prices for the listed scopes, scope boundaries and a direct enquiry CTA.
 3. Technology / WARENA: concrete, bounded service categories and an enquiry CTA.
 4. Creative practice / GENJE: concise explanation, subordinate to commercial service journeys.
 5. About / authorship: human author and relationship among practices.
@@ -130,7 +130,7 @@ Keep the page organized around the visitor's decision, not the internal project 
 - Use plain-language descriptions before internal terminology.
 - Retain “GENJE ZA WARENA” as cultural/creative context, but make the customer-facing service offer immediately understandable.
 - Preserve approved prices: Retouch & Styling KES 700; Sisterlocs Retie KES 1,500; Artificial Locs Installation KES 3,500. Confirm current owner approval before any price change.
-- Keep “starting price” wording if final cost varies by work/materials; ensure the visible price text and internal tests agree.
+- Show the owner-approved fixed prices for the listed service scopes; do not append plus signs or use starting-price wording. Explain and agree any work outside the listed scope before proceeding.
 - Avoid testimonials, customer counts, certifications, performance claims, or product capabilities without evidence.
 - Describe IKAI as in development, not as a released product.
 - Keep Gallery as a text link to the separate repository; do not embed its assets on the webpage.
