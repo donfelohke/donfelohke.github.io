@@ -1,3 +1,9 @@
+## 2026-12-06 — Public hierarchy and historical-note reconciliation
+
+- Reconcile older supersession notices with the current NAKEBUSEN-first, loc-care-led public entry; WARENA and GENJE remain distinct secondary destinations and IKAI remains absent from the public service offer.
+- Correct historical research and audit guidance that still described the published loc-care prices as starting prices; preserve the original dated research and PR history while clearly marking superseded instructions.
+- No homepage, service, price, payment, account or deployment changes are included in this documentation-only update.
+
 ## 2026-12-02 — Fixed-price decision and documentation reconciliation
 
 - Record the owner-approved fixed prices for the three public NAKEBUSEN loc-care services: Retouch & Styling — KES 700; Sisterlocs Retie — KES 1,500; Artificial Locs Installation — KES 3,500.
