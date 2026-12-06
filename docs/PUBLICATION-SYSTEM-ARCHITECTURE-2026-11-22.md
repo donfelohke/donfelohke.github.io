@@ -86,7 +86,7 @@ Commercial boundary: ONLY NAKEBUSEN TRANSACTS.
 
 ## Reconciled factual controls · 30 November 2026
 
-NAKEBUSEN began in Lodwar, Turkana County, Kenya; its loc-care practice continues in Eldoret. This business-history fact must not be attributed to the founder as personal roots, birthplace or ancestry. Retouch & Styling starts at KES 700+; Sisterlocs Retie starts at KES 1,500+; Artificial Locs Installation is fixed at KES 3,500 without a plus sign. Service descriptions must not promise washing, crochet or other unapproved inclusions. Service enquiry links must identify the selected service and must not imply a confirmed booking.
+NAKEBUSEN began in Lodwar, Turkana County, Kenya; its loc-care practice continues in Eldoret. This business-history fact must not be attributed to the founder as personal roots, birthplace or ancestry. Current approved fixed prices for listed scopes: Retouch & Styling KES 700; Sisterlocs Retie KES 1,500; Artificial Locs Installation KES 3,500. Service descriptions must not promise washing, crochet or other unapproved inclusions. Service enquiry links must identify the selected service and must not imply a confirmed booking.
 
 The current public platform lockup is **NAKEBUSEN · WARENA POWERED** with **GRACE · GRIT · GLORY | GENJE ZA WARENA**, **BEAUTIFUL ROOTS. SOVEREIGN SYSTEMS.** and **@donfelohke · #HisGenjeness**. The older “NAKEBUSEN Locs ° Powered by WARENA” phrase is historical and must not be reinstated as the master lockup.
 
