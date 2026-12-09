@@ -33,7 +33,7 @@ This register controls factual claims used on the website, service catalogue, pr
 | PF-010 | GENJE is creative and embodied practice, not a separate commercial division | F2 | Canonical |
 | PF-011 | WARENA is the distinct capability domain | F2 | Technical capability may support engagements; it is not a NAKEBUSEN sub-brand, parent enterprise or separate checkout |
 | PF-012 | IKAI = NAKEBUSEN + WARENA: an integration of the Beauty/embodied-care context and systems-engineering capability, investigated through reflective-computing R&D / WIP | F2 | Not a merger, released product, public service, booking or transaction interface; retain research maturity and participant-authority safeguards |
-| PF-013 | Loc-care locality: Beside King's Square on Kisumu Road · Eldoret Town · Uasin Gishu County · Kenya | F1 | Founder-supplied location description. The owner-supplied Google Maps link is an orientation reference; exact destination and shop entrance are not independently verified. Do not use the former property Plus Code or invent a street address or coordinates |
+| PF-013 | Current business locality: Lodwar · Turkana County · Kenya | F1 | Owner-directed current locality. Exact street address, shop entrance, coordinates and arrival point are not verified; do not reuse former Eldoret map or address details |
 | PF-014 | Phone: +254 719 635 415 | F1 | Verify before campaigns |
 | PF-015 | WhatsApp: https://wa.me/254719635415 | F1 | Enquiry channel |
 | PF-016 | Email: mela9ine@proton.me | F1 | Verify before campaigns |
@@ -43,7 +43,7 @@ This register controls factual claims used on the website, service catalogue, pr
 | PF-020 | Work outside a listed service scope is explained and agreed separately | F1 | All three listed prices are fixed for their published scopes; agree out-of-scope work separately before proceeding |
 | PF-021 | Braiding and nail care are available on demand by private enquiry | F1 | Not publicly advertised; no public price; confirm scope, readiness and availability directly |
 | PF-022 | No shaving | F1 | Do not advertise shaving |
-| PF-023 | Loc-care home calls across the wider Eldoret Town service area | F1 | Confirm exact location, suitability, availability and travel costs directly; no fixed kilometre radius or universal coverage |
+| PF-023 | Loc-care home calls within an agreed Lodwar service area | F1 | Confirm exact location, suitability, availability and travel costs directly; no fixed kilometre radius or universal coverage |
 | PF-024 | Artificial Locs Installation KES 3,500 fixed package covers finished mid-back length; required installation materials and labour included | F1 | Owner-confirmed package scope; longer lengths, non-standard specifications or additional work separately priced and approved before work; do not claim wash or styling included |
 | PF-025 | DIGITAL service areas include GNU/Linux, computer maintenance and networking | F3 | Scope and availability must be confirmed |
 | PF-026 | Local-first and offline-capable systems | F3 | Describe as service area; no blanket guarantees |
@@ -55,14 +55,14 @@ This register controls factual claims used on the website, service catalogue, pr
 | PF-032 | Public role line: Founder, NAKEBUSEN · Founder & CTO, WARENA · Loctician · Creative Technologist | F2 | Approved role attribution; not a certification claim |
 | PF-033 | M-PESA Buy Goods Till: 3511456; account / merchant name: FELIX LWOVA | F1 | Published payment details; changes require re-verification of merchant authority and payment purpose |
 | PF-034 | Payment is due only after the service and total amount are agreed directly with NAKEBUSEN | F1 | Confirm displayed merchant name and amount before entering a PIN; never request or share a PIN or one-time code |
-| PF-035 | NAKEBUSEN began in Lodwar, Turkana County, Kenya; its loc-care practice continues in Eldoret | F1 | Founder-supplied business-history fact; keep distinct from founder biography, birthplace and ancestry |
-| PF-036 | Owner-supplied shared Google Maps location reference: https://maps.app.goo.gl/wAYL1wGaq2jzgAtz7?g_st=ac | F1 | Orientation reference only: the short link's destination is not independently resolved and is not proof of the exact shop entrance. Do not publish unverified coordinates or a property Plus Code as NAKEBUSEN's business location. The previously used F743+R35 and QE9 map link are superseded. |
+| PF-035 | NAKEBUSEN is rooted in Kanamkemer, Lodwar, Turkana County, Kenya; its current business locality is Lodwar | F1 | Founder-supplied business-history fact; keep distinct from founder biography, birthplace and ancestry |
+| PF-036 | Former owner-supplied Eldoret Google Maps reference (superseded; do not publish) | F1 | Superseded 9 December 2026 by the owner-directed Lodwar locality. Do not use as a current destination or infer a Lodwar address from it. |
 | PF-037 | Loc-care home calls may be arranged across the wider Eldoret Town service area | F1 | Confirm exact location, suitability, availability and travel costs directly before confirming a visit |
 | PF-038 | Master identity: DON FELOH / @donfelohke · GRACE · GRIT · GLORY · GENJE ZA WARENA | F2 | Canonical identity system; see FELOH Corpus identity constitution |
 | PF-039 | GRACE → NAKEBUSEN; GRIT → WARENA; GLORY → GENJE / GENJENESS | F2 | Current founder-directed pillar mapping; FELOH remains the human author and decision-maker |
 | PF-040 | IKAI is a Turkana female name meaning “home” | F2 | Founder-approved canonical name/identity meaning. This records the adopted identity; it is not a claim that independent linguistic research or community usage has been verified |
 
-## Location status register — 2026-12-02
+## Historical location status register — superseded 9 December 2026 (retained for provenance)
 
 | Element | Status | Publication rule |
 |---|---|---|
@@ -75,7 +75,7 @@ This register controls factual claims used on the website, service catalogue, pr
 | Business coordinates or Plus Code | Unverified | Do not infer from a nearby property or previous route link |
 | Airport and Eldoret–Kapsabet approaches | Secondary | Keep as regional directions, separate from the street address |
 
-The public address may remain **Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu County · Kenya**. Update the exact entrance wording, coordinates and directions only after the map destination is checked against the actual shop entrance.
+This 2 December 2026 location register is superseded for current business locality by the owner direction recorded on 9 December 2026. Retain as historical provenance only; do not use it for current public copy.
 
 ## Publication controls
 
@@ -104,7 +104,7 @@ The current founder-directed mapping is **GRACE → NAKEBUSEN; GRIT → WARENA; 
 
 ## Source precedence and conflict resolution — 2026-11-24
 
-For service names, prices and scope, the current [NAKEBUSEN service catalogue](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/service-catalogue.md) is the service-specific source of record. This register mirrors the approved public facts for publication. The current location description is Beside King's Square on Kisumu Road, Eldoret Town, Uasin Gishu County, Kenya. The owner-supplied shared Google Maps link is an orientation reference only; its exact destination and the shop entrance are not independently verified. Do not publish the former property Plus Code or invent a street address.
+For service names, prices and scope, the current [NAKEBUSEN service catalogue](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/service-catalogue.md) is the service-specific source of record. This register mirrors the approved public facts for publication. The current business locality is Lodwar, Turkana County, Kenya. No verified street address, shop entrance, coordinates or arrival point is currently published; do not reuse former Eldoret address or map details.
 
 The live website and this register must be reconciled together when a source-of-record fact changes. A source merge or successful CI run does not alone prove that GitHub Pages has deployed or that a public-facing detail has been inspected live.
 
@@ -124,7 +124,7 @@ This dated correction supersedes any older derivative statement that braiding is
 ## Current publication clarifications · 2 December 2026
 
 - **Public price display:** Retouch & Styling — KES 700; Sisterlocs Retie — KES 1,500; Artificial Locs Installation — KES 3,500. All three are fixed prices for their listed service scopes; do not use plus signs or starting-price wording.
-- **Localisation:** English is the default (en); Kiswahili is the alternate (sw). Public metadata uses en_KE and sw_KE. Prices remain in KES; service delivery remains based in Eldoret, Kenya.
+- **Localisation:** English is the default (en); Kiswahili is the alternate (sw). Public metadata uses en_KE and sw_KE. Prices remain in KES; the current business locality is Lodwar, Turkana County, Kenya.
 - **International contact:** show +254 719 635 415 and use tel:+254719635415 / https://wa.me/254719635415. International accessibility does not imply service delivery outside the stated local area.
 - **Map integrity:** use only the current owner-supplied shared map reference. Describe it as an orientation reference; do not state that it identifies the verified shop entrance.
 - **IKAI relationship:** IKAI is the integration of NAKEBUSEN's Beauty and embodied-care context with WARENA's systems engineering, explored as reflective-computing R&D / WIP. Keep it out of the NAKEBUSEN homepage service offer.
@@ -135,3 +135,8 @@ This dated correction supersedes any older derivative statement that braiding is
 ## Owner pricing decision · 2 December 2026
 
 The owner confirmed that Retouch & Styling is KES 700, Sisterlocs Retie is KES 1,500 and Artificial Locs Installation is KES 3,500, each fixed for its listed service scope. This dated decision supersedes earlier starting-price notation. Work outside a listed scope must be explained and agreed separately before proceeding.
+
+
+## Current locality clarification · 9 December 2026
+
+Owner-directed current business locality: **Lodwar · Turkana County · Kenya**. This supersedes the former Eldoret service-location, street-corridor, landmark and map wording in PF-013, PF-023, PF-035–PF-037 and the 2 December location status register. NAKEBUSEN's Kanamkemer / Lodwar origin and current locality should not be confused with the founder's personal birthplace or ancestry. No street address, shop entrance, coordinates or map destination is verified for current publication. Remove old Eldoret location/map links from live surfaces; ask customers to confirm arrival details directly. Home visits are by arrangement within an agreed Lodwar service area only, subject to exact-location, suitability, availability and travel-cost confirmation.
