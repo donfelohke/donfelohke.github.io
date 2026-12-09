@@ -57,7 +57,7 @@ This register controls factual claims used on the website, service catalogue, pr
 | PF-034 | Payment is due only after the service and total amount are agreed directly with NAKEBUSEN | F1 | Confirm displayed merchant name and amount before entering a PIN; never request or share a PIN or one-time code |
 | PF-035 | NAKEBUSEN is rooted in Kanamkemer, Lodwar, Turkana County, Kenya; its current business locality is Lodwar | F1 | Founder-supplied business-history fact; keep distinct from founder biography, birthplace and ancestry |
 | PF-036 | Former owner-supplied Eldoret Google Maps reference (superseded; do not publish) | F1 | Superseded 9 December 2026 by the owner-directed Lodwar locality. Do not use as a current destination or infer a Lodwar address from it. |
-| PF-037 | Loc-care home calls may be arranged across the wider Eldoret Town service area | F1 | Confirm exact location, suitability, availability and travel costs directly before confirming a visit |
+| PF-037 | Loc-care home calls within an agreed Lodwar service area | F1 | Confirm exact location, suitability, availability and travel costs directly before confirming a visit |
 | PF-038 | Master identity: DON FELOH / @donfelohke · GRACE · GRIT · GLORY · GENJE ZA WARENA | F2 | Canonical identity system; see FELOH Corpus identity constitution |
 | PF-039 | GRACE → NAKEBUSEN; GRIT → WARENA; GLORY → GENJE / GENJENESS | F2 | Current founder-directed pillar mapping; FELOH remains the human author and decision-maker |
 | PF-040 | IKAI is a Turkana female name meaning “home” | F2 | Founder-approved canonical name/identity meaning. This records the adopted identity; it is not a claim that independent linguistic research or community usage has been verified |
@@ -66,7 +66,7 @@ This register controls factual claims used on the website, service catalogue, pr
 
 | Element | Status | Publication rule |
 |---|---|---|
-| Eldoret Town · Uasin Gishu County · Kenya | Confirmed public context | Publish as the business locality |
+| Eldoret Town · Uasin Gishu County · Kenya | SUPERSEDED 9 Dec 2026 | Historical locality only; do not publish as current |
 | Kisumu Road | Provisional | Use as the working street-corridor description; do not invent a street number |
 | King's Square | Landmark only | Use for orientation; do not imply NAKEBUSEN operates inside the apartment complex |
 | Beside King's Square | Provisional public wording | Retain until the actual frontage / entrance is confirmed |
