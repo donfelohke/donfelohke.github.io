@@ -2,7 +2,7 @@
 
 **Review date:** 3 December 2026  
 **Publication model:** One static, text-first page · English default / Kiswahili option  
-**Primary business:** NAKEBUSEN · Loc Care · Eldoret, Kenya
+**Primary business:** NAKEBUSEN · Loc Care · Lodwar, Turkana County, Kenya
 
 ## Brand hierarchy
 
@@ -20,14 +20,14 @@ NAKEBUSEN is a focused loc-care enterprise, not a universal umbrella for every p
 
 ### HOOK — Hero
 
-**Eyebrow:** NAKEBUSEN · LOCS · ELDORET, KENYA  
+**Eyebrow:** NAKEBUSEN · LOCS · LODWAR, TURKANA COUNTY, KENYA  
 **H1:** Your locs. Your way.  
 **Supporting line:** Beautiful roots. Personal care.  
 **Proposition:** Considered loc care in Eldoret: maintenance, Sisterlocs reties and artificial loc installation.  
 **Support:** Compare the services and fixed KES prices. Message NAKEBUSEN to discuss suitability, availability and the agreed scope before an appointment is confirmed.  
 **Primary CTA:** Start a WhatsApp enquiry  
 **Secondary CTA:** View services & prices  
-**Location:** Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu County, Kenya.
+**Location:** Lodwar · Turkana County, Kenya. Exact arrival point must be confirmed directly.
 
 **Kiswahili H1:** Loc zako. Kwa namna yako.  
 **Kiswahili supporting line:** Mizizi mizuri. Utunzaji wa makini.  
@@ -80,20 +80,20 @@ The fixed KES 3,500 package covers a finished mid-back length and includes the r
 No. An enquiry starts the conversation. Service, scope, availability, timing and total price are agreed directly before an appointment is confirmed.
 
 **Can I arrange a home visit?**  
-Loc-care home visits may be arranged across the wider Eldoret Town service area. Confirm exact location, suitability, availability and any travel cost before a visit.
+Loc-care home visits may be arranged across the wider Lodwar service area. Confirm exact location, suitability, availability and any travel cost before a visit.
 
 **Can I share a photo of my locs?**  
 Yes, when useful for an enquiry. A photo shared for an enquiry is not permission to publish it. Identifiable client images require separate, explicit permission before publication.
 
 ### LINE — Visit and contact
 
-**Location:** Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu County, Kenya.  
+**Location:** Lodwar · Turkana County, Kenya. Exact arrival point must be confirmed directly.  
 **Directions:** Use the owner-supplied Google Maps reference for orientation. The exact shop entrance is not confirmed on the map; contact NAKEBUSEN for the final arrival cue.  
 **WhatsApp / phone:** +254 719 635 415  
 **WhatsApp URI:** https://wa.me/254719635415  
 **Email:** mela9ine@proton.me
 
-Home visits are by arrangement, subject to location, suitability, availability and travel costs.
+Home visits are by arrangement within an agreed Lodwar service area, subject to exact-location, suitability, availability and travel-cost confirmation.
 
 ### SINKER — Final enquiry
 
@@ -135,4 +135,4 @@ The page does not confirm a booking or payment. No checkout, STK push or automat
 - Native static HTML/CSS; no JavaScript runtime, framework, analytics, trackers, remote fonts or third-party runtime.
 - English default; Kiswahili alternate. Both languages must cover the complete customer-facing journey and operational safeguards.
 - Do not claim independent translation certification without fluent human review.
-- Prices are KES and listed services are based in Eldoret, Kenya.
+- Prices are KES and listed services are based in Lodwar, Turkana County, Kenya.
