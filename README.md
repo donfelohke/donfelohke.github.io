@@ -35,7 +35,7 @@ The NAKEBUSEN service catalogue is the controlling record for service names, pri
 - One static page with English and Kiswahili content.
 - No framework or application runtime dependency.
 - No analytics, tracking, remote fonts, CDN dependency or unapproved third-party assets.
-- Keep the page fast, readable, accessible and usable offline after retrieval.
+- Keep the page fast, readable and accessible; core content must not depend on third-party runtime requests or remote assets.
 - Preserve the text-first character and clear customer journey.
 - Do not publish unverified directions, prices, availability or claims.
 - Do not introduce IKAI as a public-facing service or expose private research as a public offer.
