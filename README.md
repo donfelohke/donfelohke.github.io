@@ -11,7 +11,7 @@ This repository publishes one bilingual, text-first static page. **NAKEBUSEN is 
 **GRACE · GRIT · GLORY | GENJE ZA WARENA**  
 **BEAUTIFUL ROOTS. SOVEREIGN SYSTEMS.**
 
-The homepage is a NAKEBUSEN-first commercial entry: visitors should understand loc care in Eldoret, see the approved services and prices, and reach a direct enquiry path before exploring the wider FELOH ecosystem. WARENA and GENJE remain distinct secondary destinations. IKAI research is not presented on the public page. FELOH is the founder and author; FELOH Corpus governs shared knowledge and provenance. “Sovereign Futures” is supporting horizon language, not a replacement for the master positioning.  
+The homepage is a NAKEBUSEN-first commercial entry: visitors should understand loc care in Lodwar, see the approved services and prices, and reach a direct enquiry path before exploring the wider FELOH ecosystem. WARENA and GENJE remain distinct secondary destinations. IKAI research is not presented on the public page. FELOH is the founder and author; FELOH Corpus governs shared knowledge and provenance. “Sovereign Futures” is supporting horizon language, not a replacement for the master positioning.  
 **@donfelohke · #HisGenjeness**
 
 - **GRACE → NAKEBUSEN:** beauty, heritage, craft, dignity and grounded enterprise.
@@ -39,7 +39,7 @@ Current pillar clarification: **GRACE → NAKEBUSEN · GRIT → WARENA · GLORY 
 
 The current public page includes a concise GENJE creative-practice destination. IKAI remains integration R&D / WIP and is intentionally absent from the public service offer; detailed protocols remain in its owning repository. This repository README may link to source research without making it a public homepage offer. Gallery remains a separately governed archive, not a practice domain.
 
-- [NAKEBUSEN — Eldoret Loc-Care Operations and Regulatory Verification](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/ELDORET-LOC-CARE-OPERATIONS-AND-REGULATORY-VERIFICATION-2026-11-24.md).
+- [NAKEBUSEN — Historical Eldoret Loc-Care Operations and Regulatory Verification](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/ELDORET-LOC-CARE-OPERATIONS-AND-REGULATORY-VERIFICATION-2026-11-24.md).
 - [WARENA — Reproducible Systems and Real-Time I/O Validation](https://github.com/donfelohke/WARENA/blob/main/docs/REPRODUCIBLE-SYSTEMS-AND-REALTIME-IO-VALIDATION-2026-11-24.md).
 - [IKAI — M1 Optical and Display Bench Addendum](https://github.com/donfelohke/Ikai/blob/main/docs/IKAI-M1-OPTICAL-AND-DISPLAY-BENCH-ADDENDUM-2026-11-24.md).
 - [GENJE — Movement Notation and Interoperability Validation](https://github.com/donfelohke/Genje/blob/main/docs/GENJE-MOVEMENT-NOTATION-AND-INTEROPERABILITY-VALIDATION-2026-11-24.md).
@@ -62,7 +62,7 @@ The current public page includes a concise GENJE creative-practice destination. 
 
 The desktop masthead has four customer-journey destinations: SERVICES, HOW IT WORKS, VISIT and ENQUIRE. The mobile dock has three: SERVICES, PROCESS and ENQUIRE. WARENA and GENJE are introduced only after the final NAKEBUSEN enquiry section. English is the default; Kiswahili is available as a complete authored language state. Theme follows the operating-system preference; there is no independent theme control.
 
-## NAKEBUSEN · LOCS · Eldoret
+## NAKEBUSEN · LOCS · Lodwar
 
 | Service | Published price |
 |---|---:|
@@ -72,8 +72,7 @@ The desktop masthead has four customer-journey destinations: SERVICES, HOW IT WO
 
 These are the approved fixed public prices for the listed service scopes. Work outside a listed scope is explained and agreed separately before proceeding. All three prices are fixed for their listed service scopes. Any additional work, materials or scope changes are discussed and agreed before work begins. Braiding and nail care are available on demand by private enquiry and are not publicly advertised or priced. Facials and general hair care are private enquiries subject to readiness confirmation. Shaving is not offered. The founder does not cut clients' natural hair. An enquiry does not confirm a booking.
 
-**Location:** Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu · Kenya.  
-**Directions:** [Open the owner-supplied Google Maps location reference](https://maps.app.goo.gl/wAYL1wGaq2jzgAtz7?g_st=ac). The exact destination and shop entrance have not been independently verified; contact NAKEBUSEN for the final arrival cue. Do not use an unverified property Plus Code as the business destination.  
+**Current business locality:** Lodwar · Turkana County · Kenya. No verified street address, shop entrance, coordinates or map destination is currently approved for publication. Contact NAKEBUSEN directly for current arrival instructions.  
 **Enquiry:** +254 719 635 415 · [WhatsApp](https://wa.me/254719635415) · mela9ine@proton.me.
 
 Loc-care home calls may be arranged across the wider Eldoret Town service area, subject to confirmation of exact location, suitability, availability and travel costs.
@@ -132,7 +131,7 @@ The README is an orientation document, not a competing specification. Use these 
 
 Historical briefs and audit recommendations are retained for provenance; they must not override current approved records. The earlier four-destination proposal was superseded by the single-page architecture on 22 November 2026.
 
-NAKEBUSEN began in Lodwar, Turkana County, Kenya; its loc-care practice continues in Eldoret. This is business history, not a claim about the founder's birthplace, ancestry or personal roots.
+NAKEBUSEN is rooted in Kanamkemer, Lodwar, Turkana County, Kenya; Lodwar is the current business locality. This is business history, not a claim about the founder's birthplace, ancestry or personal roots. This is business history, not a claim about the founder's birthplace, ancestry or personal roots.
 
 ## Canonical alignment · 27 November 2026
 
