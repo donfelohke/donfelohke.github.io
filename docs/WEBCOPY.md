@@ -23,7 +23,7 @@ NAKEBUSEN is a focused loc-care enterprise, not a universal umbrella for every p
 **Eyebrow:** NAKEBUSEN · LOCS · LODWAR, TURKANA COUNTY, KENYA  
 **H1:** Your locs. Your way.  
 **Supporting line:** Beautiful roots. Personal care.  
-**Proposition:** Considered loc care in Eldoret: maintenance, Sisterlocs reties and artificial loc installation.  
+**Proposition:** Considered loc care in Lodwar: maintenance, Sisterlocs reties and artificial loc installation.  
 **Support:** Compare the services and fixed KES prices. Message NAKEBUSEN to discuss suitability, availability and the agreed scope before an appointment is confirmed.  
 **Primary CTA:** Start a WhatsApp enquiry  
 **Secondary CTA:** View services & prices  
@@ -31,7 +31,7 @@ NAKEBUSEN is a focused loc-care enterprise, not a universal umbrella for every p
 
 **Kiswahili H1:** Loc zako. Kwa namna yako.  
 **Kiswahili supporting line:** Mizizi mizuri. Utunzaji wa makini.  
-**Kiswahili proposition:** Huduma makini za loc Eldoret: matengenezo, Sisterlocs retie na uwekaji wa loc za bandia.  
+**Kiswahili proposition:** Huduma makini za loc Lodwar: matengenezo, Sisterlocs retie na uwekaji wa loc za bandia.  
 **Kiswahili support:** Linganisha huduma na bei zisizobadilika za KES. Wasiliana na NAKEBUSEN kujadili kufaa kwa huduma, upatikanaji na kazi mtakayokubaliana kabla ya kuthibitisha miadi.  
 **Kiswahili primary CTA:** Uliza kupitia WhatsApp  
 **Kiswahili secondary CTA:** Tazama huduma na bei.
