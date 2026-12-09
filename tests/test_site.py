@@ -111,8 +111,8 @@ class PublicationTests(unittest.TestCase):
         self.assertIn('id="service-faq"', HTML)
         self.assertEqual(10, HTML.count("<details>"))
         self.assertIn("Identifiable client images require separate, explicit permission", HTML)
-        self.assertIn("Loc-care home visits may be arranged across the wider Lodwar service area.", HTML)
-        self.assertIn("Huduma za loc nyumbani zinaweza kupangwa katika maeneo mbalimbali ya Lodwar.", HTML)
+        self.assertIn("Loc-care home visits may be arranged within an agreed Lodwar service area", HTML)
+        self.assertIn("Huduma za loc nyumbani zinaweza kupangwa ndani ya eneo la huduma lililokubaliwa Lodwar", HTML)
         self.assertIn("Prefer a call?", HTML)
         self.assertIn('rel="icon" type="image/svg+xml"', HTML)
         self.assertIn("tel:+254719635415", HTML)
@@ -120,7 +120,7 @@ class PublicationTests(unittest.TestCase):
         self.assertIn("mailto:mela9ine@proton.me", HTML)
         self.assertIn("footer-international-note", HTML)
         self.assertIn("Kenyan shillings (KES)", HTML)
-        self.assertIn("Huduma zilizoorodheshwa zinapatikana Eldoret, Kenya", HTML)
+        self.assertIn("Huduma zilizoorodheshwa zinapatikana Lodwar, Turkana County, Kenya", HTML)
 
     def test_secondary_practice_sections_are_bilingual_and_scoped(self):
         for phrase in (
@@ -137,9 +137,9 @@ class PublicationTests(unittest.TestCase):
 
     def test_location_and_payment_safeguards(self):
         for phrase in (
-            ""Lodwar", "Turkana County",
-            "shared Google Maps reference", "wAYL1wGaq2jzgAtz7",
-            "exact shop entrance is not yet confirmed",
+            "Lodwar", "Turkana County",
+            "Contact NAKEBUSEN directly to confirm the agreed arrival point",
+            "no verified shop entrance or map destination is currently published",
             "3511456", "FELIX LWOVA", "Never share your M-PESA PIN",
             "separate from NAKEBUSEN service payments",
         ):
