@@ -60,8 +60,8 @@ class PublicationTests(unittest.TestCase):
         for phrase in (
             "NAKEBUSEN", "WARENA POWERED", "GRACE · GRIT · GLORY",
             "GENJE ZA WARENA", "BEAUTIFUL ROOTS. SOVEREIGN SYSTEMS.",
-            "@donfelohke · #HisGenjeness", "LOCS · LINUX · LIVE", "NAKEBUSEN · LOCS · ELDORET, KENYA",
-            "Your locs.", "Your way.", "Beautiful roots. Personal care.", "Considered loc care in Eldoret", "fixed KES prices", "Ready to care", "YOUR BEAUTY ° YOUR WAY.", "Locs are more than a hairstyle.",
+            "@donfelohke · #HisGenjeness", "LOCS · LINUX · LIVE", "NAKEBUSEN · LOCS · LODWAR, KENYA",
+            "Your locs.", "Your way.", "Beautiful roots. Personal care.", "Considered loc care in Lodwar", "fixed KES prices", "Ready to care", "YOUR BEAUTY ° YOUR WAY.", "Locs are more than a hairstyle.",
             "Clear answers.", "Better conversations.", "GOOD TO KNOW",
         ):
             self.assertIn(phrase, HTML)
@@ -111,8 +111,8 @@ class PublicationTests(unittest.TestCase):
         self.assertIn('id="service-faq"', HTML)
         self.assertEqual(10, HTML.count("<details>"))
         self.assertIn("Identifiable client images require separate, explicit permission", HTML)
-        self.assertIn("Loc-care home visits may be arranged across the wider Eldoret Town service area.", HTML)
-        self.assertIn("Huduma za loc nyumbani zinaweza kupangwa katika maeneo mbalimbali ya Eldoret Town.", HTML)
+        self.assertIn("Loc-care home visits may be arranged across the wider Lodwar service area.", HTML)
+        self.assertIn("Huduma za loc nyumbani zinaweza kupangwa katika maeneo mbalimbali ya Lodwar.", HTML)
         self.assertIn("Prefer a call?", HTML)
         self.assertIn('rel="icon" type="image/svg+xml"', HTML)
         self.assertIn("tel:+254719635415", HTML)
@@ -137,7 +137,7 @@ class PublicationTests(unittest.TestCase):
 
     def test_location_and_payment_safeguards(self):
         for phrase in (
-            "Beside King's Square", "Kisumu Road", "Eldoret Town",
+            ""Lodwar", "Turkana County",
             "shared Google Maps reference", "wAYL1wGaq2jzgAtz7",
             "exact shop entrance is not yet confirmed",
             "3511456", "FELIX LWOVA", "Never share your M-PESA PIN",
@@ -146,6 +146,7 @@ class PublicationTests(unittest.TestCase):
             self.assertIn(phrase, HTML)
         self.assertNotIn("QE9MTjQAUSx4DXGe6", HTML)
         self.assertNotIn("F743%2BR35", HTML)
+        self.assertNotIn("maps.app.goo.gl/wAYL1wGaq2jzgAtz7", HTML)
         self.assertNotIn("F753+3C", HTML)
 
     def test_navigation_fragments_are_valid(self):
