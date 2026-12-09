@@ -8,8 +8,7 @@
 
 ## 1. LOCS · CROWN
 
-**Location:** Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu · Kenya  
-**Directions:** [Open the owner-supplied Google Maps location reference](https://maps.app.goo.gl/wAYL1wGaq2jzgAtz7?g_st=ac). The exact destination and shop entrance are not independently verified; contact NAKEBUSEN for the final arrival cue.  
+**Current business locality:** Lodwar · Turkana County · Kenya. No verified street address, shop entrance, coordinates or map destination is currently approved for publication. Contact NAKEBUSEN directly for current arrival instructions.  
 
 **Primary enquiry:** WhatsApp · **+254 719 635 415**  
 **WhatsApp:** https://wa.me/254719635415  
@@ -31,7 +30,7 @@ All three prices are fixed for their listed service scopes: Retouch & Styling �
 - Facials and general hair care are private enquiries subject to readiness confirmation; they are not public offers.
 - No shaving.
 - The founder does not cut clients' natural hair.
-- Loc-care home calls may be arranged within the wider Eldoret Town area. Confirm the customer's exact location, service suitability, availability and travel arrangements directly before confirming a visit. No fixed kilometre radius or universal coverage is promised.
+- Loc-care home calls may be arranged within an agreed Lodwar service area. Confirm the customer's exact location, service suitability, availability and travel arrangements directly before confirming a visit. No fixed kilometre radius or universal coverage is promised.
 - Do not claim an appointment is confirmed when a WhatsApp enquiry is sent.
 - Use **Sisterlocs Retie** as the canonical public service label. Do not alternate between LOCS Retie, Sisterlocs Retie and Sisterlocks Retie.
 - Do not imply official Sisterlocs certification, affiliation or endorsement unless independently substantiated and expressly approved.
@@ -42,9 +41,9 @@ An enquiry does not confirm a booking. Availability and final terms are agreed d
 
 ## Home calls and local coverage
 
-NAKEBUSEN accepts enquiries for loc-care home calls within the wider Eldoret Town service area. Customers should share their location so the exact area, service suitability, availability and travel arrangements can be confirmed directly. This is a town-wide service area, not a published fixed-kilometre radius; do not promise every address or an unconfirmed visit.
+NAKEBUSEN accepts enquiries for loc-care home calls within an agreed Lodwar service area. Customers should share their location so the exact area, service suitability, availability and travel arrangements can be confirmed directly. This is a town-wide service area, not a published fixed-kilometre radius; do not promise every address or an unconfirmed visit.
 
-For customers travelling to the mapped location, use **F743+R35, Eldoret, Kenya** and the [Google Maps pin](https://maps.app.goo.gl/QE9MTjQAUSx4DXGe6). From Eldoret CBD, use live [driving](https://www.google.com/maps/dir/?api=1&origin=Eldoret%20CBD%2C%20Eldoret%2C%20Kenya&destination=F743%2BR35%2C%20Eldoret%2C%20Kenya&travelmode=driving) or [walking directions](https://www.google.com/maps/dir/?api=1&origin=Eldoret%20CBD%2C%20Eldoret%2C%20Kenya&destination=F743%2BR35%2C%20Eldoret%2C%20Kenya&travelmode=walking). Matatu passengers must confirm a suitable drop-off with the conductor; do not publish an unverified stage name.
+The former Eldoret map pin, F743+R35 Plus Code and route links are superseded and must not be used as current NAKEBUSEN directions. Customers must contact NAKEBUSEN directly to confirm the agreed Lodwar arrival point; do not invent an address, landmark or route.
 
 ## 2. DIGITAL · WARENA
 
@@ -83,8 +82,8 @@ Technology services are quoted per engagement. Do not publish unsupported fixed 
 - Phone / WhatsApp: +254 719 635 415
 - WhatsApp URI: https://wa.me/254719635415
 - Email: mela9ine@proton.me
-- Location: Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu · Kenya
-- Directions reference: F743+R35, Eldoret, Kenya
+- Current business locality: Lodwar · Turkana County · Kenya; exact arrival point must be confirmed directly
+- Former Eldoret directions and map references are superseded; do not publish them as current directions.
 
 Do not invent a street address, business hours, transit stage or map pin.
 
@@ -94,7 +93,7 @@ Any price or service-scope change must update this file, PUBLIC-FACTS-REGISTER.m
 
 ## NAKEBUSEN business history
 
-NAKEBUSEN began in Lodwar, Turkana County, Kenya. Its loc-care practice continues in Eldoret. This founder-supplied business-history fact is not a statement about the founder's birthplace, ancestry or personal roots.
+NAKEBUSEN is rooted in Kanamkemer, Lodwar, Turkana County, Kenya; Lodwar is the current business locality in the latest owner-directed record. This is not a statement about the founder's birthplace, ancestry or personal roots.
 
 ## 2026-11-30 — Owner-approved private beauty extras policy
 
@@ -111,3 +110,8 @@ The public page must not list these extras or use footnotes to advertise them. I
 
 
 **Owner pricing decision · 2 December 2026:** All three listed prices are fixed for their published service scopes. This supersedes earlier starting-price notation.
+
+
+## Location correction · 9 December 2026
+
+The current business locality is **Lodwar, Turkana County, Kenya**. This supersedes all previous Eldoret service-location, map-pin, Plus Code and route wording in this catalogue. No current street address, shop entrance, coordinates or map destination is verified. Direct customers to confirm the agreed arrival point with NAKEBUSEN. Home visits are by arrangement within an agreed Lodwar service area, subject to confirmation of exact location, suitability, availability and travel costs.
