@@ -16,7 +16,7 @@ A specification or passing source test is not proof of deployment. This checklis
 - [ ] Public prices, location, contacts and payment instructions match the facts register and service-specific source catalogue.
 - [ ] Research maturity and commercial boundaries are accurate.
 - [ ] English/Kiswahili content parity and en_KE / sw_KE social metadata match implementation.
-- [ ] International phone formatting (+254), KES denomination and Eldoret service locality are consistent.
+- [ ] International phone formatting (+254), KES denomination and Lodwar business locality are consistent.
 - [ ] Documentation and sitemap match implementation.
 - [ ] Review the complete diff for accidental changes to payment details, customer-facing claims or language parity.
 
