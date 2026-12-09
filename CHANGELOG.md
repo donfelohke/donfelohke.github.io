@@ -1,3 +1,12 @@
+## 2026-12-09 — Owner-directed Lodwar locality correction
+
+- Update the active public locality from the superseded Eldoret campaign/address wording to Lodwar, Turkana County, Kenya.
+- Remove the former Eldoret map link, Plus Code, route instructions and unverified landmark/address wording from active public surfaces.
+- Preserve the historical Eldoret research and change records as dated provenance, not current location guidance.
+- State that no current street address, shop entrance, coordinates or map destination is verified; customers must confirm the arrival point directly.
+- Align the bilingual homepage, public facts register, service catalogue, README, website copy and release checklist. Update structural tests to expect Lodwar and reject the superseded map reference.
+- No deployment is claimed; the Pages workflow and live-site inspection remain separate release gates.
+
 ## 2026-12-06 — Public hierarchy and historical-note reconciliation
 
 - Reconcile older supersession notices with the current NAKEBUSEN-first, loc-care-led public entry; WARENA and GENJE remain distinct secondary destinations and IKAI remains absent from the public service offer.
