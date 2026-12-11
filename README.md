@@ -44,6 +44,8 @@ The NAKEBUSEN service catalogue is the controlling record for service names, pri
 
 - [Website source](index.html) · [Documentation](docs/README.md).
 - [NAKEBUSEN service catalogue](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/service-catalogue.md).
+- [WARENA](https://github.com/donfelohke/WARENA) — systems engineering and infrastructure.
+- [GENJE](https://github.com/donfelohke/Genje) — creative and embodied expression.
 - [FELOH Corpus](https://github.com/donfelohke/feloh-corpus) — canonical shared identity and governance.
 - [GitHub profile](https://github.com/donfelohke).
 
