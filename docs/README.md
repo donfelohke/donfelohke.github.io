@@ -15,6 +15,7 @@ This index routes contributors to the current public facts, commercial copy, des
 - [Content Governance](CONTENT-GOVERNANCE.md) — source precedence, approval and publication control.
 - [Accessibility](ACCESSIBILITY.md) — accessibility requirements and test approach.
 - [Quality & Assurance](QUALITY-AND-ASSURANCE-2026-12-03.md) — validation, publication, maintenance and evidence requirements.
+- [Website Audit & Discrepancy Register](WEBSITE-AUDIT-DISCREPANCY-REGISTER.md) — resolved copy/architecture discrepancies and open verification gates.
 
 ## Research and evidence
 
@@ -28,7 +29,7 @@ This index routes contributors to the current public facts, commercial copy, des
 
 ## Implementation and maintenance
 
-- [Site Architecture](SITE-ARCHITECTURE.md), [Native Experience System](NATIVE-EXPERIENCE-SYSTEM.md) and [Web Design Standards](WEB-DESIGN-STANDARDS.md) — static publication and native interaction model.
+- [Site Architecture](SITE-ARCHITECTURE.md), [Navigation Structure](NAV-STRUCTURE.md) and [Web Design Standards](WEB-DESIGN-STANDARDS.md) — static publication and customer-first information model.
 - [Repository Documentation Tree](DOCUMENTATION-TREE.md) — source and documentation layout.
 - [Deployment](deployment.md) and [Recovery](recovery.md) — operational procedures.
 - [CHANGELOG](../CHANGELOG.md) — chronological implementation record.
