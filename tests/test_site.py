@@ -117,14 +117,16 @@ class PublicationTests(unittest.TestCase):
             "Is washing, detox or repair included?",
             "Does a WhatsApp enquiry confirm my appointment?",
             "Can I enquire about braiding or nail care?",
-            "Can I arrange a home visit?",
+            "Are home visits a published service?",
             "Can I share a photo of my locs?",
             "Is Lodwar a current NAKEBUSEN branch?",
             "Picha iliyotumwa kwa ajili ya kuulizia si ruhusa ya kuichapisha.",
         ):
             self.assertIn(phrase, HTML)
         self.assertIn("Identifiable client images require separate, explicit permission", HTML)
-        self.assertIn("Loc-care home visits may be arranged within the wider Eldoret Town service area.", HTML)
+        self.assertIn("Home visits are not an approved public service or standard offer.", HTML)
+        self.assertNotIn("Available by arrangement", HTML)
+        self.assertNotIn("wider Eldoret Town service area", HTML)
 
     def test_payment_safety_and_voluntary_support(self):
         for prohibited in ("3511456", "Paybill:"):
