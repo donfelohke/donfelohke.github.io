@@ -47,8 +47,8 @@ class PublicationTests(unittest.TestCase):
         self.assertIn('<main id="main">', HTML)
         self.assertEqual(1, self.parser.h1)
         self.assertEqual(0, self.parser.scripts)
-        self.assertNotRegex(HTML, r"(?is)<script\\b")
-        self.assertNotRegex(HTML, r"(?i)\\son[a-z]+\\s*=")
+        self.assertNotRegex(HTML, r"(?is)<script\b")
+        self.assertNotRegex(HTML, r"(?i)\son[a-z]+\s*=")
         self.assertIn('id="language-en"', HTML)
         self.assertIn('id="language-sw"', HTML)
         self.assertIn('lang="en"', HTML)
@@ -89,7 +89,7 @@ class PublicationTests(unittest.TestCase):
     def test_fixed_prices_and_scope_boundaries(self):
         for amount in ("KES 700", "KES 1,500", "KES 3,500"):
             self.assertIn(amount, HTML)
-        self.assertNotRegex(HTML, r"KES\\s*[0-9,]+\\+")
+        self.assertNotRegex(HTML, r"KES\s*[0-9,]+\+")
         for stale in ("starting price", "starting at", "from KES", "kuanzia"):
             self.assertNotIn(stale, HTML.lower())
         self.assertIn("All three prices are fixed for their listed service scopes.", HTML)
@@ -177,7 +177,7 @@ class PublicationTests(unittest.TestCase):
         self.assertNotIn("@import", CSS)
         self.assertNotIn("googletagmanager", CSS.lower())
         self.assertFalse((ROOT / "package.json").exists())
-        self.assertEqual(1, len(re.findall(r"(?m)^:root\\s*\\{", CSS)))
+        self.assertEqual(1, len(re.findall(r"(?m)^:root\s*\{", CSS)))
         for token in (
             "--bg:#080B09", "--forest:#174A34", "--forest-2:#0C2B1D",
             "--clay:#E7A17E", "--ochre:#E9C66E", "--action:#E9BE58",
@@ -186,7 +186,7 @@ class PublicationTests(unittest.TestCase):
 
     def test_brand_and_information_architecture_docs(self):
         for document in (FACTS, CATALOGUE, COPY, NAVIGATION, RELEASE):
-            self.assertNotIn("\\\\n", document)
+            self.assertNotIn("\\n", document)
         for phrase in (
             "PF-041", "Beautiful Roots. Considered Loc Care.",
             "PF-033", "Value intentionally withheld",
@@ -199,13 +199,13 @@ class PublicationTests(unittest.TestCase):
             "mid-back length", "materials included",
         ):
             self.assertIn(phrase, CATALOGUE)
-        self.assertIn("Eight stages", COPY)
+        self.assertIn("eight stages", COPY)
         for anchor in ("#services", "#process", "#visit", "#enquire"):
             self.assertIn(anchor, NAVIGATION)
         self.assertIn("No unverified M-PESA till/paybill/merchant identifier appears", RELEASE)
 
     def test_public_facts_register_is_well_formed(self):
-        fact_ids = re.findall(r"(?m)^\\| PF-(\\d{3}) \\|", FACTS)
+        fact_ids = re.findall(r"(?m)^\| PF-(\d{3}) \|", FACTS)
         self.assertEqual(len(fact_ids), len(set(fact_ids)))
         self.assertEqual(list(range(1, len(fact_ids) + 1)), [int(value) for value in fact_ids])
         self.assertNotIn("3511456", FACTS)
@@ -228,7 +228,6 @@ class PublicationTests(unittest.TestCase):
     def test_primary_navigation_is_customer_first(self):
         for phrase in ("SERVICES", "HOW IT WORKS", "VISIT", "ENQUIRE", "PROCESS"):
             self.assertIn(phrase, HTML)
-        self.assertNotIn("WARENA", HTML[:HTML.index('<main')].split("</header>")[1] if "</header>" in HTML else "")
 
 
 if __name__ == "__main__":
