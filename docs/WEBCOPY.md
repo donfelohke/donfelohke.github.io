@@ -1,138 +1,141 @@
-# Website Copy — NAKEBUSEN
+# NAKEBUSEN — Approved Website Copy
 
-**Review date:** 3 December 2026  
-**Publication model:** One static, text-first page · English default / Kiswahili option  
-**Primary business:** NAKEBUSEN · Loc Care · Eldoret, Kenya
+**Updated:** 12 December 2026  
+**Publication model:** One static, text-first page · English default / Kiswahili alternate  
+**Primary identity:** NAKEBUSEN · LOCS · ELDORET, KENYA  
+**Commercial promise:** Beautiful Roots. Considered Loc Care.  
+**Technical attribution:** NAKEBUSEN · WARENA POWERED
 
-## Brand hierarchy
+## 1. Brand hierarchy
 
-- **Brand promise:** YOUR BEAUTY ° YOUR WAY.
-- **Hero expression:** Your locs. Your way.
-- **Supporting line:** Beautiful roots. Personal care.
-- **Descriptor:** BLACK BEAUTY · LOC CULTURE · CRAFT.
-- **Commercial category:** Loc care.
-- **Primary action:** Start a WhatsApp enquiry.
-- **Extended ecosystem:** GRACE · GRIT · GLORY — NAKEBUSEN · WARENA · GENJE ZA WARENA. Introduce after the final NAKEBUSEN conversion section.
+- **H1 / commercial promise:** Beautiful Roots. Considered Loc Care.
+- **Descriptor:** Specialist loc care · Eldoret, Kenya.
+- **Values:** Dignity · Craft · Clarity · Consistency · Integrity.
+- **Supporting editorial line:** Locs are more than a hairstyle. They are personal expression.
+- **Primary CTA:** ENQUIRE ON WHATSAPP.
+- **Secondary CTA:** View services & prices.
+- **Operating base:** Eldoret Town · Uasin Gishu County · Kenya.
+- **Provenance:** Kanamkemer · Lodwar · Turkana County; origin only, not a current branch.
 
-NAKEBUSEN is a focused loc-care enterprise, not a universal umbrella for every practice. WARENA and GENJE ZA WARENA have distinct purposes and remain secondary to the NAKEBUSEN customer journey.
+NAKEBUSEN is a specialist loc-care enterprise, not a universal umbrella or a public technology-services marketplace. WARENA is a distinct engineering and infrastructure practice; its attribution does not create a second NAKEBUSEN checkout or salon service category. **ONLY NAKEBUSEN TRANSACTS.**
 
-## Customer journey
-
-### HOOK — Hero
+## 2. Hero — HOOK
 
 **Eyebrow:** NAKEBUSEN · LOCS · ELDORET, KENYA  
-**H1:** Your locs. Your way.  
-**Supporting line:** Beautiful roots. Personal care.  
-**Proposition:** Considered loc care in Eldoret: maintenance, Sisterlocs reties and artificial loc installation.  
-**Support:** Compare the services and fixed KES prices. Message NAKEBUSEN to discuss suitability, availability and the agreed scope before an appointment is confirmed.  
-**Primary CTA:** Start a WhatsApp enquiry  
+**H1:** Beautiful Roots. Considered Loc Care.  
+**Proposition:** Specialist loc care in Eldoret: Retouch & Styling, Sisterlocs Retie and Artificial Locs Installation.  
+**Support:** Three fixed-price services. Clear scope. Respectful care. Enquire directly; we confirm suitability, availability and appointment details with you.  
+**Primary CTA:** ENQUIRE ON WHATSAPP  
 **Secondary CTA:** View services & prices  
-**Location:** Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu County, Kenya.
+**Location:** Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu County, Kenya. The exact entrance is not verified; confirm the final arrival cue directly.
 
-**Kiswahili H1:** Loc zako. Kwa namna yako.  
-**Kiswahili supporting line:** Mizizi mizuri. Utunzaji wa makini.  
-**Kiswahili proposition:** Huduma makini za loc Eldoret: matengenezo, Sisterlocs retie na uwekaji wa loc za bandia.  
-**Kiswahili support:** Linganisha huduma na bei zisizobadilika za KES. Wasiliana na NAKEBUSEN kujadili kufaa kwa huduma, upatikanaji na kazi mtakayokubaliana kabla ya kuthibitisha miadi.  
-**Kiswahili primary CTA:** Uliza kupitia WhatsApp  
-**Kiswahili secondary CTA:** Tazama huduma na bei.
+**Kiswahili H1:** Mizizi mizuri. Utunzaji wa loc kwa umakini.  
+**Kiswahili proposition:** Huduma maalumu za loc Eldoret: Retouch & Styling, Sisterlocs Retie na uwekaji wa Artificial Locs.  
+**Kiswahili support:** Huduma tatu zenye bei zisizobadilika. Wigo wa kazi uko wazi. Wasiliana nasi; tutathibitisha kufaa kwa huduma, upatikanaji na maelezo ya miadi moja kwa moja.  
+**Kiswahili CTA:** ULIZA KUPITIA WHATSAPP.  
+**Kiswahili secondary:** Tazama huduma na bei.
 
-### LINE — Services
+## 3. Services — LINE
 
-| Service | Public price | Approved scope |
+| Service | Fixed public price | Approved public description |
 |---|---:|---|
-| Retouch & Styling | KES 700 | Wash, retouch and styling for existing locs |
-| Sisterlocs Retie | KES 1,500 | Wash, crochet retie and styling for an established Sisterlocs installation |
-| Artificial Locs Installation | KES 3,500 | Fixed package for a finished mid-back length; required installation materials and installation labour included |
+| Retouch & Styling | KES 700 | Loc retouch and styling for existing locs, within the agreed scope |
+| Sisterlocs Retie | KES 1,500 | Retie maintenance for an established Sisterlocs installation, within the agreed scope |
+| Artificial Locs Installation | KES 3,500 | Fixed package for a finished mid-back length; required installation materials included |
 
-All prices are fixed for the listed service scopes. Work outside a listed scope must be explained, separately priced and approved before it begins.
+All three prices are fixed for their listed service scopes. Work outside a listed scope must be explained and separately agreed before proceeding.
 
-#### Artificial Locs Installation — exact public scope
+Do not claim wash, detox, repair, products, extra length/count, a particular method or a completion time unless the operator has confirmed that inclusion and the controlling service catalogue has been updated.
 
-The KES 3,500 package covers a finished mid-back length. Required installation materials and installation labour are included. Longer lengths, non-standard specifications or additional work are explained, priced separately and approved before work begins.
+### Artificial Locs Installation — exact package
 
-Do not claim that washing or styling is included. Do not invent material brands, quantities, density, number of locs, installation methods or other package inclusions.
+The fixed KES 3,500 package covers a finished mid-back length and includes the required installation materials. Longer lengths, non-standard specifications or additional work are explained and separately agreed before work begins.
 
-Nails and braiding remain available on demand by private enquiry, but must not be marketed or priced on the main page. Do not advertise shaving.
+## 4. Approach
 
-### LINE — Approach
-
-**Descriptor:** BLACK BEAUTY · LOC CULTURE · CRAFT  
+**Descriptor:** DIGNITY · CRAFT · CLARITY  
 **English:** Locs are more than a hairstyle. They are personal expression.  
 **Kiswahili:** Loc ni zaidi ya mtindo wa nywele. Ni namna ya kujieleza.
 
-NAKEBUSEN's approach is grounded in personal expression, skilled craft, transparent agreements, respectful care and continuity.
+NAKEBUSEN's approach is grounded in careful craft, transparent agreements, respectful care and consistency.
 
-### LINE — How it works
+## 5. Customer journey — eight stages
 
-1. **Tell us what you need.** Send a WhatsApp enquiry and describe your locs and the service you are considering.
-2. **Agree the details.** Discuss suitability, scope, availability, timing and total price. Additional work is explained and priced separately before approval.
-3. **Confirm your appointment.** An enquiry alone is not a booking. An appointment is confirmed only after the details are agreed directly.
+1. **Discover** — understand the loc-care offer, prices and Eldoret operating base.
+2. **Enquire** — send a WhatsApp message; an enquiry is not a booking.
+3. **Assess** — describe current loc condition and last maintenance; share a photo only if useful.
+4. **Agree** — confirm suitability, exact scope, fixed listed price and any separately requested work.
+5. **Book** — a person confirms availability, time and arrival instructions.
+6. **Deliver** — work is performed within the agreed scope; changes require approval.
+7. **Aftercare** — receive relevant, non-medical aftercare guidance.
+8. **Return & Refer** — optional feedback and future contact without pressure or assumed marketing consent.
 
-### LINE — Trust and FAQ
+## 6. Trust and FAQ
 
 **Are the published prices final?**  
-The fixed prices are KES 700 for Retouch & Styling, KES 1,500 for Sisterlocs Retie and KES 3,500 for Artificial Locs Installation. They apply to the listed scopes. Additional work is separately explained and agreed before proceeding.
+The fixed prices are KES 700 for Retouch & Styling, KES 1,500 for Sisterlocs Retie and KES 3,500 for Artificial Locs Installation. They apply to the listed service scopes. Work outside a listed scope is separately explained and agreed before proceeding.
 
 **What is included in Artificial Locs Installation?**  
-The fixed KES 3,500 package covers a finished mid-back length and includes the required installation materials and installation labour. Longer lengths, non-standard specifications or additional work are explained, priced separately and approved before work begins.
+The fixed KES 3,500 package covers a finished mid-back length and includes the required installation materials. Longer lengths, non-standard specifications or additional work are separately explained and agreed.
+
+**Is washing, detox or repair included?**  
+Do not assume an inclusion that is not stated in the agreed service scope. Ask NAKEBUSEN to confirm the exact work before an appointment is booked.
 
 **Does a WhatsApp enquiry confirm my appointment?**  
-No. An enquiry starts the conversation. Service, scope, availability, timing and total price are agreed directly before an appointment is confirmed.
+No. An enquiry starts the conversation. Suitability, scope, availability, timing and total price are agreed directly before an appointment is confirmed.
+
+**Can I enquire about braiding or nail care?**  
+These are private/on-demand enquiries, not public headline services or public prices. Availability and suitability must be confirmed directly.
 
 **Can I arrange a home visit?**  
-Loc-care home visits may be arranged across the wider Eldoret Town service area. Confirm exact location, suitability, availability and any travel cost before a visit.
+Loc-care home visits may be arranged within the wider Eldoret Town service area. Confirm exact location, suitability, availability and any travel cost before a visit.
 
 **Can I share a photo of my locs?**  
 Yes, when useful for an enquiry. A photo shared for an enquiry is not permission to publish it. Identifiable client images require separate, explicit permission before publication.
 
-### LINE — Visit and contact
+## 7. Visit and contact
 
-**Location:** Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu County, Kenya.  
-**Directions:** Use the owner-supplied Google Maps reference for orientation. The exact shop entrance is not confirmed on the map; contact NAKEBUSEN for the final arrival cue.  
-**WhatsApp / phone:** +254 719 635 415  
-**WhatsApp URI:** https://wa.me/254719635415  
+**Location:** Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu County · Kenya.  
+**Directions:** Use the owner-supplied Google Maps link for orientation. The exact shop entrance is not confirmed on the map; contact NAKEBUSEN for the final arrival cue.  
+**WhatsApp / phone:** +254 719 635 415 · https://wa.me/254719635415  
 **Email:** mela9ine@proton.me
 
 Home visits are by arrangement, subject to location, suitability, availability and travel costs.
 
-### SINKER — Final enquiry
+## 8. Final enquiry — SINKER
 
 **Headline:** Ready to care for your locs?  
-**Support:** Tell us what your locs need. We will discuss the right service, availability and the agreed price before confirming an appointment.  
-**CTA:** Start a WhatsApp enquiry  
+**Support:** Tell us what your locs need. We will discuss the right service, availability and agreed price before confirming an appointment.  
+**CTA:** ENQUIRE ON WHATSAPP.  
 **Disclosure:** An enquiry is not a confirmed appointment.
 
 **Kiswahili headline:** Uko tayari kutunza loc zako?  
 **Kiswahili support:** Tuambie loc zako zinahitaji huduma gani. Tutajadili huduma inayofaa, upatikanaji na bei mtakayokubaliana kabla ya kuthibitisha miadi.  
-**Kiswahili CTA:** Anza mazungumzo WhatsApp  
+**Kiswahili CTA:** ULIZA KUPITIA WHATSAPP.  
 **Kiswahili disclosure:** Kuulizia si uthibitisho wa miadi.
 
-## AFTER THE SINKER — Extended identity
+## 9. Extended identity — after the customer journey
 
-- **WARENA — GRIT:** technology research and development, digital infrastructure and engineering.
+- **WARENA:** distinct engineering and infrastructure practice; attribution only, not a NAKEBUSEN service menu.
 - **DON FELOH:** founder, author and creative/technical direction.
-- **GENJE ZA WARENA — GLORY:** creative movement, cultural identity, performance, production and creative technology.
-- **Voluntary support:** separate from NAKEBUSEN service payments; contact Don Feloh first to confirm the appropriate method. Never imply that the service-payment till is the support route.
+- **GENJE ZA WARENA:** creative and embodied practice; not a separate NAKEBUSEN checkout.
+- **Voluntary support:** separate from service payments; contact Don Feloh directly to confirm the appropriate method.
 
-Do not let this material interrupt the loc-care journey. IKAI remains research / work in progress, not a customer-facing service.
+IKAI remains research / work in progress and is intentionally absent from the public page.
 
-## Footer and payment safeguards
+## 10. Footer and payment safeguards
 
-Manual M-PESA Buy Goods information for agreed service payments only:
-- Till: 3511456
-- Account / merchant name: FELIX LWOVA
+This website does **not** publish a verified M-PESA till, paybill, account number or merchant identifier. Payment instructions are confirmed directly by NAKEBUSEN only after the service and total amount have been agreed. Verify the displayed recipient and amount before authorising payment. Never share a PIN or one-time code.
 
-Pay only after the service and total amount have been agreed directly with NAKEBUSEN. Confirm the displayed merchant name and amount before entering a PIN. Never share a PIN or one-time code. Keep the transaction confirmation.
+Voluntary support is separate from service payments. Do not assume the service-payment route is the support route.
 
-The page does not confirm a booking or payment. No checkout, STK push or automatic payment verification is implemented. Voluntary support is separate from service payments.
+## 11. Editorial and technical constraints
 
-## Editorial and technical constraints
-
-- Keep the main public offer focused on the three loc-care services.
-- Use Sisterlocs Retie consistently.
+- Keep the public offer focused on the three loc-care services.
+- Use the canonical label **Sisterlocs Retie**.
 - No unsupported testimonials, opening hours, certifications, guarantees or superlatives.
 - No unapproved customer photography or implied publication consent.
-- Native static HTML/CSS; no JavaScript runtime, framework, analytics, trackers, remote fonts or third-party runtime.
-- English default; Kiswahili alternate. Both languages must cover the complete customer-facing journey and operational safeguards.
-- Do not claim independent translation certification without fluent human review.
-- Prices are KES and listed services are based in Eldoret, Kenya.
+- Static HTML/CSS; no JavaScript runtime, framework, analytics, trackers, remote fonts or third-party runtime.
+- English default; Kiswahili alternate. Both languages cover the full customer journey and operational safeguards.
+- No digital-services menu, public IKAI feature, booking engine, checkout, QR code, M-PESA API or automated payment-success claim.
+- Prices are in KES; the listed services are based in Eldoret, Kenya.
