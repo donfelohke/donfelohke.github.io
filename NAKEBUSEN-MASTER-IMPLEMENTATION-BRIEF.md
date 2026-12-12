@@ -1,3 +1,5 @@
+> **SUPERSEDED 12 DECEMBER 2026:** This brief records an earlier LOCS/DIGITAL architecture and is retained for provenance only. Do not use it as a current public service, copy, navigation or technical authority. Use [Current Brand Canon](docs/BRAND-CANON.md), [Service Catalogue](docs/SERVICE-CATALOG.md), [Website Copy](docs/WEBCOPY.md), [Site Architecture](docs/SITE-ARCHITECTURE.md) and [Research & Quality Overhaul](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/NAKEBUSEN-RESEARCH-AND-QUALITY-OVERHAUL-2026-12-12.md).
+
 # NAKEBUSEN — Master Implementation Brief
 
 **Document ID:** NB-MIB-01  
