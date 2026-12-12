@@ -33,7 +33,7 @@ This index routes contributors to the current public facts, commercial copy, des
 - [Repository Documentation Tree](DOCUMENTATION-TREE.md) — source and documentation layout.
 - [Deployment](deployment.md) and [Recovery](recovery.md) — operational procedures.
 - [CHANGELOG](../CHANGELOG.md) — chronological implementation record.
-- [Tests](../tests/) — source regression checks.
+- [Regression tests](../tests/test_site.py) — source regression checks.
 
 ## Historical records
 
