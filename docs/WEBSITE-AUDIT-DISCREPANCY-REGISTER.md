@@ -53,3 +53,11 @@ This branch changes source and documentation only. It does not establish a verif
 3. [WEBCOPY](WEBCOPY.md) — approved page language.
 4. [Brand Canon](BRAND-CANON.md) and [Brand Manual](BRAND-MANUAL.md) — identity and design.
 5. [FELOH Corpus name evidence](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research-briefs/nakebusen-name-exploration-2026-11.md) — Turkana linguistic provenance.
+
+
+## 2026-12-12 — Off-site service claim correction
+
+- The earlier draft statement that loc-care home visits could be arranged across the wider Eldoret Town service area was not supported by a current explicit service approval.
+- Removed the availability claim from public web copy, service catalogue and FAQ. The current boundary is recorded as PF-044 in the Public Facts Register.
+- Home visits are not a published standard service. An off-site request is an enquiry only and requires separate explicit operator approval, case-by-case confirmation of location, suitability, practitioner readiness, availability and travel terms.
+- No coverage radius, home-visit schedule or on-demand practitioner network is claimed.
