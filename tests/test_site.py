@@ -215,7 +215,7 @@ class PublicationTests(unittest.TestCase):
     def test_artificial_locs_package_is_exact_and_bilingual(self):
         for phrase in (
             "finished mid-back length",
-            "required installation materials are included",
+            "Required installation materials are included.",
             "Longer lengths, non-standard specifications or additional work",
             "urefu wa mwisho hadi mgongoni katikati",
             "vifaa vinavyohitajika kwa uwekaji",
