@@ -52,7 +52,7 @@ Loc-care home visits may be arranged within the wider Eldoret Town service area.
 
 ## 6. Payment safety
 
-This website does **not** publish a verified M-PESA till, paybill, account number or merchant identifier. Do not copy payment identifiers from older drafts, screenshots or historical records.
+This website does not publish a verified M-PESA till, paybill, account number or merchant identifier. Do not copy payment identifiers from older drafts, screenshots or historical records.
 
 If NAKEBUSEN provides payment instructions directly after the service and total amount have been agreed:
 - verify the displayed recipient/merchant and amount before authorising payment;
