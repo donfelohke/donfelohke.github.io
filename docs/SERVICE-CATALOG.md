@@ -46,9 +46,9 @@ Braiding and nail care may be requested by private enquiry, subject to actual re
 
 An enquiry starts a conversation; it does not reserve a time. NAKEBUSEN confirms suitability, service scope, availability, appointment time and arrival instructions directly with the customer. No automated booking, checkout, M-PESA STK push or payment-success verification is implemented or promised.
 
-## 5. Home visits
+## 5. Off-site requests
 
-Loc-care home visits may be arranged within the wider Eldoret Town service area. Confirm the customer's exact location, service suitability, availability and any travel cost directly before confirming a visit. Do not publish a fixed kilometre radius or promise universal coverage.
+No home-visit service or coverage radius is currently approved for public offer. Do not advertise or imply availability. If a customer asks about an off-site arrangement, treat it only as an enquiry; no visit is confirmed until the operator explicitly approves the specific request and confirms location, suitability, practitioner readiness, availability and any travel terms.
 
 ## 6. Payment safety
 
