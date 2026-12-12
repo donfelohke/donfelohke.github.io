@@ -1,57 +1,64 @@
-# Website Acceptance Checklist
+# NAKEBUSEN — Website Acceptance Checklist
 
-**Updated:** 27 November 2026 · current FELOH ecosystem homepage direction
+**Version:** 1.1 · 12 December 2026  
+**Release type:** Static public information and enquiry site.
 
-Mark an item only after the check is performed against a named commit.
+## 1. Brand and facts
 
-## Brand and copy
-- [ ] Don Feloh is the human-author masthead; GRACE · GRIT · GLORY is the public practice signature.
-- [ ] The umbrella headline reads **Beautiful roots. Sovereign systems.**
-- [ ] The hero introduces the connected FELOH practices without collapsing their roles.
-- [ ] NAKEBUSEN is the primary enterprise and sole transaction interface; its loc-care route and prices remain prominent.
-- [ ] WARENA is technical capability, not a separate checkout.
-- [ ] IKAI is labelled reflective-computing research / work in progress, not a released product.
-- [ ] IKAI's name meaning is attributed to the founder-provided Turkana naming context; independent linguistic/community validation is not implied.
-- [ ] GENJE is labelled creative / embodied practice, not a separate checkout.
-- [ ] FELOH Corpus is described as shared governance, evidence and provenance.
-- [ ] English default; Kiswahili content is complete, readable and reviewed against canonical copy.
+- [ ] Primary identity is NAKEBUSEN · LOCS · ELDORET, KENYA.
+- [ ] Commercial promise is exactly “Beautiful Roots. Considered Loc Care.”
+- [ ] Attribution is NAKEBUSEN · WARENA POWERED.
+- [ ] Values are Dignity · Craft · Clarity · Consistency · Integrity.
+- [ ] Kanamkemer/Lodwar is provenance, not a current branch.
+- [ ] Eldoret Town is the sole current operating base.
+- [ ] No unsupported address, entrance, hours or availability.
 
-## Services and trust
-- [ ] Retouch & Styling — KES 700, fixed for the listed scope.
-- [ ] Sisterlocs Retie — KES 1,500, fixed for the listed scope.
-- [ ] Artificial Locs Installation — KES 3,500, fixed for the listed scope.
-- [ ] Location matches the facts register.
-- [ ] Enquiry-not-booking disclosure is visible.
-- [ ] Digital feasibility, scope and availability are qualified.
-- [ ] Payment details and safety instructions match the register.
-- [ ] Support Us remains in the footer and separate from service payment.
-- [ ] The visible rule **ONLY NAKEBUSEN TRANSACTS** remains clear.
+## 2. Services and prices
 
-## Architecture and mobile
-- [ ] Exactly one public HTML document.
-- [ ] One primary CSS stylesheet.
-- [ ] No JavaScript runtime, inline handlers, Node, generator or package-manager dependency.
-- [ ] No broken internal links or anchor targets.
-- [ ] No horizontal overflow at 320px.
-- [ ] Floating dock has exactly three destinations and does not obscure content or footer.
-- [ ] Research & Creative Practice contains only IKAI, GENJE and FELOH Corpus, each with a clear status and one authoritative repository link.
-- [ ] Gallery is not presented as a practice domain or homepage research card.
+- [ ] Retouch & Styling — KES 700 fixed.
+- [ ] Sisterlocs Retie — KES 1,500 fixed.
+- [ ] Artificial Locs Installation — KES 3,500 fixed.
+- [ ] Artificial Locs is described as mid-back length with materials included.
+- [ ] No plus signs, “from”, “starting at” or “kuanzia”.
+- [ ] No unconfirmed wash, detox, repair, extra length/count, method or duration.
+- [ ] Braiding and nail care are private/on-demand, not public headline offers.
+- [ ] No DIGITAL service family or second checkout.
 
-## Accessibility
-- [ ] Semantic landmarks and one H1.
-- [ ] Keyboard-only navigation works.
-- [ ] Focus is visible.
-- [ ] Contrast checked in light and dark modes.
-- [ ] Reduced motion and reduced transparency checked.
-- [ ] Screen-reader landmark and heading order reviewed.
-- [ ] Primary controls retain 44px-class targets.
+## 3. Customer journey and trust
 
-## Release
-- [ ] Python tests pass.
-- [ ] Diff reviewed.
-- [ ] Pages artifact succeeds.
-- [ ] Confirm the Pages workflow triggered by the merge-to-main push and that build/deploy jobs succeeded.
-- [ ] Live page inspected after deployment.
-- [ ] Evidence record includes commit, date, browser, viewport, procedure and result.
+- [ ] Eight stages are represented: Discover, Enquire, Assess, Agree, Book, Deliver, Aftercare, Return & Refer.
+- [ ] Enquiry is not a booking.
+- [ ] Human confirmation is clear.
+- [ ] Scope changes require explanation and customer approval.
+- [ ] Separate consent for service, photography, publication, research and follow-up.
+- [ ] No fabricated testimonials, certification, guarantees or medical claims.
 
-Source checks do not imply browser, accessibility or deployment verification.
+## 4. Payment and privacy
+
+- [ ] No unverified M-PESA till/paybill/account/merchant identifier appears.
+- [ ] No payment PIN or one-time code is requested.
+- [ ] No checkout, payment API, STK push or automated payment-success claim.
+- [ ] No customer PII, private messages, payment references or credentials in source control.
+- [ ] Voluntary support is clearly separate from service payments.
+
+## 5. Technical and accessibility
+
+- [ ] Static HTML/CSS only; no unapproved framework or runtime JS.
+- [ ] No analytics, trackers, remote fonts or CDN dependencies.
+- [ ] EN/SW copy is complete and meaning-equivalent.
+- [ ] One H1, semantic landmarks, labels and skip link.
+- [ ] Keyboard navigation and visible focus work.
+- [ ] Text and controls meet WCAG 2.2 AA contrast target.
+- [ ] 320px reflow, zoom and no horizontal overflow.
+- [ ] Touch targets are usable; reduced-motion is respected.
+- [ ] No fake buttons, placeholder links or dead anchors.
+
+## 6. Release evidence
+
+- [ ] Tests pass and the commit SHA is recorded.
+- [ ] Mobile and desktop browsers are manually checked.
+- [ ] External WhatsApp, phone, email and map links are checked.
+- [ ] The deployed version is inspected separately from source.
+- [ ] Image publication consent is recorded.
+- [ ] Defects, reviewer and unresolved risks are recorded.
+- [ ] Do not claim production deployment or verified entrance without evidence.
