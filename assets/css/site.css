@@ -145,23 +145,7 @@ h2 em,h3 em{color:var(--clay);font-weight:400}
 .booking-panel h3{margin:.6rem 0 0;color:var(--ink);font:500 clamp(2rem,4vw,3.3rem)/.95 var(--serif);letter-spacing:-.05em}
 .booking-panel p{margin:.3rem 0;color:var(--muted);font-size:.86rem}
 
-/* WARENA secondary capability */
-.digital-section{background:var(--bg)}
-.digital-panel{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);overflow:hidden;border:1px solid rgba(243,240,232,.14);border-radius:1.15rem;background:linear-gradient(135deg,#102C20,#173D2E 65%,#1D4937);box-shadow:0 26px 64px rgba(0,0,0,.22)}
-.digital-intro{padding:clamp(1.5rem,4vw,3.25rem)}
-.digital-intro h2{margin:1.2rem 0 1rem;color:var(--ink);font-size:clamp(3rem,6.5vw,5.4rem)}
-.digital-intro h2 em{color:var(--ochre)}
-.digital-intro p{max-width:33rem;color:rgba(243,240,232,.78);font-size:.88rem}
-.digital-principle{padding-left:1rem;border-left:2px solid var(--clay)}
-.button-light{margin-top:1rem;background:var(--ink);color:#15251C}
-.digital-capabilities{padding:clamp(1.5rem,3vw,2.6rem);border-left:1px solid rgba(243,240,232,.12);background:rgba(3,13,8,.24)}
-.digital-kicker{color:var(--ochre);font:750 .62rem/1.4 var(--mono);letter-spacing:.12em}
-.digital-capabilities ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem;margin:1.25rem 0;padding:0;list-style:none}
-.digital-capabilities li{min-height:5rem;display:flex;flex-direction:column;gap:.2rem;padding:.85rem;border:1px solid rgba(243,240,232,.13);border-radius:.65rem;background:rgba(8,20,13,.38)}
-.digital-capabilities li strong{color:var(--ink);font-size:.85rem}
-.digital-capabilities li span{color:rgba(243,240,232,.7);font-size:.75rem;line-height:1.45}
-.capability-note{color:rgba(243,240,232,.7);font-size:.77rem}
-.digital-contact{display:inline-flex;margin-top:.7rem;color:var(--ochre);font-size:.8rem;font-weight:800}
+
 
 /* Contact and founder */
 .connect-section{background:var(--panel)}
@@ -200,11 +184,6 @@ h2 em,h3 em{color:var(--clay);font-weight:400}
 .footer-grid p:not(.section-label){color:var(--muted);font-size:.78rem}
 .footer-grid a{display:inline-flex;margin:.5rem 0;color:var(--ochre);font-size:.8rem;font-weight:750}
 .footer-grid .section-label{color:var(--clay);font-size:.6rem}
-.payment-details{margin:1rem 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.payment-details>div{display:flex;justify-content:space-between;gap:1rem;padding:.65rem 0}
-.payment-details>div+div{border-top:1px solid var(--line)}
-.payment-details dt{color:var(--muted);font-size:.75rem}
-.payment-details dd{margin:0;color:var(--ochre);font:800 .84rem/1.4 var(--mono)}
 .payment-note{padding-left:.8rem;border-left:2px solid var(--ochre);font-size:.72rem!important}
 .footer-repositories{padding:1rem 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .footer-repositories a{color:var(--muted);font:700 .62rem/1.4 var(--mono);text-decoration:none}
@@ -497,7 +476,7 @@ h2 em,h3 em{color:var(--clay);font-weight:400}
   .hero-price-panel,.topbar{backdrop-filter:none;-webkit-backdrop-filter:none;background:#0D2015}
 }
 @media(forced-colors:active){
-  .page-index-inner,.service-card,.booking-panel,.digital-panel{border:1px solid CanvasText}
+  .page-index-inner,.service-card,.booking-panel{border:1px solid CanvasText}
 }
 
 
@@ -657,7 +636,7 @@ h2 em,h3 em{color:var(--clay);font-weight:400}
 .brand-story.section{scroll-margin-top:6rem}
 .brand-story-side{font-size:.62rem;letter-spacing:.14em}
 .process-section{background:linear-gradient(180deg,#101713,#0A100C)}
-.process-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:2.5rem 0 0;padding:0;list-style:none}
+.process-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;margin:2.5rem 0 0;padding:0;list-style:none}
 .process-grid li{min-width:0;padding:1.5rem;border:1px solid var(--line);border-radius:1rem;background:linear-gradient(155deg,var(--panel-2),var(--panel))}
 .process-grid li>span{color:var(--ochre);font:800 .7rem/1 var(--mono);letter-spacing:.12em}
 .process-grid h3{margin:1.5rem 0 .6rem;color:var(--ink);font:500 clamp(1.55rem,2.5vw,2.1rem)/1.05 var(--serif)}
@@ -670,6 +649,7 @@ h2 em,h3 em{color:var(--clay);font-weight:400}
 .final-enquiry .button{margin-top:.8rem}
 .final-enquiry-note{margin:1.3rem 0 0;color:var(--soft);font:.68rem/1.5 var(--mono)}
 .footer-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:1024px){.process-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){
   .process-grid{grid-template-columns:1fr;gap:.75rem}
   .process-grid li{padding:1.2rem}
