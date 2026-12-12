@@ -6,7 +6,7 @@
 **Programme:** [FELOH Corpus issue #78](https://github.com/donfelohke/feloh-corpus/issues/78)  
 **Scope:** Public front page / portal, information architecture, visual system, copy, navigation, source notes and international accessibility/search standards
 
-> **Supersession note — 24 November 2026:** This is an earlier consolidated research record. Its hero-copy proposal and several page-composition recommendations are not the current implementation baseline. The live/source H1 is **“Loc care in Eldoret.”** and the current page order is recorded in `docs/WEBCOPY.md`. For the current design and copy proposal, use [NAKEBUSEN Page Design, Copy and Experience Research](NAKEBUSEN-PAGE-DESIGN-COPY-RESEARCH-2026-11-24.md). Retain this document for research provenance; do not copy its older hero direction into the website.
+> **Supersession note — updated 3 December 2026:** This is an earlier consolidated research record. Its hero-copy proposal and several page-composition recommendations are not the current implementation baseline. The live/source H1 is **“Loc care in Eldoret.”** and the current page order is recorded in `docs/WEBCOPY.md`. For the current design and copy proposal, use [NAKEBUSEN Page Design, Copy and Experience Research](NAKEBUSEN-PAGE-DESIGN-COPY-RESEARCH-2026-11-24.md). Retain this document for research provenance; do not copy its older hero direction or superseded location directions into the website.
 
 ## 1. Executive decision
 
@@ -47,7 +47,7 @@ Inspected current `main`:
 - WARENA capability is separate from NAKEBUSEN loc-care services.
 - IKAI is labelled research / work in progress; GENJE is creative practice.
 - Founder authorship, FELOH Corpus and current specialist research are discoverable.
-- Manual M-PESA safeguards and separate voluntary Support Us treatment remain in the footer.
+- Manual payment-safety guidance and separate voluntary Support Us treatment remain in the footer; no unverified static payment identifier is published.
 - Floating LOCS / DIGITAL / CONNECT navigation, skip link, semantic landmarks, language attributes, reduced-motion and reduced-transparency support are present.
 
 ### 2.3 Main issues
@@ -95,9 +95,9 @@ Approved loc-care prices:
 
 Do not add plus signs or “from”. Do not invent service inclusions, hours, availability, guarantees, credentials or testimonials. No braiding or shaving. The founder does not cut clients' natural hair.
 
-Location: Beside King's Square on Kisumu Road, Eldoret Town, Uasin Gishu County, Kenya; supplied directions reference F743+R35 and the owner-provided map pin. Home calls may be arranged across the wider Eldoret Town service area only after confirming exact location, suitability, availability and travel costs.
+Location: Beside King's Square on Kisumu Road, Eldoret Town, Uasin Gishu County, Kenya. The owner-supplied Google Maps link is an orientation reference only; its destination and the shop entrance have not been independently verified. The former F743+R35 Plus Code and QE9 map link are superseded and must not be published as the business destination. Do not invent coordinates or a street address. Home calls, if offered, require confirmation of exact location, suitability, availability and travel costs.
 
-An enquiry does not confirm a booking. Availability, scope and final terms are agreed directly. Manual M-PESA information is for agreed service payments only; verify merchant name and amount before entering a PIN. Never share a PIN or one-time code. No API, STK push, automated verification, checkout or payment-success state. Voluntary Support Us remains separate from service payment.
+An enquiry does not confirm a booking. Availability, scope and final terms are agreed directly. This repository does not publish a verified M-PESA till, paybill, account number or merchant identifier; confirm any payment instructions directly with NAKEBUSEN and verify the displayed recipient and amount before authorising payment. Never share a PIN or one-time code. No API, STK push, automated verification, checkout or payment-success state is implemented or promised. Voluntary Support Us remains separate from service payment.
 
 ## 4. Recommended page architecture
 
@@ -141,7 +141,7 @@ An enquiry does not confirm a booking. Availability, scope and final terms are a
 6. IKAI research, GENJE creative practice and FELOH Corpus/source index.
 
 **Connect section — sole contact directory**
-1. Eldoret location, Plus Code/map pin and directions.
+1. Eldoret locality and owner-supplied Google Maps orientation reference; no unverified Plus Code, coordinates or entrance instructions.
 2. Conditional home-call information.
 3. WhatsApp, phone and email.
 4. Technical and service enquiry routing.

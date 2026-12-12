@@ -110,7 +110,7 @@ Preserve:
 - Retouch & Styling — KES 700.
 - Sisterlocs Retie — KES 1,500.
 - Artificial Locs Installation — KES 3,500.
-- Loc care · Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu · Kenya. F743+R35 is a directions reference, not a street address.
+- Loc care · Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu · Kenya. The owner-supplied Google Maps link is orientation only; exact destination and entrance remain unverified. Former F743+R35 / QE9 references are superseded.
 - No braiding or shaving claims.
 - No unverified address, opening hours, availability, certification or customer outcomes.
 - An enquiry does not confirm a booking.

@@ -30,7 +30,7 @@ The site is the public gateway to one human author's connected body of work. F3L
 7. **GENJE / EXPRESSION:** creative and embodied practice.
 8. **FELOH Corpus:** shared canon, documentation, research provenance and repository index.
 9. **Kiswahili:** optional native radio-control language selection, never the default language; CSS toggles translated content in the skip link, header, main page, footer and floating dock.
-10. **Connect / footer:** NAKEBUSEN business information, M-PESA manual payment instructions, separate voluntary Support Us, source and copyright links.
+10. **Connect / footer:** NAKEBUSEN business information, payment-safety guidance without unverified identifiers, separate voluntary Support Us, source and copyright links.
 
 The four-practice map is an orientation layer, not a replacement for the detailed domain sections or canonical GitHub repositories. The homepage remains one HTML document and retains the three-destination LOCS / DIGITAL / CONNECT dock.
 
@@ -67,10 +67,10 @@ The four-practice map is an orientation layer, not a replacement for the detaile
 - Retouch & Styling — KES 700 (fixed for the listed scope).
 - Sisterlocs Retie — KES 1,500 (fixed for the listed scope).
 - Artificial Locs Installation — fixed at KES 3,500.
-- Location: Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu · Kenya. F743+R35 is a directions reference, not a street-address claim.
+- Location: Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu · Kenya. The owner-supplied Google Maps link is orientation only; exact destination and entrance remain unverified. Former F743+R35 / QE9 references are superseded.
 - No braiding, shaving, invented street address, opening hours, appointment availability, testimonials or credentials.
 - DIGITAL areas are GNU/Linux, computer diagnostics/recovery/maintenance, Wi-Fi/router/LAN, small-office infrastructure, learning-space systems and local-first/reproducible environments where appropriate. They are not guaranteed availability or fixed-price offers.
-- M-PESA Buy Goods Till 3511456; account / merchant name FELIX LWOVA. Confirm service, total and displayed merchant before PIN entry. Never request a PIN or one-time code.
+- This repository does not publish a verified M-PESA till, paybill, account number or merchant identifier. Do not reuse identifiers from older drafts. Confirm any payment instructions directly with NAKEBUSEN and verify the recipient and amount displayed by M-PESA before authorising payment. Never request or share a PIN or one-time code. No payment API, STK push, automated verification or payment-success state is implemented or promised.
 - Support Us is voluntary and separate from service payments.
 - Existing public copyright wording remains unchanged pending its evidence control.
 

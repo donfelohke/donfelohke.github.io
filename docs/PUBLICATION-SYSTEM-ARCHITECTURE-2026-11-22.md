@@ -21,7 +21,7 @@ The public site is a single, deep page at the root URL. It consolidates the mate
 | `#don-feloh` | Don Feloh / human authorship | Founder identity, GRACE · GRIT · GLORY, WARENA, IKAI, GENJE and FELOH Corpus |
 | `#connect` | Contact | Direct NAKEBUSEN contact and source links |
 
-The hero is balanced: the approved headline “Your Beauty ° Your Way.” and loc-care entry point remain prominent while Don Feloh's authorship and the wider practice are visible in the same first-screen hierarchy.
+This document preserves an earlier hero and page-composition proposal. The current public source of truth is `index.html` and [WEBCOPY.md](WEBCOPY.md): NAKEBUSEN loc care leads; WARENA and GENJE remain secondary; IKAI is intentionally absent from the public page. Do not revive the former “Your Beauty ° Your Way.” hero or historical anchor proposals without a new approved decision.
 
 ## 1. NAKEBUSEN — ROOT and commercial practice
 
@@ -29,11 +29,13 @@ NAKEBUSEN is the only live commercial practice. LOCS and DIGITAL are customer-fa
 
 | Service | Public price |
 |---|---:|
-| Retouch & Styling | KES 700+ |
-| Sisterlocs Retie | KES 1,500+ |
+| Retouch & Styling | KES 700 |
+| Sisterlocs Retie | KES 1,500 |
 | Artificial Locs Installation | KES 3,500 |
 
-Location: Loc care · Eldoret Town / Karibu Mdosi · Uasin Gishu · Kenya.
+All three prices are fixed for their listed service scopes. Any work outside an agreed scope must be discussed and separately agreed before proceeding.
+
+Location: **Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu County · Kenya.** The owner-supplied [shared Google Maps link](https://maps.app.goo.gl/wAYL1wGaq2jzgAtz7?g_st=ac) is an orientation reference only; the exact destination and shop entrance remain unverified. Do not use the former F743+R35 Plus Code or QE9 map link as the business destination.
 
 No braiding or shaving. The founder does not cut clients' natural hair. Booking boundary: “An enquiry does not confirm a booking. Availability and final terms are agreed directly.”
 
@@ -84,7 +86,7 @@ Commercial boundary: ONLY NAKEBUSEN TRANSACTS.
 
 ## Reconciled factual controls · 30 November 2026
 
-NAKEBUSEN began in Lodwar, Turkana County, Kenya; its loc-care practice continues in Eldoret. This business-history fact must not be attributed to the founder as personal roots, birthplace or ancestry. Retouch & Styling starts at KES 700+; Sisterlocs Retie starts at KES 1,500+; Artificial Locs Installation is fixed at KES 3,500 without a plus sign. Service descriptions must not promise washing, crochet or other unapproved inclusions. Service enquiry links must identify the selected service and must not imply a confirmed booking.
+NAKEBUSEN began in Lodwar, Turkana County, Kenya; its loc-care practice continues in Eldoret. This business-history fact must not be attributed to the founder as personal roots, birthplace or ancestry. Current approved fixed prices for listed scopes: Retouch & Styling KES 700; Sisterlocs Retie KES 1,500; Artificial Locs Installation KES 3,500. Service descriptions must not promise washing, crochet or other unapproved inclusions. Service enquiry links must identify the selected service and must not imply a confirmed booking.
 
 The current public platform lockup is **NAKEBUSEN · WARENA POWERED** with **GRACE · GRIT · GLORY | GENJE ZA WARENA**, **BEAUTIFUL ROOTS. SOVEREIGN SYSTEMS.** and **@donfelohke · #HisGenjeness**. The older “NAKEBUSEN Locs ° Powered by WARENA” phrase is historical and must not be reinstated as the master lockup.
 

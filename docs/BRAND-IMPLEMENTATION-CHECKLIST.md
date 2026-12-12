@@ -30,10 +30,10 @@ Status meanings: APPROVED = decision approved; IMPLEMENTED = code changed; TESTE
 - [x] The founder does not cut clients' natural hair.
 - [x] An enquiry does not confirm a booking; availability and final terms are agreed directly.
 - [x] Location wording: Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu · Kenya.
-- [x] F743+R35 and the supplied map pin are directions references, not a claim of an independently verified street address.
+- [x] Exclude the former F743+R35 Plus Code and QE9 map pin from public directions; retain the current owner-supplied Maps link as orientation only, with exact destination and entrance unverified.
 - [x] Loc-care home calls are subject to exact-location, suitability, availability and travel-cost confirmation.
 - [x] Digital service capability is scoped per engagement; no unsupported fixed prices, warranties, certifications, uptime or security guarantees.
-- [x] Manual M-PESA details and the voluntary Support Us distinction are preserved; changes require separate merchant-authority verification.
+- [x] Payment safeguards and the voluntary Support Us distinction are preserved; no unverified static payment identifier is published.
 - [x] IKAI's “home” meaning is a founder-approved identity statement, not independent linguistic certification.
 
 ## 3. Architecture and visual system
@@ -103,7 +103,7 @@ Historical design briefs and audit recommendations remain provenance records. Do
 
 - Keep source facts, approved copy, implementation, automated tests, manual verification and deployment as separate states.
 - A price or service-scope change must update the NAKEBUSEN source catalogue, this repository's facts register, service catalogue, website copy and page in one reviewed change set.
-- Do not alter payment details without separate owner verification of merchant authority and payment purpose.
+- Do not publish or alter a payment identifier without fresh, explicit owner verification of merchant authority and payment purpose.
 - Do not introduce checkout, appointment booking, payment automation, tracking, analytics, a JavaScript runtime or third-party runtime without a separate explicit decision and review.
 - Do not delete historical branches or audit records until unique work and provenance have been assessed.
 
