@@ -5,8 +5,9 @@
 
 This repository contains the source for the public, bilingual, text-first static website. The public entry is deliberately **NAKEBUSEN-first**: visitors should quickly understand loc care in Eldoret, see the approved service prices and reach the direct enquiry route.
 
-**NAKEBUSEN · WARENA POWERED**  
+**NAKEBUSEN · Powered by WARENA**  
 **GRACE · GRIT · GLORY**  
+**GENJE ZA WARENA**  
 **BEAUTIFUL ROOTS. SOVEREIGN SYSTEMS.**
 
 ## Public information hierarchy
