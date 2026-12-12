@@ -1,113 +1,77 @@
-# NAKEBUSEN — Service Catalogue
+# NAKEBUSEN — Public Loc-Care Service Catalogue
 
-**Document ID:** NB-SC-01  
-**Version:** M4 · 24 November 2026  
-**Status:** Approved public service baseline  
-**Authority:** NAKEBUSEN source catalogue and owner-approved public facts  
-**Rule:** ONLY NAKEBUSEN TRANSACTS · an enquiry is not a confirmed booking
+**Version:** 1.1 · 12 December 2026  
+**Status:** Current public service baseline  
+**Commercial authority:** NAKEBUSEN  
+**Shared public-facts mirror:** [Public Facts Register](PUBLIC-FACTS-REGISTER.md)  
+**Rule:** **ONLY NAKEBUSEN TRANSACTS.** An enquiry is not a confirmed booking.
 
-## 1. LOCS · CROWN
+## 1. Public identity and operating locality
 
-**Location:** Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu · Kenya  
-**Directions:** [Open the owner-supplied Google Maps location reference](https://maps.app.goo.gl/wAYL1wGaq2jzgAtz7?g_st=ac). The exact destination and shop entrance are not independently verified; contact NAKEBUSEN for the final arrival cue.  
+**NAKEBUSEN · LOCS · ELDORET, KENYA**  
+**Beautiful Roots. Considered Loc Care.**  
+**NAKEBUSEN · WARENA POWERED**
 
-**Primary enquiry:** WhatsApp · **+254 719 635 415**  
-**WhatsApp:** https://wa.me/254719635415  
-**Secondary contact:** +254 719 635 415
+- **Current and sole commercial operating base:** Eldoret Town · Uasin Gishu County · Kenya.
+- **Cultural and business provenance:** Kanamkemer · Lodwar · Turkana County · Kenya. Lodwar is not a current branch.
+- **Directional reference:** Beside King's Square · Kisumu Road · Eldoret Town. The exact building entrance and map pin remain unverified; confirm the final arrival cue directly.
+- **Phone / WhatsApp:** +254 719 635 415 · https://wa.me/254719635415.
+- **Email:** mela9ine@proton.me.
 
-### Approved published prices
+The owner-supplied Google Maps link is an orientation reference only. Do not publish inferred coordinates, a property Plus Code, opening hours or an exact entrance instruction.
 
-| Service | Published price (KES) | Scope note |
+## 2. Approved public loc-care services
+
+| Service | Fixed public price | Scope status |
 |---|---:|---|
-| Retouch & Styling | **700** | Wash, retouch and styling for existing locs; fixed for this listed scope |
-| Sisterlocs Retie | **1,500** | Wash, crochet retie and styling for an established Sisterlocs installation; fixed for this listed scope |
-| Artificial Locs Installation | **3,500** | Fixed mid-back package; required installation materials and installation labour included |
+| Retouch & Styling | **KES 700** | Fixed for the agreed listed service scope |
+| Sisterlocs Retie | **KES 1,500** | Fixed for the agreed listed service scope; maintenance of an established installation |
+| Artificial Locs Installation | **KES 3,500** | Fixed package: finished mid-back length; required installation materials included |
 
-All three prices are fixed for their listed service scopes: Retouch & Styling — KES 700; Sisterlocs Retie — KES 1,500; Artificial Locs Installation — KES 3,500. The Artificial Locs Installation package covers a finished mid-back length and includes required installation materials and installation labour. Longer lengths, non-standard specifications or additional work must be explained, separately priced and approved before work begins. Do not claim washing or styling is included. Do not use plus signs or starting-price wording.
+All three prices are fixed for their listed service scopes. Do not append a plus sign or use “from”, “starting at”, “kuanzia” or equivalent variable-price language.
 
-### Service boundaries
+### Artificial Locs Installation — confirmed package
 
-- Braiding and nail care are available on demand by private enquiry; they are not publicly advertised and have no public prices.
-- Facials and general hair care are private enquiries subject to readiness confirmation; they are not public offers.
-- No shaving.
-- The founder does not cut clients' natural hair.
-- Loc-care home calls may be arranged within the wider Eldoret Town area. Confirm the customer's exact location, service suitability, availability and travel arrangements directly before confirming a visit. No fixed kilometre radius or universal coverage is promised.
-- Do not claim an appointment is confirmed when a WhatsApp enquiry is sent.
-- Use **Sisterlocs Retie** as the canonical public service label. Do not alternate between LOCS Retie, Sisterlocs Retie and Sisterlocks Retie.
-- Do not imply official Sisterlocs certification, affiliation or endorsement unless independently substantiated and expressly approved.
+The KES 3,500 package covers a finished mid-back length and includes the required installation materials. Longer lengths, non-standard specifications or additional work must be explained, separately scoped and approved before proceeding.
 
-### Enquiry boundary
+### Scope discipline for all services
 
-An enquiry does not confirm a booking. Availability and final terms are agreed directly.
+Do not publish unverified inclusions such as wash, detox, repair, extra length, extra count/density, products, installation method or completion time. Confirm the customer's current loc condition and the exact scope before accepting an appointment. Work outside the agreed scope must be explained and separately agreed before it begins.
 
-## Home calls and local coverage
+## 3. Private/on-demand enquiries
 
-NAKEBUSEN accepts enquiries for loc-care home calls within the wider Eldoret Town service area. Customers should share their location so the exact area, service suitability, availability and travel arrangements can be confirmed directly. This is a town-wide service area, not a published fixed-kilometre radius; do not promise every address or an unconfirmed visit.
+Braiding and nail care may be requested by private enquiry, subject to actual readiness, suitability and availability. They are not public headline offers and have no public prices. Do not add them to the homepage service menu or public price cards. Shaving is not offered.
 
-For customers travelling to NAKEBUSEN, use the approved locality: **Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu County · Kenya**. The [owner-supplied shared Google Maps link](https://maps.app.goo.gl/wAYL1wGaq2jzgAtz7?g_st=ac) is an orientation reference only; its exact destination and the shop entrance are not independently verified. The former F743+R35 Plus Code and QE9 map link are superseded and must not be used as the business destination. Do not publish inferred coordinates, street addresses or route directions. Confirm arrival details directly with NAKEBUSEN.
+## 4. Enquiry and booking boundary
 
-## 2. DIGITAL · WARENA
+An enquiry starts a conversation; it does not reserve a time. NAKEBUSEN confirms suitability, service scope, availability, appointment time and arrival instructions directly with the customer. No automated booking, checkout, M-PESA STK push or payment-success verification is implemented or promised.
 
-Practical computing and infrastructure for individuals, homes, businesses and organisations.
+## 5. Off-site requests
 
-### Service areas
+No home-visit service or coverage radius is currently approved for public offer. Do not advertise or imply availability. If a customer asks about an off-site arrangement, treat it only as an enquiry; no visit is confirmed until the operator explicitly approves the specific request and confirms location, suitability, practitioner readiness, availability and any travel terms.
 
-- GNU/Linux installation, administration and troubleshooting.
-- Computer diagnostics, recovery and maintenance.
-- Wi-Fi, router configuration and LAN networking.
-- Small-office servers and infrastructure.
-- Laboratory, classroom and cybercafé systems.
-- Local-first and offline-capable computing environments.
-- Reproducible development environments and systems engineering practice.
+## 6. Payment safety
 
-These are capability areas, not a guarantee that every engagement is immediately available. Confirm capability, location, feasibility and schedule before accepting work.
+This website does not publish a verified M-PESA till, paybill, account number or merchant identifier. Do not copy payment identifiers from older drafts, screenshots or historical records.
 
-### Commercial process
+If NAKEBUSEN provides payment instructions directly after the service and total amount have been agreed:
+- verify the displayed recipient/merchant and amount before authorising payment;
+- never share an M-PESA PIN or one-time code;
+- stop and confirm directly if the displayed details do not match the agreement.
 
-1. Customer describes the problem and desired outcome.
-2. NAKEBUSEN assesses requirements and feasibility.
-3. Scope, deliverables, price and any support terms are agreed.
-4. Work begins only after direct agreement.
+Voluntary support is separate from NAKEBUSEN service payments. Do not assume the service-payment route is a support route.
 
-Technology services are quoted per engagement. Do not publish unsupported fixed prices, warranties, certifications, uptime commitments or security guarantees.
+## 7. Service-source precedence
 
-## 3. Research and identity boundaries
+The [NAKEBUSEN enterprise service catalogue](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/service-catalogue.md) is the controlling source for current service names, prices and scope. This website repository mirrors the approved public facts and copy. Resolve discrepancies against the enterprise source before publication.
 
-- **GENJE ZA WARENA** — creative and embodied practice; not a separate commercial service.
-- **WARENA** — distinct technical capability domain; it does not replace NAKEBUSEN as the customer-facing transaction point.
-- **IKAI** — reflective-computing research / work in progress; not a released product or purchase offer.
-- **FELOH Corpus** — shared knowledge, governance and provenance record; not a fifth practice domain.
+## 8. Change control
 
-## 4. Contact
+Any change to service name, fixed price, scope, location, contact, home-visit policy or payment instruction requires explicit owner approval and coordinated updates to:
+- this catalogue;
+- [Public Facts Register](PUBLIC-FACTS-REGISTER.md);
+- [Website Copy](WEBCOPY.md);
+- `index.html`;
+- regression tests.
 
-- Phone / WhatsApp: +254 719 635 415
-- WhatsApp URI: https://wa.me/254719635415
-- Email: mela9ine@proton.me
-- Location: Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu · Kenya
-- Directions reference: owner-supplied shared Google Maps link as orientation only; exact destination and entrance unverified. Do not publish the former Plus Code or QE9 map link.
-
-Do not invent a street address, business hours, transit stage or map pin.
-
-## 5. Change control
-
-Any price or service-scope change must update this file, PUBLIC-FACTS-REGISTER.md, WEBCOPY.md and the public page in one reviewed change set. The NAKEBUSEN source catalogue is the service-specific source of record. Re-verify public advertisements and profile copy separately.
-
-## NAKEBUSEN business history
-
-NAKEBUSEN began in Lodwar, Turkana County, Kenya. Its loc-care practice continues in Eldoret. This founder-supplied business-history fact is not a statement about the founder's birthplace, ancestry or personal roots.
-
-## 2026-11-30 — Owner-approved private beauty extras policy
-
-The public service catalogue remains LOCS-first and contains only the three approved loc-care entries above. The following policy supersedes older statements that braiding is not offered and older candidate nail-price rows:
-
-- **Braiding:** available on demand by private enquiry; do not advertise publicly or publish a price without a separately approved quote.
-- **Nail care:** available on demand by private enquiry; do not advertise publicly or carry forward historical candidate prices as current prices.
-- **Facials:** private enquiry only; readiness, practitioner competence, products, hygiene controls and suitability must be confirmed before accepting work.
-- **General hair care:** private enquiry only; define the requested work and confirm competence, tools, products, hygiene, availability and price before acceptance.
-
-These extras are not public service-card entries, homepage copy, navigation items, public price lines or promotional claims. Private availability is subject to actual readiness and direct agreement. Do not imply that every treatment is always available.
-
-The public page must not list these extras or use footnotes to advertise them. Internal records may retain the capability policy for enquiry handling.
-
-
-**Owner pricing decision · 2 December 2026:** All three listed prices are fixed for their published service scopes. This supersedes earlier starting-price notation.
+Do not treat a documentation update, source test or successful deployment as proof that the operating fact itself has been verified.

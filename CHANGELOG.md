@@ -1,3 +1,16 @@
+## 2026-12-12 — NAKEBUSEN loc-care brand and public-safety overhaul
+
+- Set the public identity to **NAKEBUSEN · LOCS · ELDORET, KENYA** and the commercial promise to **Beautiful Roots. Considered Loc Care.**
+- Reaffirm **NAKEBUSEN · WARENA POWERED** as a restrained infrastructure attribution; remove the LOCS/DIGITAL dual-service model from the public site.
+- Clarify Kanamkemer/Lodwar as cultural/business provenance and Eldoret as the sole current commercial operating base.
+- Reconcile the public service catalogue to three fixed prices: Retouch & Styling — KES 700; Sisterlocs Retie — KES 1,500; Artificial Locs Installation — KES 3,500.
+- Remove unverified wash/detox/repair inclusions from public descriptions; retain the confirmed Artificial Locs mid-back/materials scope.
+- Expand the customer journey from three generic steps to eight explicit stages.
+- Remove the historical M-PESA merchant identifier from public copy and mark it superseded/unverified in the public-facts evidence register.
+- Update current brand canon, brand manual, webcopy, service catalogue, public facts, navigation, architecture, design standards and acceptance criteria.
+- Preserve static HTML/CSS, no trackers, no remote fonts/CDN, no unnecessary JavaScript and no booking/payment automation.
+- This PR is a source change only; it is not a Pages deployment or live browser QA. Manual mobile, keyboard, screen-reader, human Kiswahili, contrast/reflow and post-deployment review remain release gates.
+
 ## 2026-12-02 — Fixed-price decision and documentation reconciliation
 
 - Record the owner-approved fixed prices for the three public NAKEBUSEN loc-care services: Retouch & Styling — KES 700; Sisterlocs Retie — KES 1,500; Artificial Locs Installation — KES 3,500.

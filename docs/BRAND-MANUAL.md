@@ -1,168 +1,82 @@
-> **Current constitutional alignment — 2026-11-21:** This document is retained as a dated historical baseline. Its earlier enterprise hierarchy and brand architecture are superseded by the four-domain constitution: F3L0H is the overarching human authorship identity; NAKEBUSEN / ROOT, IKAI / MIRROR, GENJE / EXPRESSION and WARENA / CAPABILITY are the four practice domains. **ONLY NAKEBUSEN TRANSACTS.** Use the [F3L0H Sovereign Master Corpus](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-SOVEREIGN-MASTER-CORPUS-2026-11-20.md) for shared architecture, the [Public Facts Register](PUBLIC-FACTS-REGISTER.md) for public factual claims and the [Service Catalogue](SERVICE-CATALOG.md) for current service names and prices. Historical wording below is preserved for provenance, not as current policy.
+# NAKEBUSEN — Visual & Editorial Brand Manual
 
-# NAKEBUSEN Brand Manual
+**Version:** 1.1 · 12 December 2026  
+**Status:** Current design system  
+**Scope:** NAKEBUSEN public loc-care identity and static website.
 
-**Document ID:** NB-BM-01  
-**Version:** M1 · 30 October 2026  
-**Status:** Approved brand specification · implementation verification pending  
-**Brand authority:** @donfelohke  
-**Scope:** NAKEBUSEN public identity, LOCS, DIGITAL, WARENA and related research
+## 1. Brand lockup
 
-## 1. Brand foundation
+**NAKEBUSEN · LOCS · ELDORET, KENYA**  
+**Beautiful Roots. Considered Loc Care.**  
+**NAKEBUSEN · WARENA POWERED**
 
-**Purpose:** Bring professional loc care and practical technology together through human capability, cultural heritage and technical ingenuity.
+The first two lines define the commercial identity. The third is a restrained infrastructure attribution. WARENA is a distinct engineering and infrastructure practice, not a second NAKEBUSEN service category or checkout.
 
-**Positioning:** One grounded enterprise with two clear customer paths: LOCS · CROWN and DIGITAL · WARENA.
+The wider expression **GRACE · GRIT · GLORY** may appear in founder/portfolio context after the customer journey. **Beautiful Roots. Sovereign Systems.** is a wider ecosystem expression, not the NAKEBUSEN loc-care headline.
 
-**Homepage headline:** Beautiful Roots. Sovereign Systems.
+## 2. Colour tokens
 
-**Supporting statement:** Craft, technology and culture rooted in African ingenuity.
-
-**Public introduction:** NAKEBUSEN brings together professional loc care and practical technology services in Eldoret Town, Kenya.
-
-**Tone:** Clear, direct, warm, professional and culturally grounded. Avoid generic luxury language, startup hype and unsupported claims.
-
-## 2. Enterprise architecture
-
-```text
-NAKEBUSEN
-└── GENJE ZA WARENA
-    ├── NAKEBUSEN LOCS · CROWN
-    └── NAKEBUSEN DIGITAL · WARENA
-        ├── WARENA Systems
-        └── IKAI Mirror (Research)
-
-by @donfelohke · #HisGenjeness
-```
-
-**ONLY NAKEBUSEN TRANSACTS.**
-
-- NAKEBUSEN is the parent enterprise and only customer-facing commercial entity.
-- LOCS · CROWN is the loc-care practice.
-- DIGITAL · WARENA is the technical-services practice.
-- GENJE ZA WARENA is the governing identity expression, not a separate commercial division.
-- WARENA Systems is the technical identity within NAKEBUSEN DIGITAL, not a separate checkout destination.
-- IKAI is research, not a released product or a product checkout path.
-
-## 3. Canonical lockup
-
-**NAKEBUSEN Locs ° Powered by WARENA**
-
-Preserve the degree sign `°` exactly. Do not substitute a bullet, middle dot or hyphen.
-
-Supporting signature: `@donfelohke · #HisGenjeness`.
-
-The lockup is typographic. Do not invent or imply an approved emblem or logo asset.
-
-## 4. Colour system
-
-| Name | Hex | Use |
+| Token | Direction | Use |
 |---|---|---|
-| Ink | `#111111` | Primary text and dark surfaces |
-| Ivory | `#F2EFEA` | Light surfaces and text on dark surfaces |
-| Ochre | `#D4AF37` | Accent, rules and highlights |
-| Terracotta | `#E2725B` | Accent and restrained emphasis |
-| Forest | `#033500` | Deep green surfaces |
-| Blue | `#3A6D8C` | Secondary accent and selected interface elements |
+| Foundation | AMOLED black / charcoal | Main canvas, navigation and dark surfaces |
+| Anchor | Forest green | Primary identity accent, panels and selected states |
+| Text | Warm ivory | Main reading text |
+| Secondary | Clay | Editorial emphasis and secondary surfaces |
+| Highlight | Muted ochre | Small emphasis, prices and key labels |
 
-The six colours are the approved brand palette. Alpha transparency may be used for borders and subtle surface separation. Do not introduce unrelated colour families.
+Do not add a generic luxury, Rasta or unrelated palette. Check actual foreground/background contrast; colour alone must not carry meaning.
 
-Colour approval does not establish accessibility. Test actual foreground/background combinations; do not use Ochre or Terracotta as small body text on Ivory unless measured contrast passes.
+## 3. Typography
 
-## 5. Typography
+- **Cormorant Garamond:** editorial headings.
+- **Inter:** body copy and navigation.
+- **JetBrains Mono:** prices, labels and technical metadata.
 
-- Editorial headings: Cormorant Garamond, with Georgia/serif fallback.
-- Body and interface: Inter, with system sans-serif fallback.
-- Technical labels: JetBrains Mono, with system monospace fallback.
+Use licensed local font assets or system fallbacks. No remote font requests, Google Fonts, CDN dependencies or third-party runtime.
 
-No external font CDN. Self-hosted font files may be used only after their files and licences are verified. Until then, use the declared system fallbacks; do not claim that a font is loaded when it is not.
+## 4. Layout and hierarchy
 
-## 6. Text-first graphics policy
+- One-page, mobile-first, static information and enquiry site.
+- First screen: identity, commercial promise, Eldoret context, three fixed prices and WhatsApp enquiry.
+- Service cards: exact name, fixed price, conservative description and service-specific enquiry link.
+- Approach and process: clear scope, human confirmation and eight-stage customer journey.
+- FAQ: fixed prices, scope, enquiry-not-booking, private extras, home visits and photography consent.
+- Visit/contact: Eldoret directional reference with entrance caveat, WhatsApp, phone and email.
+- Founder/GENJE context only after the final NAKEBUSEN enquiry section.
+- IKAI is intentionally absent from the public page.
 
-- Functional interface icons are permitted.
-- Decorative illustrations, unnecessary SVG artwork, ornamental gradients, excessive blur and visual effects are excluded.
-- Genuine LOCS portfolio photography may be used when the work is authentic and the required client permission is recorded.
-- Do not use stock or generated imagery as evidence of client work.
-- Keep the interface readable without decorative media or optional scripts.
-- Avoid unnecessary third-party scripts, tracking and external dependencies.
+## 5. Photography and cultural representation
 
-## 7. Public content
+Use authentic, unfiltered work photography only when separate explicit consent for publication exists. A photo sent for an enquiry is not publication consent. Do not use stock or generated images as proof of client work. Do not retouch loc texture deceptively, infer health conditions or use beauty scoring/face analysis.
 
-### LOCS · CROWN
+Cultural and linguistic claims must be attributed to the current source register and FELOH Corpus. Do not use Turkana vocabulary as decorative pseudo-translation.
 
-Services and approved published prices:
+## 6. Interaction and accessibility
 
-| Service | Published price |
-|---|---:|
-| Retouch & Styling | KES 700 fixed |
-| Sisterlocs Retie | KES 1,500 fixed |
-| Artificial Locs Installation | KES 3,500 fixed |
+- Semantic HTML, one H1, logical headings and landmarks.
+- Skip link, keyboard navigation, visible focus and accessible EN/SW controls.
+- Minimum 44px-class touch targets.
+- Reflow at 320 CSS pixels without horizontal overflow.
+- Respect reduced motion and reduced transparency.
+- Native anchors and links; no fake buttons, forms or dashboards.
+- No runtime JavaScript; CSS-only language selection remains the current implementation.
+- No analytics, trackers, remote fonts or unnecessary external assets.
 
-All three prices are fixed for their listed scopes. Artificial Locs Installation is fixed at KES 3,500. Final scope and any additional costs are agreed directly before work begins. No braiding or shaving. Do not promise unverified home visits or appointment availability.
+## 7. Copy and service presentation
 
-Primary enquiry: WhatsApp. Secondary: telephone.
+Use exact service names and fixed prices:
+- Retouch & Styling — KES 700.
+- Sisterlocs Retie — KES 1,500.
+- Artificial Locs Installation — KES 3,500.
 
-### DIGITAL · WARENA
+Do not use “from”, “starting at”, plus signs or “kuanzia”. Do not claim wash, detox, repair, extra length/count, product, method or duration unless approved in the controlling catalogue. Artificial Locs Installation is mid-back length with required installation materials included.
 
-Approved homepage description:
+Primary CTA: **ENQUIRE ON WHATSAPP**. An enquiry is not a booking.
 
-Practical computing and infrastructure, including GNU/Linux, computer maintenance, networking and locally controlled computing systems. Services are scoped per engagement.
+## 8. Publication and payment boundary
 
-Do not publish unsupported certifications, fixed prices, warranties, service-level agreements, security guarantees or availability claims.
+This website does not publish a verified M-PESA till, paybill, account number or merchant identifier. Payment instructions are confirmed directly after the service and total amount have been agreed. Never request or share a PIN or one-time code. Voluntary support is separate from service payments.
 
-## 8. Philosophy and identity language
+## 9. Maturity labels
 
-**We believe human capability, cultural heritage and technical ingenuity belong together.**
-
-**The root becomes the runtime.**
-
-**GENJE ZA WARENA.**  
-**GENJE = GREATNESS · WARENA = THE POWERFUL.**  
-Distinct authored interpretations; not a literal translation.
-
-The GENJE expression is an adopted brand interpretation, not verified linguistic etymology.
-
-Community value: **Watu ndio mali. Heshima idumu.**
-
-The adopted brand meaning of NAKEBUSEN is “Beautiful” in Turkana, as supplied by the founder; formal linguistic verification remains open. Do not present either interpretation as independently verified linguistic research.
-
-## 9. Founder and attribution
-
-The current public About treatment remains **Felix Lwova — Don Feloh**, provisional. Technical contexts may use Feloh Warena / WARENA where appropriate. Do not globally replace the founder name without a separate confirmation.
-
-Copyright ownership and legal attribution require confirmation before changing the rights-holder statement.
-
-## 10. Accessibility and responsive behaviour
-
-Target WCAG 2.2 AA.
-
-- Semantic landmarks and logical heading hierarchy.
-- One primary H1.
-- Skip-to-content link.
-- Keyboard-operable navigation and controls.
-- Visible focus indicators.
-- Accessible names and expanded states.
-- Contrast testing for actual themes and components.
-- Reflow at 320 CSS px without horizontal scrolling.
-- Reduced-motion support.
-- Correct document language and reviewed Kiswahili copy.
-- Touch targets of approximately 44 × 44 CSS px where practical.
-
-Automated checks do not independently prove WCAG conformance.
-
-## 11. Language
-
-English is the default. Kiswahili is available through the language toggle when the complete translation has been reviewed. Both languages must preserve service scope, prices, contact details and the enquiry-not-booking boundary.
-
-## 12. Change control
-
-The public facts register governs factual claims. The service catalogue governs service scope and prices. The brand canon governs identity and commercial boundaries.
-
-Specification, implementation, testing, verification and deployment are separate states. Do not describe a proposal as a released capability.
-
-**Governing principle:** Beautiful Roots. Sovereign Systems.
-
-
-## Shared master identity — 2026-11-23
-
-DON FELOH is the human author. GRACE → NAKEBUSEN (beauty, heritage, craft, dignity); GRIT → WARENA (freedom, technology, infrastructure); GLORY → GENJE / GENJENESS (creative greatness, expression and excellence). FELOH remains the human author; IKAI is reflective research. Signature: **GENJE ZA WARENA | NAKEBUSEN**. Commercial boundary: **ONLY NAKEBUSEN TRANSACTS.**
+Use proposed, researched, designed, prototyped, tested, deployed and retired accurately. A design specification is not an implementation; source tests are not browser or accessibility verification; a merge is not a production deployment.

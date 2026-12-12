@@ -1,3 +1,5 @@
+> **SUPERSEDED 12 DECEMBER 2026:** Historical technical-service copy. WARENA technical capability is not a NAKEBUSEN public service path. Do not reuse the old DIGITAL offer language. See the current [Brand Canon](BRAND-CANON.md) and [Site Architecture](SITE-ARCHITECTURE.md).
+
 > **Current constitutional alignment — 2026-11-21:** NAKEBUSEN DIGITAL is a NAKEBUSEN customer-service path; WARENA is the distinct CAPABILITY domain that supplies technical capability. WARENA is not a NAKEBUSEN sub-brand or parent. All commercial enquiries, agreements and transactions remain through NAKEBUSEN. See the [F3L0H Sovereign Master Corpus](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-SOVEREIGN-MASTER-CORPUS-2026-11-20.md) and [Public Facts Register](PUBLIC-FACTS-REGISTER.md). The M1 copy below is retained as a historical messaging baseline; its former parent/brand framing is superseded.
 
 # NAKEBUSEN DIGITAL — Technical Copy
