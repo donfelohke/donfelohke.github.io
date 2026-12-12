@@ -43,7 +43,7 @@ This register controls factual claims used on the website and public profiles. I
 | PF-020 | Work outside a listed service scope is explained and agreed separately | F1 | All three listed prices are fixed for their published scopes; obtain approval before additional work |
 | PF-021 | Braiding and nail care may be requested privately/on demand | F1 | Not public headline offers or public prices; confirm readiness, scope and availability directly |
 | PF-022 | Shaving is not offered | F1 | Do not advertise shaving |
-| PF-023 | Loc-care home visits may be arranged in the wider Eldoret Town service area | F1 | Confirm exact location, suitability, availability and travel costs directly; no fixed radius |
+| PF-023 | Loc-care home visits may be arranged in the wider Eldoret Town service area | F5 | Superseded / not approved for publication; do not advertise or imply availability |
 | PF-024 | Artificial Locs Installation package covers finished mid-back length and includes required installation materials | F1 | Confirmed package; longer lengths, non-standard specifications or additional work separately scoped and approved |
 | PF-025 | GNU/Linux, computer maintenance and networking as NAKEBUSEN DIGITAL service areas | F5 | Historical draft only; not a NAKEBUSEN public offer. WARENA technical work is separate |
 | PF-026 | Local-first/offline systems as a NAKEBUSEN customer service | F5 | Do not publish as a NAKEBUSEN service promise; WARENA research must be represented in its own technical context |
@@ -57,13 +57,14 @@ This register controls factual claims used on the website and public profiles. I
 | PF-034 | Payment is due only after the service and total amount are agreed directly with NAKEBUSEN | F1 | This website publishes no verified till/paybill/merchant identifier. Verify recipient and amount before authorising; never request/share a PIN or one-time code |
 | PF-035 | NAKEBUSEN began in Kanamkemer, Lodwar, Turkana County; current operations are in Eldoret Town | F1 | Founder-supplied business-history fact; Lodwar is provenance, not a current branch |
 | PF-036 | Owner-supplied shared Google Maps reference: https://maps.app.goo.gl/wAYL1wGaq2jzgAtz7?g_st=ac | F1 | Orientation only; destination and exact shop entrance not independently verified |
-| PF-037 | Home visits may be arranged across the wider Eldoret Town service area | F1 | Confirm exact location, suitability, availability and travel costs directly |
+| PF-037 | Home visits may be arranged across the wider Eldoret Town service area | F5 | Superseded / not approved for publication; do not advertise or imply availability |
 | PF-038 | Master identity: DON FELOH / @donfelohke · GRACE · GRIT · GLORY · GENJE ZA WARENA | F2 | Canonical wider identity system; see FELOH Corpus |
 | PF-039 | GRACE → NAKEBUSEN; GRIT → WARENA; GLORY → GENJE / GENJENESS | F2 | Current founder-directed pillar mapping; FELOH remains human author and decision-maker |
 | PF-040 | IKAI is a Turkana female name meaning “home” | F2 | Founder-approved identity meaning; internal research context only, not public NAKEBUSEN page copy |
 | PF-041 | Commercial promise: Beautiful Roots. Considered Loc Care. | F2 | Exact current NAKEBUSEN commercial promise |
 | PF-042 | Values: Dignity · Craft · Clarity · Consistency · Integrity | F2 | Current brand values |
 | PF-043 | Contemporary Ng'aturkana text contains `apese nakebusen` | DOCUMENTED | African Storybook (2014), *Ekapolon Kayanja Ka Nakookeng*; exact sentence-level gloss still requires translator/speaker confirmation |
+| PF-044 | No public home-visit service or coverage radius is approved for publication | F2 | Do not advertise or imply availability. Treat off-site requests as enquiries only; any specific arrangement requires separate explicit operator approval and confirmation of location, suitability, practitioner readiness, availability and travel terms |
 
 ## 3. Location status
 
