@@ -211,8 +211,6 @@ h2 em,h3 em{color:var(--clay);font-weight:400}
   .service-card:last-child{grid-column:1/-1;min-height:18rem}
   .section-heading{grid-template-columns:1fr;gap:1rem}
   .booking-panel{grid-template-columns:1fr;gap:.7rem}
-  .digital-panel{grid-template-columns:1fr}
-  .digital-capabilities{border-top:1px solid rgba(243,240,232,.12);border-left:0}
   .connect-grid,.author-grid{grid-template-columns:1fr;gap:1.5rem}
   .author-biography{padding-top:0}
 }
@@ -243,7 +241,6 @@ h2 em,h3 em{color:var(--clay);font-weight:400}
   .service-card,.service-card:last-child{grid-column:auto;min-height:0}
   .service-card h3{margin-top:1.25rem}
   .service-link{padding-top:.8rem}
-  .digital-capabilities ul{grid-template-columns:1fr}
   .research-detail-grid{grid-template-columns:1fr}
   .footer-grid{grid-template-columns:1fr;gap:1.4rem}
   .footer-bottom{flex-direction:column}
@@ -264,7 +261,7 @@ h2 em,h3 em{color:var(--clay);font-weight:400}
   .topbar,.floating-dock{backdrop-filter:none;-webkit-backdrop-filter:none;background:#0B110D}
 }
 @media(forced-colors:active){
-  .button,.service-card,.hero-price-panel,.digital-panel,.research-detail-card{border:1px solid CanvasText}
+
   a:focus-visible,label:focus-visible{outline:2px solid Highlight}
 }
 @media print{
@@ -313,8 +310,6 @@ h2 em,h3 em{color:var(--clay);font-weight:400}
 .service-card-featured:before{display:none}
 .price{letter-spacing:-.075em}
 .booking-panel{border-color:rgba(231,196,119,.22);background:linear-gradient(120deg,#17251B,#101713)}
-.digital-section .section-label{color:var(--ochre)}
-.digital-panel{background:linear-gradient(128deg,#10291D,#183D2C 68%,#1B4834)}
 .contact-list a{transition:padding .18s ease,color .18s ease}
 .contact-list a:hover{padding-inline:.5rem;color:var(--ochre)}
 .floating-dock{border-color:rgba(231,196,119,.3)}
@@ -446,12 +441,6 @@ h2 em,h3 em{color:var(--clay);font-weight:400}
   background:linear-gradient(120deg,rgba(18,48,31,.92),rgba(9,19,12,.98));
   box-shadow:inset 0 1px 0 rgba(255,255,255,.045);
 }
-.digital-panel{
-  border-color:rgba(91,190,125,.3);
-  background:linear-gradient(135deg,#0C291B,#16462F 62%,#0C2418);
-}
-.digital-principle{border-left-color:#61C98B}
-.digital-kicker{color:var(--ochre)}
 .support-terminal{
   border-color:rgba(89,205,132,.42);
   background:linear-gradient(145deg,rgba(13,48,29,.97),rgba(5,17,10,.99));
