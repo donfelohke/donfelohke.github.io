@@ -87,8 +87,8 @@ No. An enquiry starts the conversation. Suitability, scope, availability, timing
 **Can I enquire about braiding or nail care?**  
 These are private/on-demand enquiries, not public headline services or public prices. Availability and suitability must be confirmed directly.
 
-**Can I arrange a home visit?**  
-Loc-care home visits may be arranged within the wider Eldoret Town service area. Confirm exact location, suitability, availability and any travel cost before a visit.
+**Are home visits a published service?**  
+No. Home visits are not an approved public service or standard offer. Treat any off-site request as an enquiry only; a specific arrangement requires explicit operator approval and confirmation of location, suitability, practitioner readiness, availability and any travel terms.
 
 **Can I share a photo of my locs?**  
 Yes, when useful for an enquiry. A photo shared for an enquiry is not permission to publish it. Identifiable client images require separate, explicit permission before publication.
@@ -100,7 +100,7 @@ Yes, when useful for an enquiry. A photo shared for an enquiry is not permission
 **WhatsApp / phone:** +254 719 635 415 · https://wa.me/254719635415  
 **Email:** mela9ine@proton.me
 
-Home visits are by arrangement, subject to location, suitability, availability and travel costs.
+Home visits are not a published standard service. Do not imply availability; any off-site request requires separate explicit operator approval and case-by-case confirmation.
 
 ## 8. Final enquiry — SINKER
 
