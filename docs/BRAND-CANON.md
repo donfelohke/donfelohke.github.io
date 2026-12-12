@@ -1,78 +1,95 @@
-> **Current constitutional alignment — 2026-11-20:** This brand document governs NAKEBUSEN's own public identity and commercial facts, but its old parent-enterprise diagram is superseded. NAKEBUSEN is the **ROOT** domain and only live commercial practice; WARENA is the separate **CAPABILITY** domain; IKAI is **MIRROR**; GENJE is **EXPRESSION**. F3L0H is the overarching authorship identity. See the [F3L0H Sovereign Master Corpus](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-SOVEREIGN-MASTER-CORPUS-2026-11-20.md).
+# NAKEBUSEN — Brand Canon
 
----
+**Document ID:** NB-BC-02  
+**Version:** 1.1 · 12 December 2026  
+**Status:** Current public identity and commercial positioning standard  
+**Authority:** Founder-approved business identity; shared identity definitions remain in FELOH Corpus.
 
-# NAKEBUSEN — Brand Canon · ROOT Domain
+## 1. Primary identity
 
-**Document ID:** NB-BC-01  
-**Version:** M1 · 30 October 2026  
-**Status:** Approved identity baseline
+**NAKEBUSEN · LOCS · ELDORET, KENYA**
 
-## Identity
+**Commercial promise:** **Beautiful Roots. Considered Loc Care.**
 
-**NAKEBUSEN** is the ROOT domain: grounded physical practice, beauty, heritage, craft and enterprise. It is the only live commercial practice and transaction interface.
+**Infrastructure attribution:** **NAKEBUSEN · WARENA POWERED**
 
-**Brand positioning:** Beautiful Roots. Sovereign Systems.  
-**Supporting horizon:** Sovereign Futures may be used as supporting vision language; it does not replace the master positioning. WARENA retains its own line: Freedom Is a System.  
-**Homepage H1:** Your Beauty ° Your Way.  
-**Supporting statement:** Craft, technology and culture rooted in African ingenuity.
+**Values:** Dignity · Craft · Clarity · Consistency · Integrity.
 
-## Exact lockup
+NAKEBUSEN is a specialist loc-care enterprise. It is not a general salon, universal umbrella or public technology-services marketplace.
 
-**NAKEBUSEN Locs ° Powered by WARENA**
+## 2. Origin and operations
 
-Supporting signature: `@donfelohke · #HisGenjeness`.
+- **Cultural and business provenance:** Kanamkemer · Lodwar · Turkana County · Kenya.
+- **Sole current commercial operating base:** Eldoret Town · Uasin Gishu County · Kenya.
+- Lodwar is origin and provenance, not a current branch.
+- The exact Eldoret building entrance and map pin remain unverified; use the directional reference only and confirm the arrival cue directly.
 
-The degree sign `°` is mandatory in the canonical lockup.
+## 3. Domain boundaries
 
-## Four-domain architecture
-
-F3L0H / FELOH WARENA is the overarching human authorship and practice identity. The four practice domains are:
-
-- **NAKEBUSEN / ROOT** — physical practice and only live commercial practice.
-- **IKAI / MIRROR** — reflective-computing research.
-- **GENJE / EXPRESSION** — creative and embodied practice.
-- **WARENA / CAPABILITY** — sovereign infrastructure and systems engineering.
-
-**GENJE NODE** is a WARENA manifestation, not a fifth domain. **ONLY NAKEBUSEN TRANSACTS.**
-
-## Commercial rule
+- **NAKEBUSEN:** specialist loc-care enterprise; owns the customer relationship, service catalogue and transactions.
+- **WARENA:** distinct engineering and infrastructure practice; technical capability and infrastructure attribution, not a second checkout or salon service category.
+- **GENJE ZA WARENA:** creative and embodied expression; not a NAKEBUSEN commercial service.
+- **IKAI:** reflective-computing research / work in progress; intentionally absent from the public NAKEBUSEN page.
+- **FELOH:** human authorship and creative/technical direction.
+- **FELOH Corpus:** shared identity governance, cultural provenance and evidence record.
 
 **ONLY NAKEBUSEN TRANSACTS.**
 
-- LOCS and DIGITAL are the two customer-facing commercial paths.
-- GENJE ZA WARENA is governing intention, not a separate business unit.
-- WARENA Systems is the technical identity within DIGITAL, not a separate checkout.
-- IKAI is research, not a released product.
+## 4. Current public service offer
 
-## Non-negotiables
+| Service | Fixed price |
+|---|---:|
+| Retouch & Styling | KES 700 |
+| Sisterlocs Retie | KES 1,500 |
+| Artificial Locs Installation | KES 3,500 |
 
-1. Human authority remains central.
-2. Cultural heritage and technical ingenuity belong together.
-3. Public claims must be evidence-led.
-4. Published prices must match the current service catalogue; do not describe them as starting prices unless the approved offer changes.
-5. An enquiry is not a confirmed booking.
-6. No braiding or shaving is advertised.
-7. Do not imply unverified availability, street address or opening hours.
-8. Do not describe research or proposals as released products.
-9. Preserve the exact brand lockup.
-10. Distinguish specification from implementation and verification.
+All three prices are fixed for their listed service scopes. Artificial Locs Installation covers a finished mid-back length and includes required installation materials. Do not infer wash, detox, repair, extra length/count, products, method or duration unless the operator confirms the scope.
 
-## Adopted language
+Braiding and nail care are private/on-demand enquiries only; they are not public headline services or public prices. Shaving is not offered.
 
-- NAKEBUSEN is used with the founder-supplied interpretation “Beautiful” in Turkana; formal linguistic verification remains open.
-- GENJE's central authored English interpretation is **GREATNESS**; WARENA's is **THE POWERFUL**. These are distinct authored brand interpretations, not literal translations or interchangeable synonyms. **GENJE ZA WARENA** expresses the creative/technical relationship.
+## 5. Naming and cultural evidence
 
-## Founder
+NAKEBUSEN is a founder-selected, Turkana-rooted name associated with beauty. The exact written form `nakebusen` is attested in contemporary published Ng'aturkana text; Ohta (1989) and Kinyua (2020) document related Turkana beauty vocabulary and personal-name forms. Exact morphology, tone, pronunciation and the sentence-level gloss remain open. Do not claim that `nakebusen`, `nakebusyen` and `Nakabusian` are interchangeable spellings.
 
-Public About treatment: **Felix Lwova — Don Feloh**, provisional. Copyright rights-holder requires separate confirmation.
+See the [NAKEBUSEN name evidence record](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research-briefs/nakebusen-name-exploration-2026-11.md).
 
+## 6. Copy rules
 
-## Current public lockup and precedence — 2026-11-24
+- Lead with **Beautiful Roots. Considered Loc Care.**
+- Lead with loc-care services, fixed prices, agreed scope and the Eldoret operating base.
+- Use “Beautiful Roots. Sovereign Systems.” only as a wider ecosystem expression, not the NAKEBUSEN commercial headline.
+- “Your Beauty ° Your Way” is a historical brand line, not the current commercial promise.
+- Use calm, direct, respectful language. Avoid generic luxury, cheapness, unsupported superlatives, guarantees, medical claims or invented credentials.
+- State that an enquiry is not a booking.
+- Separate service consent, photography consent, publication consent, research consent and follow-up consent.
 
-**NAKEBUSEN · WARENA POWERED**  
-**GRACE · GRIT · GLORY | GENJE ZA WARENA**  
-**BEAUTIFUL ROOTS. SOVEREIGN SYSTEMS.**  
-**@donfelohke · #HisGenjeness**
+## 7. Visual direction
 
-NAKEBUSEN is the primary enterprise and customer-facing commercial identity. WARENA POWERED is a technical-capability endorsement. GENJE ZA WARENA is creative expression, not a separate commercial unit. **ONLY NAKEBUSEN TRANSACTS.** This current lockup supersedes older lockup phrasing in this document where public presentation hierarchy differs. See the [canonical Brand Platform](https://github.com/donfelohke/feloh-corpus/blob/main/docs/NAKEBUSEN-WARENA-BRAND-PLATFORM-2026-11-24.md).
+- AMOLED black / charcoal foundation.
+- Forest green anchor.
+- Warm ivory text.
+- Clay secondary tone.
+- Muted ochre highlights.
+- Cormorant Garamond headings; Inter body; JetBrains Mono labels/prices.
+- No remote fonts/CDN, analytics, tracking, unnecessary JavaScript or decorative stock imagery.
+- Authentic work photography only with separate explicit permission.
+- Accessible contrast, visible keyboard focus, responsive layout and reduced-motion support.
+
+## 8. Prohibited public implications
+
+- No DIGITAL service family under NAKEBUSEN.
+- No public IKAI product or mirror feature.
+- No second checkout, automated booking or payment confirmation.
+- No unverified M-PESA till/paybill/merchant identifier.
+- No invented opening hours, shop entrance, credentials, certifications, testimonials or customer availability.
+- No claim that Lodwar is a current branch.
+
+## 9. Canonical source precedence
+
+- Service names, fixed prices and scope: [NAKEBUSEN Service Catalogue](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/service-catalogue.md).
+- Website public claims: [Public Facts Register](PUBLIC-FACTS-REGISTER.md).
+- Website copy: [WEBCOPY](WEBCOPY.md).
+- Shared identity and etymology evidence: [FELOH Corpus](https://github.com/donfelohke/feloh-corpus).
+- WARENA technical capability: [WARENA repository](https://github.com/donfelohke/WARENA).
+
+A research note, specification, CI result or merged source change does not prove that a service is available, an address is verified or a feature is deployed.
