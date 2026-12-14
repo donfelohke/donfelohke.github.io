@@ -5,6 +5,8 @@
 - Increase language-switch targets to 44px-class sizing and retain the visible keyboard-focus treatment.
 - Correct Kiswahili home-visit copy in the FAQ and Visit section so it matches the approved policy: no published home-visit offer; off-site requests are enquiries only and require explicit operator approval.
 - Add regression tests for bilingual home-visit policy, mobile navigation and language-control accessibility.
+- Consolidate duplicate website validation into the GitHub Pages workflow, preserving PR validation and main-branch deployment in one authoritative path.
+- Pin actions/setup-python to the verified v7.1.0 commit SHA and standardize the test runtime on Python 3.12.
 - Record WCAG 2.2 and Core Web Vitals as validation references; no browser/device, screen-reader, field-performance or live-deployment result is implied by this source change.
 
 ## 2026-12-12 — NAKEBUSEN loc-care brand and public-safety overhaul

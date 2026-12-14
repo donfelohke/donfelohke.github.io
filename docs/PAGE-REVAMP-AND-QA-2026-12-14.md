@@ -50,7 +50,13 @@ No field measurements or Lighthouse/PageSpeed results are claimed in this source
 
 Reference: Google Search Central, *Understanding Core Web Vitals and Google search results*, https://developers.google.com/search/docs/appearance/core-web-vitals
 
-## 5. Automated regression coverage
+## 5. CI workflow consolidation
+
+The website previously ran the same dependency-free Python regression command in three workflows. The two overlapping standalone validation workflows are removed; the GitHub Pages workflow remains the single authoritative path for pull-request validation and main-branch publication. Its validation job still runs on pull requests; deployment remains gated to pushes on the default branch. The Python runtime is standardized to 3.12, and `actions/setup-python` is pinned to the verified v7.1.0 commit SHA.
+
+This reduces duplicated checks without changing the static publication model. The active `protect-main` ruleset was inspected: it contains deletion and non-fast-forward protections only, with no required status-check names that would be orphaned by this consolidation. Legacy branch-protection reads remain unavailable to the integration.
+
+## 6. Automated regression coverage
 
 The source test suite adds assertions for:
 - parity of the English and Kiswahili home-visit policy;
@@ -60,7 +66,7 @@ The source test suite adds assertions for:
 
 The PR workflow result must be checked before marking these tests as passed.
 
-## 6. Outstanding release gates
+## 7. Outstanding release gates
 
 The following remain **PENDING** until evidenced:
 - human Kiswahili editorial review;

@@ -5,7 +5,8 @@ A specification or passing source test is not proof of deployment. This checklis
 
 ## Source validation
 
-- [ ] Pull-request Site checks workflow passes the dependency-free Python regression suite.
+- [ ] GitHub Pages validation job passes the dependency-free Python regression suite on pull requests.
+- [ ] One authoritative GitHub Pages workflow validates pull requests and deploys only from main; no duplicate website validation workflows remain.
 - [ ] One public HTML document; no JavaScript files, scripts or Node dependencies.
 - [ ] Internal anchors and local assets resolve; no duplicate IDs or stale fragment links.
 - [ ] Primary identity: NAKEBUSEN · LOCS · ELDORET, KENYA.
