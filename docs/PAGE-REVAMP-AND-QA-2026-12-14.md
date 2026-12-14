@@ -2,7 +2,7 @@
 
 **Date:** 14 December 2026  
 **Scope:** Public homepage, mobile navigation, language controls, bilingual service-policy copy and release gates.  
-**Status:** SOURCE CHANGE PREPARED · AUTOMATED CHECKS PENDING · LIVE QA NOT YET PERFORMED.
+**Status:** SOURCE CHANGE READY FOR REVIEW · AUTOMATED PR CHECKS PASS · LIVE QA NOT YET PERFORMED.
 
 ## 1. Design intent
 
@@ -64,7 +64,7 @@ The source test suite adds assertions for:
 - all four mobile quick-navigation destinations;
 - keyboard-focus selectors and 44px-class language control sizing.
 
-The PR workflow result must be checked before marking these tests as passed.
+The consolidated GitHub Pages validation job passed on 14 December 2026 for commit `6dcc53d38389db4ef741e527c258109c31c7a9b6`. This is automated source regression validation only; it is not browser, device, screen-reader or deployment verification.
 
 ## 7. Outstanding release gates
 
