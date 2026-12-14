@@ -1,6 +1,6 @@
 # Website Release Checklist
 
-**Updated:** 12 December 2026  
+**Updated:** 14 December 2026  
 A specification or passing source test is not proof of deployment. This checklist follows the repository's GitHub Pages workflow.
 
 ## Source validation
@@ -22,7 +22,9 @@ A specification or passing source test is not proof of deployment. This checklis
 - [ ] No unverified M-PESA till/paybill/merchant identifier appears in HTML, metadata or public copy.
 - [ ] Payment safety wording and voluntary-support separation are accurate.
 - [ ] Enquiry is not represented as a booking.
-- [ ] English/Kiswahili content parity and en_KE / sw_KE social metadata match implementation.
+- [ ] English/Kiswahili content parity includes the same home-visit policy and en_KE / sw_KE social metadata matches implementation.
+- [ ] Language radio controls have accessible labels, visible keyboard focus and 44px-class targets.
+- [ ] Mobile quick navigation reaches Services, Process, Visit and Enquire.
 - [ ] Documentation and sitemap match implementation.
 - [ ] Review the complete diff for accidental changes to customer-facing claims or language parity.
 
@@ -31,7 +33,8 @@ A specification or passing source test is not proof of deployment. This checklis
 - [ ] 320–1440 CSS-pixel responsive review.
 - [ ] Keyboard-only operation and visible focus.
 - [ ] Screen-reader landmarks and heading hierarchy.
-- [ ] Contrast and reduced-motion/transparency review.
+- [ ] Contrast, 320px reflow, text-spacing overrides and reduced-motion/transparency review.
+- [ ] Measure Core Web Vitals at the 75th percentile where field data is available: LCP ≤2.5s, INP ≤200ms, CLS ≤0.1.
 - [ ] WhatsApp, telephone, email and map handoff.
 - [ ] Human Kiswahili review.
 - [ ] Confirm no unapproved checkout, booking, analytics, tracking or third-party runtime.

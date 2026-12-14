@@ -1,3 +1,12 @@
+## 2026-12-14 — Public page experience and bilingual accuracy pass
+
+- Tighten the first-screen hierarchy and vertical rhythm while keeping the approved forest, charcoal, ivory, clay and ochre visual system.
+- Expand the mobile quick-navigation dock to include Visit alongside Services, Process and Enquire.
+- Increase language-switch targets to 44px-class sizing and retain the visible keyboard-focus treatment.
+- Correct Kiswahili home-visit copy in the FAQ and Visit section so it matches the approved policy: no published home-visit offer; off-site requests are enquiries only and require explicit operator approval.
+- Add regression tests for bilingual home-visit policy, mobile navigation and language-control accessibility.
+- Record WCAG 2.2 and Core Web Vitals as validation references; no browser/device, screen-reader, field-performance or live-deployment result is implied by this source change.
+
 ## 2026-12-12 — NAKEBUSEN loc-care brand and public-safety overhaul
 
 - Set the public identity to **NAKEBUSEN · LOCS · ELDORET, KENYA** and the commercial promise to **Beautiful Roots. Considered Loc Care.**

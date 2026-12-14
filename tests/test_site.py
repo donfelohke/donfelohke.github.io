@@ -228,6 +228,30 @@ class PublicationTests(unittest.TestCase):
         self.assertNotIn("installation labour", HTML)
         self.assertNotIn("preferred length and style", HTML)
 
+    def test_swahili_home_visit_policy_matches_english(self):
+        self.assertIn("Home visits are not an approved public service or standard offer.", HTML)
+        self.assertIn("Ziara za nyumbani si huduma ya umma iliyoidhinishwa wala huduma ya kawaida.", HTML)
+        self.assertIn("Ziara za nyumbani si huduma ya kawaida iliyochapishwa.", HTML)
+        self.assertNotIn("Huduma za loc nyumbani zinaweza kupangwa", HTML)
+        self.assertNotIn("Ziara hupangwa kwa makubaliano", HTML)
+
+    def test_mobile_navigation_includes_visit(self):
+        start = HTML.index('<nav class="floating-dock"')
+        end = HTML.index("</nav>", start)
+        dock = HTML[start:end]
+        self.assertEqual(4, dock.count("<a href="))
+        self.assertIn('href="#visit"', dock)
+        self.assertIn("TEMBELEA", dock)
+
+    def test_language_switch_is_keyboard_visible_and_touch_sized(self):
+        self.assertIn('id="language-en"', HTML)
+        self.assertIn('id="language-sw"', HTML)
+        self.assertIn('for="language-en"', HTML)
+        self.assertIn('for="language-sw"', HTML)
+        self.assertIn('#language-en:focus-visible~header label[for=language-en]', CSS)
+        self.assertIn('#language-sw:focus-visible~header label[for=language-sw]', CSS)
+        self.assertIn('min-height:2.75rem', CSS)
+
     def test_primary_navigation_is_customer_first(self):
         for phrase in ("SERVICES", "HOW IT WORKS", "VISIT", "ENQUIRE", "PROCESS"):
             self.assertIn(phrase, HTML)

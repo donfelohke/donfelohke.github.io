@@ -16,6 +16,7 @@ This index routes contributors to the current public facts, commercial copy, des
 - [Accessibility](ACCESSIBILITY.md) — accessibility requirements and test approach.
 - [Quality & Assurance](QUALITY-AND-ASSURANCE-2026-12-03.md) — validation, publication, maintenance and evidence requirements.
 - [Website Audit & Discrepancy Register](WEBSITE-AUDIT-DISCREPANCY-REGISTER.md) — resolved copy/architecture discrepancies and open verification gates.
+- [Public Page Revamp & QA Record · 14 December 2026](PAGE-REVAMP-AND-QA-2026-12-14.md) — source-level design, bilingual accuracy and validation record.
 
 ## Research and evidence
 
