@@ -155,8 +155,8 @@ class PublicationTests(unittest.TestCase):
         self.assertIn("Never share your M-PESA PIN or one-time code.", HTML)
         self.assertIn("This page does not confirm a booking or payment.", HTML)
         self.assertIn('class="support-section support-panel"', HTML)
-        self.assertNotIn('donfelohke@warena:~
-        self.assertIn("support --voluntary", HTML)
+        self.assertNotIn("donfelohke@warena:", HTML)
+        self.assertNotIn("support --voluntary", HTML)
         self.assertIn("Discuss voluntary support", HTML)
         self.assertIn("Voluntary support is separate from NAKEBUSEN service payments", HTML)
         self.assertIn("never assume the service-payment route is the support route.", HTML)
