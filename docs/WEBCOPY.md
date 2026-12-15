@@ -13,7 +13,7 @@
 The full promise remains canonical. The shorter hero headline and supporting lead are a channel-specific expression; they do not supersede the promise.
 
 - **H1 / commercial headline:** Beautiful Roots.  
-- **Hero lead:** Loc care, rooted in skill, individuality and respect.
+- **Hero lead:** Considered loc care, rooted in skill, individuality and respect.
 - **Descriptor:** Specialist loc care · Eldoret, Kenya.
 - **Values:** Dignity · Craft · Clarity · Consistency · Integrity.
 - **Editorial signature:** THE BLACK PEARL · #TheBlackPearl. A NAKEBUSEN signature expressing Black excellence through considered care, skilled hands and self-definition; not a separate service line.
