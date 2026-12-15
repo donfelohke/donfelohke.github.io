@@ -367,5 +367,9 @@ class PublicationTests(unittest.TestCase):
         self.assertIn("Quick navigation / Urambazaji wa haraka", dock)
 
 
+    def test_language_controls_meet_44px_class_target(self):
+        self.assertIn("min-width:2.75rem;min-height:2.75rem", CSS)
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
