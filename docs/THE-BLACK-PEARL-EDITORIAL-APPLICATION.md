@@ -15,9 +15,13 @@ Preferred public lock-up:
 > NAKEBUSEN  
 > THE BLACK PEARL
 
-The loc-care promise remains:
+The primary customer-facing headline is:
 
-> Beautiful Roots. Considered Loc Care.
+> Beautiful Roots.
+
+The supporting hero lead is:
+
+> Loc care, rooted in skill, individuality and respect.
 
 The signature strengthens recognition of NAKEBUSEN; it never replaces the name or obscures the service.
 
@@ -71,4 +75,4 @@ Use the story as supporting brand content, not as a replacement for practical se
 This is a website application note. Cross-channel identity and operating standards belong in the NAKEBUSEN Brand Standards & Operating Manual; service names, prices and scope belong in the NAKEBUSEN Service Catalogue. If this note conflicts with those authorities, the specialist authority prevails.
 
 **NAKEBUSEN · THE BLACK PEARL**  
-**BEAUTIFUL ROOTS. CONSIDERED LOC CARE.**
+**BEAUTIFUL ROOTS.**
