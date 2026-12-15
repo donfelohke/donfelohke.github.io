@@ -1,7 +1,7 @@
 # NAKEBUSEN — Page Design & Copy Implementation Note
 
 **Date:** 15 December 2026  
-**Status:** Implemented on a review branch; not merged or deployment-verified.
+**Status:** Merged to `main` in PR #254; GitHub Pages publication is awaiting deployment verification.
 
 ## Changes
 
@@ -50,7 +50,7 @@ No new fonts, image dependencies, frameworks, JavaScript runtime, analytics, tra
 - Check WhatsApp, phone, email and map destinations on a mobile device.
 - Have a competent Kiswahili speaker review service and home-visit language.
 - Run HTML/CSS validation and Lighthouse; record actual results.
-- Confirm GitHub Pages build/deployment after merge. This PR does not change production.
+- Confirm the GitHub Pages build and deployment from `main`; verify the published page before treating release as complete.
 
 ## Out of scope
 
