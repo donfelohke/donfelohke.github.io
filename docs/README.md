@@ -18,6 +18,8 @@ This index routes contributors to the current public facts, commercial copy, des
 - [Website Audit & Discrepancy Register](WEBSITE-AUDIT-DISCREPANCY-REGISTER.md) — resolved copy/architecture discrepancies and open verification gates.
 - [Public Page Revamp & QA Record · 14 December 2026](PAGE-REVAMP-AND-QA-2026-12-14.md) — source-level design, bilingual accuracy and validation record.
 
+- [The Black Pearl — Editorial Application](THE-BLACK-PEARL-EDITORIAL-APPLICATION.md) — meaning, public copy, visual treatment and boundaries for NAKEBUSEN's signature identity.
+
 ## Research and evidence
 
 - [FELOH Corpus](https://github.com/donfelohke/feloh-corpus) — shared identity, heritage and linguistic evidence.
