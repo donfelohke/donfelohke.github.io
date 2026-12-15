@@ -17,6 +17,8 @@ This index routes contributors to the current public facts, commercial copy, des
 - [Quality & Assurance](QUALITY-AND-ASSURANCE-2026-12-03.md) — validation, publication, maintenance and evidence requirements.
 - [Website Audit & Discrepancy Register](WEBSITE-AUDIT-DISCREPANCY-REGISTER.md) — resolved copy/architecture discrepancies and open verification gates.
 
+- [The Black Pearl — Editorial Application](THE-BLACK-PEARL-EDITORIAL-APPLICATION.md) — meaning, approved copy, visual treatment and boundaries for NAKEBUSEN's signature identity.
+
 ## Research and evidence
 
 - [FELOH Corpus](https://github.com/donfelohke/feloh-corpus) — shared identity, heritage and linguistic evidence.
