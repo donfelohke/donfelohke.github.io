@@ -83,7 +83,7 @@ class PublicationTests(unittest.TestCase):
         ):
             self.assertIn(phrase, HTML)
         self.assertIn('class="brand-sub">THE BLACK PEARL</span>', HTML)
-        self.assertIn("NAKEBUSEN · THE BLACK PEARL", HTML)
+        self.assertIn('class="brand-name">NAKEBUSEN</span>', HTML)
 
     def test_three_public_loc_services_only(self):
         for phrase in ("Retouch &amp; Styling", "Sisterlocs Retie", "Artificial Locs Installation"):
