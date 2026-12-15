@@ -73,6 +73,18 @@ class PublicationTests(unittest.TestCase):
         self.assertNotIn("Your Beauty", HTML)
         self.assertNotIn("Beautiful Roots. Sovereign Systems.", HTML)
 
+    def test_black_pearl_is_nakebusen_editorial_signature(self):
+        for phrase in (
+            "THE BLACK PEARL", "#THEBLACKPEARL",
+            "Beauty in your own right.", "Uzuri kwa namna yako.",
+            "Black excellence", "natural expression", "self-definition",
+            "not a separate service",
+        ):
+            self.assertIn(phrase, HTML)
+        self.assertIn('class="brand-sub">THE BLACK PEARL</span>', HTML)
+        self.assertIn('lang="sw"', HTML)
+        self.assertIn("NAKEBUSEN's editorial signature", HTML)
+
     def test_three_public_loc_services_only(self):
         for phrase in ("Retouch &amp; Styling", "Sisterlocs Retie", "Artificial Locs Installation"):
             self.assertIn(phrase, HTML)
