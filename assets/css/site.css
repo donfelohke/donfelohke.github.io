@@ -686,3 +686,31 @@ h2 em,h3 em{color:var(--clay);font-weight:400}
   .floating-dock{width:calc(100% - .6rem)}
   .floating-dock a{font-size:.52rem}
 }
+
+
+/* 16 December 2026 · The Black Pearl editorial signature */
+.brand-sub{
+  margin-top:.2rem;
+  color:var(--ochre);
+  font:750 .57rem/1.2 var(--mono);
+  letter-spacing:.14em;
+}
+.brand-story-copy .brand-story-title{
+  margin:.25rem 0 .8rem;
+  color:var(--ink);
+  font:500 clamp(2rem,4vw,3.2rem)/1 var(--serif);
+  letter-spacing:-.045em;
+}
+.brand-story-copy .lang-en p,
+.brand-story-copy .lang-sw p{
+  max-width:48rem;
+}
+.brand-story-copy .lang-en p + p,
+.brand-story-copy .lang-sw p + p{
+  margin-top:.8rem;
+  color:var(--muted);
+  font-size:.92rem;
+}
+@media(max-width:600px){
+  .brand-story-copy .brand-story-title{font-size:2.25rem}
+}
