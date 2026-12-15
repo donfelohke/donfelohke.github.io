@@ -194,8 +194,7 @@ class PublicationTests(unittest.TestCase):
 
     def test_brand_and_information_architecture_docs(self):
         for document in (FACTS, CATALOGUE, COPY, NAVIGATION, RELEASE):
-            self.assertNotIn("\
-", document)
+            self.assertNotIn("\\n", document)
         for phrase in (
             "PF-041", "Beautiful Roots. Considered Loc Care.",
             "PF-033", "Value intentionally withheld",
