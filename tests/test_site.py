@@ -249,11 +249,19 @@ class PublicationTests(unittest.TestCase):
         self.assertNotIn("preferred length and style", HTML)
 
     def test_primary_navigation_is_customer_first(self):
-        for phrase in ("SERVICES", "HOW IT WORKS", "VISIT", "ENQUIRE", "CONNECT", "WASILIANA"):
+        for phrase in ("SERVICES", "HOW IT WORKS", "VISIT", "ENQUIRE"):
             self.assertIn(phrase, HTML)
         self.assertIn('href="#visit"', HTML)
         self.assertIn('href="#enquire"', HTML)
-        self.assertNotIn(">PROCESS</span>", HTML)
+
+    def test_mobile_dock_exposes_four_customer_tasks(self):
+        start = HTML.index('<nav class="floating-dock"')
+        end = HTML.index("</nav>", start)
+        dock = HTML[start:end]
+        for fragment in ('href="#services"', 'href="#process"', 'href="#visit"', 'href="#enquire"'):
+            self.assertIn(fragment, dock)
+        self.assertEqual(dock.count("<a "), 4)
+        self.assertIn("Quick navigation / Urambazaji wa haraka", dock)
 
 
     def test_location_and_contact_integrity(self):
@@ -344,11 +352,19 @@ class PublicationTests(unittest.TestCase):
         self.assertNotIn("preferred length and style", HTML)
 
     def test_primary_navigation_is_customer_first(self):
-        for phrase in ("SERVICES", "HOW IT WORKS", "VISIT", "ENQUIRE", "CONNECT", "WASILIANA"):
+        for phrase in ("SERVICES", "HOW IT WORKS", "VISIT", "ENQUIRE"):
             self.assertIn(phrase, HTML)
         self.assertIn('href="#visit"', HTML)
         self.assertIn('href="#enquire"', HTML)
-        self.assertNotIn(">PROCESS</span>", HTML)
+
+    def test_mobile_dock_exposes_four_customer_tasks(self):
+        start = HTML.index('<nav class="floating-dock"')
+        end = HTML.index("</nav>", start)
+        dock = HTML[start:end]
+        for fragment in ('href="#services"', 'href="#process"', 'href="#visit"', 'href="#enquire"'):
+            self.assertIn(fragment, dock)
+        self.assertEqual(dock.count("<a "), 4)
+        self.assertIn("Quick navigation / Urambazaji wa haraka", dock)
 
 
 if __name__ == "__main__":
