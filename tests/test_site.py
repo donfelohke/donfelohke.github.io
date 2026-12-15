@@ -65,7 +65,7 @@ class PublicationTests(unittest.TestCase):
             "WARENA POWERED", "GRACE · GRIT · GLORY",
             "GENJE ZA WARENA", "@donfelohke · #HisGenjeness",
             "DIGNITY · CRAFT · CLARITY · CONSISTENCY · INTEGRITY",
-            "Locs are more than a hairstyle.",
+            "THE BLACK PEARL", "#THEBLACKPEARL",\n            "Black excellence, expressed through", "ROOTED IN LODWAR · OPERATING IN ELDORET",
         ):
             self.assertIn(phrase, HTML)
         self.assertEqual(1, HTML.count("ONLY NAKEBUSEN TRANSACTS."))
@@ -133,7 +133,7 @@ class PublicationTests(unittest.TestCase):
     def test_payment_safety_and_voluntary_support(self):
         for prohibited in ("3511456", "Paybill:"):
             self.assertNotIn(prohibited, HTML)
-        self.assertLessEqual(HTML.count("FELIX LWOVA"), 1)
+        self.assertLessEqual(HTML.count("FELIX LWOVA"), 1)\n        self.assertIn("FOUNDER · @DONFELOHKE", HTML)
         self.assertNotIn("payment-details", HTML)
         self.assertIn("This website does not publish a verified M-PESA till, paybill or merchant identifier.", HTML)
         self.assertIn("Never share your M-PESA PIN or one-time code.", HTML)
@@ -171,7 +171,7 @@ class PublicationTests(unittest.TestCase):
             "prefers-reduced-motion:reduce", "prefers-reduced-transparency:reduce",
             "focus-visible", "min-height:44px", "@media(max-width:760px)",
             "faq-list summary", "faq-cta", "topbar-nav", ".process-grid",
-            ".final-enquiry", "footer-grid", "footer-social-links",
+            ".final-enquiry", "footer-grid", "footer-social-links",\n            ".brand-story-title", "#THEBLACKPEARL",
             "grid-template-columns:repeat(4,minmax(0,1fr))",
             "grid-template-columns:repeat(2,minmax(0,1fr))",
         ):
