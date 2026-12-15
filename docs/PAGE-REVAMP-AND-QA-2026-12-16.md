@@ -2,7 +2,7 @@
 
 **Updated:** 16 December 2026  
 **Scope:** Public homepage, mobile navigation, language controls, bilingual service-policy copy and release gates.  
-**Status:** SOURCE UPDATED · AUTOMATED PR CHECKS PASS · HUMAN QA AND LIVE RELEASE CHECKS PENDING.
+**Status:** SOURCE UPDATED · PR VALIDATION PASSED · PAGES DEPLOYMENT RECORDED · HUMAN / LIVE VISUAL QA PENDING.
 
 ## 1. Design and customer journey
 
@@ -53,7 +53,7 @@ Reference: Google Search Central, *Understanding Core Web Vitals and Google sear
 
 ## 5. Automated validation and workflow governance
 
-The website currently retains its existing pull-request validation workflows. The latest recorded website PR run for the consolidated brand branch passed the static site validation, site checks and GitHub Pages workflow checks. The Pages deployment job was skipped for pull-request validation.
+The website currently retains its existing pull-request validation workflows. The website PR validation passed, and the merged main revision was subsequently deployed by GitHub Pages workflow run [#49669416158](https://github.com/donfelohke/donfelohke.github.io/actions/runs/49669416158). This confirms the workflow reported a successful deployment; it does not establish that every viewport, language state or assistive-technology path has been visually inspected.
 
 A separate proposal in PR #253 sought to remove overlapping validation workflows and consolidate checks into the Pages workflow. That workflow change has **not** been carried into this branch. Keep workflow consolidation as a separately reviewed change; do not remove a workflow or alter deployment triggers as part of a visual/navigation reconciliation.
 
@@ -68,8 +68,8 @@ The following remain **PENDING** until evidenced:
 - manual contrast and focus inspection in rendered browsers;
 - mobile dock usability at 320px and 360px;
 - WhatsApp, telephone, email and map handoff checks;
-- Pages build/deployment result for the merged commit;
-- live URL inspection after deployment;
+- Pages build/deployment result for the merged commit: workflow run #49669416158 succeeded;
+- live URL visual and interaction inspection after deployment;
 - field performance data, if available.
 
 A source diff, successful unit test, merge or Pages workflow dispatch is not proof of live publication or accessibility conformance.
