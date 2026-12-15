@@ -778,3 +778,11 @@ h2 em,h3 em{color:var(--clay);font-weight:400}
   .brand-story.section,.brand-story-mark{border:1px solid CanvasText;background:Canvas;color:CanvasText}
   .brand-story-title,.brand-story-kicker,.brand-story-side{color:CanvasText}
 }
+
+
+/* 16 December 2026 · masthead signature hierarchy */
+.brand-sub{
+  color:var(--ochre);
+  font:750 .57rem/1.2 var(--mono);
+  letter-spacing:.14em;
+}
