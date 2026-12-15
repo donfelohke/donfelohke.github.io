@@ -1,3 +1,11 @@
+## 2026-12-16 — Mobile journey and release QA reconciliation
+
+- Restore the four-destination mobile dock: Services, Process, Visit and Enquire.
+- Align the navigation specification, release checklist and regression coverage with the implemented dock.
+- Add a dated QA record covering bilingual service-policy boundaries, responsive behaviour, accessibility references and pending manual release gates.
+- Keep workflow consolidation from PR #253 separate; no workflow or deployment trigger changes are included in this reconciliation.
+- No merge or production deployment is implied.
+
 ## 2026-12-12 — NAKEBUSEN loc-care brand and public-safety overhaul
 
 - Set the public identity to **NAKEBUSEN · LOCS · ELDORET, KENYA** and the commercial promise to **Beautiful Roots. Considered Loc Care.**
