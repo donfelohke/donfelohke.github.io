@@ -308,7 +308,7 @@ h2 em,h3 em{color:var(--ink);font-weight:400}
 .section-heading{margin-bottom:2.8rem}
 .service-card{transition:transform .2s ease,border-color .2s ease,background .2s ease}
 .service-card:hover{transform:translateY(-3px);border-color:rgba(184,161,123,.38)}
-.service-card-featured:after{content:"CARE WITH PRECISION";align-self:flex-start;order:-1;margin:-.1rem 0 .65rem;color:var(--ochre);font:700 .55rem/1.4 var(--mono);letter-spacing:.12em}
+.service-card-featured:after{content:"CARE WITH PRECISION";align-self:flex-start;order:-1;margin:-.1rem 0 .65rem;color:var(--ink);font:700 .55rem/1.4 var(--mono);letter-spacing:.12em}
 .service-card-featured:before{display:none}
 .price{letter-spacing:-.075em}
 .booking-panel{border-color:rgba(184,161,123,.22);background:linear-gradient(120deg,#284638,rgba(233,228,216,.055))}
@@ -366,7 +366,7 @@ h2 em,h3 em{color:var(--ink);font-weight:400}
 .support-terminal .support-action{
   min-height:44px;display:inline-flex;align-items:center;justify-content:center;
   margin:.65rem 0 0;padding:.68rem .9rem;border:1px solid rgba(184,161,123,.42);
-  border-radius:.65rem;background:rgba(184,161,123,.1);color:var(--ochre);
+  border-radius:.65rem;background:rgba(184,161,123,.1);color:var(--ink);
   text-decoration:none;transition:background-color .18s ease,border-color .18s ease;
 }
 .support-terminal .support-action:hover,.support-terminal .support-action:focus-visible{
@@ -709,7 +709,7 @@ h2 em,h3 em{color:var(--ink);font-weight:400}
 }
 .brand-story-copy{max-width:58rem}
 .brand-story-kicker{
-  color:var(--ochre);
+  color:var(--ink);
   font:800 .65rem/1.5 var(--mono);
   letter-spacing:.15em;
 }
@@ -739,7 +739,7 @@ h2 em,h3 em{color:var(--ink);font-weight:400}
   display:flex;
   flex-direction:column;
   gap:.55rem;
-  color:var(--ochre);
+  color:var(--ink);
   font:800 .62rem/1.4 var(--mono);
   letter-spacing:.15em;
 }
