@@ -256,15 +256,6 @@ class PublicationTests(unittest.TestCase):
         self.assertNotIn(">PROCESS</span>", HTML)
 
 
-if __name__ == "__main__":
-    unittest.main(verbosity=2)
-, HTML)
-        self.assertNotIn('support --voluntary', HTML)
-        self.assertIn("support --voluntary", HTML)
-        self.assertIn("Discuss voluntary support", HTML)
-        self.assertIn("Voluntary support is separate from NAKEBUSEN service payments", HTML)
-        self.assertIn("never assume the service-payment route is the support route.", HTML)
-
     def test_location_and_contact_integrity(self):
         for phrase in (
             "Beside King's Square", "Kisumu Road", "Eldoret Town",
