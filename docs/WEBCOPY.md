@@ -11,7 +11,8 @@
 - **H1 / commercial promise:** Beautiful Roots. Considered Loc Care.
 - **Descriptor:** Specialist loc care · Eldoret, Kenya.
 - **Values:** Dignity · Craft · Clarity · Consistency · Integrity.
-- **Editorial signature:** THE BLACK PEARL · #TheBlackPearl. A NAKEBUSEN signature expressing Black excellence through considered care, skilled hands and self-definition; not a separate service line.\n- **Supporting editorial line:** Black excellence, expressed through considered care, skilled hands and self-definition.
+- **Editorial signature:** THE BLACK PEARL · #TheBlackPearl. A NAKEBUSEN signature expressing Black excellence through considered care, skilled hands and self-definition; not a separate service line.
+- **Supporting editorial line:** Black excellence, expressed through considered care, skilled hands and self-definition.
 - **Primary CTA:** ENQUIRE ON WHATSAPP.
 - **Secondary CTA:** View services & prices.
 - **Operating base:** Eldoret Town · Uasin Gishu County · Kenya.
