@@ -68,7 +68,7 @@ a:focus-visible,label:focus-visible,summary:focus-visible{
 .topbar-right{display:flex;align-items:center;gap:1rem}
 .author-mark{color:var(--muted);font:.6rem/1.2 var(--mono);letter-spacing:.035em}
 .language-switch{display:flex;gap:.15rem;margin:0;padding:.13rem;border:1px solid var(--line-strong);border-radius:999px}
-.language-switch label{min-width:2.45rem;min-height:2.45rem;display:grid;place-items:center;border-radius:999px;color:var(--muted);font:750 .65rem/1 var(--mono);cursor:pointer}
+.language-switch label{min-width:2.75rem;min-height:2.75rem;display:grid;place-items:center;border-radius:999px;color:var(--muted);font:750 .65rem/1 var(--mono);cursor:pointer}
 #language-en:checked~header label[for=language-en],#language-sw:checked~header label[for=language-sw]{background:var(--ink);color:var(--bg)}
 #language-en:focus-visible~header label[for=language-en],#language-sw:focus-visible~header label[for=language-sw]{outline:3px solid var(--ochre);outline-offset:3px}
 
