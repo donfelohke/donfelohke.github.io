@@ -19,9 +19,11 @@ The primary customer-facing headline is:
 
 > Beautiful Roots.
 
-The supporting hero lead is:
+The canonical brand promise remains **Beautiful Roots. Considered Loc Care.** The website may express it through the shorter hero hierarchy:
 
-> Loc care, rooted in skill, individuality and respect.
+> Beautiful Roots.
+>
+> Considered loc care, rooted in skill, individuality and respect.
 
 The signature strengthens recognition of NAKEBUSEN; it never replaces the name or obscures the service.
 
