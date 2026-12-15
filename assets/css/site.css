@@ -666,3 +666,115 @@ h2 em,h3 em{color:var(--clay);font-weight:400}
 .process-grid p{max-width:30ch}
 @media(max-width:1024px){.process-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.process-grid{grid-template-columns:1fr;gap:.7rem}.process-grid li{min-height:0;padding:1.1rem}.process-grid h3{margin:.75rem 0 .35rem}}
+
+
+/* THE BLACK PEARL · #THEBLACKPEARL · NAKEBUSEN signature system · 16 December 2026
+   Editorial identity, not a separate service line or luxury sub-brand. */
+.brand-story.section{
+  position:relative;
+  overflow:hidden;
+  border-block:1px solid rgba(233,198,110,.34);
+  background:
+    radial-gradient(ellipse at 88% 48%,rgba(233,198,110,.12),transparent 31%),
+    radial-gradient(ellipse at 8% 50%,rgba(23,74,52,.48),transparent 38%),
+    linear-gradient(105deg,#080D09 0%,#101C14 52%,#080D09 100%);
+}
+.brand-story.section:before,
+.brand-story.section:after{
+  content:"";
+  position:absolute;
+  pointer-events:none;
+  border:1px solid rgba(233,198,110,.12);
+  border-radius:50%;
+  width:clamp(15rem,32vw,30rem);
+  aspect-ratio:1;
+  right:clamp(-11rem,-10vw,-4rem);
+  top:50%;
+  transform:translateY(-50%);
+}
+.brand-story.section:after{
+  width:clamp(11rem,23vw,22rem);
+  right:clamp(-7rem,-6vw,-2rem);
+  border-color:rgba(233,198,110,.2);
+}
+.brand-story-inner{
+  position:relative;
+  z-index:1;
+  min-height:clamp(21rem,32vw,29rem);
+  grid-template-columns:minmax(3.5rem,.24fr) minmax(0,1.7fr) minmax(5rem,.35fr);
+  align-items:center;
+  gap:clamp(1rem,3vw,2.5rem);
+}
+.brand-story-copy{max-width:58rem}
+.brand-story-kicker{
+  color:var(--ochre);
+  font:800 .65rem/1.5 var(--mono);
+  letter-spacing:.15em;
+}
+.brand-story-title{
+  margin:.65rem 0 .45rem;
+  color:var(--ink);
+  font:500 clamp(2.8rem,7vw,6.2rem)/.88 var(--serif);
+  letter-spacing:-.055em;
+}
+.brand-story-copy p:not(.brand-story-kicker){
+  max-width:24ch;
+  margin:.8rem 0 1.2rem;
+  color:var(--muted);
+  font:500 clamp(1.35rem,2.8vw,2.15rem)/1.12 var(--serif);
+  letter-spacing:-.02em;
+}
+.brand-story-copy p em{color:var(--ochre);font-style:italic}
+.brand-story-location{
+  display:inline-flex;
+  color:var(--soft);
+  font:750 .61rem/1.6 var(--mono);
+  letter-spacing:.1em;
+}
+.brand-story-side{
+  position:relative;
+  z-index:1;
+  display:flex;
+  flex-direction:column;
+  gap:.55rem;
+  color:var(--ochre);
+  font:800 .62rem/1.4 var(--mono);
+  letter-spacing:.15em;
+}
+.brand-story-mark{
+  position:relative;
+  border:1px solid rgba(233,198,110,.38);
+  border-radius:50%;
+  background:radial-gradient(circle at 36% 30%,rgba(233,198,110,.2),rgba(8,11,9,.2) 64%);
+  box-shadow:0 0 0 .65rem rgba(233,198,110,.035),0 0 3rem rgba(233,198,110,.08);
+}
+.service-card{
+  transition:border-color .18s ease,background-color .18s ease;
+}
+.service-card:hover{
+  border-color:rgba(233,198,110,.48);
+}
+@media(max-width:760px){
+  .brand-story-inner{
+    min-height:0;
+    grid-template-columns:3.5rem minmax(0,1fr);
+    padding-block:3.5rem;
+  }
+  .brand-story-copy{min-width:0}
+  .brand-story-title{font-size:clamp(2.6rem,12vw,4.5rem)}
+  .brand-story-side{
+    grid-column:2;
+    flex-direction:row;
+    flex-wrap:wrap;
+    gap:.65rem 1rem;
+  }
+  .brand-story-mark{width:3.4rem;height:3.4rem}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .service-card{transition:none}
+}
+@media(forced-colors:active){
+  .brand-story.section,.brand-story-mark{border:1px solid CanvasText;background:Canvas;color:CanvasText}
+  .brand-story-title,.brand-story-kicker,.brand-story-side{color:CanvasText}
+}

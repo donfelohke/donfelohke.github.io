@@ -1,6 +1,6 @@
 # NAKEBUSEN — Navigation & Information Structure
 
-**Version:** 1.2 · 15 December 2026
+**Version:** 1.3 · 16 December 2026
 
 ## Primary navigation
 
@@ -24,12 +24,13 @@ The dock prioritises three mobile tasks: compare the service offer, find contact
 1. Masthead: NAKEBUSEN · LOCS · ELDORET, KENYA; language control.
 2. Hero: Beautiful Roots. Considered Loc Care.; fixed-price summary; WhatsApp CTA.
 3. Services: Retouch & Styling, Sisterlocs Retie, Artificial Locs Installation.
-4. Approach: dignity, craft, clarity, consistency and integrity.
-5. Process: Discover → Enquire → Agree → Care.
-6. FAQ: prices, scope, enquiry-not-booking, private extras, home-visit boundary, photo consent and Lodwar provenance.
-7. Visit & Contact: Eldoret directional reference, WhatsApp, phone and email.
-8. Final enquiry CTA.
-9. Founder and GENJE context; footer payment safeguards and attribution.
+4. Signature: THE BLACK PEARL · #TheBlackPearl — NAKEBUSEN editorial identity, not a separate service line.
+5. Approach: dignity, craft, clarity, consistency and integrity.
+6. Process: Discover → Enquire → Agree → Care.
+7. FAQ: prices, scope, enquiry-not-booking, private extras, home-visit boundary, photo consent and Lodwar provenance.
+8. Visit & Contact: Eldoret directional reference, WhatsApp, phone and email.
+9. Final enquiry CTA.
+10. Founder and GENJE context; footer payment safeguards and attribution.
 
 ## Navigation and content constraints
 

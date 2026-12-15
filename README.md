@@ -40,7 +40,7 @@ The NAKEBUSEN service catalogue is the controlling record for service names, pri
 - No framework or application runtime dependency.
 - No analytics, tracking, remote fonts, CDN dependency or unapproved third-party assets.
 - Keep the page fast, readable and accessible; core content must not depend on third-party runtime requests or remote assets.
-- Preserve the text-first character and concise four-stage customer journey.
+- Preserve the text-first character, concise four-stage customer journey and restrained THE BLACK PEARL signature; it is not a separate service line.
 - Do not publish unverified directions, prices, availability or claims.
 - Do not introduce IKAI as a public-facing service or expose private research as a public offer.
 - No booking engine, checkout, QR code, M-PESA API, STK push or automated payment-success claim.
