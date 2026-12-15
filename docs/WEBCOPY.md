@@ -3,11 +3,14 @@
 **Updated:** 15 December 2026  
 **Publication model:** One static, text-first page · English default / Kiswahili alternate  
 **Primary identity:** NAKEBUSEN · LOCS · ELDORET, KENYA  
-**Commercial headline:** Beautiful Roots.  
-**Hero lead:** Loc care, rooted in skill, individuality and respect.  
+**Canonical brand promise:** Beautiful Roots. Considered Loc Care.  
+**Website hero:** Beautiful Roots.  
+**Hero lead:** Considered loc care, rooted in skill, individuality and respect.  
 **Technical attribution:** NAKEBUSEN · WARENA POWERED
 
 ## 1. Brand hierarchy
+
+The full promise remains canonical. The shorter hero headline and supporting lead are a channel-specific expression; they do not supersede the promise.
 
 - **H1 / commercial headline:** Beautiful Roots.  
 - **Hero lead:** Loc care, rooted in skill, individuality and respect.
@@ -26,7 +29,7 @@ NAKEBUSEN is a specialist loc-care enterprise, not a universal umbrella or a pub
 
 **Eyebrow:** NAKEBUSEN · LOCS · ELDORET, KENYA  
 **H1:** Beautiful Roots.  
-**Hero lead:** Loc care, rooted in skill, individuality and respect.  
+**Hero lead:** Considered loc care, rooted in skill, individuality and respect.  
 **Proposition:** Specialist loc care in Eldoret: Retouch & Styling, Sisterlocs Retie and Artificial Locs Installation.  
 **Support:** Three fixed-price services. Clear scope. Respectful care. Enquire directly; we confirm suitability, availability and appointment details with you.  
 **Primary CTA:** ENQUIRE ON WHATSAPP  
@@ -34,7 +37,7 @@ NAKEBUSEN is a specialist loc-care enterprise, not a universal umbrella or a pub
 **Location:** Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu County, Kenya. The exact entrance is not verified; confirm the final arrival cue directly.
 
 **Kiswahili H1:** Mizizi mizuri.  
-**Kiswahili hero lead:** Utunzaji wa loc unaozingatia ufundi, upekee na heshima.  
+**Kiswahili hero lead:** Utunzaji wa loc kwa umakini, unaozingatia ufundi, upekee na heshima.  
 **Kiswahili proposition:** Huduma maalumu za loc Eldoret: Retouch & Styling, Sisterlocs Retie na uwekaji wa Artificial Locs.  
 **Kiswahili support:** Huduma tatu zenye bei zisizobadilika. Wigo wa kazi uko wazi. Wasiliana nasi; tutathibitisha kufaa kwa huduma, upatikanaji na maelezo ya miadi moja kwa moja.  
 **Kiswahili CTA:** ULIZA KUPITIA WHATSAPP.  
