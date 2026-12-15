@@ -201,8 +201,8 @@ class PublicationTests(unittest.TestCase):
         self.assertFalse((ROOT / "package.json").exists())
         self.assertEqual(1, len(re.findall(r"(?m)^:root\s*\{", CSS)))
         for token in (
-            "--bg:#080B09", "--forest:#174A34", "--forest-2:#0C2B1D",
-            "--clay:#E7A17E", "--ochre:#E9C66E", "--action:#E9BE58",
+            "--bg:#171A18", "--forest:#284638", "--forest-2:#171A18",
+            "--ink:#E9E4D8", "--clay:#A66F4E", "--ochre:#B8A17B", "--action:#E9E4D8",
         ):
             self.assertIn(token, CSS)
 
