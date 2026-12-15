@@ -369,6 +369,8 @@ class PublicationTests(unittest.TestCase):
 
     def test_language_controls_meet_44px_class_target(self):
         self.assertIn("min-width:2.75rem;min-height:2.75rem", CSS)
+        mobile = CSS[CSS.index("@media(max-width:600px)") :]
+        self.assertIn(".language-switch label{min-width:2.75rem;min-height:2.75rem}", mobile)
 
 
 if __name__ == "__main__":
