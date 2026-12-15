@@ -1,6 +1,6 @@
 # NAKEBUSEN — Navigation & Information Structure
 
-**Version:** 1.3 · 16 December 2026
+**Version:** 1.4 · 16 December 2026
 
 ## Primary navigation
 
@@ -14,10 +14,11 @@
 ## Mobile dock
 
 - Services → `#services`
-- Connect → `#visit`
+- Process → `#process`
+- Visit → `#visit`
 - Enquire → `#enquire`
 
-The dock prioritises three mobile tasks: compare the service offer, find contact/location details, and start an enquiry. The full process remains available through the primary navigation and page content.
+The four-item dock exposes the core customer journey without hiding the visit/location route. Labels remain concise and bilingual at narrow viewport widths.
 
 ## Page hierarchy
 
