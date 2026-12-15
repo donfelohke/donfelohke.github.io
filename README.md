@@ -6,8 +6,8 @@
 This repository contains the source for the public, bilingual, text-first static website. The public entry is deliberately **NAKEBUSEN-first**: visitors should understand specialist loc care in Eldoret, see the three fixed prices and reach the direct enquiry route.
 
 **NAKEBUSEN · LOCS · ELDORET, KENYA**  
-**BEAUTIFUL ROOTS.**  
-*Loc care, rooted in skill, individuality and respect.*  
+**BEAUTIFUL ROOTS. CONSIDERED LOC CARE.**  
+*Considered loc care, rooted in skill, individuality and respect.*  
 **NAKEBUSEN · THE BLACK PEARL**  
 **NAKEBUSEN · WARENA POWERED**
 
