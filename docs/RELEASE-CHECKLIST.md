@@ -17,7 +17,9 @@ A specification or passing source test is not proof of deployment. This checklis
 - [ ] Artificial Locs Installation is described as mid-back length with required materials included.
 - [ ] No unconfirmed wash, detox, repair, extra length/count, method or completion-time claim.
 - [ ] Braiding/nail care are private/on-demand enquiries, not public service cards.
-- [ ] No public DIGITAL service section or IKAI mention.\n- [ ] THE BLACK PEARL is presented only as a NAKEBUSEN editorial signature, not a separate offer or unsupported luxury claim.\n- [ ] Lodwar is stated as provenance; Eldoret remains the sole current operating base.
+- [ ] No public DIGITAL service section or IKAI mention.
+- [ ] THE BLACK PEARL is presented only as a NAKEBUSEN editorial signature, not a separate offer or unsupported luxury claim.
+- [ ] Lodwar is stated as provenance; Eldoret remains the sole current operating base.
 - [ ] Public prices, location and contacts match the facts register and enterprise source catalogue.
 - [ ] No unverified M-PESA till/paybill/merchant identifier appears in HTML, metadata or public copy.
 - [ ] Payment safety wording and voluntary-support separation are accurate.
