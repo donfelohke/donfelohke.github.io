@@ -99,15 +99,17 @@ class PublicationTests(unittest.TestCase):
         self.assertNotIn("wash, crochet retie", HTML.lower())
         self.assertIn("Is washing, detox or repair included?", HTML)
 
-    def test_eight_stage_customer_journey(self):
+    def test_four_stage_customer_journey(self):
         start = HTML.index('<ol class="process-grid">')
         end = HTML.index("</ol>", start)
         process = HTML[start:end]
-        self.assertEqual(8, process.count("<li>"))
-        for phrase in ("Discover.", "Enquire.", "Assess.", "Agree.", "Book.", "Deliver.", "Aftercare.", "Return &amp; Refer."):
+        self.assertEqual(4, process.count("<li>"))
+        for phrase in ("Discover.", "Enquire.", "Agree.", "Care."):
             self.assertIn(phrase, process)
-        self.assertIn("EIGHT CLEAR STAGES", HTML)
-        self.assertIn("An enquiry starts a conversation; it is not a booking.", process)
+        self.assertIn("FOUR CLEAR STAGES", HTML)
+        self.assertIn("An enquiry is not a booking.", process)
+        self.assertIn("availability, timing and the agreed price", process)
+        self.assertIn("Extra work needs your approval.", process)
 
     def test_faq_and_customer_trust(self):
         self.assertEqual(16, HTML.count("<details>"))
@@ -202,7 +204,7 @@ class PublicationTests(unittest.TestCase):
             "mid-back length", "materials included",
         ):
             self.assertIn(phrase, CATALOGUE)
-        self.assertIn("eight stages", COPY)
+        self.assertIn("four stages", COPY)
         for anchor in ("#services", "#process", "#visit", "#enquire"):
             self.assertIn(anchor, NAVIGATION)
         self.assertIn("No unverified M-PESA till/paybill/merchant identifier appears", RELEASE)
@@ -229,8 +231,11 @@ class PublicationTests(unittest.TestCase):
         self.assertNotIn("preferred length and style", HTML)
 
     def test_primary_navigation_is_customer_first(self):
-        for phrase in ("SERVICES", "HOW IT WORKS", "VISIT", "ENQUIRE", "PROCESS"):
+        for phrase in ("SERVICES", "HOW IT WORKS", "VISIT", "ENQUIRE", "CONNECT", "WASILIANA"):
             self.assertIn(phrase, HTML)
+        self.assertIn('href="#visit"', HTML)
+        self.assertIn('href="#enquire"', HTML)
+        self.assertNotIn(">PROCESS</span>", HTML)
 
 
 if __name__ == "__main__":
