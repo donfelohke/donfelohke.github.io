@@ -11,11 +11,14 @@ This index routes contributors to the current public facts, commercial copy, des
 - [Brand Manual](BRAND-MANUAL.md) — colour, typography, photography, accessibility and visual rules.
 - [Website Design Standards](WEB-DESIGN-STANDARDS.md) — responsive, accessibility, performance and interaction requirements.
 - [Navigation Structure](NAV-STRUCTURE.md) and [Site Architecture](SITE-ARCHITECTURE.md) — current page hierarchy and static implementation boundaries.
+- [Public Page Revamp & QA Record](PAGE-REVAMP-AND-QA-2026-12-16.md) — dated responsive, bilingual policy and accessibility review; outstanding manual release gates.
 - [Website Acceptance Checklist](WEBSITE-ACCEPTANCE-CHECKLIST.md) and [Release Checklist](RELEASE-CHECKLIST.md) — validation and publication gates.
 - [Content Governance](CONTENT-GOVERNANCE.md) — source precedence, approval and publication control.
 - [Accessibility](ACCESSIBILITY.md) — accessibility requirements and test approach.
 - [Quality & Assurance](QUALITY-AND-ASSURANCE-2026-12-03.md) — validation, publication, maintenance and evidence requirements.
 - [Website Audit & Discrepancy Register](WEBSITE-AUDIT-DISCREPANCY-REGISTER.md) — resolved copy/architecture discrepancies and open verification gates.
+
+- [The Black Pearl — Editorial Application](THE-BLACK-PEARL-EDITORIAL-APPLICATION.md) — meaning, approved copy, visual treatment and boundaries for NAKEBUSEN's signature identity.
 
 ## Research and evidence
 

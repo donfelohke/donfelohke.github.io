@@ -7,6 +7,8 @@ This repository contains the source for the public, bilingual, text-first static
 
 **NAKEBUSEN · LOCS · ELDORET, KENYA**  
 **BEAUTIFUL ROOTS. CONSIDERED LOC CARE.**  
+*Considered loc care, rooted in skill, individuality and respect.*  
+**NAKEBUSEN · THE BLACK PEARL**  
 **NAKEBUSEN · WARENA POWERED**
 
 **Values:** Dignity · Craft · Clarity · Consistency · Integrity.
@@ -60,4 +62,5 @@ The NAKEBUSEN service catalogue is the controlling record for service names, pri
 ---
 
 **NAKEBUSEN · WARENA POWERED**  
-**BEAUTIFUL ROOTS. CONSIDERED LOC CARE.**
+**BEAUTIFUL ROOTS.**  
+*Loc care, rooted in skill, individuality and respect.*

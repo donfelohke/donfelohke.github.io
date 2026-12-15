@@ -3,12 +3,17 @@
 **Updated:** 15 December 2026  
 **Publication model:** One static, text-first page · English default / Kiswahili alternate  
 **Primary identity:** NAKEBUSEN · LOCS · ELDORET, KENYA  
-**Commercial promise:** Beautiful Roots. Considered Loc Care.  
+**Canonical brand promise:** Beautiful Roots. Considered Loc Care.  
+**Website hero:** Beautiful Roots.  
+**Hero lead:** Considered loc care, rooted in skill, individuality and respect.  
 **Technical attribution:** NAKEBUSEN · WARENA POWERED
 
 ## 1. Brand hierarchy
 
-- **H1 / commercial promise:** Beautiful Roots. Considered Loc Care.
+The full promise remains canonical. The shorter hero headline and supporting lead are a channel-specific expression; they do not supersede the promise.
+
+- **H1 / commercial headline:** Beautiful Roots.  
+- **Hero lead:** Considered loc care, rooted in skill, individuality and respect.
 - **Descriptor:** Specialist loc care · Eldoret, Kenya.
 - **Values:** Dignity · Craft · Clarity · Consistency · Integrity.
 - **Editorial signature:** THE BLACK PEARL · #TheBlackPearl. A NAKEBUSEN signature expressing Black excellence through considered care, skilled hands and self-definition; not a separate service line.
@@ -23,14 +28,16 @@ NAKEBUSEN is a specialist loc-care enterprise, not a universal umbrella or a pub
 ## 2. Hero — HOOK
 
 **Eyebrow:** NAKEBUSEN · LOCS · ELDORET, KENYA  
-**H1:** Beautiful Roots. Considered Loc Care.  
+**H1:** Beautiful Roots.  
+**Hero lead:** Considered loc care, rooted in skill, individuality and respect.  
 **Proposition:** Specialist loc care in Eldoret: Retouch & Styling, Sisterlocs Retie and Artificial Locs Installation.  
 **Support:** Three fixed-price services. Clear scope. Respectful care. Enquire directly; we confirm suitability, availability and appointment details with you.  
 **Primary CTA:** ENQUIRE ON WHATSAPP  
 **Secondary CTA:** View services & prices  
 **Location:** Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu County, Kenya. The exact entrance is not verified; confirm the final arrival cue directly.
 
-**Kiswahili H1:** Mizizi mizuri. Utunzaji wa loc kwa umakini.  
+**Kiswahili H1:** Mizizi mizuri.  
+**Kiswahili hero lead:** Utunzaji wa loc kwa umakini, unaozingatia ufundi, upekee na heshima.  
 **Kiswahili proposition:** Huduma maalumu za loc Eldoret: Retouch & Styling, Sisterlocs Retie na uwekaji wa Artificial Locs.  
 **Kiswahili support:** Huduma tatu zenye bei zisizobadilika. Wigo wa kazi uko wazi. Wasiliana nasi; tutathibitisha kufaa kwa huduma, upatikanaji na maelezo ya miadi moja kwa moja.  
 **Kiswahili CTA:** ULIZA KUPITIA WHATSAPP.  

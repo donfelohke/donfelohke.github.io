@@ -61,7 +61,7 @@ This register controls factual claims used on the website and public profiles. I
 | PF-038 | Master identity: DON FELOH / @donfelohke · GRACE · GRIT · GLORY · GENJE ZA WARENA | F2 | Canonical wider identity system; see FELOH Corpus |
 | PF-039 | GRACE → NAKEBUSEN; GRIT → WARENA; GLORY → GENJE / GENJENESS | F2 | Current founder-directed pillar mapping; FELOH remains human author and decision-maker |
 | PF-040 | IKAI is a Turkana female name meaning “home” | F2 | Founder-approved identity meaning; internal research context only, not public NAKEBUSEN page copy |
-| PF-041 | Commercial promise: Beautiful Roots. Considered Loc Care. | F2 | Exact current NAKEBUSEN commercial promise |
+| PF-041 | Brand promise: Beautiful Roots. Considered Loc Care.; website H1: Beautiful Roots.; supporting hero lead: Considered loc care, rooted in skill, individuality and respect. | F2 | Canonical promise retained; website headline/lead are a channel-specific expression; THE BLACK PEARL remains the editorial signature |
 | PF-042 | Values: Dignity · Craft · Clarity · Consistency · Integrity | F2 | Current brand values |
 | PF-043 | Contemporary Ng'aturkana text contains `apese nakebusen` | DOCUMENTED | African Storybook (2014), *Ekapolon Kayanja Ka Nakookeng*; exact sentence-level gloss still requires translator/speaker confirmation |
 | PF-044 | No public home-visit service or coverage radius is approved for publication | F2 | Do not advertise or imply availability. Treat off-site requests as enquiries only; any specific arrangement requires separate explicit operator approval and confirmation of location, suitability, practitioner readiness, availability and travel terms |
@@ -106,7 +106,7 @@ The public location line may remain **Beside King's Square · Kisumu Road · Eld
 ### 12 December 2026 — commercial and evidence reconciliation
 
 - NAKEBUSEN public identity narrowed to specialist loc care.
-- Current promise changed to **Beautiful Roots. Considered Loc Care.**
+- Homepage expression refined to **Beautiful Roots.** with the supporting lead **Considered loc care, rooted in skill, individuality and respect.** The canonical promise remains **Beautiful Roots. Considered Loc Care.**
 - WARENA confirmed as a distinct engineering/infrastructure practice, not a NAKEBUSEN public service path.
 - Lodwar/Kanamkemer clarified as provenance; Eldoret as the sole current operating base.
 - Fixed prices retained: KES 700, KES 1,500 and KES 3,500.

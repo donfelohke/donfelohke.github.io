@@ -56,12 +56,13 @@ class PublicationTests(unittest.TestCase):
         self.assertIn('property="og:locale" content="en_KE"', HTML)
         self.assertIn('property="og:locale:alternate" content="sw_KE"', HTML)
         self.assertIn('name="author" content="Don Feloh · @donfelohke"', HTML)
-        self.assertIn("Beautiful Roots. Considered Loc Care.", HTML)
+        self.assertIn("Beautiful roots.", HTML)
+        self.assertIn("Considered loc care, rooted in skill, individuality and respect.", HTML)
 
     def test_current_brand_hierarchy(self):
         for phrase in (
             "NAKEBUSEN", "NAKEBUSEN · LOCS · ELDORET, KENYA",
-            "Beautiful Roots.", "Considered loc care.",
+            "Beautiful roots.", "Considered loc care, rooted in skill, individuality and respect.",
             "WARENA POWERED", "GRACE · GRIT · GLORY",
             "GENJE ZA WARENA", "@donfelohke · #HisGenjeness",
             "DIGNITY · CRAFT · CLARITY · CONSISTENCY · INTEGRITY",
@@ -73,6 +74,19 @@ class PublicationTests(unittest.TestCase):
         self.assertNotIn("IKAI", HTML)
         self.assertNotIn("Your Beauty", HTML)
         self.assertNotIn("Beautiful Roots. Sovereign Systems.", HTML)
+
+    def test_black_pearl_is_nakebusen_editorial_signature(self):
+        for phrase in (
+            "THE BLACK PEARL", "#THEBLACKPEARL",
+            "NAKEBUSEN's editorial signature",
+            "not a separate service", "Black excellence",
+            "natural expression", "self-definition",
+        ):
+            self.assertIn(phrase, HTML)
+        self.assertIn('class="brand-sub">THE BLACK PEARL</span>', HTML)
+        self.assertIn('class="brand-name">NAKEBUSEN</span>', HTML)
+        self.assertIn("Beautiful roots.", HTML)
+        self.assertIn("Considered loc care, rooted in skill, individuality and respect.", HTML)
 
     def test_three_public_loc_services_only(self):
         for phrase in ("Retouch &amp; Styling", "Sisterlocs Retie", "Artificial Locs Installation"):
@@ -140,8 +154,9 @@ class PublicationTests(unittest.TestCase):
         self.assertIn("This website does not publish a verified M-PESA till, paybill or merchant identifier.", HTML)
         self.assertIn("Never share your M-PESA PIN or one-time code.", HTML)
         self.assertIn("This page does not confirm a booking or payment.", HTML)
-        self.assertIn('class="support-section support-terminal"', HTML)
-        self.assertIn("support --voluntary", HTML)
+        self.assertIn('class="support-section support-panel"', HTML)
+        self.assertNotIn("donfelohke@warena:", HTML)
+        self.assertNotIn("support --voluntary", HTML)
         self.assertIn("Discuss voluntary support", HTML)
         self.assertIn("Voluntary support is separate from NAKEBUSEN service payments", HTML)
         self.assertIn("never assume the service-payment route is the support route.", HTML)
@@ -187,8 +202,8 @@ class PublicationTests(unittest.TestCase):
         self.assertFalse((ROOT / "package.json").exists())
         self.assertEqual(1, len(re.findall(r"(?m)^:root\s*\{", CSS)))
         for token in (
-            "--bg:#080B09", "--forest:#174A34", "--forest-2:#0C2B1D",
-            "--clay:#E7A17E", "--ochre:#E9C66E", "--action:#E9BE58",
+            "--bg:#171A18", "--forest:#284638", "--forest-2:#171A18",
+            "--ink:#E9E4D8", "--clay:#A66F4E", "--ochre:#B8A17B", "--action:#E9E4D8",
         ):
             self.assertIn(token, CSS)
 
@@ -196,7 +211,7 @@ class PublicationTests(unittest.TestCase):
         for document in (FACTS, CATALOGUE, COPY, NAVIGATION, RELEASE):
             self.assertNotIn("\\n", document)
         for phrase in (
-            "PF-041", "Beautiful Roots. Considered Loc Care.",
+            "PF-041", "Beautiful Roots.", "Considered loc care, rooted in skill, individuality and respect.",
             "PF-033", "Value intentionally withheld",
             "nakebusen", "Ohta", "African Storybook", "Kinyua",
         ):
@@ -234,11 +249,126 @@ class PublicationTests(unittest.TestCase):
         self.assertNotIn("preferred length and style", HTML)
 
     def test_primary_navigation_is_customer_first(self):
-        for phrase in ("SERVICES", "HOW IT WORKS", "VISIT", "ENQUIRE", "CONNECT", "WASILIANA"):
+        for phrase in ("SERVICES", "HOW IT WORKS", "VISIT", "ENQUIRE"):
             self.assertIn(phrase, HTML)
         self.assertIn('href="#visit"', HTML)
         self.assertIn('href="#enquire"', HTML)
-        self.assertNotIn(">PROCESS</span>", HTML)
+
+    def test_mobile_dock_exposes_four_customer_tasks(self):
+        start = HTML.index('<nav class="floating-dock"')
+        end = HTML.index("</nav>", start)
+        dock = HTML[start:end]
+        for fragment in ('href="#services"', 'href="#process"', 'href="#visit"', 'href="#enquire"'):
+            self.assertIn(fragment, dock)
+        self.assertEqual(dock.count("<a "), 4)
+        self.assertIn("Quick navigation / Urambazaji wa haraka", dock)
+
+
+    def test_location_and_contact_integrity(self):
+        for phrase in (
+            "Beside King's Square", "Kisumu Road", "Eldoret Town",
+            "exact entrance directly", "wAYL1wGaq2jzgAtz7",
+            "+254 719 635 415", "tel:+254719635415",
+            "https://wa.me/254719635415", "mailto:mela9ine@proton.me",
+            "Uasin Gishu County, Kenya",
+        ):
+            self.assertIn(phrase, HTML)
+        for obsolete in ("QE9MTjQAUSx4DXGe6", "F743+R35", "F753+3C"):
+            self.assertNotIn(obsolete, HTML)
+
+    def test_navigation_fragments_resolve(self):
+        ids = self.parser.ids
+        self.assertEqual(len(ids), len(set(ids)))
+        for href in self.parser.hrefs:
+            if href.startswith("#"):
+                self.assertIn(href[1:], ids, f"Unresolved fragment: {href}")
+        for anchor in ('href="#services"', 'href="#process"', 'href="#visit"', 'href="#enquire"'):
+            self.assertIn(anchor, HTML)
+        self.assertNotIn('href="#code"', HTML)
+
+    def test_responsive_accessible_static_design(self):
+        for phrase in (
+            "prefers-reduced-motion:reduce", "prefers-reduced-transparency:reduce",
+            "focus-visible", "min-height:44px", "@media(max-width:760px)",
+            "faq-list summary", "faq-cta", "topbar-nav", ".process-grid",
+            ".final-enquiry", "footer-grid", "footer-social-links",
+            ".brand-story-title", "#THEBLACKPEARL",
+            "grid-template-columns:repeat(4,minmax(0,1fr))",
+            "grid-template-columns:repeat(2,minmax(0,1fr))",
+        ):
+            self.assertIn(phrase, CSS)
+        self.assertNotIn(".digital-section", CSS)
+        self.assertNotIn(".digital-panel", CSS)
+        self.assertNotIn("fonts.googleapis.com", CSS)
+        self.assertNotIn("@import", CSS)
+        self.assertNotIn("googletagmanager", CSS.lower())
+        self.assertFalse((ROOT / "package.json").exists())
+        self.assertEqual(1, len(re.findall(r"(?m)^:root\s*\{", CSS)))
+        for token in (
+            "--bg:#171A18", "--forest:#284638", "--forest-2:#171A18",
+            "--ink:#E9E4D8", "--clay:#A66F4E", "--ochre:#B8A17B", "--action:#E9E4D8",
+        ):
+            self.assertIn(token, CSS)
+
+    def test_brand_and_information_architecture_docs(self):
+        for document in (FACTS, CATALOGUE, COPY, NAVIGATION, RELEASE):
+            self.assertNotIn("\\n", document)
+        for phrase in (
+            "PF-041", "Beautiful Roots.", "Considered loc care, rooted in skill, individuality and respect.",
+            "PF-033", "Value intentionally withheld",
+            "nakebusen", "Ohta", "African Storybook", "Kinyua",
+        ):
+            self.assertIn(phrase, FACTS)
+        for phrase in (
+            "KES 700", "KES 1,500", "KES 3,500",
+            "does not publish a verified M-PESA till",
+            "mid-back length", "materials included",
+        ):
+            self.assertIn(phrase, CATALOGUE)
+        self.assertIn("four stages", COPY)
+        for anchor in ("#services", "#process", "#visit", "#enquire"):
+            self.assertIn(anchor, NAVIGATION)
+        self.assertIn("No unverified M-PESA till/paybill/merchant identifier appears", RELEASE)
+
+    def test_public_facts_register_is_well_formed(self):
+        fact_ids = re.findall(r"(?m)^\| PF-(\d{3}) \|", FACTS)
+        self.assertEqual(len(fact_ids), len(set(fact_ids)))
+        self.assertEqual(list(range(1, len(fact_ids) + 1)), [int(value) for value in fact_ids])
+        self.assertNotIn("3511456", FACTS)
+        self.assertIn("PF-043", FACTS)
+
+    def test_artificial_locs_package_is_exact_and_bilingual(self):
+        for phrase in (
+            "finished mid-back length",
+            "Required installation materials are included.",
+            "Longer lengths, non-standard specifications or additional work",
+            "urefu wa mwisho hadi mgongoni katikati",
+            "vifaa vinavyohitajika kwa uwekaji",
+            "The fixed KES 3,500 package covers a finished mid-back length",
+            "Kifurushi kisichobadilika cha KES 3,500",
+        ):
+            self.assertIn(phrase, HTML)
+        self.assertNotIn("installation labour", HTML)
+        self.assertNotIn("preferred length and style", HTML)
+
+    def test_primary_navigation_is_customer_first(self):
+        for phrase in ("SERVICES", "HOW IT WORKS", "VISIT", "ENQUIRE"):
+            self.assertIn(phrase, HTML)
+        self.assertIn('href="#visit"', HTML)
+        self.assertIn('href="#enquire"', HTML)
+
+    def test_mobile_dock_exposes_four_customer_tasks(self):
+        start = HTML.index('<nav class="floating-dock"')
+        end = HTML.index("</nav>", start)
+        dock = HTML[start:end]
+        for fragment in ('href="#services"', 'href="#process"', 'href="#visit"', 'href="#enquire"'):
+            self.assertIn(fragment, dock)
+        self.assertEqual(dock.count("<a "), 4)
+        self.assertIn("Quick navigation / Urambazaji wa haraka", dock)
+
+
+    def test_language_controls_meet_44px_class_target(self):
+        self.assertIn("min-width:2.75rem;min-height:2.75rem", CSS)
 
 
 if __name__ == "__main__":
