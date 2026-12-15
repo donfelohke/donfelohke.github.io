@@ -9,7 +9,7 @@
   --panel-3:rgba(233,228,216,.10);
   --ink:#E9E4D8;
   --muted:rgba(233,228,216,.78);
-  --soft:rgba(233,228,216,.58);
+  --soft:rgba(233,228,216,.72);
   --line:rgba(233,228,216,.17);
   --line-strong:rgba(233,228,216,.25);
   --forest:#284638;
@@ -89,7 +89,7 @@ a:focus-visible,label:focus-visible,summary:focus-visible{
 }
 .hero .eyebrow,.hero .aside-index{color:var(--ink)}
 .hero h1{max-width:10ch;margin:1.15rem 0 .75rem;color:var(--ink);font:500 clamp(4.1rem,9.5vw,8.4rem)/.86 var(--serif);letter-spacing:-.075em}
-.hero h1 em{color:var(--clay);font-style:normal}
+.hero h1 em{color:var(--ink);font-style:normal}
 .hero-proposition{max-width:40rem;margin:1.4rem 0 .35rem;color:var(--ink);font:500 clamp(1.35rem,2.5vw,1.9rem)/1.2 var(--serif)}
 .hero-intro{max-width:40rem;margin:.65rem 0 0;color:rgba(233,228,216,.78);font-size:.9rem}
 .hero-actions{display:flex;align-items:center;flex-wrap:wrap;gap:.85rem 1.4rem;margin-top:1.8rem}
@@ -106,7 +106,7 @@ a:focus-visible,label:focus-visible,summary:focus-visible{
   box-shadow:0 24px 58px rgba(0,0,0,.24),inset 0 1px 0 rgba(255,255,255,.08)
 }
 .hero-price-panel h2{margin:.8rem 0 1.2rem;color:var(--ink);font:500 clamp(2.5rem,4.5vw,3.7rem)/.92 var(--serif);letter-spacing:-.055em}
-.hero-price-panel h2 em{color:var(--ochre)}
+.hero-price-panel h2 em{color:var(--ink)}
 .hero-price-list{margin:0;border-top:1px solid var(--line-strong);border-bottom:1px solid var(--line-strong)}
 .hero-price-list>div{display:flex;align-items:baseline;justify-content:space-between;gap:.8rem;padding:.78rem 0}
 .hero-price-list>div+div{border-top:1px solid var(--line)}
@@ -128,7 +128,7 @@ a:focus-visible,label:focus-visible,summary:focus-visible{
 .section-note{color:var(--soft);font-size:.58rem}
 .section-heading{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(16rem,.8fr);gap:2rem;align-items:end;margin:0 0 2.5rem}
 h2{margin:.3rem 0 0;font:500 clamp(3rem,6.5vw,5.8rem)/.91 var(--serif);letter-spacing:-.065em}
-h2 em,h3 em{color:var(--clay);font-weight:400}
+h2 em,h3 em{color:var(--ink);font-weight:400}
 .section-heading p{max-width:37rem;margin:0;color:var(--muted);font-size:.9rem}
 
 /* Service cards and enquiry boundary */
