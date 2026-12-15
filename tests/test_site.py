@@ -62,7 +62,7 @@ class PublicationTests(unittest.TestCase):
     def test_current_brand_hierarchy(self):
         for phrase in (
             "NAKEBUSEN", "NAKEBUSEN · LOCS · ELDORET, KENYA",
-            "Beautiful roots.", "Loc care, rooted in skill, individuality and respect.",
+            "Beautiful roots.", "Considered loc care, rooted in skill, individuality and respect.",
             "WARENA POWERED", "GRACE · GRIT · GLORY",
             "GENJE ZA WARENA", "@donfelohke · #HisGenjeness",
             "DIGNITY · CRAFT · CLARITY · CONSISTENCY · INTEGRITY",
@@ -86,7 +86,7 @@ class PublicationTests(unittest.TestCase):
         self.assertIn('class="brand-sub">THE BLACK PEARL</span>', HTML)
         self.assertIn('class="brand-name">NAKEBUSEN</span>', HTML)
         self.assertIn("Beautiful roots.", HTML)
-        self.assertIn("Loc care, rooted in skill, individuality and respect.", HTML)
+        self.assertIn("Considered loc care, rooted in skill, individuality and respect.", HTML)
 
     def test_three_public_loc_services_only(self):
         for phrase in ("Retouch &amp; Styling", "Sisterlocs Retie", "Artificial Locs Installation"):
@@ -210,7 +210,7 @@ class PublicationTests(unittest.TestCase):
         for document in (FACTS, CATALOGUE, COPY, NAVIGATION, RELEASE):
             self.assertNotIn("\\n", document)
         for phrase in (
-            "PF-041", "Beautiful Roots.", "Loc care, rooted in skill, individuality and respect.",
+            "PF-041", "Beautiful Roots.", "Considered loc care, rooted in skill, individuality and respect.",
             "PF-033", "Value intentionally withheld",
             "nakebusen", "Ohta", "African Storybook", "Kinyua",
         ):
