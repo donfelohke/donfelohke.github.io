@@ -5,13 +5,14 @@ A specification or passing source test is not proof of deployment. This checklis
 
 ## Source validation
 
-- [ ] Pull-request Site checks workflow passes the dependency-free Python regression suite.
+- [ ] Pull-request validation workflows pass the dependency-free Python regression suite.
 - [ ] One public HTML document; no JavaScript files, scripts or Node dependencies.
 - [ ] Internal anchors and local assets resolve; no duplicate IDs or stale fragment links.
 - [ ] Primary identity: NAKEBUSEN · LOCS · ELDORET, KENYA.
 - [ ] Commercial promise: Beautiful Roots. Considered Loc Care.
 - [ ] WARENA attribution: NAKEBUSEN · WARENA POWERED.
 - [ ] Navigation follows SERVICES → PROCESS → VISIT → ENQUIRE.
+- [ ] Mobile quick-navigation dock exposes all four destinations: Services, Process, Visit and Enquire.
 - [ ] Page order follows hero → services → approach → four-stage customer journey → FAQ → visit → enquiry → founder/GENJE context.
 - [ ] Exactly three public service cards with fixed prices: KES 700, KES 1,500 and KES 3,500.
 - [ ] Artificial Locs Installation is described as mid-back length with required materials included.
@@ -33,7 +34,8 @@ A specification or passing source test is not proof of deployment. This checklis
 - [ ] 320–1440 CSS-pixel responsive review.
 - [ ] Keyboard-only operation and visible focus.
 - [ ] Screen-reader landmarks and heading hierarchy.
-- [ ] Contrast and reduced-motion/transparency review.
+- [ ] Contrast, 320px reflow, text-spacing overrides and reduced-motion/transparency review.
+- [ ] Verify mobile dock labels, touch targets and spacing at 320px and 360px widths.
 - [ ] WhatsApp, telephone, email and map handoff.
 - [ ] Human Kiswahili review.
 - [ ] Confirm no unapproved checkout, booking, analytics, tracking or third-party runtime.
