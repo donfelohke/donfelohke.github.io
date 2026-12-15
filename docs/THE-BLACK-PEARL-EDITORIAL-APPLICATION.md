@@ -68,7 +68,7 @@ Use the story as supporting brand content, not as a replacement for practical se
 
 ## 7. Source precedence
 
-This is a website application note. Cross-channel identity and operating standards belong in the NAKEBUSEN Brand Standards & Operating Manual; service names, prices and scope belong in the NAKEBUSEN Service Catalogue. If this note conflicts with those authorities, the specialist authority prevails.
+This is a website application note. Cross-channel identity and operating standards belong in the [NAKEBUSEN Brand Standards & Operating Manual](https://github.com/donfelohke/NAKEBUSEN/pull/67), currently under review; service names, prices and scope belong in the NAKEBUSEN Service Catalogue. If this note conflicts with those authorities, the specialist authority prevails.
 
 **NAKEBUSEN · THE BLACK PEARL**  
 **BEAUTIFUL ROOTS. CONSIDERED LOC CARE.**
