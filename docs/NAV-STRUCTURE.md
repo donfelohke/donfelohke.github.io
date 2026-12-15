@@ -1,6 +1,6 @@
 # NAKEBUSEN — Navigation & Information Structure
 
-**Version:** 1.2 · 15 December 2026
+**Version:** 1.3 · 16 December 2026
 
 ## Primary navigation
 
