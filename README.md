@@ -7,6 +7,7 @@ This repository contains the source for the public, bilingual, text-first static
 
 **NAKEBUSEN · LOCS · ELDORET, KENYA**  
 **BEAUTIFUL ROOTS. CONSIDERED LOC CARE.**  
+**NAKEBUSEN · THE BLACK PEARL**  
 **NAKEBUSEN · WARENA POWERED**
 
 **Values:** Dignity · Craft · Clarity · Consistency · Integrity.
