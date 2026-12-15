@@ -11,7 +11,7 @@ This index routes contributors to the current public facts, commercial copy, des
 - [Brand Manual](BRAND-MANUAL.md) — colour, typography, photography, accessibility and visual rules.
 - [Website Design Standards](WEB-DESIGN-STANDARDS.md) — responsive, accessibility, performance and interaction requirements.
 - [Navigation Structure](NAV-STRUCTURE.md) and [Site Architecture](SITE-ARCHITECTURE.md) — current page hierarchy and static implementation boundaries.
-- [Public Page Revamp & QA Record](PAGE-REVAMP-AND-QA-2026-12-14.md) — dated responsive, bilingual policy and accessibility review; outstanding manual release gates.
+- [Public Page Revamp & QA Record](PAGE-REVAMP-AND-QA-2026-12-16.md) — dated responsive, bilingual policy and accessibility review; outstanding manual release gates.
 - [Website Acceptance Checklist](WEBSITE-ACCEPTANCE-CHECKLIST.md) and [Release Checklist](RELEASE-CHECKLIST.md) — validation and publication gates.
 - [Content Governance](CONTENT-GOVERNANCE.md) — source precedence, approval and publication control.
 - [Accessibility](ACCESSIBILITY.md) — accessibility requirements and test approach.
