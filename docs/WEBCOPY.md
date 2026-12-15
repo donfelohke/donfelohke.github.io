@@ -1,6 +1,6 @@
 # NAKEBUSEN — Approved Website Copy
 
-**Updated:** 12 December 2026  
+**Updated:** 15 December 2026  
 **Publication model:** One static, text-first page · English default / Kiswahili alternate  
 **Primary identity:** NAKEBUSEN · LOCS · ELDORET, KENYA  
 **Commercial promise:** Beautiful Roots. Considered Loc Care.  
@@ -59,16 +59,14 @@ The fixed KES 3,500 package covers a finished mid-back length and includes the r
 
 NAKEBUSEN's approach is grounded in careful craft, transparent agreements, respectful care and consistency.
 
-## 5. Customer journey — eight stages
+## 5. Customer journey — four stages
 
-1. **Discover** — understand the loc-care offer, prices and Eldoret operating base.
-2. **Enquire** — send a WhatsApp message; an enquiry is not a booking.
-3. **Assess** — describe current loc condition and last maintenance; share a photo only if useful.
-4. **Agree** — confirm suitability, exact scope, fixed listed price and any separately requested work.
-5. **Book** — a person confirms availability, time and arrival instructions.
-6. **Deliver** — work is performed within the agreed scope; changes require approval.
-7. **Aftercare** — receive relevant, non-medical aftercare guidance.
-8. **Return & Refer** — optional feedback and future contact without pressure or assumed marketing consent.
+The public page presents four memorable stages. Operational detail remains in the enquiry agreement and internal service procedures.
+
+1. **Discover** — compare the three loc-care services, published prices and Eldoret operating base.
+2. **Enquire** — send a WhatsApp message about your locs and the service you have in mind. An enquiry is not a booking.
+3. **Agree** — a person confirms suitability, exact scope, availability, timing and the agreed price. Additional work requires prior explanation and approval.
+4. **Care** — the appointment is confirmed directly; the agreed service is delivered and relevant, non-medical aftercare guidance is shared.
 
 ## 6. Trust and FAQ
 
@@ -116,9 +114,10 @@ Home visits are not a published standard service. Do not imply availability; any
 
 ## 9. Extended identity — after the customer journey
 
-- **WARENA:** distinct engineering and infrastructure practice; attribution only, not a NAKEBUSEN service menu.
+- **NAKEBUSEN — GRACE:** loc-care enterprise and customer experience.
+- **WARENA — GRIT:** distinct engineering and infrastructure practice; attribution only, not a NAKEBUSEN service menu.
 - **DON FELOH:** founder, author and creative/technical direction.
-- **GENJE ZA WARENA:** creative and embodied practice; not a separate NAKEBUSEN checkout.
+- **GENJE ZA WARENA — GLORY:** creative and embodied practice; not a separate NAKEBUSEN checkout.
 - **Voluntary support:** separate from service payments; contact Don Feloh directly to confirm the appropriate method.
 
 IKAI remains research / work in progress and is intentionally absent from the public page.
