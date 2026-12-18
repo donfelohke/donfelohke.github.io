@@ -1,22 +1,31 @@
-# Documentation tree (pointer)
+# Documentation Tree
 
-The **canonical** FELOH / NAKEBUSEN documentation hierarchy lives in the corpus:
+The canonical FELOH identity, terminology, governance, cultural evidence and cross-project navigation live in the [FELOH Corpus](https://github.com/donfelohke/feloh-corpus).
 
-**[feloh-corpus/DOCUMENTATION-TREE.md](https://github.com/donfelohke/feloh-corpus/blob/main/DOCUMENTATION-TREE.md)**
+This website repository owns the public presentation layer and its release evidence.
 
-This website repository owns:
+## Website-owned records
 
-- Public `index.html` behaviour and tests
-- `docs/WEBCOPY.md`, `WEB-DESIGN-STANDARDS.md`, `SERVICE-CATALOG.md`
-- Deployment, recovery, audience research, PR reconciliation notes
+- Public `index.html` behaviour and `assets/css/site.css`.
+- [README](../README.md) and [AGENTS](../AGENTS.md).
+- [Current-state audit](FELOH-PUBLIC-PLATFORM-CURRENT-STATE-AUDIT-2026-12-19.md).
+- [Final-state record](FELOH-PUBLIC-PLATFORM-FINAL-STATE-2026-12-19.md).
+- [Compare & contrast](FELOH-PUBLIC-PLATFORM-COMPARE-AND-CONTRAST-2026-12-19.md).
+- [Site architecture](SITE-ARCHITECTURE.md), [navigation](NAV-STRUCTURE.md) and [information depth](INFORMATION-DEPTH.md).
+- [Ecosystem map](ECOSYSTEM.md) and [content governance](CONTENT-GOVERNANCE.md).
+- NAKEBUSEN public facts, service catalogue mirror and commercial copy.
+- Accessibility, testing, deployment, recovery and release evidence.
 
-Shared brand rules remain defined in **feloh-corpus/BRAND-CONSTITUTION.md**.
+## Authority
 
-The public site routes visitors to relevant contact paths; booking requests require direct confirmation.
+- NAKEBUSEN enterprise repository controls its service names, prices, scope and customer operations.
+- WARENA controls engineering and infrastructure records.
+- GENJE controls creative-practice records.
+- IKAI controls its research records and maturity.
+- Gallery controls asset provenance, rights, consent and publication approval.
+- FELOH Corpus controls shared identity, terminology, governance, evidence and cross-project relationships.
+- This repository controls how the public site presents and links to those sources.
 
+## Historical records
 
-## Current documentation and release boundary — 2026-11-18
-
-The [Brand Canon](BRAND-CANON.md), [Public Facts Register](PUBLIC-FACTS-REGISTER.md), [Service Catalogue](SERVICE-CATALOG.md), and [Webcopy](WEBCOPY.md) govern public identity and content. The site repository owns page behaviour, tests, deployment and recovery; shared terminology is governed by the FELOH Corpus.
-
-The [Website Acceptance Checklist](WEBSITE-ACCEPTANCE-CHECKLIST.md) is a test plan, not a pass report. Do not mark browser, Android, keyboard, contrast, language-toggle, WhatsApp, production-commit or recovery checks complete without dated observations and the tested revision. A GitHub merge or Pages workflow does not by itself prove real-device acceptance or that the intended production commit is live.
+Dated NAKEBUSEN-first architecture and prior redesign research remain for provenance. They must not be mistaken for the current public platform hierarchy. Do not silently delete or rewrite historical audit records.
