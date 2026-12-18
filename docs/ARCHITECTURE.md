@@ -1,34 +1,75 @@
-# NAKEBUSEN Website Architecture
+# FELOH Public Platform Architecture
 
-**Status:** Native static architecture · 22 November 2026  
-**Public surface:** https://donfelohke.github.io/
+**Status:** Current target architecture · 19 December 2026  
+**Public surface:** https://donfelohke.github.io/  
+**Runtime:** Static HTML + CSS; no application JavaScript.
 
-The homepage is a one-page public service-discovery interface. It is not an ecommerce checkout, automated booking system, research-product storefront or WARENA application runtime.
+## Purpose
 
-## Hierarchy
-1. NAKEBUSEN Locs — primary customer proposition.
-2. Digital — secondary technical capability path, with WARENA clearly identified as distinct capability.
-3. IKAI, GENJE and FELOH Corpus — research, creative-practice and knowledge domains.
-4. Connect — human authorship and direct contact.
-5. Payment section — manual NAKEBUSEN service-payment details and safeguards, after FAQ and before Visit.
-6. Footer — voluntary Support Us, kept separate from NAKEBUSEN service payments.
+The website is the primary public front door for FELOH. It introduces the author and worldview, explains the distinct practices, connects ideas with research and projects, and offers context-sensitive routes for clients, collaborators, contributors, researchers and partners.
 
-**ONLY NAKEBUSEN TRANSACTS.** An enquiry does not confirm a booking.
+It is an editorial–ecosystem hybrid: intellectual depth with clear project discovery and practical conversion. It is not a GitHub mirror, corporate brochure, marketplace, CRM, booking engine or universal checkout.
 
-## Runtime
-- One hand-authored public HTML document: `index.html`.
+## Identity and hierarchy
+
+1. **FELOH** — human author and connecting identity; not a fourth practice.
+2. **GRACE / NAKEBUSEN** — specialist loc-care enterprise and only transaction interface.
+3. **GRIT / WARENA** — systems engineering and infrastructure practice.
+4. **GLORY / GENJE** — creative and embodied expression.
+5. **FELOH Corpus** — shared identity, terminology, governance, evidence, provenance and cross-project navigation.
+6. **IKAI** — reflective-computing research / work in progress; not a released product.
+7. **Gallery** — asset provenance, rights, consent and publication governance.
+8. Supporting WARENA engineering repositories remain grouped under WARENA, not elevated into separate practices.
+
+**ONLY NAKEBUSEN TRANSACTS.**
+
+## Narrative and page hierarchy
+
+1. FELOH masthead and global navigation.
+2. Hero: Beautiful Roots. Sovereign Systems. / Ideas. Systems. Expression.
+3. Founder and worldview: ROOTED · SOVEREIGN · OPEN.
+4. Three practices: NAKEBUSEN, WARENA, GENJE.
+5. Editorial model: ideas, research and projects.
+6. Curated ten-repository directory, grouped by role.
+7. Supporting ecosystem: FELOH Corpus, IKAI, Gallery.
+8. Contextual participation routes.
+9. Complete NAKEBUSEN customer journey: services, scope, process, FAQ, payment safeguards, location and contacts.
+10. Closing invitation and footer.
+
+## Editorial model
+
+Ideas and perspectives lead to research and investigation; research informs projects and experiments; work generates new evidence and questions. These are connected content types, not isolated silos.
+
+Public entries distinguish authored opinion, research findings, established practice positions, proposals, maturity and evidence. A repository is not automatically a released project.
+
+## Runtime and trust boundaries
+
+- One hand-authored HTML document: `index.html`.
 - One primary stylesheet: `assets/css/site.css`.
 - No JavaScript, framework, generator, package manager or build step.
 - No external fonts, scripts, analytics, tracking pixels or third-party UI runtime.
-- Theme follows `prefers-color-scheme`; no stored theme state or manual toggle.
-- English is the default document language. Kiswahili is available through native radio inputs with bilingual accessible labels; CSS switches `.lang-en` and `.lang-sw` blocks across the skip link, header, main content, footer and floating dock. No JavaScript runtime or persistent language preference is claimed.
-- Native anchors and direct telephone, email and WhatsApp links provide interaction.
-- No customer data, payment credentials, PINs or one-time codes are collected.
+- English-led content; no language-switch control. Kiswahili may appear naturally where appropriate.
+- Native anchors, `details/summary`, telephone, email and WhatsApp links provide interaction.
+- No accounts, tracking, visitor profiling, CRM or collection of visitor data.
+- No form, booking engine, calendar, checkout, STK push, payment API or automated payment confirmation.
+- NAKEBUSEN customer enquiries and service transactions remain within NAKEBUSEN.
 
-## Research preservation
-The former research HTML presentations are retained as non-rendered source snapshots in `docs/archive/`. Research summaries and repository links remain on the homepage. Markdown research records remain in `research/`.
+## NAKEBUSEN commercial facts
+
+- Retouch & Styling — KES 700 fixed.
+- Sisterlocs Retie — KES 1,500 fixed.
+- Artificial Locs Installation — KES 3,500 fixed; mid-back length and required materials included.
+- Braiding and nail care remain private/on-demand enquiries, not public headline offers.
+- Eldoret Town, Uasin Gishu County is the sole current operating base; Lodwar/Kanamkemer is provenance.
+- Directional reference: Beside King's Square · Kisumu Road; exact entrance unverified.
+- Call / WhatsApp: +254 719 635 415; email: mela9ine@proton.me.
+- Manual M-PESA Buy Goods Till 3511456; merchant display name FELIX LWOVA.
+- An enquiry is not a booking. Payment does not confirm an appointment.
+
+The NAKEBUSEN enterprise service catalogue controls service names, prices and scope.
 
 ## Accessibility and release
-Semantic landmarks, one H1, logical headings, visible focus, responsive reflow, 44px-class targets, reduced-motion support and reduced-transparency fallbacks are implementation requirements. Automated source checks do not replace manual browser, screen-reader or WCAG contrast evaluation.
 
-A passing Python test is not proof of deployment. Pages artifact creation, manual deployment authorization, deployment result and post-deployment inspection are separate evidence stages.
+Semantic landmarks, one H1, skip link, logical headings, visible focus, responsive reflow, large touch targets, reduced-motion and reduced-transparency support are requirements. Automated source checks do not replace manual browser, screen-reader, contrast, mobile and deployed-page acceptance.
+
+A passing test is not proof of deployment. Pages artifact creation, manual deployment authorization, deployment result and post-deployment inspection are separate evidence stages.
