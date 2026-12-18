@@ -1,3 +1,14 @@
+## 2026-12-19 — Full homepage redesign
+
+- Replace the accumulated visual composition with a Contemporary Atelier × Modern Institution × Living Archive direction.
+- Rebuild the hierarchy around an asymmetric editorial hero, price-led service list, Black Pearl signature, four-stage enquiry journey, FAQ, manual M-PESA payment, Eldoret visit/contact and WhatsApp CTA.
+- Consolidate the stylesheet rather than continuing to append overrides.
+- Preserve static HTML/CSS, CSS-only EN/SW selection, current services and prices, Till 3511456 / FELIX LWOVA, contacts and booking/payment safeguards.
+- Reconcile PF-033 as superseded by PF-045.
+- No portfolio imagery added; authentic work photography requires explicit publication consent.
+- Source-level regression checks are included; manual device/browser, contrast, accessibility and human Kiswahili review remain outstanding.
+- Branch-only source changes; no merge or deployment implied.
+
 ## 2026-12-16 — Mobile journey and release QA reconciliation
 
 - Restore the four-destination mobile dock: Services, Process, Visit and Enquire.
@@ -191,3 +202,12 @@ Earlier design, research and implementation history remains available in Git his
 - Refined the homepage hero and service-introduction copy in English and Kiswahili for a clearer customer journey.
 - Reworked the M-PESA payment panel into a stronger Till/merchant identity block, four numbered steps, pre-payment checks and a direct contact route for discrepancies.
 - Improved responsive spacing, contrast, hierarchy and high-contrast-mode treatment for the payment panel.
+
+
+### 19 December 2026 — foundation-preserving refinement
+
+- Retained the atelier visual direction while restoring the founder and wider three-pillar context from the current site.
+- Explicitly separated NAKEBUSEN commerce, WARENA engineering and GENJE creative practice; ONLY NAKEBUSEN TRANSACTS.
+- Restored voluntary-support separation language without reusing the service-payment Till as a support route.
+- Expanded regression checks for commercial facts, bilingual content, founder identity, payment boundaries, accessibility and runtime constraints.
+- No main-branch update, merge or deployment.
