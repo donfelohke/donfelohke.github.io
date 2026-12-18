@@ -123,8 +123,9 @@ This is a source and documentation audit against the audited GitHub revision. It
 
 | File | Baseline blob SHA |
 |---|---|
-| `index.html` | Retrieved from audited `main`; baseline commit above |
-| `assets/css/site.css` | Retrieved from audited `main`; baseline commit above |
+| `index.html` | `10eab970bcb65a59094806ee8590eb48e44a7022` |
+| `assets/css/site.css` | `b08b71fe814066d337bdb752a3e86e366df1bbe8` |
+| `README.md` | `b1ec053fa01a4f3a60536e2ce1f5cf1600cd8a62` |
 | `tests/test_site.py` | `be045452fe5d0f880d30a07c8783768c2b39b8d1` |
 | `README.md` | Retrieved from audited `main`; baseline commit above |
 | `AGENTS.md` | `57d02839dc41689294076cb0c629651c087b4e78` |
