@@ -32,7 +32,7 @@ IKAI is research / work in progress and is intentionally absent from the public 
 - Braiding and nail care are private/on-demand enquiries, not public headline offers or public prices.
 - Location: beside King's Square, Kisumu Road, Eldoret Town, Uasin Gishu County, Kenya. The exact shop entrance is not independently verified; visitors should confirm the final arrival cue.
 - **An enquiry is not a booking.**
-- This repository does not publish a verified M-PESA till, paybill or merchant identifier.
+- Published manual NAKEBUSEN service payment: M-PESA Buy Goods Till 3511456 · merchant display name FELIX LWOVA. Use only after the service and total amount are agreed; verify the displayed merchant and amount before authorising. Voluntary support is separate.
 
 The NAKEBUSEN service catalogue is the controlling record for service names, prices and publication status.
 
