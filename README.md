@@ -1,66 +1,109 @@
-# NAKEBUSEN — Public Home
+# FELOH — Public Platform
 
 **Live address:** [donfelohke.github.io](https://donfelohke.github.io/)  
-**Identity:** F3L0H 🇰🇪 · [@donfelohke](https://github.com/donfelohke) · #HisGenjeness
+**Identity:** F3L0H 🇰🇪 · [@donfelohke](https://github.com/donfelohke) · #HisGenjeness  
+**Public role:** Primary public front door for the FELOH ecosystem.
 
-This repository contains the source for the public, bilingual, text-first static website. The public entry is deliberately **NAKEBUSEN-first**: visitors should understand specialist loc care in Eldoret, see the three fixed prices and reach the direct enquiry route.
+This repository contains the source for the public, editorial and ecosystem platform. It introduces the person and worldview behind FELOH, presents the distinct practices, connects ideas with research and projects, and provides context-sensitive routes for clients, collaborators, contributors, researchers and partners.
+
+The site is a static, text-first public experience. It is not a GitHub mirror, generic corporate brochure, marketplace, CRM, booking engine or universal checkout.
+
+## Identity and public hierarchy
+
+**FELOH** is the human author and connecting identity—not a fourth practice.
+
+| Expression | Domain | Public role |
+|---|---|---|
+| **GRACE · NAKEBUSEN** | Enterprise | Specialist loc-care business and the only commercial transaction interface |
+| **GRIT · WARENA** | Engineering | Systems engineering, infrastructure and libre-first computing |
+| **GLORY · GENJE** | Creative expression | Genge-rooted sound, movement, livecoding, choreography and performance |
+
+Supporting ecosystem:
+- **FELOH Corpus:** shared identity, terminology, governance, evidence, provenance and cross-project navigation.
+- **IKAI:** reflective-computing research / work in progress; not a released product or commercial service.
+- **Gallery:** asset rights, consent, provenance and publication governance; not an automatic public image library.
+
+**ONLY NAKEBUSEN TRANSACTS.** WARENA, GENJE, FELOH Corpus, IKAI and Gallery do not become NAKEBUSEN checkout or service paths.
+
+## Editorial model
+
+The site combines editorial depth with ecosystem discovery:
+
+1. Introduce the author and worldview.
+2. Explain the three distinct practices.
+3. Connect ideas and perspectives with research and investigation.
+4. Demonstrate projects and experiments with honest maturity labels.
+5. Explain the supporting ecosystem and source authority.
+6. Invite participation through contextual routes.
+7. Preserve a complete NAKEBUSEN customer journey.
+
+Editorial principle: **Speak with conviction. Demonstrate with evidence. Build with purpose.**
+
+Distinguish personal opinion, research findings, established practice positions, proposals, implementation evidence and unknowns. Do not present research as a released product or a repository as proof of deployment.
+
+## Public repository directory
+
+The homepage maps the ten-repository inventory recorded in the FELOH ecosystem register:
+
+1. `donfelohke.github.io` — public platform.
+2. `NAKEBUSEN` — loc-care enterprise.
+3. `WARENA` — engineering and infrastructure.
+4. `Genje` — creative practice.
+5. `feloh-corpus` — shared governance and evidence.
+6. `Ikai` — reflective-computing research.
+7. `Gallery` — asset governance.
+8. `donfelohke` — founder profile.
+9. `dwl-guile` — supporting WARENA engineering.
+10. `home-service-dwl-guile` — supporting WARENA engineering.
+
+This is a curated repository-role directory, not a claim that every repository is a released project. Each specialist repository remains authoritative for its own work.
+
+## NAKEBUSEN customer information
 
 **NAKEBUSEN · LOCS · ELDORET, KENYA**  
-**BEAUTIFUL ROOTS. CONSIDERED LOC CARE.**  
-*Considered loc care, rooted in skill, individuality and respect.*  
-**NAKEBUSEN · THE BLACK PEARL**  
-**NAKEBUSEN · WARENA POWERED**
-
-**Values:** Dignity · Craft · Clarity · Consistency · Integrity.
-
-## Public information hierarchy
-
-1. **NAKEBUSEN:** specialist loc-care enterprise; approved services, fixed prices, location guidance and direct contact.
-2. **WARENA:** distinct engineering and infrastructure practice; restrained attribution, not a second NAKEBUSEN service menu.
-3. **GENJE:** creative and embodied practice; secondary context after the customer journey.
-4. **FELOH:** founder, author and creative/technical direction.
-5. **FELOH Corpus:** shared governance, identity, cultural evidence and provenance.
-
-IKAI is research / work in progress and is intentionally absent from the public page. Gallery assets are not automatically approved for publication.
-
-## Canonical customer-facing facts
+**Beautiful Roots. Considered Loc Care.**
 
 - Retouch & Styling — **KES 700 fixed**.
 - Sisterlocs Retie — **KES 1,500 fixed**.
 - Artificial Locs Installation — **KES 3,500 fixed**; finished mid-back length with required materials included.
-- Prices are fixed for the listed scopes; additional work requires prior discussion and agreement.
 - Braiding and nail care are private/on-demand enquiries, not public headline offers or public prices.
-- Location: beside King's Square, Kisumu Road, Eldoret Town, Uasin Gishu County, Kenya. The exact shop entrance is not independently verified; visitors should confirm the final arrival cue.
-- **An enquiry is not a booking.**
-- Published manual NAKEBUSEN service payment: M-PESA Buy Goods Till 3511456 · merchant display name FELIX LWOVA. Use only after the service and total amount are agreed; verify the displayed merchant and amount before authorising. Voluntary support is separate.
+- Eldoret Town, Uasin Gishu County, Kenya is the sole current operating base. Lodwar/Kanamkemer is provenance, not a second branch.
+- Directional reference: Beside King's Square · Kisumu Road. The exact shop entrance is not independently verified.
+- Call / WhatsApp: **+254 719 635 415**.
+- Email: **mela9ine@proton.me**.
+- An enquiry is not a booking. A person confirms suitability, scope, availability, timing and price.
+- Manual service payment: M-PESA Buy Goods Till **3511456**, merchant display name **FELIX LWOVA**. Use only after service and total are agreed; verify merchant and amount; never share PIN/OTP. Payment does not confirm an appointment.
 
-The NAKEBUSEN service catalogue is the controlling record for service names, prices and publication status.
+The NAKEBUSEN service catalogue in the enterprise repository is the controlling source for service names, prices and scope.
 
-## Implementation constraints
+## Design and technical constraints
 
-- One static page with English and Kiswahili content.
-- No framework or application runtime dependency.
-- No analytics, tracking, remote fonts, CDN dependency or unapproved third-party assets.
-- Keep the page fast, readable and accessible; core content must not depend on third-party runtime requests or remote assets.
-- Preserve the text-first character, concise four-stage customer journey and restrained THE BLACK PEARL signature; it is not a separate service line.
-- Do not publish unverified directions, prices, availability or claims.
-- Do not introduce IKAI as a public-facing service or expose private research as a public offer.
+- Static HTML, CSS and Markdown; no framework or application runtime.
+- No decorative graphics, photos, illustrations or embedded media on the public page.
+- Expressive typography, colour, editorial composition, CSS layout and functional glassmorphism.
+- English-led copy; natural Kiswahili where it adds meaning. No language-switch control.
+- Mobile-first, accessible, responsive, keyboard-operable and reduced-motion aware.
+- No analytics, tracking, profiling, remote fonts, CDN dependency or unnecessary JavaScript.
+- No fake forms, fake dashboards, placeholder controls or unimplemented search.
 - No booking engine, checkout, QR code, M-PESA API, STK push or automated payment-success claim.
+- Preserve GPL-3.0 and all existing customer safeguards.
+- Do not invent testimonials, opening hours, availability, credentials, outcomes or exact entrance directions.
+- Do not publish private research or unapproved creative/client assets.
 
-## Repository navigation
+## Source and governance
 
-- [Website source](index.html) · [Documentation](docs/README.md).
-- [Approved website copy](docs/WEBCOPY.md) · [Navigation structure](docs/NAV-STRUCTURE.md).
-- [NAKEBUSEN service catalogue](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/service-catalogue.md).
-- [WARENA](https://github.com/donfelohke/WARENA) — engineering and infrastructure.
-- [GENJE](https://github.com/donfelohke/Genje) — creative and embodied expression.
-- [FELOH Corpus](https://github.com/donfelohke/feloh-corpus) — canonical shared identity and governance.
+- [Public website source](index.html) · [Documentation index](docs/README.md).
+- [Current site architecture](docs/SITE-ARCHITECTURE.md).
+- [Navigation and content hierarchy](docs/NAV-STRUCTURE.md).
+- [Content governance](docs/CONTENT-GOVERNANCE.md).
+- [Current-state audit](docs/FELOH-PUBLIC-PLATFORM-CURRENT-STATE-AUDIT-2026-12-19.md).
+- [Final-state record](docs/FELOH-PUBLIC-PLATFORM-FINAL-STATE-2026-12-19.md).
+- [NAKEBUSEN enterprise](https://github.com/donfelohke/NAKEBUSEN).
+- [WARENA](https://github.com/donfelohke/WARENA).
+- [GENJE](https://github.com/donfelohke/Genje).
+- [FELOH Corpus](https://github.com/donfelohke/feloh-corpus).
 - [GitHub profile](https://github.com/donfelohke).
 
-**ONLY NAKEBUSEN TRANSACTS.** Keep customer enquiries, availability, agreements and service transactions within NAKEBUSEN.
+The website is the primary public front door. GitHub remains the source-code and developer-discovery environment. The FELOH Corpus governs shared identity and cross-project relationships; specialist repositories retain authority over their own subject matter.
 
----
-
-**NAKEBUSEN · WARENA POWERED**  
-**BEAUTIFUL ROOTS.**  
-*Loc care, rooted in skill, individuality and respect.*
+Substantive changes use a feature branch and pull request. Do not bypass protected `main`, force-push, merge or deploy without the required review and explicit authorisation.
