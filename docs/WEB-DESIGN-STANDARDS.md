@@ -10,8 +10,8 @@ Expressive, tactile beauty storytelling; architectural information hierarchy; ma
 |---|---|---|
 | Carbon | #202421 | Primary dark field, footer, editorial contrast |
 | Porcelain | #F0EBDD | Main canvas and light text |
-| Oxide | #A45F43 | Editorial accent and emphasis |
-| Sage | #788477 | Payment/information surface |
+| Oxide | #8F4D37 | Editorial accent and emphasis |
+| Sage | #849181 | Payment/information surface |
 | Raw Linen | #C9B99C | Quiet highlight and metadata |
 
 Editorial serif with system fallbacks; neutral system sans for reading; system monospace for prices and metadata. No remote font delivery. Glassmorphism is restrained to the sticky navigation, with an opaque reduced-transparency fallback.
@@ -28,7 +28,7 @@ Editorial serif with system fallbacks; neutral system sans for reading; system m
 - Static HTML/CSS; CSS-only EN/SW selector; no framework or runtime JS.
 - Semantic landmarks, one H1, skip link, native details/summary.
 - Visible focus; touch controls at least 44px class; reflow at 320px.
-- WCAG 2.2 AA contrast target: 4.5:1 normal text and 3:1 large text/interface boundaries; verify rendered combinations before release.
+- WCAG 2.2 AA contrast target: 4.5:1 normal text and 3:1 large text/interface boundaries. Calculated key pairs: carbon on sage 4.75:1; body ink on sage 5.05:1; oxide on porcelain 5.37:1; porcelain on carbon 13.20:1. Verify the final rendered combinations before release.
 - Reduced motion, reduced transparency and forced-colour fallbacks.
 - No trackers, forms, remote fonts, CDN or third-party scripts.
 - Avoid duplicate CSS overrides; maintain canonical component rules.
