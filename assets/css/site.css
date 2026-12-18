@@ -19,3 +19,31 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--oxide);outline-off
 
 /* Contrast corrections: editorial accents and sage payment surface. */
 .payment-section .eyebrow{color:#101510}
+
+
+/* Founder and wider identity: deliberately secondary to the loc-care journey. */
+.founder-context{background:var(--deep)}
+.founder-context-grid{max-width:var(--max);margin:auto;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(2rem,6vw,5rem);align-items:start}
+.founder-profile{padding:1.7rem;background:var(--paper);border:1px solid var(--line)}
+.founder-profile h3{margin:.2rem 0 .5rem;font:500 clamp(2.5rem,5vw,4rem)/1 var(--serif);letter-spacing:-.05em}
+.founder-profile p{max-width:40rem;color:var(--muted);font-size:.84rem;line-height:1.8}
+.founder-role{color:var(--oxide)!important;font-weight:750}
+.founder-signoff{font:700 .68rem var(--mono);letter-spacing:.14em}
+.practice-pillars{border-top:1px solid var(--line)}
+.practice-pillars article{padding:1.1rem 0;border-bottom:1px solid var(--line)}
+.practice-pillars article>span{color:var(--oxide);font:700 .65rem var(--mono);letter-spacing:.12em}
+.practice-pillars h3{margin:.25rem 0;font:500 1.65rem var(--serif)}
+.practice-pillars p,.founder-context-note{max-width:44rem;color:var(--muted);font-size:.82rem;line-height:1.75}
+.practice-pillars a,.footer-follow a,.footer-support a{min-height:44px;display:inline-flex;align-items:center;font-size:.76rem;font-weight:800}
+.founder-context-note{max-width:var(--max);margin:1.6rem auto 0;padding-top:1rem;border-top:1px solid var(--line)}
+.footer{align-items:start}
+.footer-identity,.footer-follow,.footer-support{max-width:var(--max);flex:1 1 15rem}
+.footer-identity p{margin:.65rem 0;color:#D8D4C9;font-size:.58rem}
+.footer-identity strong{display:block;margin-top:1rem;color:var(--linen);font-size:.7rem}
+.footer-follow,.footer-support{display:flex;flex-direction:column;align-items:flex-start;gap:.25rem}
+.footer-follow .eyebrow,.footer-support .eyebrow{margin:0 0 .4rem;color:var(--linen)}
+.footer-support h3{margin:0;font:500 1.5rem var(--serif)}
+.footer-support p:not(.eyebrow){max-width:27rem;color:#D8D4C9;font-size:.72rem;line-height:1.7}
+.footer-support a{color:var(--linen)}
+.footer-bottom{flex:1 0 100%;margin:1.2rem 0 0;padding-top:1rem;border-top:1px solid rgba(240,235,221,.2);color:#D8D4C9;font-size:.65rem}
+@media(max-width:720px){.founder-context-grid{grid-template-columns:1fr}.footer-identity,.footer-follow,.footer-support{flex-basis:100%}}
