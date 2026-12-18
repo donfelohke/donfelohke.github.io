@@ -34,7 +34,7 @@ Additional work, longer lengths and non-standard specifications are separately s
 An enquiry is not a booking. A human confirms suitability, scope, availability, timing and price. Payment is manual only after service and exact total are agreed. Current M-PESA Buy Goods Till **3511456**, merchant display name **FELIX LWOVA**. Customers verify merchant and amount before authorising; never share PIN or OTP. Payment does not book or confirm an appointment.
 
 ## Visual direction
-Contemporary Atelier × Modern Institution × Living Archive: tactile editorial storytelling, architectural hierarchy and material richness. Carbon #202421 · Porcelain #F0EBDD · Oxide #A45F43 · Sage #788477 · Raw Linen #C9B99C. Editorial serif, system sans and system monospace; no remote fonts/CDNs.
+Contemporary Atelier × Modern Institution × Living Archive: tactile editorial storytelling, architectural hierarchy and material richness. Carbon #202421 · Porcelain #F0EBDD · Oxide #8F4D37 · Sage #849181 · Raw Linen #C9B99C. Editorial serif, system sans and system monospace; no remote fonts/CDNs.
 
 ## Publication controls
 Use authentic NAKEBUSEN work photography only with separate explicit publication consent. No stock/generated images represented as client work. No invented testimonials, credentials, hours, entrance instructions, availability or guaranteed outcomes. Preserve Turkana forms and distinguish attestation from interpretation.
