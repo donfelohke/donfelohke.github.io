@@ -38,3 +38,11 @@ Contemporary Atelier × Modern Institution × Living Archive: tactile editorial 
 
 ## Publication controls
 Use authentic NAKEBUSEN work photography only with separate explicit publication consent. No stock/generated images represented as client work. No invented testimonials, credentials, hours, entrance instructions, availability or guaranteed outcomes. Preserve Turkana forms and distinguish attestation from interpretation.
+
+
+## Three-pillar expression
+- **GRACE = NAKEBUSEN** — the loc-care enterprise and customer experience.
+- **GRIT = WARENA** — engineering, infrastructure and libre technology.
+- **GLORY = GENJE / GENJENESS** — creative expression and embodied practice.
+
+This mapping is a wider FELOH identity system, not a set of NAKEBUSEN service categories. **ONLY NAKEBUSEN TRANSACTS.**
