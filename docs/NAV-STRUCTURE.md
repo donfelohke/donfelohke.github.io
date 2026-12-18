@@ -1,29 +1,51 @@
-# NAKEBUSEN — Navigation & Information Structure
-**Version:** 2.0 · 19 December 2026
+# FELOH — Navigation & Information Structure
+
+**Version:** 3.0 · 19 December 2026  
+**Status:** Current public-platform navigation
 
 ## Primary navigation
+
 | Label | Destination | Purpose |
 |---|---|---|
-| Services | #services | Three fixed-price loc-care services |
-| Our approach | #approach | THE BLACK PEARL editorial signature and values |
-| How it works | #process | Four-stage customer journey |
-| M-PESA | #payments | Manual Buy Goods service-payment instructions |
-| Visit | #visit | Eldoret directional reference and contacts |
+| About | #about | Founder, authorship and worldview |
+| Practices | #practices | NAKEBUSEN, WARENA and GENJE |
+| Ideas & Work | #ideas | Editorial perspectives, research and projects |
+| Ecosystem | #ecosystem | Shared governance and supporting components |
+| Connect | #connect | Participation and relationship routes |
+| Persistent action | #nakebusen | NAKEBUSEN commercial journey |
 
-EN/SW language selection remains in the masthead. Primary action is WhatsApp enquiry; closing CTA repeats it. No mobile floating dock: the compact horizontal navigation remains scrollable on narrow screens.
+The FELOH wordmark returns to the page beginning. The public navigation is English-led and has no language-switch control. On narrow screens, navigation remains horizontally scrollable with keyboard access.
 
 ## Page hierarchy
-1. Masthead: NAKEBUSEN, THE BLACK PEARL sub-signature and EN/SW selector.
-2. Hero: Beautiful Roots. Considered Loc Care.; editorial CSS artwork; WhatsApp enquiry.
-3. Services: three fixed-price services.
-4. THE BLACK PEARL: editorial philosophy and values.
-5. Process: Discover → Enquire → Agree → Care.
-6. FAQ: price scope, enquiry boundary, private extras, off-site request boundary, photo publication consent and Lodwar provenance.
-7. M-PESA: Till 3511456 / FELIX LWOVA; manual payment and verification safeguards.
-8. Visit: Eldoret direction, WhatsApp, phone and email.
-9. Closing enquiry.
-10. Founder and wider practice context: Don Feloh; GRACE = NAKEBUSEN, GRIT = WARENA, GLORY = GENJE ZA WARENA. This is secondary to the loc-care customer journey; ONLY NAKEBUSEN TRANSACTS.
-11. Footer: social destinations and voluntary-support enquiry, explicitly separate from service payments.
+
+1. FELOH masthead and primary navigation.
+2. Hero: Beautiful Roots. Sovereign Systems. / Ideas. Systems. Expression.
+3. Founder and worldview: ROOTED · SOVEREIGN · OPEN.
+4. Practices: GRACE / NAKEBUSEN; GRIT / WARENA; GLORY / GENJE.
+5. Ideas, perspectives, research and experiments.
+6. Repository directory, grouped by actual role.
+7. Supporting ecosystem: FELOH Corpus, IKAI and Gallery.
+8. Contextual participation pathways.
+9. NAKEBUSEN customer module:
+   - Three fixed-price services.
+   - Scope and inclusions.
+   - Discover → Enquire → Agree → Care.
+   - Minimal FAQ.
+   - Manual M-PESA safeguards.
+   - Eldoret directional reference and contact.
+10. Closing invitation and footer.
+
+## Contextual journeys
+
+- Client → NAKEBUSEN → service scope/prices → call or WhatsApp → human confirmation.
+- Technologist → WARENA → engineering repositories and documentation.
+- Creative practitioner → GENJE → creative practice and collaboration.
+- Researcher → ideas/research → evidence and source repository → discussion.
+- Contributor → project directory → specialist repository → contribution guidance.
+- Institution/partner → ecosystem context → direct email introduction.
+
+Visitors are not required to identify themselves before exploring. These are contextual routes, not a forced funnel.
 
 ## Constraints
-No DIGITAL service path, public IKAI section, booking engine, checkout, payment form or automated booking/payment confirmation. No invented opening hours, entrance, testimonials, credentials or photo gallery. #visit is the canonical location anchor.
+
+No public IKAI product offer, no WARENA/GENJE checkout, no generic marketplace, no automated booking/payment, no decorative graphics or image portfolio, no unimplemented search, and no invented contact channels. **ONLY NAKEBUSEN TRANSACTS.**
