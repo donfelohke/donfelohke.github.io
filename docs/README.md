@@ -1,54 +1,53 @@
 # Website Documentation Index
 
-This index routes contributors to the current public facts, commercial copy, design system, architecture and release checks. It is a navigation layer, not a second source of truth.
+This index routes contributors to the current public-platform architecture, approved commercial facts, editorial controls, implementation and release checks. It is a navigation layer, not a second source of truth.
 
-## Current authority
+## Current public-platform authority
 
-- [Public Facts Register](PUBLIC-FACTS-REGISTER.md) — approved public claims, evidence classes and publication constraints.
-- [Service Catalogue](SERVICE-CATALOG.md) — the three current loc-care services, fixed prices, scope and enquiry/booking boundaries.
-- [Website Copy](WEBCOPY.md) — approved English/Kiswahili copy and editorial rules.
-- [Brand Canon](BRAND-CANON.md) — current identity, commercial promise, domain boundaries and source precedence.
-- [Brand Manual](BRAND-MANUAL.md) — colour, typography, photography, accessibility and visual rules.
-- [Website Design Standards](WEB-DESIGN-STANDARDS.md) — responsive, accessibility, performance and interaction requirements.
-- [Navigation Structure](NAV-STRUCTURE.md) and [Site Architecture](SITE-ARCHITECTURE.md) — current page hierarchy and static implementation boundaries.
-- [Public Page Revamp & QA Record](PAGE-REVAMP-AND-QA-2026-12-16.md) — dated responsive, bilingual policy and accessibility review; outstanding manual release gates.
+- [FELOH Public Platform — Current-State Audit](FELOH-PUBLIC-PLATFORM-CURRENT-STATE-AUDIT-2026-12-19.md) — preserved before-state against main commit `ebde43e`.
+- [FELOH Public Platform — Final-State Record](FELOH-PUBLIC-PLATFORM-FINAL-STATE-2026-12-19.md) — implemented architecture and release boundaries.
+- [FELOH Public Platform — Compare & Contrast](FELOH-PUBLIC-PLATFORM-COMPARE-AND-CONTRAST-2026-12-19.md) — before/after comparison and remediation.
+- [Site Architecture](SITE-ARCHITECTURE.md) — current hierarchy and static implementation boundaries.
+- [Navigation Structure](NAV-STRUCTURE.md) — navigation, page hierarchy and contextual journeys.
+- [Information Depth](INFORMATION-DEPTH.md) — public versus specialist-source content.
+- [Ecosystem Map](ECOSYSTEM.md) — public repository roles and authority boundaries.
+- [Content Governance](CONTENT-GOVERNANCE.md) — source precedence, evidence and publication controls.
+
+## NAKEBUSEN commercial authority
+
+- [Public Facts Register](PUBLIC-FACTS-REGISTER.md) — approved public claims and evidence classes.
+- [Service Catalogue](SERVICE-CATALOG.md) — three current loc-care services, fixed prices, scope and enquiry/booking boundaries.
+- [Website Copy](WEBCOPY.md) — NAKEBUSEN commercial copy and bilingual source text; not the global FELOH site identity.
+- [Brand Canon](BRAND-CANON.md) — NAKEBUSEN identity and commercial boundaries.
+- [Brand Manual](BRAND-MANUAL.md) — NAKEBUSEN visual standards.
+- [Accessibility](ACCESSIBILITY.md) and [Web Design Standards](WEB-DESIGN-STANDARDS.md) — implementation requirements.
 - [Website Acceptance Checklist](WEBSITE-ACCEPTANCE-CHECKLIST.md) and [Release Checklist](RELEASE-CHECKLIST.md) — validation and publication gates.
-- [Content Governance](CONTENT-GOVERNANCE.md) — source precedence, approval and publication control.
-- [Accessibility](ACCESSIBILITY.md) — accessibility requirements and test approach.
-- [Quality & Assurance](QUALITY-AND-ASSURANCE-2026-12-03.md) — validation, publication, maintenance and evidence requirements.
-- [Website Audit & Discrepancy Register](WEBSITE-AUDIT-DISCREPANCY-REGISTER.md) — resolved copy/architecture discrepancies and open verification gates.
 
-- [The Black Pearl — Editorial Application](THE-BLACK-PEARL-EDITORIAL-APPLICATION.md) — meaning, approved copy, visual treatment and boundaries for NAKEBUSEN's signature identity.
-
-## Research and evidence
+## Shared sources
 
 - [FELOH Corpus](https://github.com/donfelohke/feloh-corpus) — shared identity, heritage and linguistic evidence.
-- [NAKEBUSEN name evidence](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research-briefs/nakebusen-name-exploration-2026-11.md) — Ohta (1989), African Storybook (2014), Kinyua (2020), morphology limits and speaker validation.
-- [NAKEBUSEN enterprise service catalogue](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/service-catalogue.md) — controlling service names, prices and scope.
-- [NAKEBUSEN Research & Quality Overhaul](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/NAKEBUSEN-RESEARCH-AND-QUALITY-OVERHAUL-2026-12-12.md) — integrated evidence, design, technical and data standards.
-- [WARENA](https://github.com/donfelohke/WARENA) — distinct engineering and infrastructure practice.
+- [NAKEBUSEN enterprise](https://github.com/donfelohke/NAKEBUSEN) — controlling service catalogue and operations.
+- [WARENA](https://github.com/donfelohke/WARENA) — engineering and infrastructure.
 - [GENJE](https://github.com/donfelohke/Genje) — creative and embodied expression.
+- [IKAI](https://github.com/donfelohke/Ikai) — reflective-computing research.
 - [Gallery](https://github.com/donfelohke/Gallery) — asset rights, consent and approval.
 
 ## Implementation and maintenance
 
-- [Site Architecture](SITE-ARCHITECTURE.md), [Navigation Structure](NAV-STRUCTURE.md) and [Web Design Standards](WEB-DESIGN-STANDARDS.md) — static publication and customer-first information model.
-- [Repository Documentation Tree](DOCUMENTATION-TREE.md) — source and documentation layout.
+- [README](../README.md) — repository purpose, architecture and contribution boundary.
+- [AGENTS.md](../AGENTS.md) — contributor and coding-agent instructions.
+- [Regression tests](../tests/test_site.py) — dependency-free source checks.
 - [Deployment](deployment.md) and [Recovery](recovery.md) — operational procedures.
 - [CHANGELOG](../CHANGELOG.md) — chronological implementation record.
-- [Regression tests](../tests/test_site.py) — source regression checks.
-
-## Historical records
-
-Older umbrella, LOCS/DIGITAL and “Your Beauty ° Your Way” proposals are retained for provenance only. They are not current service, copy or design authorities. Do not reuse old DIGITAL offers, old starting-price wording or historical M-PESA identifiers.
+- [Documentation Tree](DOCUMENTATION-TREE.md) — documentation ownership and hierarchy.
 
 ## Publication rules
 
-1. NAKEBUSEN is the specialist loc-care enterprise and sole transaction interface.
-2. Use the Public Facts Register and Service Catalogue for current public facts; do not infer from historical briefs.
-3. The public offer is limited to three fixed-price loc-care services.
-4. An enquiry does not confirm a booking.
-5. Do not publish unverified payment identifiers, exact entrances, opening hours or availability.
-6. Research documents are not proof of implementation, deployment, certification or product release.
-7. Keep the page static, text-first, accessible, bilingual and free of tracking or unnecessary external runtime dependencies.
-8. Preserve historical records for provenance and mark superseded material rather than silently deleting it.
+1. The website is the FELOH public front door; it is not the specialist source of truth.
+2. FELOH is the author and connecting identity; NAKEBUSEN, WARENA and GENJE are distinct practices.
+3. ONLY NAKEBUSEN TRANSACTS.
+4. IKAI is research, not a released product. Gallery publication requires approval.
+5. Use enterprise-controlled service names, prices and scope; an enquiry is not a booking.
+6. Research summaries identify evidence, interpretation and uncertainty.
+7. Preserve static-first, accessible, privacy-respecting and text-first constraints.
+8. Keep dated before-state records; mark superseded architecture without deleting historical provenance.
