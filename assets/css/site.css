@@ -846,3 +846,86 @@ a,button,summary,label{-webkit-tap-highlight-color:transparent}
 @media(max-width:760px){.hero-editorial .hero-identity-grid{grid-template-columns:1fr;gap:1rem}.hero-editorial .hero-main{padding-block:4.25rem 2rem}.hero-editorial h1{font-size:clamp(4.2rem,15vw,6.7rem);max-width:8ch}.hero-editorial .hero-price-panel{width:100%;margin-bottom:2.25rem}.brand-story-inner{grid-template-columns:1fr}.brand-story-side{justify-content:flex-start}.values-list{gap:.45rem}.values-list li{font-size:.62rem}}
 @media(max-width:420px){.hero-editorial:before{left:.45rem}.hero-editorial .hero-main{padding-top:3.25rem}.hero-editorial .eyebrow{font-size:.59rem;letter-spacing:.1em}.hero-editorial h1{font-size:clamp(3.65rem,16vw,4.8rem)}.hero-editorial .hero-price-panel{padding:1.2rem}.hero-editorial .hero-price-list>div{gap:.6rem}.hero-editorial .hero-price-list dt{font-size:.86rem}.hero-editorial .hero-price-list dd{font-size:.9rem}}
 @media(prefers-reduced-motion:reduce){.service-card{transition:none}.service-card:hover{transform:none}}
+
+
+/* 18 December 2026 · Black Pearl glass refinement
+   Glass is a selective depth treatment; content and pricing remain high-contrast. */
+:root{
+  --glass-bg:rgba(23,26,24,.78);
+  --glass-bg-strong:rgba(23,26,24,.9);
+  --glass-forest:rgba(40,70,56,.72);
+  --glass-line:rgba(233,228,216,.16);
+  --glass-highlight:rgba(233,228,216,.075);
+  --glass-shadow:0 1.25rem 3.5rem rgba(0,0,0,.24);
+  --glass-blur:18px;
+}
+.topbar,
+.floating-dock{
+  background:var(--glass-bg-strong);
+  border-color:var(--glass-line);
+  box-shadow:var(--glass-shadow),inset 0 1px 0 var(--glass-highlight);
+  -webkit-backdrop-filter:blur(var(--glass-blur)) saturate(125%);
+  backdrop-filter:blur(var(--glass-blur)) saturate(125%);
+}
+.hero-editorial .hero-price-panel{
+  position:relative;
+  overflow:hidden;
+  border:1px solid rgba(184,161,123,.42);
+  border-radius:.35rem;
+  background:linear-gradient(145deg,rgba(40,70,56,.78),rgba(23,26,24,.84));
+  box-shadow:var(--glass-shadow),inset 0 1px 0 rgba(233,228,216,.1);
+  -webkit-backdrop-filter:blur(var(--glass-blur)) saturate(118%);
+  backdrop-filter:blur(var(--glass-blur)) saturate(118%);
+}
+.hero-editorial .hero-price-panel:before,
+.final-enquiry-inner:before,
+.faq-cta:before{
+  content:"";
+  position:absolute;
+  inset:0 0 auto;
+  height:1px;
+  background:linear-gradient(90deg,transparent,rgba(233,228,216,.3),rgba(184,161,123,.55),transparent);
+  pointer-events:none;
+}
+.booking-panel,
+.faq-cta,
+.final-enquiry-inner,
+.support-section{
+  position:relative;
+  overflow:hidden;
+  border-color:var(--glass-line);
+  background:linear-gradient(135deg,rgba(40,70,56,.48),rgba(23,26,24,.76));
+  box-shadow:0 1rem 2.8rem rgba(0,0,0,.14),inset 0 1px 0 rgba(233,228,216,.055);
+  -webkit-backdrop-filter:blur(14px) saturate(115%);
+  backdrop-filter:blur(14px) saturate(115%);
+}
+.faq-cta{border-color:rgba(184,161,123,.3)}
+.final-enquiry-inner{
+  border-color:rgba(184,161,123,.32);
+  background:linear-gradient(135deg,rgba(40,70,56,.52),rgba(23,26,24,.76));
+}
+.support-section{border-color:rgba(184,161,123,.3)}
+.service-card{
+  box-shadow:inset 0 1px 0 rgba(233,228,216,.045);
+}
+.service-card-featured{
+  background:linear-gradient(145deg,rgba(40,70,56,.58),rgba(23,26,24,.78));
+}
+@media(max-width:600px){
+  :root{--glass-blur:12px}
+  .hero-editorial .hero-price-panel{
+    background:linear-gradient(145deg,rgba(40,70,56,.88),rgba(23,26,24,.91));
+  }
+}
+@media(prefers-reduced-transparency:reduce){
+  .topbar,.floating-dock{background:#171A18;-webkit-backdrop-filter:none;backdrop-filter:none}
+  .hero-editorial .hero-price-panel{background:#284638;-webkit-backdrop-filter:none;backdrop-filter:none}
+  .booking-panel,.faq-cta,.final-enquiry-inner,.support-section{
+    background:#202923;-webkit-backdrop-filter:none;backdrop-filter:none;
+  }
+}
+@media(forced-colors:active){
+  .hero-editorial .hero-price-panel,.booking-panel,.faq-cta,.final-enquiry-inner,.support-section{
+    border:1px solid CanvasText;
+  }
+}
