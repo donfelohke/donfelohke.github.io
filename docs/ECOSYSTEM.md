@@ -1,52 +1,43 @@
-> **Current constitutional alignment — 2026-11-26:** This dated baseline is retained for provenance. The current pillar mapping is GRACE → NAKEBUSEN; GRIT → WARENA; GLORY → GENJE / GENJENESS. FELOH remains the human author and decision-maker. IKAI remains reflective-computing research. **ONLY NAKEBUSEN TRANSACTS.** See the [current identity clarification](IDENTITY-CANONICAL-CLARIFICATION-2026-11-26.md) and [shared FELOH Corpus clarification](https://github.com/donfelohke/feloh-corpus/blob/main/docs/IDENTITY-CANONICAL-CLARIFICATION-2026-11-26.md). Historical wording below is preserved for provenance, not as current policy.
+# FELOH Public Ecosystem Map
 
-# FELOH / NAKEBUSEN ecosystem map
+**Updated:** 19 December 2026  
+**Public front door:** https://donfelohke.github.io/  
+**Shared source of record:** https://github.com/donfelohke/feloh-corpus
 
-**Date:** 2026-10-26  
-**Audience:** contributors and operators  
-**Public site:** this repository → https://donfelohke.github.io/
+## Identity and practices
 
-## Hierarchy
+- **FELOH** — human author, founder and connecting public identity.
+- **GRACE / NAKEBUSEN** — loc-care enterprise and sole transaction interface.
+- **GRIT / WARENA** — systems engineering and infrastructure practice.
+- **GLORY / GENJE** — creative and embodied expression.
 
-1. **FELOH** — human author (@donfelohke · Felix Lwova · Don Feloh)  
-2. **NAKEBUSEN** — parent enterprise; **only** path that takes commercial enquiries and agreements  
-3. **Locs** / **Digital** — two public service paths  
-4. **WARENA** — technical identity of Digital (not a second shop)  
-5. **IKAI** — reflective-compute research (WIP, not for sale)  
-6. **GENJE ZA WARENA** — cultural identity and motivating idea  
+The three practices are distinct. FELOH connects them without becoming a fourth practice. **ONLY NAKEBUSEN TRANSACTS.**
 
-Signature: **GRACE · GRIT · GLORY**
+## Supporting ecosystem
 
-## Public facts (website)
+- **FELOH Corpus:** shared identity, terminology, governance, evidence, provenance and cross-project navigation.
+- **IKAI:** reflective-computing research / work in progress; not a released product.
+- **Gallery:** asset provenance, rights, consent, attribution, integrity and publication approval; not a public image CDN.
 
-| Item | Value |
-|------|--------|
-| Loc-care published prices | Retouch & Styling — KES 700 · Sisterlocs Retie — KES 1,500 · Artificial Locs Installation — KES 3,500 (each fixed for its listed scope) |
-| Primary loc messaging location | Eldoret Town / Karibu Mdosi |
-| Contact | WhatsApp +254 719 635 415 |
-| Boundary | Enquiry ≠ confirmed booking |
-| Design | Text-first · EN default · SW available · theme toggle |
+## Ten-repository public directory
 
-## Related repositories
+| Repository | Role | Practice / domain |
+|---|---|---|
+| [donfelohke.github.io](https://github.com/donfelohke/donfelohke.github.io) | Primary public front door | FELOH platform |
+| [donfelohke](https://github.com/donfelohke) | Founder profile / secondary discovery | FELOH |
+| [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) | Loc-care enterprise and commercial authority | GRACE |
+| [WARENA](https://github.com/donfelohke/WARENA) | Systems engineering and infrastructure | GRIT |
+| [Genje](https://github.com/donfelohke/Genje) | Creative and embodied expression | GLORY |
+| [feloh-corpus](https://github.com/donfelohke/feloh-corpus) | Shared identity and governance | Corpus |
+| [Ikai](https://github.com/donfelohke/Ikai) | Reflective-computing research | Research |
+| [Gallery](https://github.com/donfelohke/Gallery) | Asset governance and publication approval | Governance |
+| [dwl-guile](https://github.com/donfelohke/dwl-guile) | Supporting compositor engineering | WARENA |
+| [home-service-dwl-guile](https://github.com/donfelohke/home-service-dwl-guile) | Supporting GNU Guix Home integration | WARENA |
 
-| Repo | Role |
-|------|------|
-| [feloh-corpus](https://github.com/donfelohke/feloh-corpus) | Canon |
-| [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) | Enterprise docs |
-| [WARENA](https://github.com/donfelohke/WARENA) | Systems docs |
-| [Genje](https://github.com/donfelohke/Genje) | Creative practice |
-| [Ikai](https://github.com/donfelohke/Ikai) | Research |
-| [Gallery](https://github.com/donfelohke/Gallery) | Assets |
-| [donfelohke](https://github.com/donfelohke/donfelohke) | Profile |
+This is the ten-repository inventory recorded in the FELOH ecosystem register. It is a role map, not a claim that all entries are independent products or deployed projects. Each specialist repository remains authoritative for its own details.
 
-## Policy
+## Public and source-of-truth boundaries
 
-Internal governance phrases (e.g. transaction-boundary slogans) stay out of customer-facing HTML. Customer copy uses enquiry / confirmation language.
+The website introduces and routes. GitHub hosts code and specialist documentation. FELOH Corpus coordinates shared identity and governance. Specialist repositories retain authority for their own work. The NAKEBUSEN enterprise repository controls customer-facing service names, prices, scope and operational facts.
 
-```text
-**FELOH** — Authorship · Intellectual work · Creative direction  
-**NAKEBUSEN** — Beauty · Heritage · Craft · Enterprise  
-**IKAI** — Reflective computing · Perception · Memory · Human experience  
-**WARENA** — Libre technology · Infrastructure · Systems engineering · Digital sovereignty  
-**GENJE** — Music · Movement · Performance · Creative expression
-```
+The prior NAKEBUSEN-first public website hierarchy is superseded by this public-platform role. Historical documents remain available for provenance; they must not override this current map.
