@@ -1,7 +1,7 @@
 # NAKEBUSEN — Public Facts Register
 
 **Document ID:** NB-PFR-01  
-**Version:** 1.1 · 12 December 2026  
+**Version:** 1.2 · 18 December 2026  
 **Status:** Current publication control  
 **Authority:** @donfelohke  
 **Enterprise service authority:** [NAKEBUSEN repository](https://github.com/donfelohke/NAKEBUSEN)  
@@ -54,7 +54,7 @@ This register controls factual claims used on the website and public profiles. I
 | PF-031 | Appointment availability | F5 | An enquiry is not a confirmed booking |
 | PF-032 | Public role line: Founder, NAKEBUSEN · Founder & CTO, WARENA · Loctician · Creative Technologist | F2 | Approved role attribution; not a certification claim |
 | PF-033 | Historical M-PESA merchant/till details appeared in older drafts | F5 | Value intentionally withheld from this public register. Do not publish or reuse any old identifier; re-verify directly with the owner before any future payment instruction |
-| PF-034 | Payment is due only after the service and total amount are agreed directly with NAKEBUSEN | F1 | This website publishes no verified till/paybill/merchant identifier. Verify recipient and amount before authorising; never request/share a PIN or one-time code |
+| PF-034 | Payment is due only after the service and total amount are agreed directly with NAKEBUSEN | F1 | Manual payment only; verify the displayed recipient and amount before authorising; never request/share a PIN or one-time code |
 | PF-035 | NAKEBUSEN began in Kanamkemer, Lodwar, Turkana County; current operations are in Eldoret Town | F1 | Founder-supplied business-history fact; Lodwar is provenance, not a current branch |
 | PF-036 | Owner-supplied shared Google Maps reference: https://maps.app.goo.gl/wAYL1wGaq2jzgAtz7?g_st=ac | F1 | Orientation only; destination and exact shop entrance not independently verified |
 | PF-037 | Home visits may be arranged across the wider Eldoret Town service area | F5 | Superseded / not approved for publication; do not advertise or imply availability |
@@ -65,6 +65,7 @@ This register controls factual claims used on the website and public profiles. I
 | PF-042 | Values: Dignity · Craft · Clarity · Consistency · Integrity | F2 | Current brand values |
 | PF-043 | Contemporary Ng'aturkana text contains `apese nakebusen` | DOCUMENTED | African Storybook (2014), *Ekapolon Kayanja Ka Nakookeng*; exact sentence-level gloss still requires translator/speaker confirmation |
 | PF-044 | No public home-visit service or coverage radius is approved for publication | F2 | Do not advertise or imply availability. Treat off-site requests as enquiries only; any specific arrangement requires separate explicit operator approval and confirmation of location, suitability, practitioner readiness, availability and travel terms |
+| PF-045 | NAKEBUSEN service-payment method: M-PESA Buy Goods Till 3511456; merchant display name FELIX LWOVA | F1 | Owner explicitly reconfirmed active Till and exact M-PESA merchant display name on 18 December 2026. Manual payment only after service and total amount are agreed. Customer must verify displayed merchant and amount before authorising. This does not verify account settlement ownership independently or authorise use for voluntary support |
 
 ## 3. Location status
 
@@ -84,7 +85,7 @@ The public location line may remain **Beside King's Square · Kisumu Road · Eld
 ## 4. Publication controls
 
 1. Service names, prices and public scope must match the [NAKEBUSEN service catalogue](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/service-catalogue.md).
-2. No M-PESA till, paybill, account number or merchant identifier is published in this repository until explicitly re-verified and approved.
+2. The owner-confirmed service-payment details are Buy Goods Till 3511456 and M-PESA merchant display name FELIX LWOVA. Publish only these approved details; do not revive historical identifiers. Reconfirm any future change directly with the owner.
 3. Digital/engineering capability belongs to WARENA's technical context; do not publish it as a NAKEBUSEN public service.
 4. Linguistic claims preserve original forms, source attribution and open questions. Do not present related forms as identical or morphology as settled.
 5. No testimonials, customer names, portfolio claims, certifications or qualifications without evidence and permission.
@@ -111,5 +112,12 @@ The public location line may remain **Beside King's Square · Kisumu Road · Eld
 - Lodwar/Kanamkemer clarified as provenance; Eldoret as the sole current operating base.
 - Fixed prices retained: KES 700, KES 1,500 and KES 3,500.
 - Contemporary written form `nakebusen` added to the evidence record, alongside Ohta (1989) and Kinyua (2020).
-- Historical M-PESA identifier marked prohibited for publication and removed from the public website copy.
+- Historical M-PESA identifiers were withheld pending owner re-verification.
 - No production deployment or independent verification of the shop entrance is claimed.
+
+### 18 December 2026 — owner reconfirmation and payment publication
+
+- Owner reconfirmed that M-PESA Buy Goods Till **3511456** is active and displays merchant name **FELIX LWOVA**.
+- Approved the details for publication as a manual NAKEBUSEN service-payment method only, after service and total amount are agreed.
+- Historical PF-033 remains superseded and must not be reused; PF-045 records the current owner-confirmed details.
+- Voluntary support remains separate. No payment API, STK push, checkout, booking automation or payment-success verification is introduced.
