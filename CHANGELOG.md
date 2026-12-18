@@ -222,4 +222,5 @@ Earlier design, research and implementation history remains available in Git his
 - Added a FELOH favicon and a curated ten-repository role directory.
 - Replaced NAKEBUSEN-first architecture, navigation, ecosystem, information-depth and governance records; scoped `docs/WEBCOPY.md` to the NAKEBUSEN commercial module.
 - Updated contributor instructions and source regression tests for the new public role.
+- Post-comparison correction: the persistent masthead action now calls NAKEBUSEN directly; the separate NAKEBUSEN nav item opens the customer module. Restored the founder role line and NAKEBUSEN · WARENA POWERED attribution.
 - Pending: automated workflow results, human browser/keyboard/screen-reader review, cross-repository Corpus alignment, and explicit merge/deployment authorization.
