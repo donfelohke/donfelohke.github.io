@@ -186,3 +186,8 @@ Earlier design, research and implementation history remains available in Git his
 - Kept payment separate from appointment confirmation and voluntary independent-work support.
 - Updated the public-facts register, service catalogue, web copy, navigation specification, release checklist and regression tests to reflect the new owner-approved publication decision.
 - Preserved static HTML/CSS, the existing language toggle, and no checkout, STK push, payment API or automated payment verification.
+
+
+- Refined the homepage hero and service-introduction copy in English and Kiswahili for a clearer customer journey.
+- Reworked the M-PESA payment panel into a stronger Till/merchant identity block, four numbered steps, pre-payment checks and a direct contact route for discrepancies.
+- Improved responsive spacing, contrast, hierarchy and high-contrast-mode treatment for the payment panel.
