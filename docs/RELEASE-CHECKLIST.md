@@ -22,7 +22,7 @@ A specification or passing source test is not proof of deployment. This checklis
 - [ ] THE BLACK PEARL is presented only as a NAKEBUSEN editorial signature, not a separate offer or unsupported luxury claim.
 - [ ] Lodwar is stated as provenance; Eldoret remains the sole current operating base.
 - [ ] Public prices, location and contacts match the facts register and enterprise source catalogue.
-- [ ] Published M-PESA Buy Goods Till is 3511456 and merchant display name is FELIX LWOVA, matching owner reconfirmation on 18 December 2026 and PF-045.
+- [ ] Published M-PESA Buy Goods Till 3511456 and merchant display name FELIX LWOVA, matching owner reconfirmation on 18 December 2026 and PF-045.
 - [ ] Payment instructions require service/amount agreement, merchant/amount verification, PIN privacy and retained confirmation.
 - [ ] Payment does not create or confirm an appointment; no automated checkout, STK push or payment-success claim.
 - [ ] Voluntary support remains separate and does not use the service-payment Till.
