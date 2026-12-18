@@ -62,7 +62,7 @@ class SiteTests(unittest.TestCase):
         self.assertIn("finished mid-back length", HTML)
         self.assertIn("Required installation materials are included", HTML)
         self.assertIn("Longer lengths", HTML)
-        self.assertNotRegex(HTML, r"(?i)KES\s*[0-9,]+\\+")
+        self.assertNotRegex(HTML, r"(?i)KES\s*[0-9,]+\+")
         self.assertNotIn("starting at", HTML.lower())
 
     def test_payment_integrity_and_separation(self):
@@ -138,6 +138,21 @@ class SiteTests(unittest.TestCase):
             self.assertIn(phrase, HTML)
         self.assertNotIn("Opening hours:", HTML)
         self.assertNotIn("verified entrance", HTML.lower())
+
+    def test_colour_contrast_tokens(self):
+        def luminance(value):
+            channels = [int(value[i:i + 2], 16) / 255 for i in (1, 3, 5)]
+            channels = [v / 12.92 if v <= 0.04045 else ((v + 0.055) / 1.055) ** 2.4 for v in channels]
+            return sum(v * weight for v, weight in zip(channels, (0.2126, 0.7152, 0.0722)))
+
+        def contrast(foreground, background):
+            high, low = sorted((luminance(foreground), luminance(background)), reverse=True)
+            return (high + 0.05) / (low + 0.05)
+
+        self.assertGreaterEqual(contrast("#172019", "#849181"), 4.5)
+        self.assertGreaterEqual(contrast("#202421", "#849181"), 4.5)
+        self.assertGreaterEqual(contrast("#8F4D37", "#F0EBDD"), 4.5)
+        self.assertGreaterEqual(contrast("#F0EBDD", "#202421"), 4.5)
 
     def test_single_source_css_and_no_duplicate_test_methods(self):
         self.assertEqual(1, len(re.findall(r"(?m)^:root\s*\{", CSS)))
