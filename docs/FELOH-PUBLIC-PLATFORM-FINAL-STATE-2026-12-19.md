@@ -4,7 +4,8 @@
 **Repository:** `donfelohke/donfelohke.github.io`  
 **Target:** protected `main` via pull request  
 **Implementation branch:** `feat/feloh-public-platform`  
-**Implementation snapshot before this record:** `05f74ea9cc4094100deae86c80d5486e9791a9c0`  
+**Implementation code snapshot:** `2afafac9e36cb91846d5eb60f00e8980b54d3526`  
+**Documentation/navigation snapshot:** `53db03088a4e4a28bd935394d52640280be406d1`  
 **Status:** Implemented on feature branch; review, automated checks and human QA remain release gates.
 
 ## 1. Final purpose
@@ -73,7 +74,8 @@ The directory describes repository roles, not release maturity. Each specialist 
 - Verify recipient and amount; never share PIN/OTP.
 - An enquiry is not a booking. Payment does not confirm an appointment.
 - No booking engine, checkout, STK push, payment API or automated payment-success claim.
-- Primary customer action is Call; WhatsApp remains the prominent alternative enquiry route.
+- Persistent masthead action is **CALL NAKEBUSEN** via direct telephone link.
+- The NAKEBUSEN module lists Call first; WhatsApp remains the prominent alternative enquiry route.
 
 ## 6. Design and technical implementation
 
@@ -115,7 +117,7 @@ Source-level structural inspection performed on the implementation branch confir
 - All ten repository entries and required commercial facts present.
 - Responsive and reduced-motion CSS rules present.
 
-The dependency-free Python regression suite has been updated but its execution must be confirmed by the repository Actions workflow after pull-request creation. This record does not claim that the workflow has passed.
+The dependency-free Python regression suite passed in GitHub Actions on implementation code commit `2afafac9e36cb91846d5eb60f00e8980b54d3526` (Site checks run 140). Static site validation was still running at the time of this update. The final docs-only navigation update has its own workflow runs pending.
 
 Still required before release:
 - GitHub Actions results.
