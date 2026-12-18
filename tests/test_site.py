@@ -152,6 +152,12 @@ class SiteTests(unittest.TestCase):
         self.assertIn("--forest:#24523E", CSS)
         self.assertEqual(1, len(re.findall(r"(?m)^:root\s*\{", CSS)))
 
+
+    def test_call_is_primary_nakebusen_action(self):
+        self.assertIn('<a class="nav-action" href="tel:+254719635415">CALL NAKEBUSEN', HTML)
+        self.assertIn('href="https://wa.me/254719635415', HTML)
+        self.assertIn("ALTERNATIVE · WHATSAPP", HTML)
+
     def test_only_expected_public_language_switch_is_removed(self):
         self.assertNotIn("language-radio", HTML)
         self.assertNotIn("language-switch", HTML)
