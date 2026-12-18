@@ -1,7 +1,7 @@
 # NAKEBUSEN — Public Facts Register
 
 **Document ID:** NB-PFR-01  
-**Version:** 1.2 · 18 December 2026  
+**Version:** 1.3 · 19 December 2026  
 **Status:** Current publication control  
 **Authority:** @donfelohke  
 **Enterprise service authority:** [NAKEBUSEN repository](https://github.com/donfelohke/NAKEBUSEN)  
@@ -53,7 +53,7 @@ This register controls factual claims used on the website and public profiles. I
 | PF-030 | Opening hours and street address | F5 | Do not invent or infer |
 | PF-031 | Appointment availability | F5 | An enquiry is not a confirmed booking |
 | PF-032 | Public role line: Founder, NAKEBUSEN · Founder & CTO, WARENA · Loctician · Creative Technologist | F2 | Approved role attribution; not a certification claim |
-| PF-033 | Historical M-PESA merchant/till details appeared in older drafts | F5 | Value intentionally withheld from this public register. Do not publish or reuse any old identifier; re-verify directly with the owner before any future payment instruction |
+| PF-033 | Historical M-PESA merchant/till details appeared in older drafts | F5 | Superseded by PF-045. Do not reuse historical values; PF-045 is the sole current publication authority |
 | PF-034 | Payment is due only after the service and total amount are agreed directly with NAKEBUSEN | F1 | Manual payment only; verify the displayed recipient and amount before authorising; never request/share a PIN or one-time code |
 | PF-035 | NAKEBUSEN began in Kanamkemer, Lodwar, Turkana County; current operations are in Eldoret Town | F1 | Founder-supplied business-history fact; Lodwar is provenance, not a current branch |
 | PF-036 | Owner-supplied shared Google Maps reference: https://maps.app.goo.gl/wAYL1wGaq2jzgAtz7?g_st=ac | F1 | Orientation only; destination and exact shop entrance not independently verified |
@@ -121,3 +121,10 @@ The public location line may remain **Beside King's Square · Kisumu Road · Eld
 - Approved the details for publication as a manual NAKEBUSEN service-payment method only, after service and total amount are agreed.
 - Historical PF-033 remains superseded and must not be reused; PF-045 records the current owner-confirmed details.
 - Voluntary support remains separate. No payment API, STK push, checkout, booking automation or payment-success verification is introduced.
+
+
+### 19 December 2026 — redesign reconciliation
+
+- PF-033 is explicitly superseded by PF-045; historical till and merchant values must not be reused.
+- Reaffirm current Till 3511456 / FELIX LWOVA, manual payment only after agreement, recipient and amount verification, and PIN/OTP safety.
+- New homepage direction does not add claims about photography, credentials, operating hours or a verified shop entrance.
