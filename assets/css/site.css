@@ -794,3 +794,55 @@ h2 em,h3 em{color:var(--ink);font-weight:400}
   font:750 .57rem/1.2 var(--mono);
   letter-spacing:.14em;
 }
+
+
+/* 18 December 2026 · THE BLACK PEARL editorial service-house refinement */
+.hero-editorial{position:relative;isolation:isolate;overflow:hidden;border-block:1px solid var(--line);background:radial-gradient(ellipse at 8% 12%,rgba(40,70,56,.42),transparent 48%),linear-gradient(118deg,#171A18 0%,#1c241f 58%,#171A18 100%)}
+.hero-editorial:before{content:"";position:absolute;z-index:-1;inset:1.1rem auto 1.1rem 1.1rem;width:1px;background:linear-gradient(transparent,var(--ochre),transparent);opacity:.7}
+.hero-editorial .hero-identity-grid{align-items:stretch;grid-template-columns:minmax(0,1.2fr) minmax(19rem,.8fr);gap:clamp(2rem,6vw,6rem)}
+.hero-editorial .hero-main{padding-block:clamp(4.5rem,9vw,8rem);max-width:52rem}
+.hero-editorial .eyebrow,.hero-editorial .aside-index{color:var(--ochre);font:700 .68rem/1.5 var(--mono);letter-spacing:.15em;text-transform:uppercase}
+.hero-editorial h1{max-width:9ch;margin-block:1.15rem 1.5rem;font:500 clamp(4.4rem,9.2vw,8.5rem)/.83 var(--serif);letter-spacing:-.065em;text-wrap:balance}
+.hero-editorial .hero-hook{max-width:24ch;margin-block:0 1.2rem;color:var(--ink);font:500 clamp(1.45rem,2.5vw,2.15rem)/1.2 var(--serif)}
+.hero-editorial .hero-proposition{max-width:56ch;color:var(--muted);font-size:1.02rem;font-weight:600}
+.hero-editorial .hero-intro{max-width:54ch;color:var(--soft)}
+.hero-editorial .hero-price-panel{align-self:center;min-width:0;padding:clamp(1.5rem,3vw,2.6rem);border:1px solid rgba(184,161,123,.38);border-radius:.25rem;background:linear-gradient(145deg,rgba(40,70,56,.94),rgba(23,26,24,.97));box-shadow:0 1.5rem 4rem rgba(0,0,0,.2)}
+.hero-editorial .hero-price-panel h2{margin-block:.5rem 1.5rem;font:500 clamp(2.5rem,4vw,3.8rem)/.95 var(--serif);letter-spacing:-.035em}
+.hero-editorial .hero-price-list{gap:0}
+.hero-editorial .hero-price-list>div{padding-block:1rem;border-top:1px solid rgba(233,228,216,.2);align-items:baseline;gap:1rem}
+.hero-editorial .hero-price-list dt{max-width:18ch;font-weight:550}
+.hero-editorial .hero-price-list dd{color:var(--ochre);font:700 1.05rem/1.2 var(--mono);white-space:nowrap}
+.hero-editorial .hero-aside-note{font-size:.86rem;line-height:1.65}
+.hero-editorial .hero-price-link{display:inline-flex;min-height:44px;align-items:center;margin-top:.65rem;color:var(--ink);font-weight:650;text-underline-offset:.3em}
+.hero-editorial .hero-actions{gap:1rem 1.35rem}
+.hero-editorial .button-primary{min-height:3.15rem;padding-inline:1.35rem;border:1px solid var(--ochre);background:var(--ochre);color:#171A18;font-weight:750;letter-spacing:.035em}
+.hero-editorial .button-primary:hover{background:var(--ink);border-color:var(--ink);color:#171A18}
+.hero-editorial .text-link{font-weight:650;text-decoration-thickness:1px}
+.brand-story.section{position:relative;overflow:hidden;border-block:1px solid rgba(184,161,123,.3);background:radial-gradient(ellipse at 90% 20%,rgba(184,161,123,.11),transparent 42%),linear-gradient(110deg,#20382d,#171A18 88%)}
+.brand-story-inner{gap:clamp(1.5rem,4vw,4rem)}
+.brand-story-copy{max-width:55rem}
+.brand-story-title{font-size:clamp(3.6rem,8vw,7.25rem);line-height:.88;letter-spacing:-.055em}
+.brand-story-copy p{max-width:62ch}
+.brand-story-copy em{color:var(--ochre)}
+.values-list{display:flex;flex-wrap:wrap;gap:.55rem;margin:1.6rem 0 0;padding:0;list-style:none}
+.values-list li{padding:.42rem .72rem;border:1px solid rgba(184,161,123,.45);border-radius:999px;color:var(--ink);font:650 .68rem/1.35 var(--mono);letter-spacing:.055em;text-transform:uppercase}
+.service-card{border:1px solid var(--line);border-radius:.25rem;background:linear-gradient(155deg,rgba(233,228,216,.055),rgba(233,228,216,.018));box-shadow:none;transition:transform .2s ease,border-color .2s ease,background .2s ease}
+.service-card:hover{transform:translateY(-4px);border-color:rgba(184,161,123,.65);background:rgba(40,70,56,.28)}
+.service-card-featured{border-color:rgba(184,161,123,.65);background:linear-gradient(155deg,rgba(40,70,56,.7),rgba(233,228,216,.035))}
+.service-card .price{color:var(--ochre);font-family:var(--mono);font-weight:750;letter-spacing:-.04em}
+.service-link{font-weight:700;text-decoration-thickness:1px}
+.section-topline{border-top:1px solid var(--line-strong)}
+.section-label,.section-note{letter-spacing:.13em}
+.process-grid li{border-top:1px solid var(--line-strong);padding-top:1.25rem}
+.faq-list details{border-bottom:1px solid var(--line)}
+.faq-list summary{min-height:3.5rem;padding-block:1rem;font-weight:650}
+.connect-section{background:linear-gradient(110deg,rgba(40,70,56,.48),transparent 70%)}
+.final-enquiry{border-block:1px solid rgba(184,161,123,.4);background:radial-gradient(ellipse at 85% 30%,rgba(40,70,56,.5),transparent 55%),#171A18}
+.support-section{border:1px solid rgba(184,161,123,.35);background:linear-gradient(145deg,rgba(40,70,56,.3),rgba(233,228,216,.025))}
+.language-switch label{min-width:2.75rem;min-height:2.75rem;display:inline-flex;align-items:center;justify-content:center}
+a,button,summary,label{-webkit-tap-highlight-color:transparent}
+:target{scroll-margin-top:7rem}
+@media(max-width:900px){.hero-editorial .hero-identity-grid{grid-template-columns:minmax(0,1fr) minmax(17rem,.82fr);gap:1.75rem}.hero-editorial h1{font-size:clamp(4rem,9vw,6.4rem)}}
+@media(max-width:760px){.hero-editorial .hero-identity-grid{grid-template-columns:1fr;gap:1rem}.hero-editorial .hero-main{padding-block:4.25rem 2rem}.hero-editorial h1{font-size:clamp(4.2rem,15vw,6.7rem);max-width:8ch}.hero-editorial .hero-price-panel{width:100%;margin-bottom:2.25rem}.brand-story-inner{grid-template-columns:1fr}.brand-story-side{justify-content:flex-start}.values-list{gap:.45rem}.values-list li{font-size:.62rem}}
+@media(max-width:420px){.hero-editorial:before{left:.45rem}.hero-editorial .hero-main{padding-top:3.25rem}.hero-editorial .eyebrow{font-size:.59rem;letter-spacing:.1em}.hero-editorial h1{font-size:clamp(3.65rem,16vw,4.8rem)}.hero-editorial .hero-price-panel{padding:1.2rem}.hero-editorial .hero-price-list>div{gap:.6rem}.hero-editorial .hero-price-list dt{font-size:.86rem}.hero-editorial .hero-price-list dd{font-size:.9rem}}
+@media(prefers-reduced-motion:reduce){.service-card{transition:none}.service-card:hover{transform:none}}
