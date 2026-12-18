@@ -18,4 +18,4 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--oxide);outline-off
 @media(forced-colors:active){.button,.language-switch label,.payment-card{border:1px solid CanvasText}.art-orbit{display:none}}
 
 /* Contrast corrections: editorial accents and sage payment surface. */
-.payment-section .eyebrow{color:#172019}
+.payment-section .eyebrow{color:#101510}
