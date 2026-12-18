@@ -164,5 +164,19 @@ class SiteTests(unittest.TestCase):
         self.assertIn("Ideas. Systems. Expression.", HTML)
 
 
+
+    def test_mobile_practice_dock_is_real_accessible_navigation(self):
+        for phrase in ('<nav class="mobile-dock" aria-label="Practice shortcuts">',
+                       'href="#nakebusen"', 'href="#warena"', 'href="#genje"',
+                       'aria-label="NAKEBUSEN loc care"', 'aria-label="WARENA engineering"',
+                       'aria-label="GENJE live creative practice"'):
+            self.assertIn(phrase, HTML)
+        self.assertIn('id="warena"', HTML)
+        self.assertIn('id="genje"', HTML)
+        self.assertIn("min-height:48px", CSS)
+        self.assertIn("prefers-reduced-transparency:reduce", CSS)
+        self.assertIn("forced-colors:active", CSS)
+        self.assertIn("scroll-padding-bottom:6.5rem", CSS)
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

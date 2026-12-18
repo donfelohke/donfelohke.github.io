@@ -1,3 +1,14 @@
+## 2026-12-19 — Mobile reflective navigation refinement
+
+- Add a compact, fixed glass navigation dock on narrow screens with three direct practice routes: LOCS (NAKEBUSEN), LINUX (WARENA), LIVE (GENJE).
+- Give each destination an explicit accessible name and at least 48 CSS-pixel control height.
+- Anchor WARENA and GENJE shortcuts to their actual practice entries; NAKEBUSEN opens its complete commercial module.
+- Reserve bottom safe-area space so the dock does not cover page content; add scroll offsets for fixed navigation.
+- Keep the dock absent on wider screens, preserve the existing primary navigation and persistent call action.
+- Keep the dock as progressive CSS enhancement with reduced-transparency and forced-colour fallbacks; no JavaScript, image assets, remote dependencies or tracking.
+- Add source regression coverage for destinations, labels, target size and accessibility fallbacks.
+- This is a source change on a feature branch. Browser/device QA, Actions validation, review, merge and deployment remain pending.
+
 ## 2026-12-19 — Full homepage redesign
 
 - Replace the accumulated visual composition with a Contemporary Atelier × Modern Institution × Living Archive direction.
