@@ -202,3 +202,12 @@ Earlier design, research and implementation history remains available in Git his
 - Refined the homepage hero and service-introduction copy in English and Kiswahili for a clearer customer journey.
 - Reworked the M-PESA payment panel into a stronger Till/merchant identity block, four numbered steps, pre-payment checks and a direct contact route for discrepancies.
 - Improved responsive spacing, contrast, hierarchy and high-contrast-mode treatment for the payment panel.
+
+
+### 19 December 2026 — foundation-preserving refinement
+
+- Retained the atelier visual direction while restoring the founder and wider three-pillar context from the current site.
+- Explicitly separated NAKEBUSEN commerce, WARENA engineering and GENJE creative practice; ONLY NAKEBUSEN TRANSACTS.
+- Restored voluntary-support separation language without reusing the service-payment Till as a support route.
+- Expanded regression checks for commercial facts, bilingual content, founder identity, payment boundaries, accessibility and runtime constraints.
+- No main-branch update, merge or deployment.
