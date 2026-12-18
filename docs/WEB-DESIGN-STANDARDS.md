@@ -1,75 +1,40 @@
 # NAKEBUSEN — Web Design & Technical Standards
+**Version:** 2.0 · 19 December 2026  
+**Direction:** Contemporary Atelier × Modern Institution × Living Archive.
 
-**Version:** 1.1 · 12 December 2026  
-**Status:** Current implementation standard  
-**Primary identity:** NAKEBUSEN · LOCS · ELDORET, KENYA  
-**Commercial promise:** Beautiful Roots. Considered Loc Care.
+## Design intent
+Expressive, tactile beauty storytelling; architectural information hierarchy; material richness and continuity. Avoid generic salon templates, luxury imitation and technology-demo aesthetics.
 
-## 1. Design principles
-
-- Commercial clarity before decoration.
-- Specialist loc-care identity, not a general salon or luxury template.
-- Cultural provenance is accurate and contextual; Lodwar is origin, Eldoret is operations.
-- Customer journey is explicit: enquire, assess, agree, human confirmation.
-- Mobile-first, fast, accessible, static and maintainable.
-- No tracking, telemetry, cloud lock-in or unnecessary dependencies.
-
-## 2. Visual tokens
-
-| Token | Value direction | Purpose |
+## Visual tokens
+| Token | Value | Role |
 |---|---|---|
-| Background | AMOLED black / charcoal | Main page and navigation |
-| Anchor | Forest green | Brand accent and primary action |
-| Primary text | Warm ivory | Main reading surface |
-| Secondary | Clay | Secondary surfaces and emphasis |
-| Highlight | Muted ochre | Small accents and metadata |
+| Carbon | #202421 | Primary dark field, footer, editorial contrast |
+| Porcelain | #F0EBDD | Main canvas and light text |
+| Oxide | #A45F43 | Editorial accent and emphasis |
+| Sage | #788477 | Payment/information surface |
+| Raw Linen | #C9B99C | Quiet highlight and metadata |
 
-Typography: Cormorant Garamond for editorial headings, Inter for body and navigation, JetBrains Mono for prices and labels. Use local licensed font files or system fallbacks; do not load remote fonts.
+Editorial serif with system fallbacks; neutral system sans for reading; system monospace for prices and metadata. No remote font delivery. Glassmorphism is restrained to the sticky navigation, with an opaque reduced-transparency fallback.
 
-## 3. Layout system
+## Composition
+- Asymmetric hero: large typographic promise and CSS-built editorial artwork.
+- Service offer is a price-led list, not generic cards.
+- Porcelain, carbon and sage sections create a deliberate rhythm.
+- THE BLACK PEARL is an editorial signature, never a competing business identity.
+- One dominant action: WhatsApp enquiry, repeated in the closing section.
+- No stock photography or generated loc portraits represented as client work.
 
-- One-page static HTML/CSS.
-- Primary identity and promise in the first viewport.
-- Three fixed-price service cards visible without unnecessary navigation.
-- Eight-stage customer journey presented in a scannable grid.
-- FAQ answers scope, booking, private extras, home visits and photo consent.
-- Location and enquiry CTA remain prominent.
-- Founder and GENJE context comes after the commercial journey.
-- WARENA attribution is restrained; no WARENA public service cards.
-- IKAI is absent from the public page.
+## Accessibility and engineering
+- Static HTML/CSS; CSS-only EN/SW selector; no framework or runtime JS.
+- Semantic landmarks, one H1, skip link, native details/summary.
+- Visible focus; touch controls at least 44px class; reflow at 320px.
+- WCAG 2.2 AA contrast target: 4.5:1 normal text and 3:1 large text/interface boundaries; verify rendered combinations before release.
+- Reduced motion, reduced transparency and forced-colour fallbacks.
+- No trackers, forms, remote fonts, CDN or third-party scripts.
+- Avoid duplicate CSS overrides; maintain canonical component rules.
 
-## 4. Responsive and accessible requirements
+## Photography and consent
+No gallery until authentic NAKEBUSEN work photography is available and publication permission is explicit and separately recorded. Enquiry photo sharing is not publication consent.
 
-- Mobile-first breakpoints and fluid type.
-- No horizontal overflow at 320 CSS px.
-- Semantic landmarks and one H1.
-- Skip link and keyboard navigation.
-- Visible focus indicators.
-- Minimum 44px-class touch targets.
-- WCAG 2.2 AA contrast target for text and controls.
-- Reduced-motion support.
-- EN/SW language switch preserves meaning and prices.
-- Text zoom and reflow verified.
-- Alt text for meaningful images; decorative images use empty alt.
-
-## 5. Performance and dependency constraints
-
-- No framework, package manager or build system unless separately approved.
-- No analytics, trackers, third-party scripts or remote fonts.
-- No external icon or UI runtime.
-- Minimise CSS and images; use appropriate image dimensions and formats.
-- Prefer local assets and native HTML.
-- No client-side booking, checkout, customer database or payment integration.
-
-## 6. Interaction and trust requirements
-
-- WhatsApp enquiry is a direct human conversation, not a booking confirmation.
-- No fake availability, auto-confirmation, fake success state or unimplemented button.
-- No payment identifier is displayed unless verified and explicitly approved.
-- No QR code or M-PESA STK push.
-- Separate consent for service, photography, publication, research and follow-up.
-- No beauty scoring, face analysis or health diagnosis.
-
-## 7. Acceptance and evidence
-
-A release record must identify commit, deployed version, browser/device, viewport, link checks, CTA checks, accessibility checks, language review and unresolved defects. Source review, CI and successful merge do not prove live deployment or manual browser QA.
+## Release
+Validate HTML structure, duplicate IDs, fragment destinations, mobile overflow, focus, contrast, language parity, metadata and links. Source checks do not replace manual device/browser, screen-reader, human Kiswahili and deployed-page review.
