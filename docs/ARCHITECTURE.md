@@ -10,7 +10,8 @@ The homepage is a one-page public service-discovery interface. It is not an ecom
 2. Digital — secondary technical capability path, with WARENA clearly identified as distinct capability.
 3. IKAI, GENJE and FELOH Corpus — research, creative-practice and knowledge domains.
 4. Connect — human authorship and direct contact.
-5. Footer — service-payment safeguards and voluntary Support Us, kept separate.
+5. Payment section — manual NAKEBUSEN service-payment details and safeguards, after FAQ and before Visit.
+6. Footer — voluntary Support Us, kept separate from NAKEBUSEN service payments.
 
 **ONLY NAKEBUSEN TRANSACTS.** An enquiry does not confirm a booking.
 
