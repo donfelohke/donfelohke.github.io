@@ -211,3 +211,16 @@ Earlier design, research and implementation history remains available in Git his
 - Restored voluntary-support separation language without reusing the service-payment Till as a support route.
 - Expanded regression checks for commercial facts, bilingual content, founder identity, payment boundaries, accessibility and runtime constraints.
 - No main-branch update, merge or deployment.
+
+
+## 2026-12-19 — FELOH public-platform redesign
+
+- Preserved the pre-change NAKEBUSEN-first source and governance findings in `docs/FELOH-PUBLIC-PLATFORM-CURRENT-STATE-AUDIT-2026-12-19.md` before implementation.
+- Reframed the public website as the primary FELOH front door: author/worldview, three practices, editorial ideas/research/projects, repository directory, supporting ecosystem and contextual participation.
+- Replaced the NAKEBUSEN-only hero and navigation with FELOH-first editorial hierarchy while retaining a full NAKEBUSEN service, enquiry, FAQ, payment-safeguard, location and contact module.
+- Removed the CSS orbit artwork and the sitewide EN/SW selector; retained an English-led, text-first experience with no decorative imagery or runtime JavaScript.
+- Added a FELOH favicon and a curated ten-repository role directory.
+- Replaced NAKEBUSEN-first architecture, navigation, ecosystem, information-depth and governance records; scoped `docs/WEBCOPY.md` to the NAKEBUSEN commercial module.
+- Updated contributor instructions and source regression tests for the new public role.
+- Post-comparison correction: the persistent masthead action now calls NAKEBUSEN directly; the separate NAKEBUSEN nav item opens the customer module. Restored the founder role line and NAKEBUSEN · WARENA POWERED attribution.
+- Pending: automated workflow results, human browser/keyboard/screen-reader review, cross-repository Corpus alignment, and explicit merge/deployment authorization.

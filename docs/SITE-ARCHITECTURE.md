@@ -1,67 +1,76 @@
-# NAKEBUSEN — Site Architecture
-**Version:** 2.0 · 19 December 2026  
-**Status:** Redesign branch specification  
-**Runtime:** Static HTML + CSS; CSS-only language selector.
+# FELOH — Site Architecture
+
+**Version:** 3.0 · 19 December 2026  
+**Status:** Implemented on feature branch; pending review and release evidence  
+**Runtime:** Static HTML + CSS; no JavaScript runtime.
 
 ## Purpose
-Focused bilingual public information and enquiry surface for NAKEBUSEN specialist loc care in Eldoret, Kenya. It is not a marketplace, booking engine, checkout, CRM or WARENA storefront.
 
-## Identity and boundaries
-- Primary: **NAKEBUSEN · LOCS · ELDORET, KENYA**.
-- Promise: **Beautiful Roots. Considered Loc Care.**
-- Editorial signature: **THE BLACK PEARL**, subordinate to NAKEBUSEN.
-- Attribution: **NAKEBUSEN · WARENA POWERED**.
-- Values: Dignity · Craft · Clarity · Consistency · Integrity.
-- Kanamkemer/Lodwar is provenance; Eldoret is the sole current operating base.
+The public website is the primary public front door for the FELOH ecosystem. It introduces the author and worldview, presents three distinct practices, connects editorial ideas with research and projects, maps the supporting repository ecosystem and invites meaningful participation. NAKEBUSEN retains a complete customer-facing commercial journey.
+
+## Canonical identity and boundaries
+
+- **FELOH:** author and connecting identity, not a fourth practice.
+- **GRACE — NAKEBUSEN:** specialist loc-care enterprise.
+- **GRIT — WARENA:** separate systems-engineering and infrastructure practice.
+- **GLORY — GENJE:** separate creative and embodied practice.
+- **FELOH Corpus:** shared identity, governance, evidence and provenance.
+- **IKAI:** reflective-computing research / work in progress; not a released product.
+- **Gallery:** asset rights, consent, provenance and publication governance.
 - **ONLY NAKEBUSEN TRANSACTS.**
 
 ## Page architecture
-1. Sticky masthead and EN/SW selector.
-2. Asymmetric editorial hero with CSS artwork and WhatsApp CTA.
-3. Three fixed-price loc-care services in a price-led list.
-4. THE BLACK PEARL point-of-view and values.
-5. Four-stage journey: Discover → Enquire → Agree → Care.
-6. FAQ: scope, inclusions, enquiry-not-booking, private enquiries, photo consent and Lodwar provenance.
-7. Manual M-PESA Buy Goods instructions and verification safeguards.
-8. Eldoret directional reference and contact channels.
-9. Closing WhatsApp enquiry and restrained WARENA attribution.
+
+1. FELOH masthead and navigation: About, Practices, Ideas & Work, Ecosystem, Connect; persistent NAKEBUSEN route.
+2. Editorial hero: Beautiful Roots. Sovereign Systems. / Ideas. Systems. Expression.
+3. Founder and worldview: ROOTED · SOVEREIGN · OPEN.
+4. Three practices with distinct roles and authoritative destinations.
+5. Ideas, perspectives, research and projects as a connected editorial model.
+6. Ten-repository directory grouped by public platform, practices, shared governance and supporting WARENA engineering.
+7. FELOH Corpus, IKAI and Gallery supporting ecosystem.
+8. Audience/contextual participation routes.
+9. NAKEBUSEN commercial module: service catalogue, customer journey, FAQ, manual payment safeguards, Eldoret location and contact.
+10. Closing invitation and footer.
 
 ## Public services
-- Retouch & Styling — KES 700.
-- Sisterlocs Retie — KES 1,500; maintenance for an established installation.
-- Artificial Locs Installation — KES 3,500; finished mid-back length and required installation materials included.
-- Braiding and nail care are private/on-demand enquiries, not public headline offers.
+
+- Retouch & Styling — KES 700 fixed.
+- Sisterlocs Retie — KES 1,500 fixed; maintenance for an established installation.
+- Artificial Locs Installation — KES 3,500 fixed; finished mid-back length and required installation materials included.
+- Braiding and nail care are private/on-demand enquiries, not public headline offers or public prices.
 - Additional work and non-standard specifications are explained and approved separately.
 
-## Runtime and trust boundaries
-- Static HTML/CSS; no framework, analytics, tracking, remote fonts, CDN, external scripts or unnecessary JavaScript.
-- CSS-only language switch; no browser storage.
-- No forms, databases, booking engine, calendar, checkout, STK push, payment API or automated payment confirmation.
+## Contact, location and payment
+
+- Operating base: Eldoret Town, Uasin Gishu County, Kenya.
+- Directional reference: Beside King's Square · Kisumu Road. Exact shop entrance is not verified.
+- Lodwar/Kanamkemer is provenance, not an operating branch.
+- Call / WhatsApp: +254 719 635 415.
+- Email: mela9ine@proton.me.
+- Manual Buy Goods Till 3511456; merchant display name FELIX LWOVA. Payment only after agreement on service and total; verify recipient and amount; never share PIN/OTP.
 - An enquiry is not a booking. Payment does not confirm an appointment.
-- Current manual payment: Buy Goods Till 3511456; merchant display name FELIX LWOVA. Verify merchant and exact agreed amount; never share PIN/OTP.
-- No portfolio imagery until authentic NAKEBUSEN work images have separate explicit publication consent.
+
+## Runtime and privacy boundaries
+
+- Static HTML/CSS; no framework, analytics, tracking, remote fonts, CDN, external scripts or unnecessary JavaScript.
+- No decorative graphics, photos, illustrations or embedded media on the public page.
+- No forms, databases, booking engine, calendar, checkout, STK push, payment API or automated payment confirmation.
+- No visitor accounts, tracking, profiling or unnecessary data collection.
+- English-led copy; no language switch. Natural Kiswahili may be used contextually.
+- No portfolio imagery until authentic assets have separate explicit publication consent.
 - No invented opening hours, entrance instructions, availability, credentials, testimonials or outcomes.
-- Exact shop entrance is unverified; map share link is orientation only.
 
 ## Accessibility and release
-Semantic landmarks; one H1; skip link; keyboard-operable native links/details; visible focus; 44px-class controls; reflow at 320 CSS px; reduced-motion, reduced-transparency and forced-colour fallbacks. WCAG 2.2 AA contrast, assistive-technology, human Kiswahili and deployed-page checks remain manual release gates.
+
+Semantic landmarks; one H1; skip link; keyboard-operable links and disclosures; visible focus; responsive reflow; reduced-motion, reduced-transparency and forced-colour fallbacks. Manual WCAG contrast, Android/mobile, keyboard, screen-reader, link-routing and deployed-page checks remain release gates.
 
 ## Publication precedence
-1. NAKEBUSEN service catalogue — service names, prices and scope.
-2. Public Facts Register — approved claims and evidence classes.
-3. Approved bilingual webcopy — public wording and translations.
-4. This architecture — hierarchy and technical boundary.
-5. FELOH Corpus — shared identity and cultural evidence.
 
+1. NAKEBUSEN enterprise service catalogue — service names, prices and scope.
+2. Public Facts Register — approved public claims and evidence classes.
+3. Approved NAKEBUSEN copy — commercial wording and operational safeguards.
+4. FELOH Corpus — shared identity, terminology and cultural evidence.
+5. This architecture — website hierarchy and technical boundaries.
+6. Specialist repositories — detailed authority for their own work.
 
-## Founder and wider identity (secondary to NAKEBUSEN commerce)
-
-The lower-page founder context may identify Don Feloh and distinguish the three practices without turning the homepage into a WARENA storefront:
-- **GRACE — NAKEBUSEN:** loc-care enterprise and customer experience; ONLY NAKEBUSEN TRANSACTS.
-- **GRIT — WARENA:** separate engineering, infrastructure and libre-technology practice; attribution only.
-- **GLORY — GENJE ZA WARENA:** separate creative practice across Genge-rooted sound, E-Genge, livecoding, dance, choreography and performance.
-- Public role line: Founder · CTO · Loctician · Creative Technologist. This is role attribution, not a certification claim.
-- IKAI remains research / work in progress and is intentionally absent from the public page.
-- Voluntary support, if shown, must be visibly separate from NAKEBUSEN service payments. The service Till is never presented as a support route.
-
-The customer journey, service menu, price clarity and WhatsApp enquiry remain the page's commercial priority. Founder and creative context appears only after the customer-facing conversion path.
+This architecture supersedes the previous NAKEBUSEN-first site hierarchy. Dated baseline and comparison records are retained for provenance.

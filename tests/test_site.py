@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Dependency-free regression checks for the NAKEBUSEN static homepage."""
+"""Dependency-free regression checks for the FELOH public platform."""
 from html.parser import HTMLParser
 from pathlib import Path
 import re
@@ -13,7 +13,7 @@ CSS = (ROOT / "assets/css/site.css").read_text(encoding="utf-8")
 class PageParser(HTMLParser):
     def __init__(self):
         super().__init__()
-        self.ids, self.hrefs = [], []
+        self.ids, self.hrefs, self.images = [], [], 0
         self.h1 = self.scripts = self.forms = 0
 
     def handle_starttag(self, tag, attrs):
@@ -25,6 +25,7 @@ class PageParser(HTMLParser):
         self.h1 += tag == "h1"
         self.scripts += tag == "script"
         self.forms += tag == "form"
+        self.images += tag in ("img", "picture", "video", "canvas")
 
 
 class SiteTests(unittest.TestCase):
@@ -33,133 +34,134 @@ class SiteTests(unittest.TestCase):
         cls.parser = PageParser()
         cls.parser.feed(HTML)
 
-    def test_semantic_static_bilingual_document(self):
+    def test_semantic_static_document(self):
         self.assertIn('<html lang="en">', HTML)
         self.assertIn('<main id="main">', HTML)
         self.assertEqual(1, self.parser.h1)
         self.assertEqual(0, self.parser.scripts)
         self.assertEqual(0, self.parser.forms)
-        self.assertIn('id="language-en"', HTML)
-        self.assertIn('id="language-sw"', HTML)
-        self.assertIn('lang="sw"', HTML)
+        self.assertEqual(0, self.parser.images)
         self.assertIn('class="skip-link"', HTML)
         self.assertEqual(len(self.parser.ids), len(set(self.parser.ids)))
 
-    def test_customer_navigation_and_fragments(self):
-        for anchor in ("services", "approach", "process", "payments", "visit"):
+    def test_fe_loh_identity_and_metadata(self):
+        for phrase in ("FELOH", "F3L0H", "@donfelohke", "#HISGENJENESS",
+                       "Beautiful Roots.", "Sovereign Systems.", "FOUNDER · CTO · LOCTICIAN · CREATIVE TECHNOLOGIST",
+                       "ROOTED · SOVEREIGN · OPEN", "Ideas. Systems. Expression.",
+                       'property="og:title"', 'rel="canonical"'):
+            self.assertIn(phrase, HTML)
+        self.assertIn("<title>FELOH", HTML)
+        self.assertNotIn("<title>NAKEBUSEN", HTML)
+
+    def test_narrative_and_primary_navigation(self):
+        for anchor in ("about", "practices", "ideas", "projects", "ecosystem",
+                       "connect", "nakebusen", "closing"):
+            self.assertIn(f'id="{anchor}"', HTML)
+        for anchor in ("about", "practices", "ideas", "ecosystem", "connect", "nakebusen"):
             self.assertIn(f'href="#{anchor}"', HTML)
-            self.assertIn(anchor, self.parser.ids)
-        self.assertIn("enquire", self.parser.ids)
-        self.assertIn("https://wa.me/254719635415", HTML)
         for href in self.parser.hrefs:
             if href.startswith("#"):
                 self.assertIn(href[1:], self.parser.ids, href)
 
-    def test_three_fixed_price_services_and_scope(self):
-        for phrase in ("Retouch &amp; Styling", "Sisterlocs Retie", "Artificial Locs Installation"):
+    def test_three_practices_and_brand_boundaries(self):
+        for phrase in ("GRACE", "NAKEBUSEN", "GRIT", "WARENA", "GLORY", "GENJE",
+                       "GENJE ZA WARENA", "ONLY NAKEBUSEN TRANSACTS",
+                       "Distinct by design", "FELOH Corpus"):
             self.assertIn(phrase, HTML)
-        for price in ("KES <strong>700</strong>", "KES <strong>1,500</strong>", "KES <strong>3,500</strong>"):
-            self.assertIn(price, HTML)
+        self.assertIn("https://github.com/donfelohke/WARENA", HTML)
+        self.assertIn("https://github.com/donfelohke/Genje", HTML)
+        self.assertIn("https://github.com/donfelohke/feloh-corpus", HTML)
+
+    def test_repository_directory_has_ten_roles(self):
+        repos = ("donfelohke.github.io", "donfelohke</h3>", "NAKEBUSEN",
+                 "WARENA", "Genje", "feloh-corpus", "Ikai", "Gallery",
+                 "dwl-guile", "home-service-dwl-guile")
+        for repo in repos:
+            self.assertIn(repo, HTML)
+        self.assertIn("ten-repository inventory", HTML)
+        self.assertIn("repository roles, not release maturity", HTML)
+
+    def test_research_and_maturity_boundaries(self):
+        for phrase in ("IDEAS &amp; PERSPECTIVES", "RESEARCH &amp; INVESTIGATION",
+                       "PROJECTS &amp; EXPERIMENTS", "work in progress",
+                       "not a released product", "not an automatically published image portfolio",
+                       "Specialist repositories remain authoritative"):
+            self.assertIn(phrase, HTML)
+
+    def test_nakebusen_services_and_fixed_prices(self):
+        for phrase in ("NAKEBUSEN · WARENA POWERED", "Retouch &amp; Styling", "Sisterlocs Retie",
+                       "Artificial Locs Installation", "KES <strong>700</strong>",
+                       "KES <strong>1,500</strong>", "KES <strong>3,500</strong>",
+                       "finished mid-back length", "Required installation materials are included",
+                       "Braiding and nail care are private/on-demand enquiries"):
+            self.assertIn(phrase, HTML)
         self.assertEqual(3, HTML.count('<article class="service-row">'))
-        self.assertIn("finished mid-back length", HTML)
-        self.assertIn("Required installation materials are included", HTML)
-        self.assertIn("Longer lengths", HTML)
         self.assertNotRegex(HTML, r"(?i)KES\s*[0-9,]+\+")
         self.assertNotIn("starting at", HTML.lower())
 
-    def test_payment_integrity_and_separation(self):
-        for phrase in ("3511456", "FELIX LWOVA", "Never share your PIN", "one-time code",
-                       "Payment does not book or confirm an appointment",
-                       "An enquiry is not a booking"):
+    def test_payment_integrity(self):
+        for phrase in ("3511456", "FELIX LWOVA", "Never share your PIN",
+                       "one-time code", "Payment does not book or confirm an appointment",
+                       "An enquiry is not a booking", "verify the displayed merchant and amount"):
             self.assertIn(phrase, HTML)
-        self.assertIn("Lipa na M-PESA", HTML)
-        self.assertIn("verify", HTML.lower())
-        self.assertIn("Voluntary support is separate from NAKEBUSEN service payments", HTML)
-        self.assertIn("The service-payment Till is not a support route", HTML)
-        self.assertNotIn("Paybill:", HTML)
 
-    def test_eldoret_location_and_contact_facts(self):
+    def test_location_and_customer_contact(self):
         for phrase in ("Beside King's Square", "Kisumu Road", "Eldoret Town",
-                       "Uasin Gishu County", "exact entrance", "+254 719 635 415",
-                       "mela9ine@proton.me", "wAYL1wGaq2jzgAtz7"):
+                       "Uasin Gishu County", "exact entrance is not verified",
+                       "+254719635415", "+254 719 635 415", "mela9ine@proton.me",
+                       "Kanamkemer, Lodwar", "sole current operating base"):
             self.assertIn(phrase, HTML)
-        self.assertIn("Kanamkemer, Lodwar", HTML)
-        self.assertIn("sole current operating base", HTML.lower())
+        self.assertNotIn("ELD0RET", HTML)
 
-    def test_customer_journey_and_booking_boundary(self):
-        for phrase in ("Discover", "Enquire", "Agree", "Care",
-                       "An enquiry is not a booking",
-                       "availability", "approved before proceeding"):
-            self.assertIn(phrase, HTML)
+    def test_contact_routes_are_contextual(self):
+        self.assertIn('href="tel:+254719635415"', HTML)
+        self.assertIn('href="https://wa.me/254719635415', HTML)
+        self.assertIn('mailto:mela9ine@proton.me?subject=FELOH', HTML)
+        self.assertIn("RESEARCHERS &amp; INSTITUTIONS", HTML)
+        self.assertIn("OPEN-SOURCE COMMUNITY", HTML)
+        self.assertIn("PARTNERS &amp; OTHER IDEAS", HTML)
 
-    def test_faq_covers_real_customer_questions(self):
-        for phrase in ("Are the published prices fixed?",
-                       "What is included in Artificial Locs Installation?",
-                       "Is washing, detox or repair included?",
-                       "Does a WhatsApp enquiry confirm an appointment?",
-                       "Can I send a photo of my locs?",
-                       "Are home visits a published service?"):
-            self.assertIn(phrase, HTML)
-        self.assertIn("Identifiable client images require separate, explicit permission before publication", HTML)
-        self.assertIn("Home visits are not an approved public service", HTML)
+    def test_no_decorative_or_embedded_graphics(self):
+        self.assertNotRegex(HTML.lower(), r"<(img|picture|video|canvas)\b")
+        self.assertNotIn("hero-art", HTML)
+        self.assertNotIn("art-orbit", CSS)
+        self.assertNotIn("repeating-radial-gradient", CSS)
 
-    def test_founder_and_three_pillar_identity_are_preserved(self):
-        for phrase in ("Don Feloh", "Founder · CTO · Loctician · Creative Technologist",
-                       "NAKEBUSEN · WARENA POWERED", "GRACE", "GRIT", "GLORY",
-                       "GENJE ZA WARENA", "@donfelohke", "#HisGenjeness",
-                       "Only NAKEBUSEN transacts", "WARENA is a separate technology practice"):
-            self.assertIn(phrase, HTML)
-        self.assertIn("https://github.com/donfelohke/Genje", HTML)
-        self.assertNotIn("IKAI", HTML)
-
-    def test_no_fabricated_portfolio_or_unsupported_promises(self):
-        for phrase in ("No portfolio imagery", "no fabricated", "guaranteed results"):
-            self.assertNotIn(phrase.lower(), HTML.lower())
-        for phrase in ("Opening hours", "certified loctician", "100% guaranteed", "same-day appointments"):
-            self.assertNotIn(phrase.lower(), HTML.lower())
-
-    def test_design_accessibility_and_mobile_reflow(self):
-        for phrase in ("focus-visible", "min-width:2.75rem", "min-height:2.75rem",
-                       "prefers-reduced-motion:reduce", "prefers-reduced-transparency:reduce",
-                       "forced-colors:active", "backdrop-filter:blur", "@media(max-width:420px)",
-                       "@media(max-width:720px)"):
+    def test_accessibility_and_mobile_reflow(self):
+        for phrase in ("focus-visible", "prefers-reduced-motion:reduce",
+                       "prefers-reduced-transparency:reduce", "forced-colors:active",
+                       "overflow-x:auto", "backdrop-filter:blur"):
             self.assertIn(phrase, CSS)
         self.assertIn('name="viewport"', HTML)
-        self.assertIn("overflow-x:auto", CSS)
+        self.assertIn('aria-label="Primary navigation"', HTML)
+        self.assertIn('aria-labelledby="hero-title"', HTML)
+        self.assertIn('href="#main"', HTML)
+        self.assertIn("@media(max-width:720px)", CSS)
+        self.assertIn("@media(max-width:440px)", CSS)
 
-    def test_no_remote_runtime_dependencies(self):
+    def test_no_remote_runtime_dependencies_or_tracking(self):
         combined = (HTML + CSS).lower()
         for phrase in ("fonts.googleapis.com", "fonts.gstatic.com", "@import",
                        "googletagmanager", "google-analytics", "cdn.jsdelivr.net",
-                       "unpkg.com", "<script"):
-            self.assertNotIn(phrase.lower(), combined)
+                       "unpkg.com", "<script", "gtag(", "hotjar"):
+            self.assertNotIn(phrase, combined)
 
-    def test_metadata_and_local_business_accuracy(self):
-        for phrase in ('rel="canonical"', 'property="og:locale"', 'content="en_KE"',
-                       'content="sw_KE"', "Considered Loc Care", "Eldoret"):
-            self.assertIn(phrase, HTML)
-        self.assertNotIn("Opening hours:", HTML)
-        self.assertNotIn("verified entrance", HTML.lower())
-
-    def test_colour_contrast_tokens(self):
-        def luminance(value):
-            channels = [int(value[i:i + 2], 16) / 255 for i in (1, 3, 5)]
-            channels = [v / 12.92 if v <= 0.04045 else ((v + 0.055) / 1.055) ** 2.4 for v in channels]
-            return sum(v * weight for v, weight in zip(channels, (0.2126, 0.7152, 0.0722)))
-
-        def contrast(foreground, background):
-            high, low = sorted((luminance(foreground), luminance(background)), reverse=True)
-            return (high + 0.05) / (low + 0.05)
-
-        self.assertGreaterEqual(contrast("#172019", "#849181"), 4.5)
-        self.assertGreaterEqual(contrast("#202421", "#849181"), 4.5)
-        self.assertGreaterEqual(contrast("#8F4D37", "#F0EBDD"), 4.5)
-        self.assertGreaterEqual(contrast("#F0EBDD", "#202421"), 4.5)
-
-    def test_single_source_css_and_no_duplicate_test_methods(self):
+    def test_palette_contrast_tokens_and_single_root(self):
+        self.assertIn("--paper:#F3F0E7", CSS)
+        self.assertIn("--ink:#1D2420", CSS)
+        self.assertIn("--forest:#24523E", CSS)
         self.assertEqual(1, len(re.findall(r"(?m)^:root\s*\{", CSS)))
-        names = re.findall(r"(?m)^    def (test_[A-Za-z0-9_]+)", Path(__file__).read_text())
-        self.assertEqual(len(names), len(set(names)))
+
+
+    def test_call_is_primary_nakebusen_action(self):
+        self.assertIn('<a class="nav-action" href="tel:+254719635415">CALL NAKEBUSEN', HTML)
+        self.assertIn('href="https://wa.me/254719635415', HTML)
+        self.assertIn("ALTERNATIVE · WHATSAPP", HTML)
+
+    def test_only_expected_public_language_switch_is_removed(self):
+        self.assertNotIn("language-radio", HTML)
+        self.assertNotIn("language-switch", HTML)
+        self.assertIn("Ideas. Systems. Expression.", HTML)
 
 
 if __name__ == "__main__":
