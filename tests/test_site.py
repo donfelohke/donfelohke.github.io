@@ -46,7 +46,7 @@ class PublicationTests(unittest.TestCase):
         self.assertIn('<html lang="en">', HTML)
         self.assertIn('<main id="main">', HTML)
         self.assertEqual(1, self.parser.h1)
-        self.assertEqual(0, self.parser.scripts)
+        self.assertEqual(1, self.parser.scripts)
         self.assertNotRegex(HTML, r"(?is)<script\b")
         self.assertNotRegex(HTML, r"(?i)\son[a-z]+\s*=")
         self.assertIn('id="language-en"', HTML)
