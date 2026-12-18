@@ -96,7 +96,7 @@ class SiteTests(unittest.TestCase):
                        "Braiding and nail care are private/on-demand enquiries"):
             self.assertIn(phrase, HTML)
         self.assertEqual(3, HTML.count('<article class="service-row">'))
-        self.assertNotRegex(HTML, r"(?i)KES\s*[0-9,]+\\+")
+        self.assertNotRegex(HTML, r"(?i)KES\s*[0-9,]+\+")
         self.assertNotIn("starting at", HTML.lower())
 
     def test_payment_integrity(self):
@@ -122,7 +122,7 @@ class SiteTests(unittest.TestCase):
         self.assertIn("PARTNERS &amp; OTHER IDEAS", HTML)
 
     def test_no_decorative_or_embedded_graphics(self):
-        self.assertNotRegex(HTML.lower(), r"<(img|picture|video|canvas)\\b")
+        self.assertNotRegex(HTML.lower(), r"<(img|picture|video|canvas)\b")
         self.assertNotIn("hero-art", HTML)
         self.assertNotIn("art-orbit", CSS)
         self.assertNotIn("repeating-radial-gradient", CSS)
@@ -150,7 +150,7 @@ class SiteTests(unittest.TestCase):
         self.assertIn("--paper:#F3F0E7", CSS)
         self.assertIn("--ink:#1D2420", CSS)
         self.assertIn("--forest:#24523E", CSS)
-        self.assertEqual(1, len(re.findall(r"(?m)^:root\\s*\\{", CSS)))
+        self.assertEqual(1, len(re.findall(r"(?m)^:root\s*\{", CSS)))
 
     def test_only_expected_public_language_switch_is_removed(self):
         self.assertNotIn("language-radio", HTML)
