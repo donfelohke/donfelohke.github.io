@@ -2,7 +2,7 @@
 
 **Updated:** 16 December 2026  
 **Scope:** Public homepage, mobile navigation, language controls, bilingual service-policy copy and release gates.  
-**Status:** SOURCE UPDATED · AUTOMATED PR CHECKS PASS · HUMAN QA AND LIVE RELEASE CHECKS PENDING.
+**Status:** SOURCE UPDATED · PR VALIDATION PASSED · PAGES DEPLOYMENT RECORDED · HUMAN / LIVE VISUAL QA PENDING.
 
 ## 1. Design and customer journey
 
@@ -53,7 +53,7 @@ Reference: Google Search Central, *Understanding Core Web Vitals and Google sear
 
 ## 5. Automated validation and workflow governance
 
-The website currently retains its existing pull-request validation workflows. The latest recorded website PR run for the consolidated brand branch passed the static site validation, site checks and GitHub Pages workflow checks. The Pages deployment job was skipped for pull-request validation.
+The website currently retains its existing pull-request validation workflows. The website PR validation passed, and the merged main revision was subsequently deployed by GitHub Pages workflow run [#49669416158](https://github.com/donfelohke/donfelohke.github.io/actions/runs/49669416158). This confirms the workflow reported a successful deployment; it does not establish that every viewport, language state or assistive-technology path has been visually inspected.
 
 A separate proposal in PR #253 sought to remove overlapping validation workflows and consolidate checks into the Pages workflow. That workflow change has **not** been carried into this branch. Keep workflow consolidation as a separately reviewed change; do not remove a workflow or alter deployment triggers as part of a visual/navigation reconciliation.
 
@@ -68,8 +68,40 @@ The following remain **PENDING** until evidenced:
 - manual contrast and focus inspection in rendered browsers;
 - mobile dock usability at 320px and 360px;
 - WhatsApp, telephone, email and map handoff checks;
-- Pages build/deployment result for the merged commit;
-- live URL inspection after deployment;
+- Pages build/deployment result for the merged commit: workflow run #49669416158 succeeded;
+- live URL visual and interaction inspection after deployment;
 - field performance data, if available.
 
 A source diff, successful unit test, merge or Pages workflow dispatch is not proof of live publication or accessibility conformance.
+
+
+## 7. 18 December 2026 — Black Pearl homepage overhaul
+
+The approved homepage refinement is implemented on the pull-request branch for validation.
+
+### Editorial and commercial presentation
+- Strengthened the opening hierarchy around **THE BLACK PEARL · NAKEBUSEN LOC CARE · ELDORET, KENYA**, while retaining the canonical H1 **Beautiful roots.** and the supporting proposition **Considered loc care, rooted in skill, individuality and respect.**
+- Reworked the hero copy to explain the three specialist services, clear prices, agreed scope and direct human confirmation.
+- Refined the service-price panel and visual hierarchy with a restrained charcoal, forest, ivory and ochre editorial treatment.
+- Expanded the Black Pearl explanation to explicitly position it as NAKEBUSEN's editorial signature, rooted in Black excellence, self-definition, dignity and considered craft.
+- Added the five operating values: Dignity, Craft, Clarity, Consistency and Integrity.
+- Clarified the origin: NAKEBUSEN began in Kanamkemer, Lodwar; Eldoret is the sole current operating base.
+
+### Language and implementation
+- Added a small first-party language controller only: browser-language preference on first visit, English fallback, manual EN/SW switching and locally persisted preference.
+- No analytics, remote fonts, third-party scripts, external runtime, stock/AI imagery, booking engine or payment integration added.
+- Preserved the native static HTML/CSS architecture and existing mobile navigation.
+- Removed duplicate Python test method definitions so every declared regression test executes.
+
+### Commercial and safety boundaries preserved
+- Retouch & Styling — KES 700.
+- Sisterlocs Retie — KES 1,500.
+- Artificial Locs Installation — KES 3,500; finished mid-back length and required installation materials included.
+- No invented wash, treatment, repair or other service inclusions.
+- No unverified M-PESA till, paybill or merchant identifier.
+- No invented opening hours, exact shop entrance, live availability or booking confirmation.
+- Lodwar remains provenance, not a second branch; home visits remain unpublished and unapproved as a standard service.
+
+### Validation status
+- Automated CI is running on the overhaul branch; final run IDs and conclusions must be recorded after completion.
+- Human visual browser review, real-device checks, Kiswahili editorial review and live deployment verification remain pending. Passing source tests alone does not establish those outcomes.
