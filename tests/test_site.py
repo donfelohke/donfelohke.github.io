@@ -62,7 +62,7 @@ class SiteTests(unittest.TestCase):
         self.assertIn("finished mid-back length", HTML)
         self.assertIn("Required installation materials are included", HTML)
         self.assertIn("Longer lengths", HTML)
-        self.assertNotRegex(HTML, r"(?i)KES\\s*[0-9,]+\\+")
+        self.assertNotRegex(HTML, r"(?i)KES\s*[0-9,]+\\+")
         self.assertNotIn("starting at", HTML.lower())
 
     def test_payment_integrity_and_separation(self):
@@ -91,14 +91,14 @@ class SiteTests(unittest.TestCase):
             self.assertIn(phrase, HTML)
 
     def test_faq_covers_real_customer_questions(self):
-        for phrase in ("Are the published prices final?",
+        for phrase in ("Are the published prices fixed?",
                        "What is included in Artificial Locs Installation?",
                        "Is washing, detox or repair included?",
-                       "Does a WhatsApp enquiry confirm your appointment?",
-                       "Can I share a photo of my locs?",
+                       "Does a WhatsApp enquiry confirm an appointment?",
+                       "Can I send a photo of my locs?",
                        "Are home visits a published service?"):
             self.assertIn(phrase, HTML)
-        self.assertIn("Identifiable client images require separate, explicit permission", HTML)
+        self.assertIn("Identifiable client images require separate, explicit permission before publication", HTML)
         self.assertIn("Home visits are not an approved public service", HTML)
 
     def test_founder_and_three_pillar_identity_are_preserved(self):
@@ -112,7 +112,7 @@ class SiteTests(unittest.TestCase):
 
     def test_no_fabricated_portfolio_or_unsupported_promises(self):
         for phrase in ("No portfolio imagery", "no fabricated", "guaranteed results"):
-            self.assertNotIn(phrase, HTML.lower())
+            self.assertNotIn(phrase.lower(), HTML.lower())
         for phrase in ("Opening hours", "certified loctician", "100% guaranteed", "same-day appointments"):
             self.assertNotIn(phrase.lower(), HTML.lower())
 
@@ -140,7 +140,7 @@ class SiteTests(unittest.TestCase):
         self.assertNotIn("verified entrance", HTML.lower())
 
     def test_single_source_css_and_no_duplicate_test_methods(self):
-        self.assertEqual(1, len(re.findall(r"(?m)^:root\\s*\\{", CSS)))
+        self.assertEqual(1, len(re.findall(r"(?m)^:root\s*\{", CSS)))
         names = re.findall(r"(?m)^    def (test_[A-Za-z0-9_]+)", Path(__file__).read_text())
         self.assertEqual(len(names), len(set(names)))
 
