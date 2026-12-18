@@ -12,9 +12,9 @@
 | Ideas & Work | #ideas | Editorial perspectives, research and projects |
 | Ecosystem | #ecosystem | Shared governance and supporting components |
 | Connect | #connect | Participation and relationship routes |
-| Persistent action | #nakebusen | NAKEBUSEN commercial journey |
+| Persistent action | tel:+254719635415 | Call NAKEBUSEN (primary customer contact) |
 
-The FELOH wordmark returns to the page beginning. The public navigation is English-led and has no language-switch control. On narrow screens, navigation remains horizontally scrollable with keyboard access.
+The FELOH wordmark returns to the page beginning. A persistent **CALL NAKEBUSEN** action is the primary commercial contact; WhatsApp is the prominent alternative enquiry route. The public navigation is English-led and has no language-switch control. On narrow screens, navigation remains horizontally scrollable with keyboard access.
 
 ## Page hierarchy
 
