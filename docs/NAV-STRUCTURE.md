@@ -1,45 +1,27 @@
 # NAKEBUSEN — Navigation & Information Structure
-
-**Version:** 1.5 · 18 December 2026
+**Version:** 2.0 · 19 December 2026
 
 ## Primary navigation
-
 | Label | Destination | Purpose |
 |---|---|---|
-| Services | `#services` | Three fixed-price loc-care services |
-| How it works | `#process` | Four-stage customer journey and scope agreement |
-| M-PESA | `#payments` | Manual Buy Goods service-payment instructions and safety checks |
-| Visit | `#visit` | Eldoret operating locality and arrival guidance |
-| Enquire | `#enquire` | WhatsApp enquiry and contact |
+| Services | #services | Three fixed-price loc-care services |
+| Our approach | #approach | THE BLACK PEARL editorial signature and values |
+| How it works | #process | Four-stage customer journey |
+| M-PESA | #payments | Manual Buy Goods service-payment instructions |
+| Visit | #visit | Eldoret directional reference and contacts |
 
-## Mobile dock
-
-- Services → `#services`
-- Process → `#process`
-- M-PESA → `#payments`
-- Visit → `#visit`
-- Enquire → `#enquire`
-
-The five-item dock exposes the core customer journey, payment information and visit/location route. Labels remain concise and bilingual at narrow viewport widths.
+EN/SW language selection remains in the masthead. Primary action is WhatsApp enquiry; closing CTA repeats it. No mobile floating dock: the compact horizontal navigation remains scrollable on narrow screens.
 
 ## Page hierarchy
+1. Masthead: NAKEBUSEN, THE BLACK PEARL sub-signature and EN/SW selector.
+2. Hero: Beautiful Roots. Considered Loc Care.; editorial CSS artwork; WhatsApp enquiry.
+3. Services: three fixed-price services.
+4. THE BLACK PEARL: editorial philosophy and values.
+5. Process: Discover → Enquire → Agree → Care.
+6. FAQ: price scope, enquiry boundary, private extras, photo consent and Lodwar provenance.
+7. M-PESA: Till 3511456 / FELIX LWOVA; manual payment and verification safeguards.
+8. Visit: Eldoret direction, WhatsApp, phone and email.
+9. Closing enquiry and restrained WARENA attribution.
 
-1. Masthead: NAKEBUSEN · LOCS · ELDORET, KENYA; language control.
-2. Hero: Beautiful Roots. Considered Loc Care.; fixed-price summary; WhatsApp CTA.
-3. Services: Retouch & Styling, Sisterlocs Retie, Artificial Locs Installation.
-4. Signature: THE BLACK PEARL · #TheBlackPearl — NAKEBUSEN editorial identity, not a separate service line.
-5. Approach: dignity, craft, clarity, consistency and integrity.
-6. Process: Discover → Enquire → Agree → Care.
-7. FAQ: prices, scope, enquiry-not-booking, private extras, home-visit boundary, photo consent and Lodwar provenance.
-8. M-PESA payment: owner-confirmed Buy Goods Till 3511456, merchant display name FELIX LWOVA, manual instructions and safety checks.
-9. Visit & Contact: Eldoret directional reference, WhatsApp, phone and email.
-10. Final enquiry CTA.
-11. Founder and GENJE context; footer voluntary-support separation and attribution.
-
-## Navigation and content constraints
-
-- The topbar retains descriptive labels; the mobile dock uses concise task-oriented labels.
-- `#visit` is the stable section anchor; `#connect` remains an alias for existing inbound links.
-- No DIGITAL service navigation, public IKAI section, booking engine, checkout or payment form.
-- WARENA remains a distinct engineering/infrastructure practice, not a second public NAKEBUSEN service pathway.
-- The published Till is for NAKEBUSEN service payments only; voluntary support must use a separately confirmed method.
+## Constraints
+No DIGITAL service path, public IKAI section, booking engine, checkout, payment form or automated booking/payment confirmation. No invented opening hours, entrance, testimonials, credentials or photo gallery. #visit is the canonical location anchor.
