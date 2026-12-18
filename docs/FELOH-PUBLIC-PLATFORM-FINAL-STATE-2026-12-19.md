@@ -4,7 +4,7 @@
 **Repository:** `donfelohke/donfelohke.github.io`  
 **Target:** protected `main` via pull request  
 **Implementation branch:** `feat/feloh-public-platform`  
-**Implementation code snapshot:** `2afafac9e36cb91846d5eb60f00e8980b54d3526`  
+**Initial implementation snapshot:** `2afafac9e36cb91846d5eb60f00e8980b54d3526`  
 **Latest content/test snapshot:** `a3047a1654a158fec0d5d56fa36e1b63b035b6fa`  
 **Status:** Implemented on feature branch; review, automated checks and human QA remain release gates.
 
@@ -119,7 +119,7 @@ Source-level structural inspection performed on the implementation branch confir
 - All ten repository entries and required commercial facts present.
 - Responsive and reduced-motion CSS rules present.
 
-The dependency-free Python regression suite and static site validation passed in GitHub Actions on commit `53db03088a4e4a28bd935394d52640280be406d1` (Site checks and Static site validation both successful). Later edits restored the canonical founder role line and NAKEBUSEN attribution, with regression assertions added; their latest workflow runs must be checked before merge.
+The dependency-free Python regression suite and static site validation both passed in GitHub Actions on the latest code/test snapshot `a3047a1654a158fec0d5d56fa36e1b63b035b6fa` (Site checks run 50404848652; Static site validation run 50404848719). The later changes are documentation-only. The final docs snapshot has a separate validation run pending; check it before merge.
 
 Still required before release:
 - GitHub Actions results.
