@@ -1,95 +1,40 @@
 # NAKEBUSEN — Brand Canon
-
 **Document ID:** NB-BC-02  
-**Version:** 1.1 · 12 December 2026  
-**Status:** Current public identity and commercial positioning standard  
-**Authority:** Founder-approved business identity; shared identity definitions remain in FELOH Corpus.
+**Version:** 1.2 · 19 December 2026
 
-## 1. Primary identity
+## Primary identity
+**NAKEBUSEN · LOCS · ELDORET, KENYA**  
+**Beautiful Roots. Considered Loc Care.**  
+**NAKEBUSEN · WARENA POWERED**  
+Values: Dignity · Craft · Clarity · Consistency · Integrity.
 
-**NAKEBUSEN · LOCS · ELDORET, KENYA**
+NAKEBUSEN is a specialist loc-care enterprise, not a general salon or public technology-services marketplace. **ONLY NAKEBUSEN TRANSACTS.**
 
-**Commercial promise:** **Beautiful Roots. Considered Loc Care.**
+## Domain boundaries
+- NAKEBUSEN owns the customer relationship, service catalogue and transactions.
+- WARENA is a distinct engineering/infrastructure practice; attribution only here.
+- GENJE ZA WARENA is wider creative expression, not a NAKEBUSEN service.
+- IKAI is internal research and intentionally absent from the public page.
+- THE BLACK PEARL is an editorial signature within NAKEBUSEN, not a replacement identity.
+- FELOH is human authorship and creative/technical direction.
 
-**Infrastructure attribution:** **NAKEBUSEN · WARENA POWERED**
+## Origin and operations
+Kanamkemer · Lodwar · Turkana County is cultural/business provenance. Eldoret Town · Uasin Gishu County is the sole current operating base. Exact shop entrance and map pin remain unverified; public location copy is directional only.
 
-**Values:** Dignity · Craft · Clarity · Consistency · Integrity.
+## Public services
+| Service | Price | Scope |
+|---|---:|---|
+| Retouch & Styling | KES 700 | Retouch and styling for existing locs, within agreed scope |
+| Sisterlocs Retie | KES 1,500 | Maintenance for established installation; not a new installation |
+| Artificial Locs Installation | KES 3,500 | Finished mid-back length; required materials included |
 
-NAKEBUSEN is a specialist loc-care enterprise. It is not a general salon, universal umbrella or public technology-services marketplace.
+Additional work, longer lengths and non-standard specifications are separately scoped and approved. Do not imply washing, detox or repair is included. Braiding and nail care are private/on-demand enquiries, not public headline services or prices.
 
-## 2. Origin and operations
+## Enquiry and payment
+An enquiry is not a booking. A human confirms suitability, scope, availability, timing and price. Payment is manual only after service and exact total are agreed. Current M-PESA Buy Goods Till **3511456**, merchant display name **FELIX LWOVA**. Customers verify merchant and amount before authorising; never share PIN or OTP. Payment does not book or confirm an appointment.
 
-- **Cultural and business provenance:** Kanamkemer · Lodwar · Turkana County · Kenya.
-- **Sole current commercial operating base:** Eldoret Town · Uasin Gishu County · Kenya.
-- Lodwar is origin and provenance, not a current branch.
-- The exact Eldoret building entrance and map pin remain unverified; use the directional reference only and confirm the arrival cue directly.
+## Visual direction
+Contemporary Atelier × Modern Institution × Living Archive: tactile editorial storytelling, architectural hierarchy and material richness. Carbon #202421 · Porcelain #F0EBDD · Oxide #A45F43 · Sage #788477 · Raw Linen #C9B99C. Editorial serif, system sans and system monospace; no remote fonts/CDNs.
 
-## 3. Domain boundaries
-
-- **NAKEBUSEN:** specialist loc-care enterprise; owns the customer relationship, service catalogue and transactions.
-- **WARENA:** distinct engineering and infrastructure practice; technical capability and infrastructure attribution, not a second checkout or salon service category.
-- **GENJE ZA WARENA:** creative and embodied expression; not a NAKEBUSEN commercial service.
-- **IKAI:** reflective-computing research / work in progress; intentionally absent from the public NAKEBUSEN page.
-- **FELOH:** human authorship and creative/technical direction.
-- **FELOH Corpus:** shared identity governance, cultural provenance and evidence record.
-
-**ONLY NAKEBUSEN TRANSACTS.**
-
-## 4. Current public service offer
-
-| Service | Fixed price |
-|---|---:|
-| Retouch & Styling | KES 700 |
-| Sisterlocs Retie | KES 1,500 |
-| Artificial Locs Installation | KES 3,500 |
-
-All three prices are fixed for their listed service scopes. Artificial Locs Installation covers a finished mid-back length and includes required installation materials. Do not infer wash, detox, repair, extra length/count, products, method or duration unless the operator confirms the scope.
-
-Braiding and nail care are private/on-demand enquiries only; they are not public headline services or public prices. Shaving is not offered.
-
-## 5. Naming and cultural evidence
-
-NAKEBUSEN is a founder-selected, Turkana-rooted name associated with beauty. The exact written form `nakebusen` is attested in contemporary published Ng'aturkana text; Ohta (1989) and Kinyua (2020) document related Turkana beauty vocabulary and personal-name forms. Exact morphology, tone, pronunciation and the sentence-level gloss remain open. Do not claim that `nakebusen`, `nakebusyen` and `Nakabusian` are interchangeable spellings.
-
-See the [NAKEBUSEN name evidence record](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research-briefs/nakebusen-name-exploration-2026-11.md).
-
-## 6. Copy rules
-
-- Lead with **Beautiful Roots. Considered Loc Care.**
-- Lead with loc-care services, fixed prices, agreed scope and the Eldoret operating base.
-- Use “Beautiful Roots. Sovereign Systems.” only as a wider ecosystem expression, not the NAKEBUSEN commercial headline.
-- “Your Beauty ° Your Way” is a historical brand line, not the current commercial promise.
-- Use calm, direct, respectful language. Avoid generic luxury, cheapness, unsupported superlatives, guarantees, medical claims or invented credentials.
-- State that an enquiry is not a booking.
-- Separate service consent, photography consent, publication consent, research consent and follow-up consent.
-
-## 7. Visual direction
-
-- AMOLED black / charcoal foundation.
-- Forest green anchor.
-- Warm ivory text.
-- Clay secondary tone.
-- Muted ochre highlights.
-- Cormorant Garamond headings; Inter body; JetBrains Mono labels/prices.
-- No remote fonts/CDN, analytics, tracking, unnecessary JavaScript or decorative stock imagery.
-- Authentic work photography only with separate explicit permission.
-- Accessible contrast, visible keyboard focus, responsive layout and reduced-motion support.
-
-## 8. Prohibited public implications
-
-- No DIGITAL service family under NAKEBUSEN.
-- No public IKAI product or mirror feature.
-- No second checkout, automated booking or payment confirmation.
-- No unverified M-PESA till/paybill/merchant identifier.
-- No invented opening hours, shop entrance, credentials, certifications, testimonials or customer availability.
-- No claim that Lodwar is a current branch.
-
-## 9. Canonical source precedence
-
-- Service names, fixed prices and scope: [NAKEBUSEN Service Catalogue](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/service-catalogue.md).
-- Website public claims: [Public Facts Register](PUBLIC-FACTS-REGISTER.md).
-- Website copy: [WEBCOPY](WEBCOPY.md).
-- Shared identity and etymology evidence: [FELOH Corpus](https://github.com/donfelohke/feloh-corpus).
-- WARENA technical capability: [WARENA repository](https://github.com/donfelohke/WARENA).
-
-A research note, specification, CI result or merged source change does not prove that a service is available, an address is verified or a feature is deployed.
+## Publication controls
+Use authentic NAKEBUSEN work photography only with separate explicit publication consent. No stock/generated images represented as client work. No invented testimonials, credentials, hours, entrance instructions, availability or guaranteed outcomes. Preserve Turkana forms and distinguish attestation from interpretation.
