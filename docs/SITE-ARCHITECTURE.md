@@ -52,3 +52,16 @@ Semantic landmarks; one H1; skip link; keyboard-operable native links/details; v
 3. Approved bilingual webcopy — public wording and translations.
 4. This architecture — hierarchy and technical boundary.
 5. FELOH Corpus — shared identity and cultural evidence.
+
+
+## Founder and wider identity (secondary to NAKEBUSEN commerce)
+
+The lower-page founder context may identify Don Feloh and distinguish the three practices without turning the homepage into a WARENA storefront:
+- **GRACE — NAKEBUSEN:** loc-care enterprise and customer experience; ONLY NAKEBUSEN TRANSACTS.
+- **GRIT — WARENA:** separate engineering, infrastructure and libre-technology practice; attribution only.
+- **GLORY — GENJE ZA WARENA:** separate creative practice across Genge-rooted sound, E-Genge, livecoding, dance, choreography and performance.
+- Public role line: Founder · CTO · Loctician · Creative Technologist. This is role attribution, not a certification claim.
+- IKAI remains research / work in progress and is intentionally absent from the public page.
+- Voluntary support, if shown, must be visibly separate from NAKEBUSEN service payments. The service Till is never presented as a support route.
+
+The customer journey, service menu, price clarity and WhatsApp enquiry remain the page's commercial priority. Founder and creative context appears only after the customer-facing conversion path.
