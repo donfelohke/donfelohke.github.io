@@ -1,16 +1,19 @@
-# NAKEBUSEN — Approved Website Copy
+# NAKEBUSEN — Approved Commercial Module Copy
 
-**Updated:** 15 December 2026  
-**Publication model:** One static, text-first page · English default / Kiswahili alternate  
-**Primary identity:** NAKEBUSEN · LOCS · ELDORET, KENYA  
-**Canonical brand promise:** Beautiful Roots. Considered Loc Care.  
-**Website hero:** Beautiful Roots.  
-**Hero lead:** Considered loc care, rooted in skill, individuality and respect.  
+**Updated:** 19 December 2026  
+**Publication model:** NAKEBUSEN customer module within the FELOH public platform · English-led; selected bilingual source copy retained  
+**Global public identity:** FELOH · Ideas. Systems. Expression.  
+**NAKEBUSEN commercial identity:** NAKEBUSEN · LOCS · ELDORET, KENYA  
+**Canonical NAKEBUSEN promise:** Beautiful Roots. Considered Loc Care.  
+**Module headline:** Beautiful Roots.  
+**Module lead:** Considered loc care, rooted in skill, individuality and respect.  
 **Technical attribution:** NAKEBUSEN · WARENA POWERED
 
-## 1. Brand hierarchy
+> This file governs NAKEBUSEN customer-facing wording inside the wider FELOH public platform. It no longer defines the global website identity, hero, navigation or publication model. FELOH is the primary public front door; NAKEBUSEN retains its distinct commercial identity and customer journey.
 
-The full promise remains canonical. The shorter hero headline and supporting lead are a channel-specific expression; they do not supersede the promise.
+## 1. NAKEBUSEN commercial brand hierarchy
+
+FELOH is the global public identity of the website. The following hierarchy applies inside the NAKEBUSEN customer module. The full NAKEBUSEN promise remains canonical. The shorter hero headline and supporting lead are a channel-specific expression; they do not supersede the promise.
 
 - **H1 / commercial headline:** Beautiful Roots.  
 - **Hero lead:** Considered loc care, rooted in skill, individuality and respect.
