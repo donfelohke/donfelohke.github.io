@@ -82,8 +82,8 @@ class SiteTests(unittest.TestCase):
         self.assertIn("repository roles, not release maturity", HTML)
 
     def test_research_and_maturity_boundaries(self):
-        for phrase in ("Ideas &amp; Perspectives", "Research &amp; Investigation",
-                       "Projects &amp; Experiments", "work in progress",
+        for phrase in ("IDEAS &amp; PERSPECTIVES", "RESEARCH &amp; INVESTIGATION",
+                       "PROJECTS &amp; EXPERIMENTS", "work in progress",
                        "not a released product", "not an automatically published image portfolio",
                        "Specialist repositories remain authoritative"):
             self.assertIn(phrase, HTML)
