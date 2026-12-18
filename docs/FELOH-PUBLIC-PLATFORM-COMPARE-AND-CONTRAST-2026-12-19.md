@@ -101,7 +101,7 @@ The comparison against the requested conversion hierarchy exposed one interactio
 
 A second identity review restored the precise public role line **Founder · CTO · Loctician · Creative Technologist** and the NAKEBUSEN module attribution **NAKEBUSEN · WARENA POWERED**. Regression assertions were added for both, avoiding a subtle loss of the established founder and business identity during the site-wide reframe.
 
-The Python source suite and static site validation passed on commit `53db03088a4e4a28bd935394d52640280be406d1`. After the founder-role and brand-attribution refinements, a new workflow run is required to confirm the final code/test snapshot.
+The Python source suite and static site validation passed on the final code/test snapshot `a3047a1654a158fec0d5d56fa36e1b63b035b6fa` (Site checks run 50404848652; Static site validation run 50404848719). Later changes are documentation-only; the latest documentation snapshot's workflow run must be checked before merge.
 
 Contrast calculations for the selected principal text pairs are above WCAG AA normal-text threshold: ink on paper 13.90:1; muted on paper 6.01:1; forest on paper 7.84:1; clay on paper 6.21:1; paper on ink 13.90:1; light text on dark editorial surfaces 10.26:1 or better. This is token-level calculation, not a substitute for testing every rendered state.
 
