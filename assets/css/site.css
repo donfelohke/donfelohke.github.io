@@ -955,3 +955,9 @@ a,button,summary,label{-webkit-tap-highlight-color:transparent}
 @media(max-width:760px){.payment-layout{grid-template-columns:1fr;gap:1.4rem}.payment-heading h2{font-size:clamp(3.2rem,13vw,5rem)}}
 @media(prefers-reduced-transparency:reduce){.payment-card{background:#202923;-webkit-backdrop-filter:none;backdrop-filter:none}}
 @media(forced-colors:active){.payment-card{border:1px solid CanvasText}}
+
+/* Five destinations in the compact mobile dock; support remains a distinct footer action. */
+.floating-dock{grid-template-columns:repeat(5,minmax(0,1fr))}
+.footer-grid{grid-template-columns:1fr}
+.footer-grid .support-section{max-width:54rem}
+@media(max-width:600px){.floating-dock a{font-size:.55rem;gap:.12rem}}
