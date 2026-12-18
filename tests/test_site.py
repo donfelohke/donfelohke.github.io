@@ -68,7 +68,7 @@ class PublicationTests(unittest.TestCase):
             "GENJE ZA WARENA", "@donfelohke · #HisGenjeness",
             "DIGNITY · CRAFT · CLARITY · CONSISTENCY · INTEGRITY",
             "THE BLACK PEARL", "#THEBLACKPEARL",
-            "Black excellence, expressed through", "ROOTED IN LODWAR · OPERATING IN ELDORET",
+            "Black excellence, expressed through", "BEGAN IN KANAMKEMER, LODWAR · OPERATING IN ELDORET",
         ):
             self.assertIn(phrase, HTML)
         self.assertEqual(1, HTML.count("ONLY NAKEBUSEN TRANSACTS."))
