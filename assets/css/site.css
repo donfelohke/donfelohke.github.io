@@ -25,6 +25,13 @@
   --gutter:clamp(1rem,4.5vw,3.25rem);
   --section:clamp(4.5rem,8.5vw,7.5rem);
   --radius:1.15rem;
+  --glass-bg:rgba(23,26,24,.78);
+  --glass-bg-strong:rgba(23,26,24,.9);
+  --glass-forest:rgba(40,70,56,.72);
+  --glass-line:rgba(233,228,216,.16);
+  --glass-highlight:rgba(233,228,216,.075);
+  --glass-shadow:0 1.25rem 3.5rem rgba(0,0,0,.24);
+  --glass-blur:18px;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:7rem;background:var(--bg)}
@@ -850,15 +857,6 @@ a,button,summary,label{-webkit-tap-highlight-color:transparent}
 
 /* 18 December 2026 · Black Pearl glass refinement
    Glass is a selective depth treatment; content and pricing remain high-contrast. */
-:root{
-  --glass-bg:rgba(23,26,24,.78);
-  --glass-bg-strong:rgba(23,26,24,.9);
-  --glass-forest:rgba(40,70,56,.72);
-  --glass-line:rgba(233,228,216,.16);
-  --glass-highlight:rgba(233,228,216,.075);
-  --glass-shadow:0 1.25rem 3.5rem rgba(0,0,0,.24);
-  --glass-blur:18px;
-}
 .topbar,
 .floating-dock{
   background:var(--glass-bg-strong);
