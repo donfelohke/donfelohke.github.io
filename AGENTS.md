@@ -17,7 +17,7 @@
 - Do not claim wash, detox, repair, extra length/count, method or duration unless the controlling service catalogue confirms it.
 - Braiding and nail care are private/on-demand enquiries, not public headline offers or public prices.
 - An enquiry is not a booking. A person confirms suitability, scope, availability and appointment details.
-- No unverified M-PESA till, paybill, merchant identifier, booking automation, checkout, STK push or payment-success claim.
+- The owner-confirmed NAKEBUSEN service-payment method is M-PESA Buy Goods Till 3511456, displaying merchant name FELIX LWOVA. Publish only these details; re-verify future changes. Payment is manual after service/amount agreement. No booking automation, checkout, STK push or payment-success claim.
 - Lodwar/Kanamkemer is cultural and business provenance; Eldoret is the sole current operating base.
 - Do not use the historical “Your Beauty ° Your Way” line as the current commercial promise.
 - Do not present DIGITAL as a NAKEBUSEN public service path.

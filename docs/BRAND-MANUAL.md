@@ -75,7 +75,7 @@ Primary CTA: **ENQUIRE ON WHATSAPP**. An enquiry is not a booking.
 
 ## 8. Publication and payment boundary
 
-This website does not publish a verified M-PESA till, paybill, account number or merchant identifier. Payment instructions are confirmed directly after the service and total amount have been agreed. Never request or share a PIN or one-time code. Voluntary support is separate from service payments.
+The approved manual NAKEBUSEN service-payment method is M-PESA Buy Goods Till 3511456, displaying merchant name FELIX LWOVA. Payment is made only after service and total amount agreement; verify the displayed merchant and amount before authorising. Never request or share a PIN or one-time code. Voluntary support is separate and must not use the service Till.
 
 ## 9. Maturity labels
 

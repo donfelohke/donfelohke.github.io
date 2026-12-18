@@ -1,6 +1,6 @@
 # NAKEBUSEN — Public Loc-Care Service Catalogue
 
-**Version:** 1.1 · 12 December 2026  
+**Version:** 1.2 · 18 December 2026  
 **Status:** Current public service baseline  
 **Commercial authority:** NAKEBUSEN  
 **Shared public-facts mirror:** [Public Facts Register](PUBLIC-FACTS-REGISTER.md)  
@@ -50,16 +50,23 @@ An enquiry starts a conversation; it does not reserve a time. NAKEBUSEN confirms
 
 No home-visit service or coverage radius is currently approved for public offer. Do not advertise or imply availability. If a customer asks about an off-site arrangement, treat it only as an enquiry; no visit is confirmed until the operator explicitly approves the specific request and confirms location, suitability, practitioner readiness, availability and any travel terms.
 
-## 6. Payment safety
+## 6. Manual M-PESA service payment
 
-This website does not publish a verified M-PESA till, paybill, account number or merchant identifier. Do not copy payment identifiers from older drafts, screenshots or historical records.
+**Approved Buy Goods Till:** 3511456  
+**Merchant display name shown by M-PESA:** FELIX LWOVA
 
-If NAKEBUSEN provides payment instructions directly after the service and total amount have been agreed:
-- verify the displayed recipient/merchant and amount before authorising payment;
-- never share an M-PESA PIN or one-time code;
-- stop and confirm directly if the displayed details do not match the agreement.
+The owner reconfirmed on 18 December 2026 that the Till is active and displays the merchant name above. Use this method only for an agreed NAKEBUSEN service, after the service and total amount have been confirmed directly.
 
-Voluntary support is separate from NAKEBUSEN service payments. Do not assume the service-payment route is a support route.
+Customer checks:
+- choose Lipa na M-PESA → Buy Goods and Services;
+- enter Till 3511456 and the exact agreed amount;
+- verify that M-PESA displays **FELIX LWOVA** and the amount is correct; review any displayed fee;
+- authorise only if all details match the agreement, then retain the confirmation;
+- never share an M-PESA PIN or one-time code. Stop and contact NAKEBUSEN if the merchant or amount differs.
+
+Payment does not create or confirm an appointment. No checkout, STK push, API integration or automated payment-success verification is implemented or promised.
+
+Voluntary support is separate from NAKEBUSEN service payments. The service Till is not a voluntary-support route.
 
 ## 7. Service-source precedence
 
