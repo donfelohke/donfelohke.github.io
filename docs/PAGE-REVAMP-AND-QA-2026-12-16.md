@@ -77,7 +77,7 @@ A source diff, successful unit test, merge or Pages workflow dispatch is not pro
 
 ## 7. 18 December 2026 — Black Pearl homepage overhaul
 
-The approved homepage refinement is implemented on the pull-request branch for validation.
+The approved homepage refinement has been merged to `main` in PR #257. Merge commit: `0fadd27bcb82f3072e8b67f798cef1175a8ada93`.
 
 ### Editorial and commercial presentation
 - Strengthened the opening hierarchy around **THE BLACK PEARL · NAKEBUSEN LOC CARE · ELDORET, KENYA**, while retaining the canonical H1 **Beautiful roots.** and the supporting proposition **Considered loc care, rooted in skill, individuality and respect.**
@@ -103,5 +103,8 @@ The approved homepage refinement is implemented on the pull-request branch for v
 - Lodwar remains provenance, not a second branch; home visits remain unpublished and unapproved as a standard service.
 
 ### Validation status
-- Automated CI is running on the overhaul branch; final run IDs and conclusions must be recorded after completion.
+- Pull-request regression tests passed (20 tests) on commit `722e0cd1e9e29eb07711ef49902dc6fab52a75e2` in run #50373061383.
+- Static site validation passed on the same revision in run #50373061412.
+- GitHub Pages pull-request workflow completed successfully in run #50373061261.
+- Main-branch static validation and Pages deployment were queued after merge; their results and live publication still require verification.
 - Human visual browser review, real-device checks, Kiswahili editorial review and live deployment verification remain pending. Passing source tests alone does not establish those outcomes.
