@@ -46,9 +46,11 @@ class SiteTests(unittest.TestCase):
         self.assertEqual(len(self.parser.ids), len(set(self.parser.ids)))
 
     def test_customer_navigation_and_fragments(self):
-        for anchor in ("services", "approach", "process", "payments", "visit", "enquire"):
+        for anchor in ("services", "approach", "process", "payments", "visit"):
             self.assertIn(f'href="#{anchor}"', HTML)
             self.assertIn(anchor, self.parser.ids)
+        self.assertIn("enquire", self.parser.ids)
+        self.assertIn("https://wa.me/254719635415", HTML)
         for href in self.parser.hrefs:
             if href.startswith("#"):
                 self.assertIn(href[1:], self.parser.ids, href)
@@ -87,7 +89,7 @@ class SiteTests(unittest.TestCase):
     def test_customer_journey_and_booking_boundary(self):
         for phrase in ("Discover", "Enquire", "Agree", "Care",
                        "An enquiry is not a booking",
-                       "availability", "Extra work needs your approval"):
+                       "availability", "approved before proceeding"):
             self.assertIn(phrase, HTML)
 
     def test_faq_covers_real_customer_questions(self):
