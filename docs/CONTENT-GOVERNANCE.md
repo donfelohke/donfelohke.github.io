@@ -36,7 +36,7 @@ The NAKEBUSEN name is associated with Turkana beauty vocabulary. Exact contempor
 
 ## Payment and privacy
 
-This website does not publish a verified M-PESA till, paybill or merchant identifier. Never ask for or publish a PIN, OTP or customer payment credential. Keep service payment and voluntary support distinct. Do not place customer records, private conversations or photos without consent in the repository.
+The owner-confirmed NAKEBUSEN service-payment method is M-PESA Buy Goods Till 3511456, displaying merchant name FELIX LWOVA. Publish only this approved method; never ask for or publish a PIN, OTP or customer payment credential. Payment is manual after service and total amount agreement. Keep service payment and voluntary support distinct; the service Till is not a support route. Do not place customer records, private conversations or photos without consent in the repository.
 
 ## Change control
 
