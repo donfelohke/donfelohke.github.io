@@ -106,5 +106,8 @@ The approved homepage refinement has been merged to `main` in PR #257. Merge com
 - Pull-request regression tests passed (20 tests) on commit `722e0cd1e9e29eb07711ef49902dc6fab52a75e2` in run #50373061383.
 - Static site validation passed on the same revision in run #50373061412.
 - GitHub Pages pull-request workflow completed successfully in run #50373061261.
-- Main-branch static validation and Pages deployment were queued after merge; their results and live publication still require verification.
+- Main-branch site checks passed in run #50373215799.
+- Main-branch static validation passed in run #50373215848.
+- GitHub Pages build and deployment passed in run #50373215782 for commit `98cb01e9493ed7f51c69445bb123ec96bbee49c3`.
+- The published homepage was fetched after deployment. Its title, revised editorial hero, three service prices, Black Pearl section, Lodwar origin, contact links and footer were present. This verifies published text/content, not rendered visual appearance.
 - Human visual browser review, real-device checks, Kiswahili editorial review and live deployment verification remain pending. Passing source tests alone does not establish those outcomes.
