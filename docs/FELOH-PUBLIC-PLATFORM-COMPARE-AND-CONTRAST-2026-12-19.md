@@ -2,7 +2,7 @@
 
 **Date:** 19 December 2026  
 **Before:** `main` at `ebde43e71531652140010a6aaf11c11b0c96f098`  
-**After:** `feat/feloh-public-platform` implementation snapshot `05f74ea9cc4094100deae86c80d5486e9791a9c0`  
+**After:** `feat/feloh-public-platform` code snapshot `2afafac9e36cb91846d5eb60f00e8980b54d3526`  
 **Baseline record:** [Current-State Audit](FELOH-PUBLIC-PLATFORM-CURRENT-STATE-AUDIT-2026-12-19.md)  
 **Final record:** [Final-State Record](FELOH-PUBLIC-PLATFORM-FINAL-STATE-2026-12-19.md)
 
@@ -90,8 +90,21 @@ The new architecture is materially broader. That creates risks that require expl
 - Maintain the static, text-first and no-tracking constraints.
 - Update the Corpus ecosystem map separately; do not edit another repository implicitly.
 
-## 7. Final review outcome
+## 7. Post-comparison corrections
 
-The implementation has passed source-level structural inspection for unique IDs, valid in-page fragment targets, a single H1, no embedded media, no scripts/forms, no remote runtime dependencies, required repository entries and preserved commercial facts.
+The comparison against the requested conversion hierarchy exposed one interaction mismatch: the persistent masthead action initially opened the NAKEBUSEN section instead of calling the business. That was corrected after the comparison:
+
+- The masthead now exposes a direct `tel:+254719635415` action labelled **CALL NAKEBUSEN**.
+- A separate NAKEBUSEN navigation link still opens the full customer module.
+- WhatsApp remains the alternative enquiry route and the NAKEBUSEN contact list places the call first.
+- A regression test now asserts the persistent call-first action.
+
+The updated Python source suite passed on implementation code commit `2afafac9e36cb91846d5eb60f00e8980b54d3526` (Site checks run 140). The separate static validation workflow was still in progress at the time of this record update. Subsequent documentation-only changes require their own final workflow result.
+
+Contrast calculations for the selected principal text pairs are above WCAG AA normal-text threshold: ink on paper 13.90:1; muted on paper 6.01:1; forest on paper 7.84:1; clay on paper 6.21:1; paper on ink 13.90:1; light text on dark editorial surfaces 10.26:1 or better. This is token-level calculation, not a substitute for testing every rendered state.
+
+## 8. Final review outcome
+
+The implementation has passed source-level structural inspection for unique IDs, valid in-page fragment targets, a single H1, no embedded media, no scripts/forms, no remote runtime dependencies, required repository entries, preserved commercial facts and a persistent call-first NAKEBUSEN action.
 
 The updated Python regression suite and manual browser/accessibility checks remain to be confirmed. No merge or deployment is claimed. Any defects found by the Actions run or human review must be fixed on this feature branch, followed by an updated comparison and final-state record.
