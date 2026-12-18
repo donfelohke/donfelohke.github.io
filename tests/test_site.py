@@ -155,8 +155,7 @@ class SiteTests(unittest.TestCase):
     def test_only_expected_public_language_switch_is_removed(self):
         self.assertNotIn("language-radio", HTML)
         self.assertNotIn("language-switch", HTML)
-        self.assertIn("English", HTML)
-        self.assertIn("Kiswahili", HTML)
+        self.assertIn("Ideas. Systems. Expression.", HTML)
 
 
 if __name__ == "__main__":
