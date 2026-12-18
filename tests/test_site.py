@@ -46,7 +46,7 @@ class SiteTests(unittest.TestCase):
 
     def test_fe_loh_identity_and_metadata(self):
         for phrase in ("FELOH", "F3L0H", "@donfelohke", "#HISGENJENESS",
-                       "Beautiful Roots.", "Sovereign Systems.",
+                       "Beautiful Roots.", "Sovereign Systems.", "FOUNDER · CTO · LOCTICIAN · CREATIVE TECHNOLOGIST",
                        "ROOTED · SOVEREIGN · OPEN", "Ideas. Systems. Expression.",
                        'property="og:title"', 'rel="canonical"'):
             self.assertIn(phrase, HTML)
@@ -89,7 +89,7 @@ class SiteTests(unittest.TestCase):
             self.assertIn(phrase, HTML)
 
     def test_nakebusen_services_and_fixed_prices(self):
-        for phrase in ("Retouch &amp; Styling", "Sisterlocs Retie",
+        for phrase in ("NAKEBUSEN · WARENA POWERED", "Retouch &amp; Styling", "Sisterlocs Retie",
                        "Artificial Locs Installation", "KES <strong>700</strong>",
                        "KES <strong>1,500</strong>", "KES <strong>3,500</strong>",
                        "finished mid-back length", "Required installation materials are included",
