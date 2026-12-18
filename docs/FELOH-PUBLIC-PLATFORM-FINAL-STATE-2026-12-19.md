@@ -5,7 +5,7 @@
 **Target:** protected `main` via pull request  
 **Implementation branch:** `feat/feloh-public-platform`  
 **Implementation code snapshot:** `2afafac9e36cb91846d5eb60f00e8980b54d3526`  
-**Documentation/navigation snapshot:** `53db03088a4e4a28bd935394d52640280be406d1`  
+**Latest content/test snapshot:** `a3047a1654a158fec0d5d56fa36e1b63b035b6fa`  
 **Status:** Implemented on feature branch; review, automated checks and human QA remain release gates.
 
 ## 1. Final purpose
@@ -34,6 +34,7 @@ The narrative order is WHO → WHY → WHAT → HOW → JOIN / ENGAGE. The visit
 ## 3. Implemented public identity and boundaries
 
 - FELOH is the human author and connecting identity, not a fourth practice.
+- Founder role line: Founder · CTO · Loctician · Creative Technologist.
 - NAKEBUSEN is GRACE / enterprise and the only transaction interface.
 - WARENA is GRIT / systems engineering and infrastructure.
 - GENJE is GLORY / creative and embodied expression.
@@ -75,6 +76,7 @@ The directory describes repository roles, not release maturity. Each specialist 
 - An enquiry is not a booking. Payment does not confirm an appointment.
 - No booking engine, checkout, STK push, payment API or automated payment-success claim.
 - Persistent masthead action is **CALL NAKEBUSEN** via direct telephone link.
+- NAKEBUSEN module retains the **NAKEBUSEN · WARENA POWERED** attribution.
 - The NAKEBUSEN module lists Call first; WhatsApp remains the prominent alternative enquiry route.
 
 ## 6. Design and technical implementation
@@ -117,7 +119,7 @@ Source-level structural inspection performed on the implementation branch confir
 - All ten repository entries and required commercial facts present.
 - Responsive and reduced-motion CSS rules present.
 
-The dependency-free Python regression suite passed in GitHub Actions on implementation code commit `2afafac9e36cb91846d5eb60f00e8980b54d3526` (Site checks run 140). Static site validation was still running at the time of this update. The final docs-only navigation update has its own workflow runs pending.
+The dependency-free Python regression suite and static site validation passed in GitHub Actions on commit `53db03088a4e4a28bd935394d52640280be406d1` (Site checks and Static site validation both successful). Later edits restored the canonical founder role line and NAKEBUSEN attribution, with regression assertions added; their latest workflow runs must be checked before merge.
 
 Still required before release:
 - GitHub Actions results.
