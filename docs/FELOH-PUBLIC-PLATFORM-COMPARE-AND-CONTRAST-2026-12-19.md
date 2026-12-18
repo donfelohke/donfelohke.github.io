@@ -99,7 +99,9 @@ The comparison against the requested conversion hierarchy exposed one interactio
 - WhatsApp remains the alternative enquiry route and the NAKEBUSEN contact list places the call first.
 - A regression test now asserts the persistent call-first action.
 
-The updated Python source suite passed on implementation code commit `2afafac9e36cb91846d5eb60f00e8980b54d3526` (Site checks run 140). The separate static validation workflow was still in progress at the time of this record update. Subsequent documentation-only changes require their own final workflow result.
+A second identity review restored the precise public role line **Founder · CTO · Loctician · Creative Technologist** and the NAKEBUSEN module attribution **NAKEBUSEN · WARENA POWERED**. Regression assertions were added for both, avoiding a subtle loss of the established founder and business identity during the site-wide reframe.
+
+The Python source suite and static site validation passed on commit `53db03088a4e4a28bd935394d52640280be406d1`. After the founder-role and brand-attribution refinements, a new workflow run is required to confirm the final code/test snapshot.
 
 Contrast calculations for the selected principal text pairs are above WCAG AA normal-text threshold: ink on paper 13.90:1; muted on paper 6.01:1; forest on paper 7.84:1; clay on paper 6.21:1; paper on ink 13.90:1; light text on dark editorial surfaces 10.26:1 or better. This is token-level calculation, not a substitute for testing every rendered state.
 
