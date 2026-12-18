@@ -58,12 +58,12 @@ class PublicationTests(unittest.TestCase):
         self.assertIn('property="og:locale:alternate" content="sw_KE"', HTML)
         self.assertIn('name="author" content="Don Feloh · @donfelohke"', HTML)
         self.assertIn("Beautiful roots.", HTML)
-        self.assertIn("Considered loc care, rooted in skill, individuality and respect.", HTML)
+        self.assertIn("Specialist loc care, delivered with skill, clarity and respect.", HTML)
 
     def test_current_brand_hierarchy(self):
         for phrase in (
             "NAKEBUSEN", "NAKEBUSEN · LOCS · ELDORET, KENYA",
-            "Beautiful roots.", "Considered loc care, rooted in skill, individuality and respect.",
+            "Beautiful roots.", "Specialist loc care, delivered with skill, clarity and respect.",
             "WARENA POWERED", "GRACE · GRIT · GLORY",
             "GENJE ZA WARENA", "@donfelohke · #HisGenjeness",
             "DIGNITY · CRAFT · CLARITY · CONSISTENCY · INTEGRITY",
@@ -87,7 +87,7 @@ class PublicationTests(unittest.TestCase):
         self.assertIn('class="brand-sub">THE BLACK PEARL</span>', HTML)
         self.assertIn('class="brand-name">NAKEBUSEN</span>', HTML)
         self.assertIn("Beautiful roots.", HTML)
-        self.assertIn("Considered loc care, rooted in skill, individuality and respect.", HTML)
+        self.assertIn("Specialist loc care, delivered with skill, clarity and respect.", HTML)
 
     def test_three_public_loc_services_only(self):
         for phrase in ("Retouch &amp; Styling", "Sisterlocs Retie", "Artificial Locs Installation"):
@@ -154,9 +154,9 @@ class PublicationTests(unittest.TestCase):
         self.assertNotIn("Paybill:", HTML)
         self.assertIn("FOUNDER · @DONFELOHKE", HTML)
         self.assertNotIn("payment-details", HTML)
-        self.assertIn("Never share your M-PESA PIN or one-time code with anyone.", HTML)
-        self.assertIn("If the merchant name or amount differs, stop and contact NAKEBUSEN before paying.", HTML)
-        self.assertIn("Payment does not create or confirm an appointment.", HTML)
+        self.assertIn("Never share your M-PESA PIN or one-time code.", HTML)
+        self.assertIn("If the merchant name or amount is different, do not pay—contact NAKEBUSEN first.", HTML)
+        self.assertIn("Paying does not book or confirm an appointment.", HTML)
         self.assertIn('class="support-section support-panel"', HTML)
         self.assertNotIn("donfelohke@warena:", HTML)
         self.assertNotIn("support --voluntary", HTML)
@@ -214,7 +214,7 @@ class PublicationTests(unittest.TestCase):
         for document in (FACTS, CATALOGUE, COPY, NAVIGATION, RELEASE):
             self.assertNotIn("\\n", document)
         for phrase in (
-            "PF-041", "Beautiful Roots.", "Considered loc care, rooted in skill, individuality and respect.",
+            "PF-041", "Beautiful Roots.", "Specialist loc care, delivered with skill, clarity and respect.",
             "PF-033", "Value intentionally withheld",
             "nakebusen", "Ohta", "African Storybook", "Kinyua",
         ):
@@ -295,8 +295,8 @@ class PublicationTests(unittest.TestCase):
                        "NAKEBUSEN began in Kanamkemer, Lodwar, Turkana County",
                        "sole operating base", "Dignity", "Craft", "Clarity", "Consistency", "Integrity"):
             self.assertIn(phrase, HTML)
-        self.assertIn("Specialist Loc Care in Eldoret", HTML)
-        self.assertIn("Considered loc care, rooted in skill, individuality and respect.", HTML)
+        self.assertIn("Considered Loc Care in Eldoret", HTML)
+        self.assertIn("Specialist loc care, delivered with skill, clarity and respect.", HTML)
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
