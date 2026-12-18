@@ -176,3 +176,13 @@ Earlier design, research and implementation history remains available in Git his
 - Keep facials and general hair care private and subject to operational-readiness checks.
 - Preserve the static HTML/CSS, bilingual layout, enquiry/booking boundary, contact details and manual M-PESA safeguards.
 - Update publication tests to assert the current public boundary and absence of footnotes/commentary.
+
+
+## 2026-12-18 — NAKEBUSEN homepage and payment-flow refinement
+
+- Owner reconfirmed M-PESA Buy Goods Till 3511456 as active and merchant display name FELIX LWOVA.
+- Added a dedicated bilingual M-PESA section between FAQ and Visit, with manual payment steps and transaction-safety guidance.
+- Added M-PESA to primary navigation and the five-item mobile dock.
+- Kept payment separate from appointment confirmation and voluntary independent-work support.
+- Updated the public-facts register, service catalogue, web copy, navigation specification, release checklist and regression tests to reflect the new owner-approved publication decision.
+- Preserved static HTML/CSS, the existing language toggle, and no checkout, STK push, payment API or automated payment verification.
