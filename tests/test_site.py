@@ -71,7 +71,7 @@ class PublicationTests(unittest.TestCase):
             "Black excellence, expressed through", "BEGAN IN KANAMKEMER, LODWAR · OPERATING IN ELDORET",
         ):
             self.assertIn(phrase, HTML)
-        self.assertEqual(1, HTML.count("ONLY NAKEBUSEN TRANSACTS."))
+        self.assertIn("ONLY NAKEBUSEN TRANSACTS", HTML)
         self.assertNotIn("IKAI", HTML)
         self.assertNotIn("Your Beauty", HTML)
         self.assertNotIn("Beautiful Roots. Sovereign Systems.", HTML)
@@ -147,14 +147,16 @@ class PublicationTests(unittest.TestCase):
         self.assertNotIn("wider Eldoret Town service area", HTML)
 
     def test_payment_safety_and_voluntary_support(self):
-        for prohibited in ("3511456", "Paybill:"):
-            self.assertNotIn(prohibited, HTML)
-        self.assertLessEqual(HTML.count("FELIX LWOVA"), 1)
+        self.assertGreaterEqual(HTML.count("3511456"), 2)
+        self.assertGreaterEqual(HTML.count("FELIX LWOVA"), 3)
+        self.assertIn('id="payments"', HTML)
+        self.assertIn("Buy Goods and Services", HTML)
+        self.assertNotIn("Paybill:", HTML)
         self.assertIn("FOUNDER · @DONFELOHKE", HTML)
         self.assertNotIn("payment-details", HTML)
-        self.assertIn("This website does not publish a verified M-PESA till, paybill or merchant identifier.", HTML)
-        self.assertIn("Never share your M-PESA PIN or one-time code.", HTML)
-        self.assertIn("This page does not confirm a booking or payment.", HTML)
+        self.assertIn("Never share your M-PESA PIN or one-time code with anyone.", HTML)
+        self.assertIn("If the merchant name or amount differs, stop and contact NAKEBUSEN before paying.", HTML)
+        self.assertIn("Payment does not create or confirm an appointment.", HTML)
         self.assertIn('class="support-section support-panel"', HTML)
         self.assertNotIn("donfelohke@warena:", HTML)
         self.assertNotIn("support --voluntary", HTML)
@@ -180,7 +182,7 @@ class PublicationTests(unittest.TestCase):
         for href in self.parser.hrefs:
             if href.startswith("#"):
                 self.assertIn(href[1:], ids, f"Unresolved fragment: {href}")
-        for anchor in ('href="#services"', 'href="#process"', 'href="#visit"', 'href="#enquire"'):
+        for anchor in ('href="#services"', 'href="#process"', 'href="#payments"', 'href="#visit"', 'href="#enquire"'):
             self.assertIn(anchor, HTML)
         self.assertNotIn('href="#code"', HTML)
 
@@ -219,20 +221,23 @@ class PublicationTests(unittest.TestCase):
             self.assertIn(phrase, FACTS)
         for phrase in (
             "KES 700", "KES 1,500", "KES 3,500",
-            "does not publish a verified M-PESA till",
+            "Buy Goods Till:** 3511456", "FELIX LWOVA",
             "mid-back length", "materials included",
         ):
             self.assertIn(phrase, CATALOGUE)
         self.assertIn("four stages", COPY)
-        for anchor in ("#services", "#process", "#visit", "#enquire"):
+        for anchor in ("#services", "#process", "#payments", "#visit", "#enquire"):
             self.assertIn(anchor, NAVIGATION)
-        self.assertIn("No unverified M-PESA till/paybill/merchant identifier appears", RELEASE)
+        self.assertIn("Till 3511456", RELEASE)
+        self.assertIn("FELIX LWOVA", RELEASE)
 
     def test_public_facts_register_is_well_formed(self):
         fact_ids = re.findall(r"(?m)^\| PF-(\d{3}) \|", FACTS)
         self.assertEqual(len(fact_ids), len(set(fact_ids)))
         self.assertEqual(list(range(1, len(fact_ids) + 1)), [int(value) for value in fact_ids])
-        self.assertNotIn("3511456", FACTS)
+        self.assertIn("3511456", FACTS)
+        self.assertIn("PF-045", FACTS)
+        self.assertIn("FELIX LWOVA", FACTS)
         self.assertIn("PF-043", FACTS)
 
     def test_artificial_locs_package_is_exact_and_bilingual(self):
@@ -250,18 +255,18 @@ class PublicationTests(unittest.TestCase):
         self.assertNotIn("preferred length and style", HTML)
 
     def test_primary_navigation_is_customer_first(self):
-        for phrase in ("SERVICES", "HOW IT WORKS", "VISIT", "ENQUIRE"):
+        for phrase in ("SERVICES", "HOW IT WORKS", "M-PESA", "VISIT", "ENQUIRE"):
             self.assertIn(phrase, HTML)
         self.assertIn('href="#visit"', HTML)
         self.assertIn('href="#enquire"', HTML)
 
-    def test_mobile_dock_exposes_four_customer_tasks(self):
+    def test_mobile_dock_exposes_five_customer_tasks(self):
         start = HTML.index('<nav class="floating-dock"')
         end = HTML.index("</nav>", start)
         dock = HTML[start:end]
-        for fragment in ('href="#services"', 'href="#process"', 'href="#visit"', 'href="#enquire"'):
+        for fragment in ('href="#services"', 'href="#process"', 'href="#payments"', 'href="#visit"', 'href="#enquire"'):
             self.assertIn(fragment, dock)
-        self.assertEqual(dock.count("<a "), 4)
+        self.assertEqual(dock.count("<a "), 5)
         self.assertIn("Quick navigation / Urambazaji wa haraka", dock)
 
 
