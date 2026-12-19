@@ -59,6 +59,7 @@ class SiteTests(unittest.TestCase):
             self.assertIn(f'id="{anchor}"', HTML)
         for anchor in ("about", "practices", "ideas", "ecosystem", "connect", "nakebusen"):
             self.assertIn(f'href="#{anchor}"', HTML)
+        self.assertIn("<a href=\"#nakebusen\">NAKEBUSEN</a>", HTML)
         for href in self.parser.hrefs:
             if href.startswith("#"):
                 self.assertIn(href[1:], self.parser.ids, href)
@@ -71,6 +72,7 @@ class SiteTests(unittest.TestCase):
         self.assertIn("https://github.com/donfelohke/WARENA", HTML)
         self.assertIn("https://github.com/donfelohke/Genje", HTML)
         self.assertIn("https://github.com/donfelohke/feloh-corpus", HTML)
+        self.assertIn("WARENA powers FELOH", HTML)
 
     def test_repository_directory_has_ten_roles(self):
         repos = ("donfelohke.github.io", "donfelohke</h3>", "NAKEBUSEN",
@@ -120,6 +122,10 @@ class SiteTests(unittest.TestCase):
         self.assertIn("RESEARCHERS &amp; INSTITUTIONS", HTML)
         self.assertIn("OPEN-SOURCE COMMUNITY", HTML)
         self.assertIn("PARTNERS &amp; OTHER IDEAS", HTML)
+        self.assertIn("SUPPORT INDEPENDENT WORK", HTML)
+        self.assertIn("voluntary support", HTML)
+        self.assertIn("Support is separate from NAKEBUSEN service payments", HTML)
+        self.assertIn("mailto:mela9ine@proton.me?subject=Voluntary%20support", HTML)
 
     def test_no_decorative_or_embedded_graphics(self):
         self.assertNotRegex(HTML.lower(), r"<(img|picture|video|canvas)\b")
@@ -162,6 +168,8 @@ class SiteTests(unittest.TestCase):
         self.assertNotIn("language-radio", HTML)
         self.assertNotIn("language-switch", HTML)
         self.assertIn("Ideas. Systems. Expression.", HTML)
+        self.assertIn("Digital, powered by WARENA.", HTML)
+        self.assertIn("Explore NAKEBUSEN loc care", HTML)
 
 
 

@@ -534,3 +534,30 @@ body::before{
   .topnav a,.hero h1,.practice-main h3,.service-row h3,.closing h2{color:CanvasText}
   .nav-action,.button-light{border:1px solid ButtonText}
 }
+
+
+/* 2026-12-19 — conversion, clarity and WARENA-powered digital bridge */
+.digital-bridge{
+  max-width:39rem;
+  margin:1.15rem 0 0!important;
+  padding:.85rem 1rem;
+  border-left:2px solid #B9DCC1;
+  background:rgba(185,220,193,.07);
+  color:#D8E1D9!important;
+  font-size:.83rem!important;
+  line-height:1.7!important;
+}
+.digital-bridge strong{color:#C5E5CC}
+.support-card{
+  border-top:2px solid rgba(216,185,120,.62)!important;
+  background:linear-gradient(145deg,rgba(216,185,120,.055),rgba(255,255,255,.012))!important;
+}
+.support-card>span{color:#D8B978!important}
+.support-card a{color:#F0DFC0!important}
+@media(max-width:720px){
+  .digital-bridge{margin-top:.85rem!important}
+}
+@media(forced-colors:active){
+  .digital-bridge,.support-card{border:1px solid CanvasText!important;background:Canvas!important}
+  .digital-bridge,.digital-bridge strong,.support-card>span,.support-card a{color:CanvasText!important}
+}
