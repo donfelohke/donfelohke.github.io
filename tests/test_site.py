@@ -157,9 +157,23 @@ class SiteTests(unittest.TestCase):
 
     def test_palette_contrast_tokens_and_single_root(self):
         self.assertIn("--paper:#F3F0E7", CSS)
-        self.assertIn("--ink:#1D2420", CSS)
-        self.assertIn("--forest:#24523E", CSS)
+        self.assertIn("--ink:#030504", CSS)
+        self.assertIn("--forest:#B9D6BE", CSS)
+        self.assertIn("color-scheme:dark", CSS)
+        self.assertIn("background:#000", CSS)
+        self.assertIn("radial-gradient(ellipse at 78% 18%", CSS)
         self.assertEqual(1, len(re.findall(r"(?m)^:root\s*\{", CSS)))
+
+    def test_seo_metadata_matches_current_positioning(self):
+        self.assertIn('<meta name="color-scheme" content="dark">', HTML)
+        self.assertIn('<meta name="theme-color" content="#000000">', HTML)
+        self.assertIn("GENJE ZA WARENA | The Black Pearl", HTML)
+        description = re.search(r'<meta name="description" content="([^"]+)"', HTML).group(1)
+        title = re.search(r"<title>(.*?)</title>", HTML).group(1)
+        self.assertLessEqual(len(description), 155)
+        self.assertLessEqual(len(title), 60)
+        self.assertIn("Better experiences for NAKEBUSEN", HTML)
+        self.assertIn("Stronger foundations for FELOH", HTML)
 
 
     def test_call_is_primary_nakebusen_action(self):
