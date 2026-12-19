@@ -245,5 +245,17 @@ class SiteTests(unittest.TestCase):
                        "proof of production readiness", "human-confirmed appointment"):
             self.assertIn(phrase, HTML)
 
+    def test_brand_meaning_and_distinct_engagement_routes(self):
+        for phrase in ("Beautiful · Formidable · Great",
+                       "NAKEBUSEN expresses beauty through care",
+                       "WARENA turns collective capability into working systems",
+                       "GENJE pursues greatness through creative expression",
+                       "#HisGenjeness", "PERSONAL ENGAGEMENTS",
+                       "Engage FELOH.", "Contact FELOH directly",
+                       "Discuss a GENJE collaboration",
+                       "Personal and creative engagements are handled directly"):
+            self.assertIn(phrase, HTML)
+        self.assertIn("ONLY NAKEBUSEN TRANSACTS", HTML)
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
