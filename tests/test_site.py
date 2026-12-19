@@ -399,12 +399,19 @@ class SiteTests(unittest.TestCase):
                       "View loc-care services &amp; prices"):
             self.assertIn(label, HTML)
 
-    def test_no_residual_mobile_dock_spacing(self):
-        self.assertNotIn("padding-bottom:calc(5.6rem", CSS)
-        self.assertNotIn("scroll-padding-bottom:6.5rem", CSS)
-        self.assertNotIn("scroll-padding-bottom:7rem", CSS)
-        self.assertIn("scroll-padding-bottom:2rem", CSS)
-        self.assertNotIn('class="mobile-dock"', HTML)
+    def test_mobile_dock_has_four_clear_routes_and_accessible_spacing(self):
+        self.assertIn('class="mobile-dock" aria-label="Quick destinations"', HTML)
+        for href, label in (("#nakebusen", "LOCS"), ("#warena", "TECH"),
+                            ("#ideas", "WORK"), ("#connect", "CONTACT")):
+            self.assertIn(f'href="{href}"', HTML)
+            self.assertIn(f"<span>{label}</span>", HTML)
+        self.assertIn("min-height:50px", CONTEXT_CSS)
+        self.assertIn("env(safe-area-inset-bottom)", CONTEXT_CSS)
+        self.assertIn("prefers-reduced-transparency:reduce", CONTEXT_CSS)
+        self.assertIn("forced-colors:active", CONTEXT_CSS)
+        self.assertIn("padding-bottom:calc(7.25rem", CONTEXT_CSS)
+        self.assertIn("max-width:720px", CONTEXT_CSS)
+
 
     def test_search_and_social_titles_match_visible_positioning(self):
         self.assertIn('<title>FELOH — GENJE ZA WARENA | The Pursuit of Greatness</title>', HTML)
