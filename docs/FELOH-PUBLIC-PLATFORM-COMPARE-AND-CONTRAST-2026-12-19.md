@@ -31,7 +31,7 @@ The strongest direction is a **two-speed editorial service platform**. It is not
 | Navigation | Compact top bar and page/footer navigation | Identity + call + NAKEBUSEN top bar, contextual links and grouped footer | Retained, clarified |
 | Visual system | AMOLED dark canvas and context colours | More distinct content surfaces, research cards, contrast and target-size corrections | Improved structure |
 | Privacy | Static site with no analytics scripts | More accurate explanation of external contact processing | More defensible |
-| Payment copy | README exposed old Till and merchant identifiers | Public page and README omit payment identifiers pending verification | Stale instruction removed |
+| Payment copy | Till and merchant instructions were present on the previous live page but missing from merged source | Owner-confirmed manual Buy Goods Till and merchant instructions restored consistently to page and README | Consistent, explicit payment route |
 | Language | English-led | English-led | Still incomplete: full Kiswahili edition is outstanding |
 
 ## 3. Navigation: alternatives and decision
@@ -65,7 +65,7 @@ The page does not need a floating dock to feel complete. It is an editorial serv
 - Braiding remains on demand only; nails and other extras are not headline public offers.
 - Eldoret is the sole current operating base; Lodwar/Kanamkemer is provenance, not another branch.
 - Do not add unverified hours, exact entrance, reviews, testimonials, credentials, availability or outcome metrics.
-- Do not restore a Till number or merchant name until the owner verifies the exact current payment instructions.
+- Owner-confirmed payment details: Buy Goods Till **3511456**; M-PESA merchant name **FELIX LWOVA**. Instructions require prior agreement on service scope and total, verification of displayed merchant and amount, and a stop-and-contact rule if either differs.
 
 ## 5. Research and evidence integrated
 
@@ -124,4 +124,4 @@ Keep the merged architecture. Do not add more sections, another navigation dock,
 
 ## 10. Live deployment contrast
 
-After PR #264 merged, a fresh fetch of the public homepage still returned the older deployed version. It retained the full multi-item header, earlier hero, “Care” customer-journey label and previous Till / merchant instructions. The merged `main/index.html` contains the revised compact header, updated service-fit and confirmation flow, selected research cards and no public Till / merchant identifiers. Therefore source and deployment are out of sync. The main-branch change is real; the visitor-facing rollout is not yet complete. Do not describe the redesigned page as live until a fresh public fetch confirms the new version.
+After PR #264 merged, a fresh fetch of the public homepage still returned the older deployed version. It retained the full multi-item header, earlier hero, “Care” customer-journey label and previous Till / merchant instructions. The merged `main/index.html` contains the revised compact header, updated service-fit and confirmation flow, selected research cards and the owner-confirmed Till **3511456** / merchant **FELIX LWOVA** instructions. The live page still serves the older navigation and customer journey, but its displayed payment details match the owner-confirmed values. Source and deployment remain out of sync; do not describe the redesigned page as live until a fresh public fetch confirms the new version.
