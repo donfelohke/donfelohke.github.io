@@ -48,3 +48,27 @@
   html { scroll-padding-bottom: calc(6rem + env(safe-area-inset-bottom, 0px)); }
 }
 @media print { .conversion-dock { display: none; } }
+
+/* First-screen hierarchy: keep the service action visible and the identity legible. */
+.hero .hero-inner { max-width: 76rem; }
+.hero .hero-position { max-width: 36rem; }
+.hero .hero-practice-index { letter-spacing: .09em; }
+.hero .hero-actions { align-items: center; gap: .75rem 1.25rem; }
+.hero .hero-actions a { min-height: 48px; display: inline-flex; align-items: center; }
+#loc-services { border-left: 3px solid #a8c8ad; padding-left: 1rem; }
+#loc-services h3 { margin-top: 0; }
+.service-row .service-price { font-variant-numeric: tabular-nums; }
+.service-cta:focus-visible, .hero a:focus-visible { outline: 3px solid #e8b96b; outline-offset: 3px; }
+@media (max-width: 720px) {
+  .hero .hero-inner { padding-block: 1.1rem; }
+  .hero .hero-position { margin-block: .4rem .65rem; }
+  .hero .hero-actions { margin-top: .65rem; gap: .35rem .8rem; }
+  .hero .hero-actions a { min-height: 44px; }
+  .hero .hero-practice-index { margin-block: .4rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero .hero-actions a, .service-cta { transition: none; }
+}
+@media (forced-colors: active) {
+  #loc-services { border-color: CanvasText; }
+}
