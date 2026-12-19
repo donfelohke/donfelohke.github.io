@@ -124,3 +124,21 @@ Do not fill these gaps with invented testimonials, metrics, hours, certification
 The strongest version is a **two-speed editorial service platform**: the visitor can find loc-care prices and contact immediately, or explore FELOH's deeper body of work with evidence and maturity visible. More sections, motion or abstract brand copy would not improve it. The next improvements after this pass should come from bilingual review, real-world task testing and verified evidence—not decorative complexity.
 
 **Branch-only implementation.** PR #264 remains open. No merge, main-branch mutation or production deployment is authorised by this review.
+
+## 9. Reconciliation review — current main vs PR #264 (19 December 2026)
+
+The repository was rechecked against the actual default branch and open pull request. At review start, `main` was `d798ece5fd74c18e751a5868ebd77ac8d14ab527`; PR #264 was open, mergeable, 33 commits ahead and 0 behind. The proposed branch is not the live site. The main README still exposed a Till number and merchant name that the proposed public page intentionally withheld pending verification. That stale instruction is a release-blocking documentation inconsistency and is removed from the proposed README; public payment identifiers remain omitted until the owner verifies the exact current payment instructions.
+
+The navigation source was also stale: it described a full set of primary navigation links and a customer journey ending in “Care”, while the proposed rendered structure uses a compact identity/call/NAKEBUSEN top bar, contextual in-page links and a grouped footer, with the customer journey ending in “Confirm”. The navigation specification is revised to match the implementation and the earlier comparison.
+
+### Research updates informing the next acceptance pass
+
+- WCAG 2.2 Reflow requires ordinary vertically scrolling content to remain usable without two-dimensional scrolling at 320 CSS px; this is also the relevant 400% zoom test. [W3C Understanding Reflow](https://www.w3.org/WAI/WCAG22/Understanding/reflow)
+- WCAG 2.2 Target Size (Minimum) sets 24 × 24 CSS px subject to defined exceptions. The site's 44px footer targets are a useful margin, but every interactive target still needs measurement. [W3C Understanding Target Size](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum)
+- WCAG language criteria require the page's default language to be determinable and language changes within passages to be marked appropriately. A full Kiswahili edition requires human review; a toggle alone does not make copy bilingual. [W3C Language of Page](https://www.w3.org/WAI/WCAG22/Understanding/language-of-page)
+- Google's title-link guidance recommends concise, descriptive titles and alignment between page title and the page's visible purpose. It does not promise rankings. [Google Search Central](https://developers.google.com/search/docs/appearance/title-link)
+- ODPC's 2025 MSME guidance emphasises identifying personal data processed, purposes, storage, access and retention. A static page without analytics still links to external communication providers and should not imply that contact data is never processed. [ODPC Guidance Note](https://www.odpc.go.ke/wp-content/uploads/2025/11/ODPC-%E2%80%93-Guidance-Note-on-Processing-by-MSMEs.pdf)
+
+### Acceptance status
+
+Source-level regression and static validation passed on the previously recorded PR head. This reconciliation changes documentation and therefore requires the new head's CI to run again. It does not establish rendered visual QA, keyboard/screen-reader acceptance, live link verification, human Kiswahili review or production deployment. See the updated compare-and-contrast record for the complete acceptance list.
