@@ -48,7 +48,7 @@ class SiteTests(unittest.TestCase):
     def test_fe_loh_identity_and_metadata(self):
         for phrase in ("FELOH", "F3L0H", "@donfelohke", "#HisGenjeness",
                        "GENJE ZA WARENA", "THE BLACK PEARL", "FOUNDER · CTO · LOCTICIAN · CREATIVE TECHNOLOGIST",
-                       "ROOTED · SOVEREIGN · OPEN", "GRACE · GRIT · GLORY",
+                       "GRACE · GRIT · GLORY",
                        'property="og:title"', 'rel="canonical"'):
             self.assertIn(phrase, HTML)
         self.assertIn("<title>FELOH", HTML)
@@ -268,7 +268,7 @@ class SiteTests(unittest.TestCase):
         for phrase in ("NAKEBUSEN · loc care", "Eldoret · service location",
                        "Call NAKEBUSEN", "ENGAGE"):
             self.assertIn(phrase, footer)
-        for phrase in ("founder-led ecosystem", "primary evidence",
+        for phrase in ("Distinct by design.", "primary evidence",
                        "proof of production readiness", "human-confirmed appointment"):
             self.assertIn(phrase, HTML)
 
@@ -362,7 +362,7 @@ class SiteTests(unittest.TestCase):
     def test_nakebusen_service_selection_and_booking_sequence(self):
         for phrase in (
             "Find the right service.", "Already wear locs?",
-            "Have an established Sisterlocs installation?",
+            "Established Sisterlocs?",
             "Looking for artificial locs?", "A person confirms suitability",
             "NAKEBUSEN confirms the appointment directly",
             "Payment does not confirm an appointment",
@@ -375,7 +375,7 @@ class SiteTests(unittest.TestCase):
     def test_closing_has_two_distinct_audience_routes(self):
         closing = HTML[HTML.index('<section class="closing"'):HTML.index('</section>', HTML.index('<section class="closing"'))]
         self.assertIn("Start where", closing)
-        self.assertIn('href="#loc-services">LOC CARE &amp; PRICES', closing)
+        self.assertIn('href="#loc-services">VIEW LOC CARE + PRICES', closing)
         self.assertIn('href="#ideas">EXPLORE RESEARCH &amp; PROJECTS', closing)
 
     def test_privacy_copy_does_not_overclaim_no_data_processing(self):
