@@ -46,7 +46,7 @@ class SiteTests(unittest.TestCase):
 
     def test_fe_loh_identity_and_metadata(self):
         for phrase in ("FELOH", "F3L0H", "@donfelohke", "#HisGenjeness",
-                       "Beautiful Roots.", "Sovereign Systems.", "FOUNDER · CTO · LOCTICIAN · CREATIVE TECHNOLOGIST",
+                       "GENJE ZA WARENA", "THE BLACK PEARL", "FOUNDER · CTO · LOCTICIAN · CREATIVE TECHNOLOGIST",
                        "ROOTED · SOVEREIGN · OPEN", "GRACE · GRIT · GLORY",
                        'property="og:title"', 'rel="canonical"'):
             self.assertIn(phrase, HTML)
