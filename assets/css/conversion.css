@@ -1,0 +1,17 @@
+/* Conversion-first layout; loaded after existing styles. */
+.hero .hero-inner { padding-block: 2rem; }
+.hero h1 { margin-block: .5rem 1rem; }
+.hero .hero-position { margin-block: .5rem 1rem; }
+.hero .hero-actions { margin-top: 1rem; }
+#loc-services, #home, #practices { scroll-margin-top: 7rem; }
+#loc-services h3 { font-size: 1.4rem; }
+.conversion-dock { display: none; }
+@media (max-width: 700px) {
+  .hero .hero-inner { padding-block: 1.25rem; }
+  .conversion-dock { position: fixed; z-index: 100; bottom: 0; left: 0; right: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: .25rem; padding: .4rem .5rem calc(.4rem + env(safe-area-inset-bottom, 0px)); background: #171c19; border-top: 1px solid #777e75; }
+  .conversion-dock a { display: flex; align-items: center; justify-content: center; min-height: 44px; color: #fff; text-decoration: none; font-size: .85rem; }
+  .conversion-dock a:last-child { background: #e8dfc9; color: #171c19; border-radius: .5rem; font-weight: 700; }
+  .site-shell { padding-bottom: calc(5rem + env(safe-area-inset-bottom, 0px)); }
+  .service-cta { min-height: 44px; }
+}
+.conversion-dock a:focus-visible { outline: 3px solid #e8b96b; outline-offset: 2px; }
