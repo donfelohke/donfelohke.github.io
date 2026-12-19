@@ -1,3 +1,11 @@
+## 2026-12-19 — FELOH AMOLED visual refinement
+
+- Replace the light-first live page treatment with a true-black AMOLED canvas, charcoal content surfaces, ivory typography and restrained luminous forest, clay and ochre accents.
+- Apply consistent dark styling to the hero, practices, research, project register, ecosystem, NAKEBUSEN commercial module, participation, closing and footer.
+- Keep glass as a functional navigation material; retain opaque content surfaces and accessible reduced-transparency / forced-colour fallbacks.
+- Use CSS only; preserve the static HTML architecture, commercial facts, brand boundaries and no-tracking/no-remote-dependency constraints.
+- Automated regression and static validation passed for commit `298aa3597768b053e2056767bdaf6f1b2bbaaadc`; manual viewport and assistive-technology QA remains outstanding.
+
 ## 2026-12-19 — Mobile reflective navigation refinement
 
 - Add a compact, fixed glass navigation dock on narrow screens with three direct practice routes: LOCS (NAKEBUSEN), LINUX (WARENA), LIVE (GENJE).
