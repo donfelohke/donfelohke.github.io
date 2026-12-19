@@ -40,3 +40,15 @@
 .topbar .masthead-call span{font-size:.62rem;line-height:1.2;white-space:nowrap;color:#c5cbbf}
 .topbar .brand-route{grid-column:3;grid-row:1;justify-self:end;text-align:right}
 @media(max-width:400px){.topbar .masthead-call span{font-size:.55rem}.topbar .brand-route strong{font-size:.9rem}}
+
+/* Conversion-first reading rhythm */
+html{scroll-padding-top:6rem}
+#nakebusen .section-heading{margin-bottom:1rem}
+#loc-services{scroll-margin-top:1rem}
+#nakebusen .service-cards{margin-block:1rem 1.5rem}
+#nakebusen .service-cta:focus-visible,.conversion-dock a:focus-visible{outline:2px solid #e8bd79;outline-offset:3px}
+@media(max-width:600px){
+ .conversion-dock{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.15rem}
+ .conversion-dock a{display:flex;align-items:center;justify-content:center;min-height:44px;font-size:.72rem;padding:.2rem;white-space:nowrap}
+ .site-shell{padding-bottom:calc(6rem + env(safe-area-inset-bottom,0px))}
+}
