@@ -25,8 +25,8 @@ It is an editorial–ecosystem hybrid: intellectual depth with clear project dis
 
 ## Narrative and page hierarchy
 
-1. FELOH masthead and global navigation.
-2. Hero: Beautiful Roots. Sovereign Systems. / Ideas. Systems. Expression.
+1. Floating FELOH / #HisGenjeness identity and NAKEBUSEN / Powered by WARENA commercial route.
+2. Hero: GENJE ZA WARENA / THE BLACK PEARL, with Grace · Grit · Glory and a loc-services conversion path.
 3. Founder and worldview: ROOTED · SOVEREIGN · OPEN.
 4. Three practices: NAKEBUSEN, WARENA, GENJE.
 5. Editorial model: ideas, research and projects.
@@ -41,6 +41,12 @@ It is an editorial–ecosystem hybrid: intellectual depth with clear project dis
 Ideas and perspectives lead to research and investigation; research informs projects and experiments; work generates new evidence and questions. These are connected content types, not isolated silos.
 
 Public entries distinguish authored opinion, research findings, established practice positions, proposals, maturity and evidence. A repository is not automatically a released project.
+
+## Visual system
+
+- True-black AMOLED foundation (#000000) with deep charcoal and forest surfaces; ivory text, jade accents and restrained clay/ochre detail.
+- Reflective glass navigation and restrained CSS-only luminous orb treatment; no remote imagery, web fonts or external runtime.
+- Responsive editorial hierarchy, glass-like practice and ecosystem cards, clear service pricing, and a four-destination mobile dock that expands into the footer.
 
 ## Runtime and trust boundaries
 
