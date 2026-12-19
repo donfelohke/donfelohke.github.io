@@ -281,6 +281,43 @@ class SiteTests(unittest.TestCase):
         self.assertEqual(footer.count("<nav "), 4)
 
 
+    def test_contextual_text_contrast_tokens_meet_wcag_aa(self):
+        def luminance(value):
+            channels = [int(value[i:i + 2], 16) / 255 for i in (1, 3, 5)]
+            linear = [channel / 12.92 if channel <= 0.04045
+                      else ((channel + 0.055) / 1.055) ** 2.4
+                      for channel in channels]
+            return 0.2126 * linear[0] + 0.7152 * linear[1] + 0.0722 * linear[2]
+
+        def contrast(foreground, background):
+            values = sorted((luminance(foreground), luminance(background)))
+            return (values[1] + 0.05) / (values[0] + 0.05)
+
+        pairs = (
+            ("#F3F0E7", "#050706"),
+            ("#C4CFC6", "#050706"),
+            ("#E5B995", "#211914"),
+            ("#B8DCC0", "#101C16"),
+            ("#D8BFF6", "#21172B"),
+            ("#F0D3B9", "#17130F"),
+            ("#D7B77F", "#090E0B"),
+            ("#A9DCE1", "#090E0B"),
+            ("#E5F0E4", "#090E0B"),
+        )
+        palette = CSS + CONTEXT_CSS
+        for foreground, background in pairs:
+            self.assertIn(foreground, palette)
+            self.assertIn(background, palette)
+            self.assertGreaterEqual(contrast(foreground, background), 4.5,
+                                    f"{foreground} on {background}")
+
+    def test_primary_touch_targets_are_at_least_44px(self):
+        self.assertIn("width:2.85rem", CSS)
+        self.assertIn("height:2.85rem", CSS)
+        self.assertIn(".service-cta{min-height:44px", CSS)
+        self.assertIn(".footer-links a{min-height:44px}", CONTEXT_CSS)
+        self.assertIn(".practice-link{min-height:44px", CSS)
+
     def test_featured_research_links_and_maturity_are_evidence_bound(self):
         for phrase in (
             "SELECTED RESEARCH RECORDS", "The Land Before Kenya",
