@@ -29,15 +29,14 @@ Digital capability across FELOH is powered by WARENA: it strengthens NAKEBUSEN e
 
 ## Editorial model
 
-The site combines editorial depth with ecosystem discovery:
+The homepage deliberately serves two journeys in parallel:
 
-1. Introduce the author and worldview.
-2. Explain the three distinct practices.
-3. Connect ideas and perspectives with research and investigation.
-4. Demonstrate projects and experiments with honest maturity labels.
-5. Explain the supporting ecosystem and source authority.
-6. Invite participation through contextual routes.
-7. Preserve a complete NAKEBUSEN customer journey.
+- **Customer journey:** hero → NAKEBUSEN services and fixed prices → human enquiry → scope and price agreement → direct appointment confirmation.
+- **Discovery journey:** FELOH and worldview → distinct practices → ideas and selected research records → repository directory → ecosystem → participation.
+
+The NAKEBUSEN service module follows the hero so loc-care customers do not have to understand the wider ecosystem before finding the offer. The editorial path remains available without turning the page into a corporate sitemap.
+
+Selected research links point to actual specialist records and carry their maturity caveats. A research protocol is not an implemented system; a repository is not proof of production readiness. Specialist repositories remain authoritative for their own work.
 
 Editorial principle: **Speak with conviction. Demonstrate with evidence. Build with purpose.**
 
