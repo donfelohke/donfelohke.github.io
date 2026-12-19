@@ -31,3 +31,20 @@
   .conversion-dock a { color: LinkText; }
   .conversion-dock a:last-child { background: Canvas; color: LinkText; border: 1px solid LinkText; }
 }
+
+/* Consolidated mobile rail: one navigation surface, clear focus and footer clearance. */
+@media (max-width: 720px) {
+  .conversion-dock {
+    left: 50%; right: auto; bottom: calc(.5rem + env(safe-area-inset-bottom, 0px));
+    transform: translateX(-50%); width: min(32rem, calc(100% - 1rem));
+    border: 1px solid #62776a; border-radius: 1rem;
+    padding: .3rem; background: #101813;
+    box-shadow: 0 8px 30px #0008;
+  }
+  .conversion-dock a { min-height: 48px; border-radius: .65rem; font-weight: 600; }
+  .conversion-dock a:last-child { background: #e8dfc9; color: #171c19; }
+  .conversion-dock a:hover, .conversion-dock a:focus-visible { text-decoration: underline; }
+  .footer { padding-bottom: calc(5.5rem + env(safe-area-inset-bottom, 0px)); }
+  html { scroll-padding-bottom: calc(6rem + env(safe-area-inset-bottom, 0px)); }
+}
+@media print { .conversion-dock { display: none; } }
