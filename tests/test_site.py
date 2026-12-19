@@ -94,6 +94,23 @@ class SiteTests(unittest.TestCase):
                        "Each specialist repository is the working authority"):
             self.assertIn(phrase, HTML)
 
+    def test_warena_capabilities_are_scannable_and_bounded(self):
+        for phrase in (
+            "TECHNOLOGY · ENGINEERING · DIGITAL SERVICES",
+            "Linux &amp; systems administration", "Networks &amp; connectivity",
+            "Servers &amp; infrastructure", "Websites &amp; applications",
+            "Business systems &amp; automation", "Backup &amp; recovery",
+            "Deployment &amp; maintenance", "Technical consulting &amp; training",
+            "WHO IT SERVES", "Cybercafés", "Schools &amp; TVETs", "SMEs",
+            "ENGAGEMENT AREA", "Remote across Kenya", "On-site in Rift Valley by agreement",
+            "Service scope is agreed case by case",
+            "Discuss a technical enquiry", "Inspect WARENA on GitHub",
+            "No Licenses. No Foreign Cloud. You Own Code, Config &amp; Data. Works Offline."
+        ):
+            self.assertIn(phrase, HTML)
+        self.assertNotIn("WARENA booking", HTML.lower())
+        self.assertNotIn("WARENA payment", HTML.lower())
+
     def test_nakebusen_services_and_fixed_prices(self):
         for phrase in ("NAKEBUSEN · WARENA POWERED", "Retouch &amp; Styling", "Sisterlocs Retie",
                        "Artificial Locs Installation", "KES <strong>700</strong>",
@@ -107,14 +124,14 @@ class SiteTests(unittest.TestCase):
 
     def test_payment_integrity(self):
         for phrase in ("PAYMENT AFTER AGREEMENT",
-                       "request the current payment instructions directly",
-                       "verify the recipient name and exact amount",
-                       "Never share your PIN", "one-time code",
-                       "Payment does not book or confirm an appointment",
+                       "Buy Goods Till", "3511456", "FELIX LWOVA",
+                       "verify that the M-PESA confirmation screen displays merchant",
+                       "correct amount", "STOP IF ANY DETAIL DIFFERS",
+                       "cancel the transaction", "Never share your M-PESA PIN",
+                       "one-time code", "Payment does not book or confirm an appointment",
                        "An enquiry is not a booking"):
             self.assertIn(phrase, HTML)
-        self.assertNotIn("3511456", HTML)
-        self.assertNotIn("FELIX LWOVA", HTML)
+        self.assertIn("contact NAKEBUSEN directly", HTML)
 
     def test_location_and_customer_contact(self):
         for phrase in ("Beside King's Square", "Kisumu Road", "Eldoret Town",
@@ -138,6 +155,11 @@ class SiteTests(unittest.TestCase):
         self.assertIn("Contribute on GitHub", HTML)
         self.assertIn("Ask about voluntary support", HTML)
         self.assertIn("separate from NAKEBUSEN service payments", HTML)
+        self.assertIn("No public support Till or fixed contribution amount is published", HTML)
+        self.assertIn("request the current voluntary-support payment instructions directly by email", HTML)
+        self.assertIn("Do not use the NAKEBUSEN service-payment instructions for a contribution", HTML)
+        self.assertIn("verify the displayed recipient and exact amount", HTML)
+        self.assertIn("A contribution does not purchase a NAKEBUSEN service or confirm an appointment", HTML)
         self.assertIn("mailto:mela9ine@proton.me?subject=Voluntary%20support", HTML)
         self.assertIn(".support-actions", CSS)
 
@@ -392,11 +414,14 @@ class SiteTests(unittest.TestCase):
 
     def test_payment_details_are_requested_after_human_agreement(self):
         self.assertIn("PAYMENT AFTER AGREEMENT", HTML)
-        self.assertIn("request the current payment instructions directly", HTML)
-        self.assertIn("verify the recipient name and exact amount", HTML)
-        self.assertNotIn("3511456", HTML)
-        self.assertNotIn("FELIX LWOVA", HTML)
-        self.assertIn("Never share your PIN or one-time code", HTML)
+        self.assertIn("Buy Goods Till", HTML)
+        self.assertIn("3511456", HTML)
+        self.assertIn("FELIX LWOVA", HTML)
+        self.assertIn("verify that the M-PESA confirmation screen displays merchant", HTML)
+        self.assertIn("correct amount", HTML)
+        self.assertIn("Never share your M-PESA PIN or one-time code", HTML)
+        self.assertIn("cancel the transaction", HTML)
+        self.assertIn("Payment does not book or confirm an appointment", HTML)
 
     def test_privacy_expectations_are_disclosed(self):
         self.assertIn("no enquiry form or analytics scripts", HTML)
