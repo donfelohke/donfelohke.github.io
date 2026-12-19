@@ -31,7 +31,7 @@ Digital capability across FELOH is powered by WARENA: it strengthens NAKEBUSEN e
 
 The research-led homepage and its documentation were merged into `main` through [PR #264](https://github.com/donfelohke/donfelohke.github.io/pull/264) at merge commit `cfdc517a40afb31a28e9f36da07d140f000193c2` on 19 December 2026. The main-branch source contains the revised hero, service-fit guide, four selected research records and the corrected customer journey. The page source omits the old Till number and merchant name pending owner verification.
 
-**Repository merge is confirmed; live deployment is not confirmed by this record.** Verify the GitHub Pages deployment before describing the new page as live. See the [quality review](docs/FELOH-PUBLIC-PLATFORM-QUALITY-REVIEW-AND-REDESIGN-2026-12-19.md), [before/after comparison](docs/FELOH-PUBLIC-PLATFORM-COMPARE-AND-CONTRAST-2026-12-19.md) and [release reconciliation](docs/FELOH-PUBLIC-PLATFORM-RELEASE-RECONCILIATION-2026-12-19.md).
+**Repository merge is confirmed; live deployment is not updated yet.** A live check after the merge still returned the older page, including the former “Care” step and old Till / merchant instructions. The merged source omits those payment identifiers pending owner verification. Do not assume the public URL has adopted the new source until a fresh live check confirms it. See the [quality review](docs/FELOH-PUBLIC-PLATFORM-QUALITY-REVIEW-AND-REDESIGN-2026-12-19.md), [before/after comparison](docs/FELOH-PUBLIC-PLATFORM-COMPARE-AND-CONTRAST-2026-12-19.md) and [release reconciliation](docs/FELOH-PUBLIC-PLATFORM-RELEASE-RECONCILIATION-2026-12-19.md).
 
 ## Editorial model
 
