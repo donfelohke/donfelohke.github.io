@@ -226,5 +226,24 @@ class SiteTests(unittest.TestCase):
         for href in ('href="#about"','href="#ideas"','href="#ecosystem"','href="#connect"'):
             self.assertIn(href, footer)
 
+
+    def test_service_first_navigation_and_audience_routes(self):
+        ordered = ("home", "nakebusen", "about", "practices", "ideas",
+                   "projects", "ecosystem", "connect", "closing")
+        positions = [HTML.index(f'id="{anchor}"') for anchor in ordered]
+        self.assertEqual(positions, sorted(positions))
+        header = HTML[HTML.index("<header"):HTML.index("</header>")]
+        self.assertIn("ELDORET · KENYA", header)
+        self.assertIn('class="call-icon" href="tel:+254719635415"', header)
+        self.assertIn('class="brand-route" href="#nakebusen"', header)
+        self.assertNotIn("3511456", header)
+        footer = HTML[HTML.index("<footer"):HTML.index("</footer>")]
+        for phrase in ("NAKEBUSEN · services", "Eldoret · service location",
+                       "Call NAKEBUSEN", "Participate &amp; support"):
+            self.assertIn(phrase, footer)
+        for phrase in ("founder-led body of work", "primary evidence",
+                       "proof of production readiness", "human-confirmed appointment"):
+            self.assertIn(phrase, HTML)
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
