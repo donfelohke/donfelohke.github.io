@@ -47,7 +47,7 @@ class SiteTests(unittest.TestCase):
     def test_fe_loh_identity_and_metadata(self):
         for phrase in ("FELOH", "F3L0H", "@donfelohke", "#HISGENJENESS",
                        "Beautiful Roots.", "Sovereign Systems.", "FOUNDER · CTO · LOCTICIAN · CREATIVE TECHNOLOGIST",
-                       "ROOTED · SOVEREIGN · OPEN", "Ideas. Systems. Expression.",
+                       "ROOTED · SOVEREIGN · OPEN", "GRACE · GRIT · GLORY",
                        'property="og:title"', 'rel="canonical"'):
             self.assertIn(phrase, HTML)
         self.assertIn("<title>FELOH", HTML)
@@ -175,7 +175,7 @@ class SiteTests(unittest.TestCase):
         self.assertIn("GENJE ZA WARENA", HTML)
         self.assertIn("THE BLACK PEARL", HTML)
         self.assertIn("Digital, powered by WARENA.", HTML)
-        self.assertIn("Explore NAKEBUSEN loc care", HTML)
+        self.assertIn("EXPLORE LOC SERVICES", HTML)
 
 
 
