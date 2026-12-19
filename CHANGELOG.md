@@ -1,3 +1,15 @@
+## 2026-12-19 — Homepage conversion and communication completion
+
+- Give the hero a direct, visible route to NAKEBUSEN loc care while retaining FELOH's wider editorial discovery path.
+- Align the existing NAKEBUSEN primary-navigation route and add a matching footer route.
+- State the WARENA-powered digital relationship clearly: engineering foundations improve NAKEBUSEN experiences and enable FELOH research and creative expression.
+- Add a voluntary-support route for people who want to share, contribute, introduce collaborators or ask about supporting independent work.
+- Keep voluntary support separate from NAKEBUSEN service payments; do not reuse the service Till or invent a payment processor.
+- Align title, description and social metadata with the public FELOH identity and the loc-care / digital-practice pathways.
+- Extend regression coverage for the direct commercial route, WARENA-powered digital positioning and support/payment separation.
+- Preserve static HTML/CSS, AMOLED presentation, privacy constraints, contact facts, service prices and human-confirmation safeguards.
+- This change is prepared on a review branch. Automated checks, manual device/accessibility review and post-merge publication verification remain separate release gates.
+
 ## 2026-12-19 — FELOH AMOLED visual refinement
 
 - Replace the light-first live page treatment with a true-black AMOLED canvas, charcoal content surfaces, ivory typography and restrained luminous forest, clay and ochre accents.
