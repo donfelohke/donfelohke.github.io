@@ -275,12 +275,11 @@ class SiteTests(unittest.TestCase):
             self.assertIn(phrase, footer)
         self.assertEqual(footer.count("<nav "), 4)
 
-if __name__ == "__main__":
-    unittest.main(verbosity=2)
-
     def test_amoled_surfaces_and_navigation_spacing(self):
         self.assertIn("background:rgba(0,0,0,.92)", CONTEXT_CSS)
         self.assertIn("background:#050706", CONTEXT_CSS)
+        self.assertIn(".participate .connect-grid a{color:#E5F0E4}", CONTEXT_CSS)
+        self.assertIn(".practices .boundary-note strong{color:#F3F0E7}", CONTEXT_CSS)
         self.assertIn("scroll-padding-bottom:2rem", CSS)
         self.assertNotIn("scroll-padding-bottom:7.4rem", CSS)
 
@@ -291,3 +290,26 @@ if __name__ == "__main__":
                       "Enquire about Artificial Locs Installation",
                       "View loc-care services &amp; prices"):
             self.assertIn(label, HTML)
+
+    def test_search_and_social_titles_match_visible_positioning(self):
+        self.assertIn('<title>FELOH — GENJE ZA WARENA | The Pursuit of Greatness</title>', HTML)
+        self.assertIn('<meta property="og:title" content="FELOH — GENJE ZA WARENA | The Pursuit of Greatness">', HTML)
+        self.assertIn('<meta name="twitter:title" content="FELOH — GENJE ZA WARENA | The Pursuit of Greatness">', HTML)
+        self.assertNotIn('og:title" content="FELOH — GENJE ZA WARENA | The Black Pearl"', HTML)
+
+    def test_payment_details_are_requested_after_human_agreement(self):
+        self.assertIn("PAYMENT AFTER AGREEMENT", HTML)
+        self.assertIn("request the current payment instructions directly", HTML)
+        self.assertIn("verify the recipient name and exact amount", HTML)
+        self.assertNotIn("3511456", HTML)
+        self.assertNotIn("FELIX LWOVA", HTML)
+        self.assertIn("Never share your PIN or one-time code", HTML)
+
+    def test_privacy_expectations_are_disclosed(self):
+        self.assertIn("no enquiry form or analytics scripts", HTML)
+        self.assertIn("their own privacy terms apply", HTML)
+        self.assertIn("Photos are optional and are not permission to publish", HTML)
+        self.assertIn("Privacy%20request", HTML)
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)
