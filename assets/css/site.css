@@ -201,7 +201,7 @@ h2 em{color:var(--forest);font-weight:400}
   .practice-card{grid-template-columns:8rem minmax(0,1fr) 3rem;gap:1.3rem}
 }
 @media(max-width:720px){
-  html{scroll-padding-top:8rem}
+  html{scroll-padding-top:6.25rem;scroll-padding-bottom:2rem}
   .topbar-inner{flex-wrap:wrap;justify-content:space-between;gap:.45rem .8rem;padding-block:.55rem}
   .topnav{order:3;width:100%;margin:0;justify-content:flex-start;overflow-x:auto;gap:1.2rem;padding:.1rem 0;scrollbar-width:thin}
   .topnav a{font-size:.69rem}
@@ -632,7 +632,7 @@ section[id],article[id]{scroll-margin-top:6.5rem}
 .footer-links a{min-height:36px;display:inline-flex;align-items:center}
 .mobile-dock{display:none}
 @media(max-width:720px){
-  html{scroll-padding-top:5.8rem;scroll-padding-bottom:7.4rem}
+  html{scroll-padding-top:5.8rem;scroll-padding-bottom:2rem}
   .topbar{margin-bottom:-4.7rem}
   .topbar-inner{min-height:0;flex-wrap:nowrap;justify-content:space-between;gap:.55rem;padding:.65rem .7rem}
   .brand,.brand-route{min-height:2.85rem;padding:.35rem .65rem .35rem .38rem}
@@ -869,7 +869,7 @@ body{background:#000;color:#F3F0E7}
 .footer-note,.footer-bottom{border-color:rgba(220,238,224,.16);color:#C4CFC6}
 :focus-visible{outline:3px solid #DDBD7B;outline-offset:4px}
 @media(max-width:720px){
-  html{scroll-padding-top:5.8rem;scroll-padding-bottom:7.4rem}
+  html{scroll-padding-top:5.8rem;scroll-padding-bottom:2rem}
   .hero{padding-top:6.1rem}
   .hero h1{font-size:clamp(2rem,9.8vw,3.35rem);line-height:.98;letter-spacing:-.065em}
   .hero h1 em{font-size:.8em;letter-spacing:-.055em}
