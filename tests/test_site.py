@@ -266,7 +266,7 @@ class SiteTests(unittest.TestCase):
         self.assertNotIn("3511456", header)
         footer = HTML[HTML.index("<footer"):HTML.index("</footer>")]
         for phrase in ("NAKEBUSEN · loc care", "Eldoret · service location",
-                       "Call NAKEBUSEN", "PARTICIPATE"):
+                       "Call NAKEBUSEN", "ENGAGE"):
             self.assertIn(phrase, footer)
         for phrase in ("founder-led ecosystem", "primary evidence",
                        "proof of production readiness", "human-confirmed appointment"):
@@ -361,7 +361,7 @@ class SiteTests(unittest.TestCase):
 
     def test_nakebusen_service_selection_and_booking_sequence(self):
         for phrase in (
-            "Choose the closest fit.", "Already wear locs?",
+            "Find the right service.", "Already wear locs?",
             "Have an established Sisterlocs installation?",
             "Looking for artificial locs?", "A person confirms suitability",
             "NAKEBUSEN confirms the appointment directly",
