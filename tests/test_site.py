@@ -280,6 +280,50 @@ class SiteTests(unittest.TestCase):
             self.assertIn(phrase, footer)
         self.assertEqual(footer.count("<nav "), 4)
 
+
+    def test_featured_research_links_and_maturity_are_evidence_bound(self):
+        for phrase in (
+            "SELECTED RESEARCH RECORDS", "The Land Before Kenya",
+            "XR &amp; Spatial Computing", "Movement Notation &amp; Interoperability",
+            "IKAI Mirror M1", "RESEARCH · WORKING FRAMEWORK",
+            "RESEARCH · ARCHITECTURE UPDATE", "RESEARCH · PROPOSED VALIDATION",
+            "No XR device qualification", "No parser, converter",
+            "No hardware has been selected, assembled or qualified",
+            "LIVE = available in the stated scope", "UNKNOWN = evidence is insufficient"
+        ):
+            self.assertIn(phrase, HTML)
+        for url in (
+            "THE-LAND-BEFORE-KENYA-MASTER-SYNTHESIS-2026-12-11.md",
+            "WARENA-XR-SPATIAL-COMPUTING-AND-RSI-UPDATE-2026-12-14.md",
+            "GENJE-MOVEMENT-NOTATION-AND-INTEROPERABILITY-VALIDATION-2026-11-24.md",
+            "IKAI-MIRROR-M1-ENGINEERING-VALIDATION-2026-11-18.md"
+        ):
+            self.assertIn(url, HTML)
+
+    def test_nakebusen_service_selection_and_booking_sequence(self):
+        for phrase in (
+            "Choose the closest fit.", "Already wear locs?",
+            "Have an established Sisterlocs installation?",
+            "Looking for artificial locs?", "A person confirms suitability",
+            "NAKEBUSEN confirms the appointment directly",
+            "Payment does not confirm an appointment",
+            "Make the first message useful."
+        ):
+            self.assertIn(phrase, HTML)
+        self.assertIn('<h3>Confirm</h3>', HTML)
+        self.assertNotIn('<h3>Care</h3><p>Your appointment is confirmed directly.', HTML)
+
+    def test_closing_has_two_distinct_audience_routes(self):
+        closing = HTML[HTML.index('<section class="closing"'):HTML.index('</section>', HTML.index('<section class="closing"'))]
+        self.assertIn("Start where", closing)
+        self.assertIn('href="#nakebusen">VIEW LOC CARE + PRICES', closing)
+        self.assertIn('href="#ideas">EXPLORE RESEARCH &amp; PROJECTS', closing)
+
+    def test_privacy_copy_does_not_overclaim_no_data_processing(self):
+        self.assertIn("details you choose to send are used to respond to your enquiry", HTML)
+        self.assertIn("that service's own privacy terms also apply", HTML)
+        self.assertNotIn("no data is processed", HTML.lower())
+
     def test_amoled_surfaces_and_navigation_spacing(self):
         self.assertIn("background:rgba(0,0,0,.92)", CONTEXT_CSS)
         self.assertIn("background:#050706", CONTEXT_CSS)
