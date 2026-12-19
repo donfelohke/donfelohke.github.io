@@ -44,9 +44,10 @@ Public entries distinguish authored opinion, research findings, established prac
 
 ## Visual system
 
-- True-black AMOLED foundation (#000000) with deep charcoal and forest surfaces; ivory text, jade accents and restrained clay/ochre detail.
-- Reflective glass navigation and restrained CSS-only luminous orb treatment; no remote imagery, web fonts or external runtime.
-- Responsive editorial hierarchy, glass-like practice and ecosystem cards, clear service pricing, and a four-destination mobile dock that expands into the footer.
+- True-black AMOLED portal foundation with a prismatic Black Pearl treatment; pearl, jade, violet and amber optical accents.
+- Context-specific visual grammars: NAKEBUSEN uses warm mineral/pearl editorial surfaces; WARENA uses modular graphite/jade engineering surfaces; GENJE uses expressive plum/iris display treatments; IKAI uses reflective blue/cyan research cues; Corpus uses documentary paper/ink conventions.
+- Distinct typography roles and compositions use local/system font stacks; no remote fonts, imagery or runtime dependencies.
+- The floating header retains identity and direct NAKEBUSEN call/route. There is no persistent bottom dock; the footer is the expanded grouped navigation surface.
 
 ## Runtime and trust boundaries
 
@@ -81,7 +82,7 @@ Semantic landmarks, one H1, skip link, logical headings, visible focus, responsi
 A passing test is not proof of deployment. Pages artifact creation, manual deployment authorization, deployment result and post-deployment inspection are separate evidence stages.
 
 
-## Navigation model — floating identity / bottom navigation-footer fusion
+## Navigation model — floating identity / footer-led discovery
 
 The global navigation is deliberately non-redundant and has three roles:
 
@@ -89,7 +90,7 @@ The global navigation is deliberately non-redundant and has three roles:
 - **Floating top-right commercial route:** NAKEBUSEN / Powered by WARENA links directly to the loc-care customer journey. It is the only transaction route.
 - **Hero conversion and discovery:** GENJE ZA WARENA / THE BLACK PEARL is the editorial hero. The primary action opens LOCS services; the secondary action opens Everything Else.
 
-The mobile bottom dock exposes four section destinations: Explore, Work, Ecosystem and Connect. At the page end, the footer expands these same destinations into grouped links. The dock does not repeat NAKEBUSEN, WARENA or GENJE as competing practice shortcuts. Desktop uses the expanded footer groups without a persistent bottom dock.
+The page body and section hierarchy provide discovery; the footer exposes grouped Explore, Work, Ecosystem and Connect destinations. No persistent bottom dock is used, avoiding competition with the floating identity, direct-call control and content.
 
 Navigation is anchor-based and requires no JavaScript. Sticky/floating surfaces retain visible focus, reduced-transparency fallbacks, safe-area spacing and scroll offsets. The full footer remains the expanded navigation surface.
 
