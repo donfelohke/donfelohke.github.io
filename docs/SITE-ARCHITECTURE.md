@@ -18,11 +18,13 @@ The public website is the primary public front door for the FELOH ecosystem. It 
 - **IKAI:** reflective-computing research / work in progress; not a released product.
 - **Gallery:** asset rights, consent, provenance and publication governance.
 - **ONLY NAKEBUSEN TRANSACTS.**
+- WARENA powers digital foundations across FELOH, improving NAKEBUSEN experiences and enabling FELOH research and creative expression.
+- Voluntary support enquiries are distinct from NAKEBUSEN service payments; no service Till is presented as a donation mechanism.
 
 ## Page architecture
 
-1. FELOH masthead and navigation: About, Practices, Ideas & Work, Ecosystem, Connect; persistent NAKEBUSEN route.
-2. Editorial hero: Beautiful Roots. Sovereign Systems. / Ideas. Systems. Expression.
+1. FELOH masthead and navigation: About, Practices, Ideas & Work, Ecosystem, Connect and NAKEBUSEN; persistent direct-call action.
+2. Editorial hero: Beautiful Roots. Sovereign Systems. / Ideas. Systems. Expression.; direct NAKEBUSEN loc-care conversion action; explicit WARENA-powered digital bridge.
 3. Founder and worldview: ROOTED · SOVEREIGN · OPEN.
 4. Three practices with distinct roles and authoritative destinations.
 5. Ideas, perspectives, research and projects as a connected editorial model.
