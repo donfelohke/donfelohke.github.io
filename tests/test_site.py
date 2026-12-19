@@ -363,7 +363,7 @@ class SiteTests(unittest.TestCase):
 
     def test_privacy_expectations_are_disclosed(self):
         self.assertIn("no enquiry form or analytics scripts", HTML)
-        self.assertIn("their own privacy terms apply", HTML)
+        self.assertIn("that service's own privacy terms also apply", HTML)
         self.assertIn("Photos are optional and are not permission to publish", HTML)
         self.assertIn("Privacy%20request", HTML)
 
