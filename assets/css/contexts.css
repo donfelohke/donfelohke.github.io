@@ -377,3 +377,8 @@ body{background:var(--feloh-obsidian);color:var(--feloh-pearl)}
 .ikai-formula strong{color:#A9DCE1;font-size:.78rem}
 .warena-promise strong{color:#F3F0E7}
 .warena-promise span{display:block;margin-top:.35rem;color:#C4CFC6;font:400 .72rem/1.6 var(--sans);letter-spacing:0}
+
+.warena-service-label{
+  margin:.85rem 0 .3rem!important;color:#B9D6BE!important;
+  font:700 .59rem/1.5 var(--mono)!important;letter-spacing:.11em;
+}
