@@ -1,12 +1,12 @@
 # FELOH — Public Platform
 
-**Intended public address:** [donfelohke.github.io](https://donfelohke.github.io/)  
+**Public address:** [donfelohke.github.io](https://donfelohke.github.io/)  
 **Identity:** F3L0H 🇰🇪 · [@donfelohke](https://github.com/donfelohke) · #HisGenjeness  
 **Public role:** Primary public front door for the FELOH ecosystem.
 
 This repository contains the source for the public, editorial and ecosystem platform. It introduces the person and worldview behind FELOH, presents the distinct practices, connects ideas with research and projects, and provides context-sensitive routes for clients, collaborators, contributors, researchers and partners.
 
-The site is a static, text-first public experience. It is not a GitHub mirror, generic corporate brochure, marketplace, CRM, booking engine or universal checkout. The intended homepage serves two journeys: a direct NAKEBUSEN loc-care path and a deeper FELOH discovery path. Visitors can ask about voluntary support for independent work; this is not a service-payment route.
+The site is a static, text-first public experience. It is not a GitHub mirror, generic corporate brochure, marketplace, CRM, booking engine or universal checkout. The homepage serves two journeys: a direct NAKEBUSEN loc-care path and a deeper FELOH discovery path.
 
 ## Identity and public hierarchy
 
@@ -25,20 +25,22 @@ Supporting ecosystem:
 
 **ONLY NAKEBUSEN TRANSACTS.**
 
-Digital capability across FELOH is powered by WARENA: it strengthens NAKEBUSEN experiences and enables the systems behind FELOH research and creative expression. Voluntary support for independent work is distinct from NAKEBUSEN service payments. The public platform does not imply a donation processor or repurpose a service-payment channel. WARENA, GENJE, FELOH Corpus, IKAI and Gallery do not become NAKEBUSEN checkout or service paths.
+Digital capability across FELOH is powered by WARENA: it strengthens NAKEBUSEN experiences and enables the systems behind FELOH research and creative expression. Voluntary support for independent work is distinct from NAKEBUSEN service payments. The public platform does not imply a donation processor or repurpose a service-payment channel.
 
 ## Current release state
 
-The proposed homepage improvements and updated comparison are maintained in [PR #264](https://github.com/donfelohke/donfelohke.github.io/pull/264). Until that PR is merged and GitHub Pages publishes the resulting main-branch revision, the live site remains the version deployed from `main`. See the [current quality review](docs/FELOH-PUBLIC-PLATFORM-QUALITY-REVIEW-AND-REDESIGN-2026-12-19.md), [current main-vs-proposed comparison](docs/FELOH-PUBLIC-PLATFORM-COMPARE-AND-CONTRAST-2026-12-19.md) and [release reconciliation](docs/FELOH-PUBLIC-PLATFORM-RELEASE-RECONCILIATION-2026-12-19.md).
+The research-led homepage and its documentation were merged into `main` through [PR #264](https://github.com/donfelohke/donfelohke.github.io/pull/264) at merge commit `cfdc517a40afb31a28e9f36da07d140f000193c2` on 19 December 2026. The main-branch source contains the revised hero, service-fit guide, four selected research records and the corrected customer journey. The page source omits the old Till number and merchant name pending owner verification.
+
+**Repository merge is confirmed; live deployment is not confirmed by this record.** Verify the GitHub Pages deployment before describing the new page as live. See the [quality review](docs/FELOH-PUBLIC-PLATFORM-QUALITY-REVIEW-AND-REDESIGN-2026-12-19.md), [before/after comparison](docs/FELOH-PUBLIC-PLATFORM-COMPARE-AND-CONTRAST-2026-12-19.md) and [release reconciliation](docs/FELOH-PUBLIC-PLATFORM-RELEASE-RECONCILIATION-2026-12-19.md).
 
 ## Editorial model
 
-The homepage is designed around two parallel journeys:
+The homepage serves two parallel journeys:
 
 - **Customer journey:** discover → enquire → agree scope and price → direct human appointment confirmation.
 - **Discovery journey:** FELOH and worldview → distinct practices → ideas and selected research records → repository directory → ecosystem → participation.
 
-The NAKEBUSEN customer route must remain immediately discoverable. The editorial path must not become a barrier to loc-care conversion.
+The NAKEBUSEN customer route remains immediately discoverable. The editorial path must not become a barrier to loc-care conversion.
 
 Editorial principle: **Speak with conviction. Demonstrate with evidence. Build with purpose.**
 
@@ -82,7 +84,7 @@ The NAKEBUSEN service catalogue in the enterprise repository is the controlling 
 ## Design and technical constraints
 
 - Static HTML, CSS and Markdown; no framework or application runtime.
-- No decorative graphics, photos, illustrations or embedded media on the public page unless separately approved.
+- No decorative graphics, photos, illustrations or embedded media unless separately approved.
 - Expressive typography, colour, editorial composition, CSS layout and functional glassmorphism.
 - English-led copy today; a complete Kiswahili edition requires accurate translation and human review. Do not present incidental Sheng or brand language as a substitute for translation.
 - Mobile-first, responsive, keyboard-operable, reduced-motion aware and tested against WCAG 2.2 requirements.
