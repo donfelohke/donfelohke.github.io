@@ -77,7 +77,7 @@ This is a curated repository-role directory, not a claim that every repository i
 - Call / WhatsApp: **+254 719 635 415**.
 - Email: **mela9ine@proton.me**.
 - An enquiry is not a booking. A person confirms suitability, scope, availability, timing and price.
-- Public payment identifiers are intentionally omitted pending explicit verification. Never infer a Till number, merchant name, payment route or payment-confirmation process from an old document.
+- **Manual M-PESA service payment (owner-confirmed):** Lipa na M-PESA → Buy Goods and Services → Till **3511456**. Confirm the displayed merchant name is **FELIX LWOVA** and the amount exactly matches what NAKEBUSEN agreed with you. Pay only after service scope and total are agreed. If the merchant name or amount differs, stop and contact NAKEBUSEN directly. Never share your PIN or one-time code. Payment does not book or confirm an appointment.
 
 The NAKEBUSEN service catalogue in the enterprise repository is the controlling source for service names, prices and scope.
 
