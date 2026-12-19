@@ -1,7 +1,7 @@
 # FELOH — Site Architecture
 
 **Version:** 3.0 · 19 December 2026  
-**Status:** Implemented on feature branch; pending review and release evidence  
+**Status:** Implemented on review branch; automated regression/static validation passed; manual accessibility and device QA remain release gates  
 **Runtime:** Static HTML + CSS; no JavaScript runtime.
 
 ## Purpose
