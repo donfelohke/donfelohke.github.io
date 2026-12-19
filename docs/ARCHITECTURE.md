@@ -97,3 +97,8 @@ Navigation is anchor-based and requires no JavaScript. Sticky/floating surfaces 
 ## Direct-call affordance — 19 December 2026
 
 A compact circular telephone action sits beside the NAKEBUSEN / Powered by WARENA route in the floating header. It opens the device's native dialler using the verified public NAKEBUSEN contact number. The icon is labelled for assistive technology, retains a 44px+ touch target, has visible focus, and includes reduced-transparency and forced-colors fallbacks. It does not create a booking or bypass the human-confirmation process. WhatsApp remains the alternative enquiry route within the NAKEBUSEN service section.
+
+
+## Participation and support routes — 19 December 2026
+
+The FELOH support card separates no-cost participation from voluntary financial support. Visitors can share the public homepage through WhatsApp, explore contribution routes on GitHub, or email to ask about voluntary support. These are independent routes; none is a NAKEBUSEN service payment or appointment mechanism.
