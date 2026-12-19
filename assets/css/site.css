@@ -915,3 +915,53 @@ body{background:#000;color:#F3F0E7}
   .hero::before,.hero::after{display:none}
   .practice-card,.editorial-card,.ecosystem-grid article,.connect-grid article,.business-location,.payment-card,.visit-card{border:1px solid CanvasText}
 }
+
+
+/* Direct contact remains one tap away without competing with either identity. */
+.topbar-actions{
+  display:flex;
+  align-items:center;
+  justify-content:flex-end;
+  gap:.65rem;
+  pointer-events:auto;
+}
+.call-icon{
+  width:2.85rem;
+  height:2.85rem;
+  flex:none;
+  display:grid;
+  place-items:center;
+  border:1px solid rgba(185,220,193,.42);
+  border-radius:50%;
+  background:rgba(12,19,14,.94);
+  color:#C5E5CC;
+  box-shadow:0 10px 30px rgba(0,0,0,.34),inset 0 1px 0 rgba(255,255,255,.09);
+  backdrop-filter:blur(20px) saturate(145%);
+  -webkit-backdrop-filter:blur(20px) saturate(145%);
+  text-decoration:none;
+  transition:background-color .18s ease,border-color .18s ease,transform .18s ease;
+}
+.call-icon:hover{
+  background:#A8D4B3;
+  border-color:#A8D4B3;
+  color:#071009;
+  transform:translateY(-1px);
+}
+.call-icon:focus-visible{outline:2px solid #D8E9D8;outline-offset:3px}
+@media(max-width:720px){
+  .topbar-actions{gap:.4rem}
+  .call-icon{width:2.65rem;height:2.65rem}
+}
+@media(max-width:380px){
+  .topbar-actions{gap:.3rem}
+  .call-icon{width:2.45rem;height:2.45rem}
+  .brand-route{padding:.42rem .5rem}
+  .brand-route strong{font-size:.55rem}
+  .brand-route small{font-size:.41rem}
+}
+@media(prefers-reduced-transparency:reduce){
+  .call-icon{background:#101812;backdrop-filter:none;-webkit-backdrop-filter:none}
+}
+@media(forced-colors:active){
+  .call-icon{border:1px solid ButtonText;background:ButtonFace;color:ButtonText;backdrop-filter:none}
+}
