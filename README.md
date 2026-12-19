@@ -6,7 +6,7 @@
 
 This repository contains the source for the public, editorial and ecosystem platform. It introduces the person and worldview behind FELOH, presents the distinct practices, connects ideas with research and projects, and provides context-sensitive routes for clients, collaborators, contributors, researchers and partners.
 
-The site is a static, text-first public experience. It is not a GitHub mirror, generic corporate brochure, marketplace, CRM, booking engine or universal checkout.
+The site is a static, text-first public experience. It is not a GitHub mirror, generic corporate brochure, marketplace, CRM, booking engine or universal checkout. The hero gives a direct route to NAKEBUSEN loc care while making the WARENA-powered digital relationship explicit. Visitors can also ask about voluntary support for independent work; this is not a service-payment route.
 
 ## Identity and public hierarchy
 
@@ -23,7 +23,9 @@ Supporting ecosystem:
 - **IKAI:** reflective-computing research / work in progress; not a released product or commercial service.
 - **Gallery:** asset rights, consent, provenance and publication governance; not an automatic public image library.
 
-**ONLY NAKEBUSEN TRANSACTS.** WARENA, GENJE, FELOH Corpus, IKAI and Gallery do not become NAKEBUSEN checkout or service paths.
+**ONLY NAKEBUSEN TRANSACTS.**
+
+Digital capability across FELOH is powered by WARENA: it strengthens NAKEBUSEN experiences and enables the systems behind FELOH research and creative expression. Voluntary support for independent work is distinct from NAKEBUSEN service payments; the public page routes support enquiries to email and does not invent a donation processor or repurpose the service Till. WARENA, GENJE, FELOH Corpus, IKAI and Gallery do not become NAKEBUSEN checkout or service paths.
 
 ## Editorial model
 
