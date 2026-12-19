@@ -62,7 +62,7 @@ class SiteTests(unittest.TestCase):
         self.assertIn('class="brand-route" href="#nakebusen"', HTML)
         self.assertIn("EVERYTHING ELSE", HTML)
         self.assertIn("EXPLORE LOC SERVICES", HTML)
-        self.assertIn('aria-label="Section navigation"', HTML)
+        self.assertNotIn('class="mobile-dock"', HTML)
         for href in self.parser.hrefs:
             if href.startswith("#"):
                 self.assertIn(href[1:], self.parser.ids, href)
@@ -147,7 +147,7 @@ class SiteTests(unittest.TestCase):
                        "overflow-x:auto", "backdrop-filter:blur"):
             self.assertIn(phrase, CSS)
         self.assertIn('name="viewport"', HTML)
-        self.assertIn('aria-label="Section navigation"', HTML)
+        self.assertNotIn('class="mobile-dock"', HTML)
         self.assertIn('aria-labelledby="hero-title"', HTML)
         self.assertIn('href="#main"', HTML)
         self.assertIn("@media(max-width:720px)", CSS)
@@ -167,6 +167,7 @@ class SiteTests(unittest.TestCase):
         self.assertIn("color-scheme:dark", CSS)
         self.assertIn("background:#000", CSS)
         self.assertIn("radial-gradient(ellipse at 78% 18%", CSS)
+        self.assertIn('href="/assets/css/contexts.css"', HTML)
         self.assertEqual(1, len(re.findall(r"(?m)^:root\s*\{", CSS)))
 
     def test_seo_metadata_matches_current_positioning(self):
@@ -203,18 +204,16 @@ class SiteTests(unittest.TestCase):
 
 
 
-    def test_mobile_practice_dock_is_real_accessible_navigation(self):
-        for phrase in ('<nav class="mobile-dock" aria-label="Section navigation">',
-                       'href="#about"', 'href="#ideas"', 'href="#ecosystem"', 'href="#connect"',
-                       '>Explore</a>', '>Work</a>', '>Ecosystem</a>', '>Connect</a>'):
-            self.assertIn(phrase, HTML)
+    def test_mobile_navigation_uses_footer_not_persistent_dock(self):
+        self.assertNotIn('class="mobile-dock"', HTML)
+        for href in ('href="#about"','href="#ideas"','href="#ecosystem"','href="#connect"'):
+            self.assertIn(href, HTML)
         self.assertIn('id="warena"', HTML)
         self.assertIn('id="genje"', HTML)
-        self.assertIn("min-height:48px", CSS)
-        self.assertIn("grid-template-columns:repeat(4,minmax(0,1fr))", CSS)
-        self.assertIn("prefers-reduced-transparency:reduce", CSS)
-        self.assertIn("forced-colors:active", CSS)
-        self.assertIn("scroll-padding-bottom:6.5rem", CSS)
+        self.assertIn('href="/assets/css/contexts.css"', HTML)
+        footer = HTML[HTML.index("<footer"):HTML.index("</footer>")]
+        for href in ('href="#about"','href="#ideas"','href="#ecosystem"','href="#connect"'):
+            self.assertIn(href, footer)
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
