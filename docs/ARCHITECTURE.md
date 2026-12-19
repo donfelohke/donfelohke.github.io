@@ -73,3 +73,16 @@ The NAKEBUSEN enterprise service catalogue controls service names, prices and sc
 Semantic landmarks, one H1, skip link, logical headings, visible focus, responsive reflow, large touch targets, reduced-motion and reduced-transparency support are requirements. Automated source checks do not replace manual browser, screen-reader, contrast, mobile and deployed-page acceptance.
 
 A passing test is not proof of deployment. Pages artifact creation, manual deployment authorization, deployment result and post-deployment inspection are separate evidence stages.
+
+
+## Navigation model — floating identity / bottom navigation-footer fusion
+
+The global navigation is deliberately non-redundant and has three roles:
+
+- **Floating top-left identity:** FELOH / #HisGenjeness returns to the homepage. It identifies the author, not a fourth practice.
+- **Floating top-right commercial route:** NAKEBUSEN / Powered by WARENA links directly to the loc-care customer journey. It is the only transaction route.
+- **Hero conversion and discovery:** GENJE ZA WARENA / THE BLACK PEARL is the editorial hero. The primary action opens LOCS services; the secondary action opens Everything Else.
+
+The mobile bottom dock exposes four section destinations: Explore, Work, Ecosystem and Connect. At the page end, the footer expands these same destinations into grouped links. The dock does not repeat NAKEBUSEN, WARENA or GENJE as competing practice shortcuts. Desktop uses the expanded footer groups without a persistent bottom dock.
+
+Navigation is anchor-based and requires no JavaScript. Sticky/floating surfaces retain visible focus, reduced-transparency fallbacks, safe-area spacing and scroll offsets. The full footer remains the expanded navigation surface.
