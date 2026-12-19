@@ -110,7 +110,7 @@ body{background:var(--feloh-obsidian);color:var(--feloh-pearl)}
 /* Navigation is intentionally non-persistent at the bottom: the footer is the destination index. */
 .mobile-dock{display:none!important}
 .footer{padding-bottom:2.5rem}
-.footer-links a{min-height:42px}
+.footer-links a{min-height:44px}
 @media(max-width:720px){
   .practice-card{grid-template-columns:1fr;gap:.85rem}
   .practice-meta{display:flex;justify-content:space-between}
