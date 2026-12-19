@@ -1,135 +1,132 @@
-# FELOH Public Platform — Before / After Comparison
+# FELOH Public Platform — Current Main vs Proposed Release
 
-**Date:** 19 December 2026  
-**Before:** `main` at `ebde43e71531652140010a6aaf11c11b0c96f098`  
-**After:** `feat/feloh-public-platform` code snapshot `2afafac9e36cb91846d5eb60f00e8980b54d3526`  
-**Baseline record:** [Current-State Audit](FELOH-PUBLIC-PLATFORM-CURRENT-STATE-AUDIT-2026-12-19.md)  
-**Final record:** [Final-State Record](FELOH-PUBLIC-PLATFORM-FINAL-STATE-2026-12-19.md)
+**Review date:** 19 December 2026  
+**Repository:** `donfelohke/donfelohke.github.io`  
+**Default branch:** `main`  
+**Proposed branch:** `content/authoritative-audience-architecture-2026-12-19`  
+**Proposed integration:** [PR #264](https://github.com/donfelohke/donfelohke.github.io/pull/264)  
+**Main baseline:** `d798ece5fd74c18e751a5868ebd77ac8d14ab527`  
+**Proposed head at review start:** `c48630ee51b965e3187e2892f7e0c9cf0932e5a9`
 
-## 1. Executive comparison
+## 1. Executive decision
 
-The before-state was a complete NAKEBUSEN-first loc-care website with secondary founder context. The after-state is a FELOH-first public editorial and ecosystem platform with a dedicated NAKEBUSEN customer module. This is a change in public information architecture and purpose, not only a visual refresh.
+The proposed page is stronger than the current main page because it resolves the central information-architecture conflict: FELOH is the author and connecting identity, while NAKEBUSEN remains the clear commercial destination and the only transaction practice. The improved version does not force a loc-care customer to understand the entire ecosystem before finding services, prices and contact. It also gives researchers, technologists, creatives and partners a deeper route into the work.
+
+**Recommendation:** retain the proposed two-speed architecture and its restrained top-bar/footer relationship. Do not add a persistent bottom dock or another full navigation layer. Finish the release gates, then integrate the reviewed branch into main. A merge is not a substitute for browser QA, and no accessibility conformance or conversion uplift should be claimed without evidence.
 
 ## 2. Side-by-side comparison
 
-| Dimension | Before: audited main | After: implementation branch |
-|---|---|---|
-| Public identity | NAKEBUSEN | FELOH |
-| Homepage purpose | Loc-care discovery and enquiry | Introduce FELOH, ideas, practices, projects and opportunities |
-| Narrative | Service-first customer journey | WHO → WHY → WHAT → HOW → JOIN / ENGAGE |
-| Founder | Secondary lower-page context | Early author and worldview introduction |
-| Practices | Founder section after commercial path | Three distinct practices as core ecosystem |
-| NAKEBUSEN | Main page organising identity | Dedicated commercial module with full customer journey |
-| WARENA | Secondary attribution / founder context | Distinct engineering practice and repository path |
-| GENJE | Secondary founder context | Distinct creative practice and repository path |
-| Research | Not a primary public content route | Editorial investigation and evidence route |
-| Projects | Limited repository context | Curated ten-repository role directory |
-| FELOH Corpus | Shared governance context, secondary | Explicit shared source-of-record role |
-| IKAI | Intentionally absent from NAKEBUSEN-only page | Clearly identified as research / work in progress |
-| Gallery | Asset governance context | Explicitly explained as publication governance |
-| Participation | Mainly NAKEBUSEN customer enquiry | Client, contributor, creative, research, institution and partner routes |
-| Hero | “Beautiful Roots.” / “Considered Loc Care.” | “Beautiful Roots. Sovereign Systems.” / “Ideas. Systems. Expression.” |
-| Visual language | Warm editorial, CSS orbit artwork | Typography-led editorial system, colour, functional glass |
-| Language | Full EN/SW selector | English-led; no language switch |
-| Media | CSS-generated orbit illustration | No decorative graphics or embedded media |
-| Runtime | Static HTML/CSS | Static HTML/CSS; no scripts or external runtime |
-| Commercial controls | Fixed prices, human confirmation, manual payment | Preserved inside NAKEBUSEN module |
-| Contact hierarchy | WhatsApp-first | Call primary; WhatsApp alternative for NAKEBUSEN; email for broader introductions |
-| Governance docs | NAKEBUSEN-first | FELOH-first with specialist authority preserved |
+| Dimension | Current `main` | Proposed #264 | Assessment |
+|---|---|---|---|
+| Public identity | FELOH with three practices | FELOH author identity made explicit | Stronger authorship and role clarity |
+| Hero | Brand statement and broad loc-services / everything-else actions | Clearer practice explanation and a concise thesis | Proposed is more explanatory without losing the brand line |
+| Customer conversion | Loc-care route exists but is less immediately decision-ready | Service-fit guidance, fixed prices and explicit enquiry-to-confirmation sequence | Proposed reduces customer uncertainty |
+| NAKEBUSEN boundary | Commercial practice is distinct | Explicitly the only transaction interface; payment is not booking | Retain |
+| WARENA | Engineering practice and digital foundation | Same, with capability boundaries and research maturity stated | Retain |
+| GENJE | Creative expression | Same, with research / proposed work distinguished from implementation | Retain |
+| Research | Broad editorial route, few concrete artefacts | Four named, linked research records with caveats | Material improvement in inspectability |
+| Project directory | Curated repository list | Same, with authority and maturity explanation | Retain; keep list secondary to first decisions |
+| Ecosystem | Corpus, IKAI and Gallery explained | Same, with stronger source-of-authority language | Retain |
+| Contact hierarchy | Direct call, NAKEBUSEN route, broader email | Call remains the primary persistent commercial action; WhatsApp remains the alternative | Strong |
+| Navigation | Compact header and section/footer navigation | Compact identity + call + NAKEBUSEN route, contextual links, grouped footer | Retain; no duplicate dock |
+| Visual language | AMOLED black, context colour systems | More differentiated content surfaces, research cards and touch-target corrections | Proposed is more coherent; rendered testing still required |
+| Privacy | Static page, no analytics scripts | More accurate explanation of contact-channel processing and privacy terms | Proposed is more defensible |
+| Payment disclosure | README contains a Till number and merchant name | Public page and updated project README omit payment identifiers pending verification | Proposed avoids stale or unverified payment instructions |
+| Language | English-led | English-led | Still incomplete: full Kiswahili edition and human review remain required |
+| Validation | Prior source checks | Expanded regression tests and static validation | Source checks are not visual or assistive-technology acceptance |
 
-## 3. What was preserved
+## 3. Navigation alternatives
 
-The redesign deliberately retains the customer and operational safeguards that should not be lost when the public narrative changes:
+| Pattern | Benefit | Cost / failure mode | Decision |
+|---|---|---|---|
+| Persistent bottom dock | Repeated access to several destinations | Consumes mobile viewport, can obscure content, duplicates footer and creates a second competing navigation system | Reject |
+| Full multi-item sticky header | Makes every section visible at once | Crowds the header at narrow widths; competes with call and commercial route | Reject |
+| Compact identity + call + NAKEBUSEN route | Protects authorship and the highest-value customer action | Must stay compact, labelled and usable at zoom | Retain |
+| In-page contextual links | Gives each audience the next action relevant to its current context | Requires meaningful link text and valid destinations | Retain |
+| Grouped footer directory | Supports deep browsing after the visitor has context | Cannot be the only route to conversion | Retain as complement |
 
-- Three fixed-price loc-care services and their approved scope.
-- Eldoret as the sole operating base; Lodwar/Kanamkemer as provenance.
-- Exact-entrance uncertainty.
-- Call, WhatsApp and email contact details.
-- Human appointment confirmation.
-- Manual M-PESA Till and merchant verification.
-- PIN/OTP protection.
-- Payment does not confirm an appointment.
-- No automated booking or checkout.
-- NAKEBUSEN remains the only transaction interface.
-- Static-first, privacy-respecting and accessible implementation constraints.
-- GPL-3.0.
+The navigation system should be understood as a hierarchy, not a list of equal links:
+1. **Persistent top bar:** FELOH identity; direct NAKEBUSEN call; NAKEBUSEN destination.
+2. **Hero:** immediate loc-care route and secondary discovery route.
+3. **Contextual body links:** the next useful step for the section's audience.
+4. **Service module:** prices, scope, enquiry, agreement and confirmation.
+5. **Footer:** grouped discovery, practices, participation and contact directory.
 
-## 4. What changed
+Do not add a floating bottom navigation merely to make the page feel more app-like. The site is an editorial service platform, not an application shell.
 
-- Public entry identity moves from NAKEBUSEN to FELOH.
-- Founder and worldview move to the opening narrative.
-- Three practices become the principal organising model.
-- Ideas, research and projects become connected editorial content.
-- Ten repositories are mapped by role, with support repositories grouped correctly.
-- FELOH Corpus, IKAI and Gallery are given clear supporting roles.
-- Participation extends beyond customer conversion.
-- The NAKEBUSEN customer experience is retained as a distinct, substantial module.
-- The orbit illustration and sitewide language selector are removed.
-- Typography, colour, layout and glassmorphism become the primary visual tools.
+## 4. Copy and content decisions
 
-## 5. Contrast and potential regressions
+- Keep **F3L0H 🇰🇪 · @donfelohke · #HisGenjeness** as public identity; use the legal/full name sparingly.
+- Preserve **GRACE = NAKEBUSEN; GRIT = WARENA; GLORY = GENJE**.
+- Preserve **GENJE ZA WARENA** and **THE BLACK PEARL** as expressive identity, but explain what each practice actually does in plain language.
+- Retain the hero thesis **“Beauty is the angle. Greatness is the pursuit.”** where it supports rather than replaces the direct explanation.
+- Keep NAKEBUSEN's promise **“Beautiful Roots. Considered Loc Care.”**
+- Keep the three approved public prices: Retouch & Styling KES 700; Sisterlocs Retie KES 1,500; Artificial Locs Installation KES 3,500 (mid-back, materials included).
+- Use the journey **Discover → Enquire → Agree → Confirm**. Payment is not appointment confirmation.
+- Keep braiding on demand only; do not make nails or other extras headline offers.
+- Do not add unverified opening hours, a precise shop entrance, reviews, testimonials, credentials, availability or outcome metrics.
+- Do not display a Till number or merchant name until the owner has explicitly verified that public instruction and the commercial source of truth agrees.
 
-The new architecture is materially broader. That creates risks that require explicit checking:
+## 5. Research and evidence integration
 
-1. **Commercial discoverability:** a visitor seeking loc care must still find NAKEBUSEN, prices, phone and WhatsApp quickly.
-2. **Narrative overload:** the repository directory and ecosystem content must not overwhelm the opening story.
-3. **Authority drift:** public summaries must not supersede specialist records.
-4. **Status inflation:** repository presence must not be interpreted as product release or deployment.
-5. **Contact ambiguity:** NAKEBUSEN contact channels must not be presented as separate WARENA/GENJE business desks.
-6. **Mobile density:** ten repository rows and multiple participation paths need careful responsive review.
-7. **Accessibility:** glass effects and palette transitions must retain contrast, keyboard visibility and reduced-transparency fallbacks.
-8. **Governance mismatch:** FELOH Corpus still contains the former NAKEBUSEN-first website role and requires a separate governed update.
+The proposed homepage gives a sample of work rather than pretending to be a complete research catalogue:
 
-## 6. Remediation decisions
+| Public record | Specialist authority | Correct public maturity | Required restraint |
+|---|---|---|---|
+| The Land Before Kenya | [FELOH Corpus](https://github.com/donfelohke/feloh-corpus/blob/main/docs/THE-LAND-BEFORE-KENYA-MASTER-SYNTHESIS-2026-12-11.md) | Research / working framework | Not a completed or singular history |
+| WARENA XR & Spatial Computing | [WARENA](https://github.com/donfelohke/WARENA/blob/main/docs/research/WARENA-XR-SPATIAL-COMPUTING-AND-RSI-UPDATE-2026-12-14.md) | Research / architecture update | No device qualification, benchmark or deployment claimed |
+| GENJE Movement Notation & Interoperability | [GENJE](https://github.com/donfelohke/Genje/blob/main/docs/GENJE-MOVEMENT-NOTATION-AND-INTEROPERABILITY-VALIDATION-2026-11-24.md) | Research / proposed validation | No parser, converter, notation corpus or round-trip benchmark claimed |
+| IKAI Mirror M1 | [IKAI](https://github.com/donfelohke/Ikai/blob/main/docs/IKAI-MIRROR-M1-ENGINEERING-VALIDATION-2026-11-18.md) | Research / proposed engineering plan | No hardware selected, assembled or qualified |
 
-- Preserve NAKEBUSEN as a dedicated section with direct call and WhatsApp routes, fixed prices, FAQ, payment and location.
-- Keep the repository directory grouped by role and explicitly label it a repository-role map, not a release catalogue.
-- Keep IKAI and Gallery explanatory and bounded; do not imply a released product or public image portfolio.
-- Use email for broader introductions and do not invent separate practice contact details.
-- Keep search unimplemented until a reliable metadata registry and explicit runtime decision exist.
-- Maintain the static, text-first and no-tracking constraints.
-- Update the Corpus ecosystem map separately; do not edit another repository implicitly.
+This is a curated selection, not the whole research portfolio. Specialist repositories remain authoritative. The public page should not copy a specialist source's status into a stronger claim than the source supports.
 
-## 7. Post-comparison corrections
+## 6. Design system assessment
 
-The comparison against the requested conversion hierarchy exposed one interaction mismatch: the persistent masthead action initially opened the NAKEBUSEN section instead of calling the business. That was corrected after the comparison:
+The context-specific visual grammar is worth retaining:
+- FELOH/editorial: near-black, warm ivory, restrained jade.
+- NAKEBUSEN/Grace: warm carbon, clay and pearl.
+- WARENA/Grit: forest and jade, structured technical surfaces.
+- GENJE/Glory: plum and iris, expressive accents.
+- IKAI/research: cyan, used sparingly for research context.
+- FELOH Corpus/governance: ochre and archival cues.
 
-- The masthead now exposes a direct `tel:+254719635415` action labelled **CALL NAKEBUSEN**.
-- A separate NAKEBUSEN navigation link still opens the full customer module.
-- WhatsApp remains the alternative enquiry route and the NAKEBUSEN contact list places the call first.
-- A regression test now asserts the persistent call-first action.
+The design should use colour to distinguish context, not to imply different product maturity or priority. Display serif typography can carry identity; sans-serif body copy should carry instructions, prices and service details. Monospace is best reserved for labels, metadata and technical status—not long reading passages.
 
-A second identity review restored the precise public role line **Founder · CTO · Loctician · Creative Technologist** and the NAKEBUSEN module attribution **NAKEBUSEN · WARENA POWERED**. Regression assertions were added for both, avoiding a subtle loss of the established founder and business identity during the site-wide reframe.
+The contrast figures recorded in the quality review are calculations from source tokens and specified base colours. They are not proof that gradients, glass, focus, hover, text over effects or every responsive state passes. Rendered sampling is still required.
 
-The Python source suite and static site validation passed on the final code/test snapshot `a3047a1654a158fec0d5d56fa36e1b63b035b6fa` (Site checks run 50404848652; Static site validation run 50404848719). Later changes are documentation-only; the latest documentation snapshot's workflow run must be checked before merge.
+## 7. Standards-based release criteria
 
-Contrast calculations for the selected principal text pairs are above WCAG AA normal-text threshold: ink on paper 13.90:1; muted on paper 6.01:1; forest on paper 7.84:1; clay on paper 6.21:1; paper on ink 13.90:1; light text on dark editorial surfaces 10.26:1 or better. This is token-level calculation, not a substitute for testing every rendered state.
+The next review must test the rendered page against the actual requirements, not just source tokens:
 
-## 8. Final review outcome
+- **Reflow:** no loss of content or functionality and no two-dimensional scrolling for ordinary vertical content at 320 CSS px; test the 400% zoom equivalent. [W3C reflow guidance](https://www.w3.org/WAI/WCAG22/Understanding/reflow)
+- **Target size:** WCAG 2.2 AA sets 24 × 24 CSS px as the minimum subject to defined exceptions. The implementation's 44px footer targets are a useful design margin, not a replacement for measuring all controls. [W3C target-size guidance](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum)
+- **Language:** the page's default language must be programmatically determinable; passages in another language need correct language metadata where required. A genuine Kiswahili edition must be translated and reviewed, not produced as unverified machine copy. [WCAG language guidance](https://www.w3.org/WAI/WCAG22/Understanding/language-of-page)
+- **Search presentation:** page title, visible heading and main content should describe the same purpose; concise descriptive titles are preferable to vague or overlong ones. No ranking result is promised. [Google title-link guidance](https://developers.google.com/search/docs/appearance/title-link)
+- **Privacy:** a static page without analytics still routes visitors to external communication services. The privacy wording must not imply those services do not process data. ODPC MSME guidance calls for understanding the data processed, purpose, storage, access and retention. [ODPC 2025 MSME guidance](https://www.odpc.go.ke/wp-content/uploads/2025/11/ODPC-%E2%80%93-Guidance-Note-on-Processing-by-MSMEs.pdf)
 
-The implementation has passed source-level structural inspection for unique IDs, valid in-page fragment targets, a single H1, no embedded media, no scripts/forms, no remote runtime dependencies, required repository entries, preserved commercial facts and a persistent call-first NAKEBUSEN action.
+## 8. Main-branch reconciliation
 
-The updated Python regression suite and manual browser/accessibility checks remain to be confirmed. No merge or deployment is claimed. Any defects found by the Actions run or human review must be fixed on this feature branch, followed by an updated comparison and final-state record.
+At the start of this review, `main` was at `d798ece5fd74c18e751a5868ebd77ac8d14ab527`. PR #264 was 33 commits ahead and 0 behind, with a mergeable open PR. The main README still contained M-PESA Till **3511456** and merchant name **FELIX LWOVA**, while the proposed page had removed those details pending verification. That mismatch is a release-blocking documentation defect: repository guidance must not preserve payment instructions that the public page intentionally withholds.
 
+The PR is the correct integration vehicle. Keep the work on its branch, update the documentation and regression checks there, wait for the new head's checks, then integrate through the PR. Do not bypass protected main with an unrelated direct commit.
 
----
+## 9. Outstanding acceptance gates
 
-## 9. Subsequent quality pass — 19 December 2026
+Not yet demonstrated by source checks:
+- Full Kiswahili translation and human review.
+- Actual mobile and desktop browser screenshots.
+- 320 CSS px reflow and 200% / 400% zoom.
+- Keyboard-only completion of customer and discovery journeys.
+- Screen-reader review of headings, link purpose, landmark order and focus movement.
+- Rendered contrast checks across gradients, glass, hover, focus and contextual surfaces.
+- Live verification of phone, WhatsApp and email links.
+- Owner-approved work evidence and separate publication consent.
+- Verified exact entrance and operating hours, if either is to be published.
+- A fuller privacy notice if actual processing/retention warrants one.
+- Usability sessions with a loc-care customer and at least one non-customer audience.
 
-The later integration branch is reviewed against the merged #260–#263 sequence and open #264. The site now serves two journeys in parallel: a direct NAKEBUSEN customer path immediately after the hero, and a deeper FELOH discovery path through the author, practices, research, repositories and engagement routes.
+## 10. Final recommendation
 
-The latest copy pass adds a concise hero thesis, explicit service-fit guidance, corrects the final customer-journey step from “Care” to “Confirm”, and replaces a generic closing contact action with distinct loc-care and research/project destinations.
+Keep the proposed design and information architecture. Do not add more sections, another navigation dock, decorative complexity or unsupported claims. Improve it through accurate bilingual content, actual browser/device testing, validated service facts and observed visitor tasks.
 
-Four directly verified specialist research records are now surfaced with maturity and non-completion caveats:
-- The Land Before Kenya — working research framework.
-- WARENA XR and Spatial Computing — architecture research update.
-- GENJE Movement Notation and Interoperability — proposed validation protocol.
-- IKAI Mirror M1 — proposed engineering validation plan.
-
-The research cards are not a claim of finished work. The direct links preserve specialist repository authority. NAKEBUSEN hybrid-access research remains a proposal and does not alter the public service catalogue.
-
-The visual language continues to differentiate FELOH editorial, NAKEBUSEN/Grace, WARENA/Grit, GENJE/Glory, IKAI research and Corpus/governance contexts. Token-level WCAG contrast calculations are recorded in FELOH-PUBLIC-PLATFORM-QUALITY-REVIEW-AND-REDESIGN-2026-12-19.md; these do not replace rendered-state testing.
-
-External standards informing the pass: Google Search Central title-link and people-first content guidance; WCAG 2.2; Kenya ODPC data-subject rights and 2025 MSME guidance. No LocalBusiness address or hours schema was added because the precise entrance and operating hours remain unverified.
-
-**Outstanding:** full-site Kiswahili review, browser/device visual QA, 320px reflow, zoom, keyboard/screen-reader testing, live contact/map verification, real consented work evidence and a fuller privacy notice if collection/retention expands. PR #264 remains open and unmerged.
+**Status at this review:** proposed branch only; not yet merged or deployed. The live site remains whatever is published from `main`.
