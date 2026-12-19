@@ -126,9 +126,14 @@ class SiteTests(unittest.TestCase):
         self.assertIn("OPEN-SOURCE COMMUNITY", HTML)
         self.assertIn("PARTNERS &amp; OTHER IDEAS", HTML)
         self.assertIn("SUPPORT INDEPENDENT WORK", HTML)
-        self.assertIn("voluntary support", HTML)
-        self.assertIn("Support is separate from NAKEBUSEN service payments", HTML)
+        self.assertIn("There are ways to support FELOH without spending", HTML)
+        self.assertIn('aria-label="Share FELOH through WhatsApp"', HTML)
+        self.assertIn('href="https://wa.me/?text=Explore%20FELOH', HTML)
+        self.assertIn("Contribute on GitHub", HTML)
+        self.assertIn("Ask about voluntary support", HTML)
+        self.assertIn("separate from NAKEBUSEN service payments", HTML)
         self.assertIn("mailto:mela9ine@proton.me?subject=Voluntary%20support", HTML)
+        self.assertIn(".support-actions", CSS)
 
     def test_no_decorative_or_embedded_graphics(self):
         self.assertNotRegex(HTML.lower(), r"<(img|picture|video|canvas)\b")
