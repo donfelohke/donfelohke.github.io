@@ -113,3 +113,8 @@ The NAKEBUSEN service catalogue in the enterprise repository is the controlling 
 The website is the primary public front door. GitHub remains the source-code and developer-discovery environment. FELOH Corpus governs shared identity and cross-project relationships; specialist repositories retain authority over their own subject matter.
 
 Substantive changes use a feature branch and pull request. Do not bypass protected `main`, force-push, merge or deploy without required checks and explicit authorisation.
+
+
+## Portfolio operating guide
+
+[Scope, evidence and review boundaries](docs/PORTFOLIO-OPERATING-GUIDE.md).
