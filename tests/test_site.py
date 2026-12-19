@@ -276,7 +276,7 @@ class SiteTests(unittest.TestCase):
         for phrase in ("Beautiful Roots. Considered Loc Care.",
                        "Loc care shaped by skill",
                        "Engineering practical digital systems",
-                       "Genge-rooted creative expression",
+                       "Genge-rooted sound",
                        "#HisGenjeness", "Engage FELOH directly",
                        "Email FELOH",
                        "GENJE creative collaboration",
