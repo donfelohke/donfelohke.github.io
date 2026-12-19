@@ -27,6 +27,10 @@ Supporting ecosystem:
 
 Digital capability across FELOH is powered by WARENA: it strengthens NAKEBUSEN experiences and enables the systems behind FELOH research and creative expression. Voluntary support for independent work is distinct from NAKEBUSEN service payments; the public page routes support enquiries to email and does not invent a donation processor or repurpose the service Till. WARENA, GENJE, FELOH Corpus, IKAI and Gallery do not become NAKEBUSEN checkout or service paths.
 
+## Current quality and release record
+
+The latest comparison and design research are recorded in [the FELOH public-platform quality review](docs/FELOH-PUBLIC-PLATFORM-QUALITY-REVIEW-AND-REDESIGN-2026-12-19.md) and [the before/after comparison](docs/FELOH-PUBLIC-PLATFORM-COMPARE-AND-CONTRAST-2026-12-19.md). These documents distinguish source-level validation from visual and human acceptance. PR #264 remains open; the published site is unchanged until an authorised merge and deployment.
+
 ## Editorial model
 
 The homepage deliberately serves two journeys in parallel:
