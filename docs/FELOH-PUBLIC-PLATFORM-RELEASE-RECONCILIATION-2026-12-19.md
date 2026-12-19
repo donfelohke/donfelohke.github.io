@@ -63,4 +63,11 @@ Source tests and static validation are not substitutes for these human and brows
 
 ## Current status
 
-**Merged to main.** The page source is updated. **Live deployment remains unverified** until the GitHub Pages workflow reports a successful deployment for the merge commit.
+**Merged to main.** The page source is updated. **Live deployment is behind main.** A fresh public-site fetch after merge still returned the previous homepage.
+
+
+## Observed public deployment state — 19 December 2026
+
+A live fetch of [https://donfelohke.github.io/](https://donfelohke.github.io/) after the merge still returned the previous published homepage, not the merged source. The live response still showed the older multi-item navigation, the older hero copy, the customer-journey label “Care”, and the previous M-PESA Buy Goods Till / merchant instructions. This means the repository is updated but the public deployment has not yet caught up.
+
+**Operational caution:** do not treat the payment identifiers visible on the currently served page as newly reverified by this release. The merged source and README intentionally omit public payment identifiers pending owner verification. Confirm the deployment has changed before assuming the revised source is what visitors see.
