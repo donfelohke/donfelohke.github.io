@@ -4,7 +4,7 @@
 **Baseline branch:** `main`  
 **Baseline commit:** `a59b3a896ef9ee3bb3fd5010e7a8822f28d29825`  
 **Change branch:** `feat/mobile-glass-practice-dock`  
-**Status:** Implemented in source on a feature branch; visual/device QA and release gates pending.
+**Status:** Mobile navigation and AMOLED visual refinement implemented on the review branch; automated regression/static validation passed; manual visual/device QA and release gates pending.
 
 ## 1. Before-state record
 
@@ -98,3 +98,28 @@ Still required:
 ## 7. Release boundary
 
 This change is committed only to `feat/mobile-glass-practice-dock`. It does not modify protected `main`, merge the pull request or claim production deployment. No payment, service, brand, location or contact facts have been changed.
+
+
+## 8. AMOLED visual refinement — 19 December 2026
+
+### Before
+The live design system used a porcelain/light canvas, dark ink typography and forest/clay accents, with a dark hero and dark NAKEBUSEN section. The page did not meet the established true-black AMOLED direction.
+
+### Change
+The review branch now applies:
+- True-black page canvas with near-black raised surfaces.
+- High-contrast ivory typography and muted readable secondary text.
+- Restrained forest/pearl highlights, with clay and ochre retained for practice differentiation.
+- Subtle CSS-only ambient gradients and restrained hover feedback.
+- Consistent dark treatment across all major content and commercial sections.
+- Functional translucent navigation; content panels remain legible and largely opaque.
+- Reduced-transparency and forced-colour fallbacks.
+
+### Constraints preserved
+- No decorative images, video, canvas, illustrations or external font loading.
+- No JavaScript, tracking, CDN or runtime dependencies.
+- No change to NAKEBUSEN service names, prices, payment instructions, location or contact facts.
+- No change to the ONLY NAKEBUSEN TRANSACTS boundary.
+
+### Validation and remaining work
+Automated static publication regression tests and static site validation passed for the AMOLED refinement commit. The GitHub Pages build/deploy jobs were skipped for this pull-request event; this is not a production deployment. Manual inspection at 320px, 360px, tablet and desktop widths, keyboard/focus review, reduced-transparency and forced-colour checks remain release gates.
