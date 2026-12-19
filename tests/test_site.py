@@ -61,8 +61,8 @@ class SiteTests(unittest.TestCase):
         for anchor in ("about", "practices", "ideas", "ecosystem", "connect"):
             self.assertIn(f'href="#{anchor}"', HTML)
         self.assertIn('class="brand-route" href="#nakebusen"', HTML)
-        self.assertIn("EXPLORE THE PRACTICES", HTML)
-        self.assertIn("VIEW LOC CARE + PRICES", HTML)
+        self.assertIn("EXPLORE PRACTICES", HTML)
+        self.assertIn("LOC CARE &amp; PRICES", HTML)
         self.assertNotIn('class="mobile-dock"', HTML)
         for href in self.parser.hrefs:
             if href.startswith("#"):
@@ -228,7 +228,7 @@ class SiteTests(unittest.TestCase):
         self.assertIn("GENJE ZA WARENA", HTML)
         self.assertIn("THE BLACK PEARL", HTML)
         self.assertIn("Powered by WARENA", HTML)
-        self.assertIn("VIEW LOC CARE + PRICES", HTML)
+        self.assertIn("LOC CARE &amp; PRICES", HTML)
 
 
 
@@ -288,8 +288,8 @@ class SiteTests(unittest.TestCase):
         hero = HTML[HTML.index('<section class="hero"'):HTML.index('</section>', HTML.index('<section class="hero"'))]
         self.assertIn("@donfelohke", hero)
         self.assertIn("The pursuit of greatness.", hero)
-        self.assertIn('href="#loc-services">VIEW LOC CARE + PRICES', hero)
-        self.assertIn('href="#practices">EXPLORE THE PRACTICES', hero)
+        self.assertIn('href="#loc-services">LOC CARE &amp; PRICES', hero)
+        self.assertIn('href="#practices">EXPLORE PRACTICES', hero)
         self.assertNotIn("EVERYTHING ELSE", hero)
 
     def test_footer_is_a_deeper_directory_not_a_duplicate_header(self):
@@ -375,7 +375,7 @@ class SiteTests(unittest.TestCase):
     def test_closing_has_two_distinct_audience_routes(self):
         closing = HTML[HTML.index('<section class="closing"'):HTML.index('</section>', HTML.index('<section class="closing"'))]
         self.assertIn("Start where", closing)
-        self.assertIn('href="#loc-services">VIEW LOC CARE + PRICES', closing)
+        self.assertIn('href="#loc-services">LOC CARE &amp; PRICES', closing)
         self.assertIn('href="#ideas">EXPLORE RESEARCH &amp; PROJECTS', closing)
 
     def test_privacy_copy_does_not_overclaim_no_data_processing(self):
@@ -392,7 +392,7 @@ class SiteTests(unittest.TestCase):
         self.assertNotIn("scroll-padding-bottom:7.4rem", CSS)
 
     def test_primary_actions_name_the_destination(self):
-        for label in ("VIEW LOC CARE + PRICES",
+        for label in ("LOC CARE &amp; PRICES",
                       "Enquire about Retouch & Styling",
                       "Enquire about Sisterlocs Retie",
                       "Enquire about Artificial Locs Installation",
