@@ -369,3 +369,11 @@ body{background:var(--feloh-obsidian);color:var(--feloh-pearl)}
   .hero-route,.why-locs,.warena-boundary,.genje-experience{border:1px solid CanvasText}
 }
 
+.ikai-formula{
+  display:flex;align-items:center;flex-wrap:wrap;gap:.5rem;margin:1rem 0;
+  color:#D9E9DC;font:700 .62rem/1.4 var(--mono);letter-spacing:.045em;
+}
+.ikai-formula i{color:#A9DCE1;font-style:normal}
+.ikai-formula strong{color:#A9DCE1;font-size:.78rem}
+.warena-promise strong{color:#F3F0E7}
+.warena-promise span{display:block;margin-top:.35rem;color:#C4CFC6;font:400 .72rem/1.6 var(--sans);letter-spacing:0}
