@@ -130,3 +130,18 @@ body{background:var(--feloh-obsidian);color:var(--feloh-pearl)}
   .practice-card{border:1px solid CanvasText}
   .practice-card::after,.hero::before,.hero::after{display:none}
 }
+
+
+/* AMOLED hierarchy: keep the public canvas dark and let context accents do the separating. */
+.topbar{
+  background:rgba(0,0,0,.92);
+  border-bottom:1px solid rgba(220,238,224,.18);
+}
+.practices,.participate{
+  background:#050706;
+  color:#F3F0E7;
+}
+.practices .section-heading h2,.participate .section-heading h2{color:#F3F0E7}
+.practices .section-heading h2 em,.participate .section-heading h2 em{color:#B9D6BE}
+.practices .section-heading .eyebrow,.participate .section-heading .eyebrow{color:#B9D6BE}
+.practices .section-intro,.participate .section-intro{color:#C4CFC6}
