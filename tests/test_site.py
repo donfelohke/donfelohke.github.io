@@ -94,6 +94,23 @@ class SiteTests(unittest.TestCase):
                        "Each specialist repository is the working authority"):
             self.assertIn(phrase, HTML)
 
+    def test_warena_capabilities_are_scannable_and_bounded(self):
+        for phrase in (
+            "TECHNOLOGY · ENGINEERING · DIGITAL SERVICES",
+            "Linux &amp; systems administration", "Networks &amp; connectivity",
+            "Servers &amp; infrastructure", "Websites &amp; applications",
+            "Business systems &amp; automation", "Backup &amp; recovery",
+            "Deployment &amp; maintenance", "Technical consulting &amp; training",
+            "WHO IT SERVES", "Cybercafés", "Schools &amp; TVETs", "SMEs",
+            "ENGAGEMENT AREA", "Remote across Kenya", "On-site in Rift Valley by agreement",
+            "Service scope is agreed case by case",
+            "Discuss a technical enquiry", "Inspect WARENA on GitHub",
+            "No Licenses. No Foreign Cloud. You Own Code, Config &amp; Data. Works Offline."
+        ):
+            self.assertIn(phrase, HTML)
+        self.assertNotIn("WARENA booking", HTML.lower())
+        self.assertNotIn("WARENA payment", HTML.lower())
+
     def test_nakebusen_services_and_fixed_prices(self):
         for phrase in ("NAKEBUSEN · WARENA POWERED", "Retouch &amp; Styling", "Sisterlocs Retie",
                        "Artificial Locs Installation", "KES <strong>700</strong>",
