@@ -178,10 +178,15 @@ class SiteTests(unittest.TestCase):
 
     def test_call_is_primary_nakebusen_action(self):
         self.assertIn('class="brand-route" href="#nakebusen"', HTML)
+        self.assertIn('class="call-icon" href="tel:+254719635415"', HTML)
+        self.assertIn('aria-label="Call NAKEBUSEN at +254 719 635 415"', HTML)
+        self.assertIn("<svg", HTML)
         self.assertIn("Powered by WARENA", HTML)
         self.assertNotIn('class="nav-action"', HTML)
         self.assertIn('href="https://wa.me/254719635415', HTML)
         self.assertIn("ALTERNATIVE · WHATSAPP", HTML)
+        self.assertIn(".topbar-actions", CSS)
+        self.assertIn("prefers-reduced-transparency:reduce", CSS)
 
     def test_only_expected_public_language_switch_is_removed(self):
         self.assertNotIn("language-radio", HTML)
