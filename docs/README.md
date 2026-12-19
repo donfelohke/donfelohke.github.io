@@ -53,3 +53,6 @@ This index routes contributors to the current public-platform architecture, appr
 6. Research summaries identify evidence, interpretation and uncertainty.
 7. Preserve static-first, accessible, privacy-respecting and text-first constraints.
 8. Keep dated before-state records; mark superseded architecture without deleting historical provenance.
+
+- [Current main-vs-proposed comparison](FELOH-PUBLIC-PLATFORM-COMPARE-AND-CONTRAST-2026-12-19.md) — current `main` against proposed PR #264, navigation alternatives, research and release gates.
+- [Release reconciliation](FELOH-PUBLIC-PLATFORM-RELEASE-RECONCILIATION-2026-12-19.md) — exact branch state, stale payment documentation, evidence boundaries and remaining acceptance.

@@ -1,3 +1,16 @@
+## 2026-12-19 — Evidence-led FELOH homepage quality pass
+
+- Sharpen the hero copy around the FELOH author identity and the Grace / Grit / Glory distinction; add the thesis “Beauty is the angle. Greatness is the pursuit.”
+- Add a service-fit guide so loc-care visitors can identify the right published service without guessing.
+- Correct the customer journey sequence: appointment confirmation is now a distinct step after scope and price agreement; payment is explicitly not a booking.
+- Surface four verified research records from FELOH Corpus, WARENA, GENJE and IKAI, each with a direct source link and an explicit maturity / non-completion caveat.
+- Define the public maturity vocabulary: LIVE, PROTOTYPE, RESEARCH, PROPOSED and UNKNOWN.
+- Replace the generic closing contact action with separate loc-care and research/project routes.
+- Refine the contact/privacy wording without claiming that no data is processed by hosting or external services.
+- Record the research and design comparison, WCAG token-pair contrast calculations, navigation alternatives and remaining release gates.
+- Add regression tests for research links/status, service fit, booking sequence, privacy wording, contrast ratios and 44px touch targets.
+- Full-site Kiswahili review, rendered browser/accessibility QA, live contact/map checks and genuine consented work evidence remain outstanding.
+
 ## 2026-12-19 — Homepage conversion and communication completion
 
 - Give the hero a direct, visible route to NAKEBUSEN loc care while retaining FELOH's wider editorial discovery path.

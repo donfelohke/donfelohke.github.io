@@ -1,53 +1,75 @@
 # FELOH — Navigation & Information Structure
 
-**Version:** 3.0 · 19 December 2026  
-**Status:** Current public-platform navigation
+**Version:** 4.0 · 19 December 2026  
+**Status:** Proposed navigation for the FELOH public platform; verify against the rendered release.
 
-## Primary navigation
+## Navigation principle
 
-| Label | Destination | Purpose |
+Navigation is a hierarchy of actions, not a row of equal destinations. The site serves two primary journeys: loc-care conversion and wider discovery. The persistent layer protects the first action; contextual links guide the second; the footer provides the complete directory.
+
+## Persistent top bar
+
+| Element | Destination | Purpose |
 |---|---|---|
-| About | #about | Founder, authorship and worldview |
-| Practices | #practices | NAKEBUSEN, WARENA and GENJE |
-| Ideas & Work | #ideas | Editorial perspectives, research and projects |
-| Ecosystem | #ecosystem | Shared governance and supporting components |
-| Connect | #connect | Participation, collaboration and voluntary-support routes |
-| NAKEBUSEN | #nakebusen | Direct route to loc-care services, prices and human-led enquiry |
-| Persistent action | tel:+254719635415 | Call NAKEBUSEN (primary customer contact) |
+| FELOH identity / wordmark | `#home` | Return to the beginning and retain author identity |
+| Direct call icon | `tel:+254719635415` | One-tap primary NAKEBUSEN contact |
+| NAKEBUSEN route | `#nakebusen` | Open the loc-care service destination |
 
-The FELOH wordmark returns to the page beginning. A persistent **CALL NAKEBUSEN** action is the primary commercial contact; WhatsApp is the prominent alternative enquiry route. The public navigation is English-led and has no language-switch control. On narrow screens, navigation remains horizontally scrollable with keyboard access.
+Keep this layer compact. Do not turn it into a full multi-item menu at narrow widths. The call icon must have an accessible name that clearly identifies NAKEBUSEN. The NAKEBUSEN route is distinct from the call action.
 
-## Page hierarchy
+## Journey hierarchy
 
-1. FELOH masthead and primary navigation.
-2. Hero: Beautiful Roots. Sovereign Systems. / Ideas. Systems. Expression.
-3. Founder and worldview: ROOTED · SOVEREIGN · OPEN.
-4. Practices: GRACE / NAKEBUSEN; GRIT / WARENA; GLORY / GENJE.
-5. Ideas, perspectives, research and experiments.
-6. Repository directory, grouped by actual role.
-7. Supporting ecosystem: FELOH Corpus, IKAI and Gallery.
-8. Contextual participation pathways.
-9. NAKEBUSEN customer module:
-   - Three fixed-price services.
-   - Scope and inclusions.
-   - Discover → Enquire → Agree → Care.
-   - Minimal FAQ.
-   - Manual M-PESA safeguards.
-   - Eldoret directional reference and contact.
-10. Closing invitation and footer.
+1. **Hero:** establish FELOH / GENJE ZA WARENA, explain the three practices in plain language, and offer a direct loc-care action plus a discovery action.
+2. **Author and worldview:** explain who FELOH is and the ROOTED · SOVEREIGN · OPEN principles.
+3. **Practices:** distinguish GRACE / NAKEBUSEN, GRIT / WARENA and GLORY / GENJE.
+4. **Ideas and research:** present authored perspectives and a small number of evidence-linked research records with honest maturity labels.
+5. **Project directory:** map repositories by role; do not imply that repository presence means release maturity.
+6. **Supporting ecosystem:** explain FELOH Corpus, IKAI and Gallery without collapsing their authority boundaries.
+7. **Participation:** provide audience-specific routes for clients, technologists, creatives, researchers, contributors and partners.
+8. **NAKEBUSEN service destination:** publish service scope and fixed prices, then guide the customer through Discover → Enquire → Agree → Confirm.
+9. **Closing invitation:** retain separate loc-care and research/project actions.
+10. **Footer directory:** grouped discovery, practices, participation and contact routes.
+
+## Navigation alternatives considered
+
+| Pattern | Strength | Failure mode | Decision |
+|---|---|---|---|
+| Persistent bottom dock | Fast access to multiple destinations | Competes with mobile content, duplicates footer, creates a second persistent navigation system | Rejected |
+| Full multi-item sticky mobile header | Familiar global navigation | Crowds identity and call action on narrow screens | Rejected |
+| Compact identity + call + NAKEBUSEN route | Protects identity and highest-value commercial action | Must stay compact and accessible | Retained |
+| Contextual in-page links | Keeps visitors oriented to their current task | Requires descriptive link text and valid targets | Retained |
+| Grouped footer directory | Supports deeper exploration | Too late to be the only conversion route | Retained as complement |
 
 ## Contextual journeys
 
-- Client → NAKEBUSEN → service scope/prices → call or WhatsApp → human confirmation.
-- Technologist → WARENA → engineering repositories and documentation.
-- Creative practitioner → GENJE → creative practice and collaboration.
-- Researcher → ideas/research → evidence and source repository → discussion.
-- Contributor → project directory → specialist repository → contribution guidance.
-- Institution/partner → ecosystem context → direct email introduction.
-- Supporter → share, contribute, introduce or ask about voluntary support → email; never use the NAKEBUSEN service-payment Till for donations.
+- **Client:** hero or top-bar NAKEBUSEN route → service fit and prices → call / WhatsApp enquiry → agree scope and price → human appointment confirmation.
+- **Technologist:** WARENA practice → engineering records and repositories → specific collaboration enquiry.
+- **Creative practitioner:** GENJE → sound, movement and creative practice → collaboration enquiry.
+- **Researcher:** selected research record → specialist source → compare evidence or contact.
+- **Contributor:** project directory → specialist repository → contribution instructions.
+- **Institution / partner:** ecosystem context → direct email introduction.
+- **Supporter:** share, contribute, introduce or ask about voluntary support; never reuse NAKEBUSEN service-payment details as a donation route.
 
-Visitors are not required to identify themselves before exploring. These are contextual routes, not a forced funnel.
+Visitors do not need to identify themselves or understand the entire ecosystem before exploring.
 
-## Constraints
+## Footer structure
 
-No public IKAI product offer, no WARENA/GENJE checkout, no generic marketplace, no automated booking/payment, no decorative graphics or image portfolio, no unimplemented search, and no invented contact channels. **ONLY NAKEBUSEN TRANSACTS.**
+Group footer links by purpose:
+- **Discover:** FELOH/worldview, ideas/research, project directory, ecosystem.
+- **Practices:** NAKEBUSEN, WARENA, GENJE, Grace/Grit/Glory.
+- **Participate:** collaboration, research, contribution and support routes.
+- **Contact & visit:** NAKEBUSEN call, WhatsApp, Eldoret service location reference, FELOH email.
+
+The footer is a directory, not a replacement for the top-bar call action or in-context service links.
+
+## Constraints and release checks
+
+- No persistent bottom dock.
+- No full desktop navigation compressed into a crowded mobile header.
+- No invented practice-specific phone numbers or separate business desks.
+- No fake booking, checkout or automated payment confirmation.
+- Keep the exact shop entrance and opening hours unverified until owner-confirmed.
+- Verify all fragment IDs and external contact destinations.
+- Test 320 CSS px reflow, zoom, keyboard access, focus visibility, screen-reader landmarks and target sizes in a real browser.
+- The current copy is English-led; full Kiswahili content and human review remain outstanding.
+- **ONLY NAKEBUSEN TRANSACTS.**

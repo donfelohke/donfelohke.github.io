@@ -61,8 +61,8 @@ class SiteTests(unittest.TestCase):
         for anchor in ("about", "practices", "ideas", "ecosystem", "connect"):
             self.assertIn(f'href="#{anchor}"', HTML)
         self.assertIn('class="brand-route" href="#nakebusen"', HTML)
-        self.assertIn("EVERYTHING ELSE", HTML)
-        self.assertIn("EXPLORE LOC SERVICES", HTML)
+        self.assertIn("DISCOVER FELOH", HTML)
+        self.assertIn("VIEW LOC CARE + PRICES", HTML)
         self.assertNotIn('class="mobile-dock"', HTML)
         for href in self.parser.hrefs:
             if href.startswith("#"):
@@ -76,7 +76,7 @@ class SiteTests(unittest.TestCase):
         self.assertIn("https://github.com/donfelohke/WARENA", HTML)
         self.assertIn("https://github.com/donfelohke/Genje", HTML)
         self.assertIn("https://github.com/donfelohke/feloh-corpus", HTML)
-        self.assertIn("WARENA powers FELOH", HTML)
+        self.assertIn("WARENA provides the technical foundations behind FELOH projects", HTML)
 
     def test_repository_directory_has_ten_roles(self):
         repos = ("donfelohke.github.io", "donfelohke</h3>", "NAKEBUSEN",
@@ -91,7 +91,7 @@ class SiteTests(unittest.TestCase):
         for phrase in ("IDEAS &amp; PERSPECTIVES", "RESEARCH &amp; INVESTIGATION",
                        "PROJECTS &amp; EXPERIMENTS", "work in progress",
                        "not a released product", "not an automatically published image portfolio",
-                       "Specialist repositories remain authoritative"):
+                       "Each specialist repository is the working authority"):
             self.assertIn(phrase, HTML)
 
     def test_nakebusen_services_and_fixed_prices(self):
@@ -106,10 +106,15 @@ class SiteTests(unittest.TestCase):
         self.assertNotIn("starting at", HTML.lower())
 
     def test_payment_integrity(self):
-        for phrase in ("3511456", "FELIX LWOVA", "Never share your PIN",
-                       "one-time code", "Payment does not book or confirm an appointment",
-                       "An enquiry is not a booking", "verify the displayed merchant and amount"):
+        for phrase in ("PAYMENT AFTER AGREEMENT",
+                       "request the current payment instructions directly",
+                       "verify the recipient name and exact amount",
+                       "Never share your PIN", "one-time code",
+                       "Payment does not book or confirm an appointment",
+                       "An enquiry is not a booking"):
             self.assertIn(phrase, HTML)
+        self.assertNotIn("3511456", HTML)
+        self.assertNotIn("FELIX LWOVA", HTML)
 
     def test_location_and_customer_contact(self):
         for phrase in ("Beside King's Square", "Kisumu Road", "Eldoret Town",
@@ -174,7 +179,7 @@ class SiteTests(unittest.TestCase):
     def test_seo_metadata_matches_current_positioning(self):
         self.assertIn('<meta name="color-scheme" content="dark">', HTML)
         self.assertIn('<meta name="theme-color" content="#000000">', HTML)
-        self.assertIn("GENJE ZA WARENA | The Black Pearl", HTML)
+        self.assertIn("GENJE ZA WARENA | The Pursuit of Greatness", HTML)
         description = re.search(r'<meta name="description" content="([^"]+)"', HTML).group(1)
         title = re.search(r"<title>(.*?)</title>", HTML).group(1)
         self.assertLessEqual(len(description), 155)
@@ -201,7 +206,7 @@ class SiteTests(unittest.TestCase):
         self.assertIn("GENJE ZA WARENA", HTML)
         self.assertIn("THE BLACK PEARL", HTML)
         self.assertIn("Digital, powered by WARENA.", HTML)
-        self.assertIn("EXPLORE LOC SERVICES", HTML)
+        self.assertIn("VIEW LOC CARE + PRICES", HTML)
 
 
 
@@ -225,6 +230,179 @@ class SiteTests(unittest.TestCase):
         footer = HTML[HTML.index("<footer"):HTML.index("</footer>")]
         for href in ('href="#about"','href="#ideas"','href="#ecosystem"','href="#connect"'):
             self.assertIn(href, footer)
+
+
+    def test_service_first_navigation_and_audience_routes(self):
+        ordered = ("home", "nakebusen", "about", "practices", "ideas",
+                   "projects", "ecosystem", "connect", "closing")
+        positions = [HTML.index(f'id="{anchor}"') for anchor in ordered]
+        self.assertEqual(positions, sorted(positions))
+        header = HTML[HTML.index("<header"):HTML.index("</header>")]
+        self.assertIn("ELDORET · KENYA", header)
+        self.assertIn('class="call-icon" href="tel:+254719635415"', header)
+        self.assertIn('class="brand-route" href="#nakebusen"', header)
+        self.assertNotIn("3511456", header)
+        footer = HTML[HTML.index("<footer"):HTML.index("</footer>")]
+        for phrase in ("NAKEBUSEN · loc care", "Eldoret · service location",
+                       "Call NAKEBUSEN", "PARTICIPATE"):
+            self.assertIn(phrase, footer)
+        for phrase in ("founder-led ecosystem", "primary evidence",
+                       "proof of production readiness", "human-confirmed appointment"):
+            self.assertIn(phrase, HTML)
+
+    def test_brand_meaning_and_distinct_engagement_routes(self):
+        for phrase in ("Beautiful · Formidable · Great",
+                       "NAKEBUSEN makes beauty tangible through considered loc care",
+                       "WARENA turns collective capability into working systems",
+                       "GENJE pursues greatness through creative expression",
+                       "#HisGenjeness", "PERSONAL ENGAGEMENTS",
+                       "Engage FELOH.", "Contact FELOH directly",
+                       "Discuss a GENJE collaboration",
+                       "Personal and creative engagements are direct conversations"):
+            self.assertIn(phrase, HTML)
+        self.assertIn("ONLY NAKEBUSEN TRANSACTS", HTML)
+
+    def test_hero_copy_is_concise_and_audience_led(self):
+        hero = HTML[HTML.index('<section class="hero"'):HTML.index('</section>', HTML.index('<section class="hero"'))]
+        self.assertIn("@donfelohke", hero)
+        self.assertIn("Beautiful · Formidable · Great.", hero)
+        self.assertIn('href="#nakebusen">VIEW LOC CARE + PRICES', hero)
+        self.assertIn('href="#about">DISCOVER FELOH', hero)
+        self.assertNotIn("EVERYTHING ELSE", hero)
+
+    def test_footer_is_a_deeper_directory_not_a_duplicate_header(self):
+        footer = HTML[HTML.index("<footer"):HTML.index("</footer>")]
+        for phrase in ('aria-label="Discover"', 'aria-label="Practices"',
+                       'aria-label="Participate"', 'aria-label="Contact"',
+                       "How the ecosystem connects", "Engage FELOH directly",
+                       "GENJE creative collaboration", "WhatsApp NAKEBUSEN",
+                       "Eldoret · service location", "Back to the beginning"):
+            self.assertIn(phrase, footer)
+        self.assertEqual(footer.count("<nav "), 4)
+
+
+    def test_contextual_text_contrast_tokens_meet_wcag_aa(self):
+        def luminance(value):
+            channels = [int(value[i:i + 2], 16) / 255 for i in (1, 3, 5)]
+            linear = [channel / 12.92 if channel <= 0.04045
+                      else ((channel + 0.055) / 1.055) ** 2.4
+                      for channel in channels]
+            return 0.2126 * linear[0] + 0.7152 * linear[1] + 0.0722 * linear[2]
+
+        def contrast(foreground, background):
+            values = sorted((luminance(foreground), luminance(background)))
+            return (values[1] + 0.05) / (values[0] + 0.05)
+
+        pairs = (
+            ("#F3F0E7", "#050706"),
+            ("#C4CFC6", "#050706"),
+            ("#E5B995", "#211914"),
+            ("#B8DCC0", "#101C16"),
+            ("#D8BFF6", "#21172B"),
+            ("#F0D3B9", "#17130F"),
+            ("#D7B77F", "#090E0B"),
+            ("#A9DCE1", "#090E0B"),
+            ("#E5F0E4", "#090E0B"),
+        )
+        palette = CSS + CONTEXT_CSS
+        for foreground, background in pairs:
+            self.assertIn(foreground, palette)
+            self.assertIn(background, palette)
+            self.assertGreaterEqual(contrast(foreground, background), 4.5,
+                                    f"{foreground} on {background}")
+
+    def test_primary_touch_targets_are_at_least_44px(self):
+        self.assertIn("width:2.85rem", CSS)
+        self.assertIn("height:2.85rem", CSS)
+        self.assertIn(".service-cta{min-height:44px", CSS)
+        self.assertIn(".footer-links a{min-height:44px}", CONTEXT_CSS)
+        self.assertIn(".practice-link{min-height:44px", CSS)
+
+    def test_featured_research_links_and_maturity_are_evidence_bound(self):
+        for phrase in (
+            "SELECTED RESEARCH RECORDS", "The Land Before Kenya",
+            "XR &amp; Spatial Computing", "Movement Notation &amp; Interoperability",
+            "IKAI Mirror M1", "RESEARCH · WORKING FRAMEWORK",
+            "RESEARCH · ARCHITECTURE UPDATE", "RESEARCH · PROPOSED VALIDATION",
+            "No XR device qualification", "No parser, converter",
+            "No hardware has been selected, assembled or qualified",
+            "LIVE = available in the stated scope", "UNKNOWN = evidence is insufficient"
+        ):
+            self.assertIn(phrase, HTML)
+        for url in (
+            "THE-LAND-BEFORE-KENYA-MASTER-SYNTHESIS-2026-12-11.md",
+            "WARENA-XR-SPATIAL-COMPUTING-AND-RSI-UPDATE-2026-12-14.md",
+            "GENJE-MOVEMENT-NOTATION-AND-INTEROPERABILITY-VALIDATION-2026-11-24.md",
+            "IKAI-MIRROR-M1-ENGINEERING-VALIDATION-2026-11-18.md"
+        ):
+            self.assertIn(url, HTML)
+
+    def test_nakebusen_service_selection_and_booking_sequence(self):
+        for phrase in (
+            "Choose the closest fit.", "Already wear locs?",
+            "Have an established Sisterlocs installation?",
+            "Looking for artificial locs?", "A person confirms suitability",
+            "NAKEBUSEN confirms the appointment directly",
+            "Payment does not confirm an appointment",
+            "Make the first message useful."
+        ):
+            self.assertIn(phrase, HTML)
+        self.assertIn('<h3>Confirm</h3>', HTML)
+        self.assertNotIn('<h3>Care</h3><p>Your appointment is confirmed directly.', HTML)
+
+    def test_closing_has_two_distinct_audience_routes(self):
+        closing = HTML[HTML.index('<section class="closing"'):HTML.index('</section>', HTML.index('<section class="closing"'))]
+        self.assertIn("Start where", closing)
+        self.assertIn('href="#nakebusen">VIEW LOC CARE + PRICES', closing)
+        self.assertIn('href="#ideas">EXPLORE RESEARCH &amp; PROJECTS', closing)
+
+    def test_privacy_copy_does_not_overclaim_no_data_processing(self):
+        self.assertIn("details you choose to send are used to respond to your enquiry", HTML)
+        self.assertIn("that service's own privacy terms also apply", HTML)
+        self.assertNotIn("no data is processed", HTML.lower())
+
+    def test_amoled_surfaces_and_navigation_spacing(self):
+        self.assertIn("background:rgba(0,0,0,.92)", CONTEXT_CSS)
+        self.assertIn("background:#050706", CONTEXT_CSS)
+        self.assertIn(".participate .connect-grid a{color:#E5F0E4}", CONTEXT_CSS)
+        self.assertIn(".practices .boundary-note strong{color:#F3F0E7}", CONTEXT_CSS)
+        self.assertIn("scroll-padding-bottom:2rem", CSS)
+        self.assertNotIn("scroll-padding-bottom:7.4rem", CSS)
+
+    def test_primary_actions_name_the_destination(self):
+        for label in ("VIEW LOC CARE + PRICES",
+                      "Enquire about Retouch & Styling",
+                      "Enquire about Sisterlocs Retie",
+                      "Enquire about Artificial Locs Installation",
+                      "View loc-care services &amp; prices"):
+            self.assertIn(label, HTML)
+
+    def test_no_residual_mobile_dock_spacing(self):
+        self.assertNotIn("padding-bottom:calc(5.6rem", CSS)
+        self.assertNotIn("scroll-padding-bottom:6.5rem", CSS)
+        self.assertNotIn("scroll-padding-bottom:7rem", CSS)
+        self.assertIn("scroll-padding-bottom:2rem", CSS)
+        self.assertNotIn('class="mobile-dock"', HTML)
+
+    def test_search_and_social_titles_match_visible_positioning(self):
+        self.assertIn('<title>FELOH — GENJE ZA WARENA | The Pursuit of Greatness</title>', HTML)
+        self.assertIn('<meta property="og:title" content="FELOH — GENJE ZA WARENA | The Pursuit of Greatness">', HTML)
+        self.assertIn('<meta name="twitter:title" content="FELOH — GENJE ZA WARENA | The Pursuit of Greatness">', HTML)
+        self.assertNotIn('og:title" content="FELOH — GENJE ZA WARENA | The Black Pearl"', HTML)
+
+    def test_payment_details_are_requested_after_human_agreement(self):
+        self.assertIn("PAYMENT AFTER AGREEMENT", HTML)
+        self.assertIn("request the current payment instructions directly", HTML)
+        self.assertIn("verify the recipient name and exact amount", HTML)
+        self.assertNotIn("3511456", HTML)
+        self.assertNotIn("FELIX LWOVA", HTML)
+        self.assertIn("Never share your PIN or one-time code", HTML)
+
+    def test_privacy_expectations_are_disclosed(self):
+        self.assertIn("no enquiry form or analytics scripts", HTML)
+        self.assertIn("that service's own privacy terms also apply", HTML)
+        self.assertIn("Photos are optional and are not permission to publish", HTML)
+        self.assertIn("Privacy%20request", HTML)
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
