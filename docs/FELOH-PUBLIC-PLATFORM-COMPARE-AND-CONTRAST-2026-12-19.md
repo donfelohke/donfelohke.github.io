@@ -110,3 +110,26 @@ Contrast calculations for the selected principal text pairs are above WCAG AA no
 The implementation has passed source-level structural inspection for unique IDs, valid in-page fragment targets, a single H1, no embedded media, no scripts/forms, no remote runtime dependencies, required repository entries, preserved commercial facts and a persistent call-first NAKEBUSEN action.
 
 The updated Python regression suite and manual browser/accessibility checks remain to be confirmed. No merge or deployment is claimed. Any defects found by the Actions run or human review must be fixed on this feature branch, followed by an updated comparison and final-state record.
+
+
+---
+
+## 9. Subsequent quality pass — 19 December 2026
+
+The later integration branch is reviewed against the merged #260–#263 sequence and open #264. The site now serves two journeys in parallel: a direct NAKEBUSEN customer path immediately after the hero, and a deeper FELOH discovery path through the author, practices, research, repositories and engagement routes.
+
+The latest copy pass adds a concise hero thesis, explicit service-fit guidance, corrects the final customer-journey step from “Care” to “Confirm”, and replaces a generic closing contact action with distinct loc-care and research/project destinations.
+
+Four directly verified specialist research records are now surfaced with maturity and non-completion caveats:
+- The Land Before Kenya — working research framework.
+- WARENA XR and Spatial Computing — architecture research update.
+- GENJE Movement Notation and Interoperability — proposed validation protocol.
+- IKAI Mirror M1 — proposed engineering validation plan.
+
+The research cards are not a claim of finished work. The direct links preserve specialist repository authority. NAKEBUSEN hybrid-access research remains a proposal and does not alter the public service catalogue.
+
+The visual language continues to differentiate FELOH editorial, NAKEBUSEN/Grace, WARENA/Grit, GENJE/Glory, IKAI research and Corpus/governance contexts. Token-level WCAG contrast calculations are recorded in FELOH-PUBLIC-PLATFORM-QUALITY-REVIEW-AND-REDESIGN-2026-12-19.md; these do not replace rendered-state testing.
+
+External standards informing the pass: Google Search Central title-link and people-first content guidance; WCAG 2.2; Kenya ODPC data-subject rights and 2025 MSME guidance. No LocalBusiness address or hours schema was added because the precise entrance and operating hours remain unverified.
+
+**Outstanding:** full-site Kiswahili review, browser/device visual QA, 320px reflow, zoom, keyboard/screen-reader testing, live contact/map verification, real consented work evidence and a fuller privacy notice if collection/retention expands. PR #264 remains open and unmerged.
