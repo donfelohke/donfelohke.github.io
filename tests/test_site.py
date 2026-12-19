@@ -259,3 +259,22 @@ class SiteTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
+
+
+    def test_hero_copy_is_concise_and_audience_led(self):
+        hero = HTML[HTML.index('<section class="hero"'):HTML.index('</section>', HTML.index('<section class="hero"'))]
+        self.assertIn("@donfelohke", hero)
+        self.assertIn("Beautiful · Formidable · Great.", hero)
+        self.assertIn('href="#nakebusen">EXPLORE NAKEBUSEN', hero)
+        self.assertIn('href="#about">DISCOVER FELOH', hero)
+        self.assertNotIn("EVERYTHING ELSE", hero)
+
+    def test_footer_is_a_deeper_directory_not_a_duplicate_header(self):
+        footer = HTML[HTML.index("<footer"):HTML.index("</footer>")]
+        for phrase in ('aria-label="Discover"', 'aria-label="Practices"',
+                       'aria-label="Participate"', 'aria-label="Contact"',
+                       "How the ecosystem connects", "Engage FELOH directly",
+                       "GENJE creative collaboration", "WhatsApp NAKEBUSEN",
+                       "Eldoret · service location", "Back to the beginning"):
+            self.assertIn(phrase, footer)
+        self.assertEqual(footer.count("<nav "), 4)
