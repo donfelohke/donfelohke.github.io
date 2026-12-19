@@ -4,6 +4,8 @@ This index routes contributors to the current public-platform architecture, appr
 
 ## Current public-platform authority
 
+- [Homepage Completion Record](FELOH-HOMEPAGE-COMPLETION-2026-12-19.md) — conversion, WARENA-powered digital positioning, support boundary and validation record.
+
 - [FELOH Public Platform — Current-State Audit](FELOH-PUBLIC-PLATFORM-CURRENT-STATE-AUDIT-2026-12-19.md) — preserved before-state against main commit `ebde43e`.
 - [FELOH Public Platform — Final-State Record](FELOH-PUBLIC-PLATFORM-FINAL-STATE-2026-12-19.md) — implemented architecture and release boundaries.
 - [FELOH Public Platform — Compare & Contrast](FELOH-PUBLIC-PLATFORM-COMPARE-AND-CONTRAST-2026-12-19.md) — before/after comparison and remediation.
