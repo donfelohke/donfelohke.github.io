@@ -12,13 +12,13 @@
 - Merge commit: `cfdc517a40afb31a28e9f36da07d140f000193c2`.
 - Main-branch `index.html` blob: `d8ef0a5b4c0cdbe17d8636f9aeb0a196f87fbe81`.
 - Main source contains the revised hero, service-fit guide and four selected research cards.
-- Main source does not contain the old M-PESA Till number or merchant name.
+- Main source now includes owner-confirmed manual M-PESA payment instructions: Buy Goods Till **3511456**, merchant **FELIX LWOVA**.
 - Main README, comparison and navigation specification are present with the revised content.
 - Repository merge is confirmed. GitHub Pages deployment is not confirmed by this record.
 
 ## What was reconciled
 
-1. **Commercial truth:** the old README contained a Till number and merchant name. These were removed from the proposed and merged public README because the newer page intentionally withheld them pending explicit owner verification. Do not infer payment instructions from historical documents.
+1. **Commercial truth:** the old README contained a Till number and merchant name. These were removed from the proposed and merged public README because the newer page withheld them pending owner verification. The owner has now explicitly confirmed the current Till and merchant instructions; they are restored consistently in the public page and README.
 2. **Navigation truth:** the specification now matches the compact FELOH identity / direct call / NAKEBUSEN top bar, contextual in-page links and grouped footer. No persistent bottom dock or crowded full mobile menu is used.
 3. **Customer journey:** the correct sequence is Discover → Enquire → Agree → Confirm. Payment is not appointment confirmation.
 4. **Research maturity:** selected research cards link to specialist sources and state what has not been implemented, tested or qualified.
@@ -32,7 +32,7 @@
 - Call / WhatsApp: +254 719 635 415; email: mela9ine@proton.me.
 - An enquiry is not a booking. A person confirms suitability, scope, availability, timing and price.
 - Exact shop entrance and operating hours are not verified. Do not add unsupported map pins, hours, testimonials, review scores or booking schema.
-- Public payment identifiers remain omitted until the owner verifies exact current instructions.
+- Manual M-PESA payment: Lipa na M-PESA → Buy Goods and Services → Till **3511456**; verify merchant **FELIX LWOVA** and exact agreed amount before authorising. Owner confirmed these details on 19 December 2026.
 
 ## Design decision
 
@@ -55,7 +55,7 @@ Retain the two-speed editorial service architecture. The top bar protects identi
 - Rendered contrast / focus / hover checks across all context surfaces.
 - Live call, WhatsApp and email destination verification.
 - Real work evidence with explicit publication consent.
-- Owner verification of any future public payment instruction.
+- The Till and merchant values are owner-confirmed; continue to verify the recipient and amount on the payer's M-PESA screen before authorising.
 - User testing with both a loc-care customer and a discovery-oriented visitor.
 - Successful GitHub Pages deployment for the merged commit.
 
@@ -70,4 +70,4 @@ Source tests and static validation are not substitutes for these human and brows
 
 A live fetch of [https://donfelohke.github.io/](https://donfelohke.github.io/) after the merge still returned the previous published homepage, not the merged source. The live response still showed the older multi-item navigation, the older hero copy, the customer-journey label “Care”, and the previous M-PESA Buy Goods Till / merchant instructions. This means the repository is updated but the public deployment has not yet caught up.
 
-**Operational caution:** do not treat the payment identifiers visible on the currently served page as newly reverified by this release. The merged source and README intentionally omit public payment identifiers pending owner verification. Confirm the deployment has changed before assuming the revised source is what visitors see.
+**Operational note:** the currently served page and the updated source now agree on the owner-confirmed Till and merchant values. The rest of the page remains behind the merged source until deployment catches up.
