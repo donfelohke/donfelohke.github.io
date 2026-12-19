@@ -985,3 +985,33 @@ body{background:#000;color:#F3F0E7}
 @media(max-width:440px){
   .support-actions{align-items:flex-start;flex-direction:column;gap:.15rem}
 }
+
+
+/* Footer navigation is the complete directory, not a second top bar. */
+.footer{
+  grid-template-columns:minmax(13rem,1.25fr) repeat(4,minmax(0,1fr));
+  align-items:start;
+  column-gap:clamp(1.2rem,2.5vw,2.5rem);
+  row-gap:2rem;
+}
+.footer-main{grid-column:auto}
+.footer-links{min-width:0}
+.footer-links a{line-height:1.45;text-decoration-thickness:1px;text-underline-offset:.22em}
+.footer-links a:hover{color:#B9D6BE}
+.footer-top-link{
+  display:inline-flex;min-height:42px;align-items:center;margin-top:1rem;
+  color:#B9D6BE;font-size:.7rem;font-weight:750;
+}
+@media(max-width:1050px){
+  .footer{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .footer-main{grid-column:1/-1}
+}
+@media(max-width:720px){
+  .footer{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem 1rem}
+  .footer-main{grid-column:1/-1}
+}
+@media(max-width:440px){
+  .footer{grid-template-columns:1fr;gap:1.25rem}
+  .footer-main,.footer-note,.footer-bottom{grid-column:1}
+  .footer-links{padding-top:.9rem;border-top:1px solid var(--line-light)}
+}
