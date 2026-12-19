@@ -257,10 +257,6 @@ class SiteTests(unittest.TestCase):
             self.assertIn(phrase, HTML)
         self.assertIn("ONLY NAKEBUSEN TRANSACTS", HTML)
 
-if __name__ == "__main__":
-    unittest.main(verbosity=2)
-
-
     def test_hero_copy_is_concise_and_audience_led(self):
         hero = HTML[HTML.index('<section class="hero"'):HTML.index('</section>', HTML.index('<section class="hero"'))]
         self.assertIn("@donfelohke", hero)
@@ -278,3 +274,6 @@ if __name__ == "__main__":
                        "Eldoret · service location", "Back to the beginning"):
             self.assertIn(phrase, footer)
         self.assertEqual(footer.count("<nav "), 4)
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)
