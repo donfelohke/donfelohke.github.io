@@ -63,7 +63,7 @@ class SiteTests(unittest.TestCase):
         self.assertIn('class="brand-route" href="#nakebusen"', HTML)
         self.assertIn("DISCOVER FELOH", HTML)
         self.assertIn("VIEW LOC CARE + PRICES", HTML)
-        self.assertNotIn('class="mobile-dock"', HTML)
+        self.assertIn('class="mobile-dock"', HTML)
         for href in self.parser.hrefs:
             if href.startswith("#"):
                 self.assertIn(href[1:], self.parser.ids, href)
@@ -175,7 +175,7 @@ class SiteTests(unittest.TestCase):
                        "overflow-x:auto", "backdrop-filter:blur"):
             self.assertIn(phrase, CSS)
         self.assertIn('name="viewport"', HTML)
-        self.assertNotIn('class="mobile-dock"', HTML)
+        self.assertIn('class="mobile-dock"', HTML)
         self.assertIn('aria-labelledby="hero-title"', HTML)
         self.assertIn('href="#main"', HTML)
         self.assertIn("@media(max-width:720px)", CSS)
@@ -242,8 +242,8 @@ class SiteTests(unittest.TestCase):
                       "prefers-reduced-transparency:reduce", "forced-colors:active"):
             self.assertIn(token, CONTEXT_CSS)
 
-    def test_mobile_navigation_uses_footer_not_persistent_dock(self):
-        self.assertNotIn('class="mobile-dock"', HTML)
+    def test_mobile_navigation_and_footer_directory(self):
+        self.assertIn('class="mobile-dock"', HTML)
         for href in ('href="#about"','href="#ideas"','href="#ecosystem"','href="#connect"'):
             self.assertIn(href, HTML)
         self.assertIn('id="warena"', HTML)
