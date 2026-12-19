@@ -325,7 +325,7 @@ body{background:var(--feloh-obsidian);color:var(--feloh-pearl)}
 }
 .genje-experience strong{color:#D8BFF6}
 .footer{
-  grid-template-columns:minmax(12rem,1.15fr) repeat(5,minmax(0,1fr));
+  grid-template-columns:minmax(12rem,1.15fr) repeat(4,minmax(0,1fr));
   column-gap:clamp(.9rem,1.7vw,1.6rem);
 }
 @media(max-width:1120px){
@@ -381,4 +381,44 @@ body{background:var(--feloh-obsidian);color:var(--feloh-pearl)}
 .warena-service-label{
   margin:.85rem 0 .3rem!important;color:#B9D6BE!important;
   font:700 .59rem/1.5 var(--mono)!important;letter-spacing:.11em;
+}
+
+
+/* WARENA capability catalogue: make scope scannable without implying guaranteed availability. */
+.warena-capabilities{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:.45rem .9rem;margin:1rem 0;padding:0;list-style:none;
+}
+.warena-capabilities li{
+  position:relative;padding:.55rem .65rem .55rem 1.35rem;
+  border:1px solid rgba(155,199,167,.18);border-radius:.45rem;
+  background:rgba(155,199,167,.045);color:#DCE9DE;
+  font-size:.76rem;line-height:1.45;
+}
+.warena-capabilities li::before{
+  content:"";position:absolute;left:.62rem;top:1.05rem;
+  width:.32rem;height:.32rem;border-radius:50%;background:#9BC7A7;
+}
+.warena-audience,.warena-area{
+  color:#C4CFC6!important;font-size:.75rem!important;line-height:1.65!important;
+}
+.warena-audience strong,.warena-area strong{
+  color:#B9D6BE;font:700 .58rem var(--mono);letter-spacing:.08em;
+}
+.brand-triad{
+  max-width:55rem;color:#E5E9E3!important;font-size:.88rem!important;line-height:1.75!important;
+}
+.brand-triad strong{color:#D7B77F}
+.hero-route:focus-visible{
+  outline:3px solid #B9D6BE;outline-offset:4px;
+}
+@media(max-width:720px){
+  .warena-capabilities{grid-template-columns:1fr 1fr;gap:.4rem}
+}
+@media(max-width:420px){
+  .warena-capabilities{grid-template-columns:1fr}
+}
+@media(forced-colors:active){
+  .warena-capabilities li{border:1px solid CanvasText;background:Canvas;color:CanvasText}
+  .warena-capabilities li::before{background:CanvasText}
 }
