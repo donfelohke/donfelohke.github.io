@@ -179,7 +179,7 @@ class SiteTests(unittest.TestCase):
     def test_seo_metadata_matches_current_positioning(self):
         self.assertIn('<meta name="color-scheme" content="dark">', HTML)
         self.assertIn('<meta name="theme-color" content="#000000">', HTML)
-        self.assertIn("GENJE ZA WARENA | The Black Pearl", HTML)
+        self.assertIn("GENJE ZA WARENA | The Pursuit of Greatness", HTML)
         description = re.search(r'<meta name="description" content="([^"]+)"', HTML).group(1)
         title = re.search(r"<title>(.*?)</title>", HTML).group(1)
         self.assertLessEqual(len(description), 155)
