@@ -45,7 +45,7 @@ class SiteTests(unittest.TestCase):
         self.assertEqual(len(self.parser.ids), len(set(self.parser.ids)))
 
     def test_fe_loh_identity_and_metadata(self):
-        for phrase in ("FELOH", "F3L0H", "@donfelohke", "#HISGENJENESS",
+        for phrase in ("FELOH", "F3L0H", "@donfelohke", "#HisGenjeness",
                        "Beautiful Roots.", "Sovereign Systems.", "FOUNDER · CTO · LOCTICIAN · CREATIVE TECHNOLOGIST",
                        "ROOTED · SOVEREIGN · OPEN", "GRACE · GRIT · GLORY",
                        'property="og:title"', 'rel="canonical"'):
