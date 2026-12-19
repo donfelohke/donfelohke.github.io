@@ -4,7 +4,7 @@
 **Repository:** donfelohke/donfelohke.github.io
 **Working branch:** content/authoritative-audience-architecture-2026-12-19
 **Review scope:** merged homepage PRs #260–#263, open PR #264, current published homepage, current feature-branch source, specialist research records and public web standards.
-**Status:** Implemented on the PR branch; automated checks are the first gate. Rendered browser, keyboard, screen-reader and task-based human review remain outstanding. No merge or deployment is claimed.
+**Status:** Implemented on the PR branch. Static site validation, Pages PR validation and the dependency-free regression suite passed on head da8d47895ccc74fa0eeaa9959cd317cba0f5f81f. Rendered browser, keyboard, screen-reader and task-based human review remain outstanding. No merge or deployment is claimed.
 
 ## 1. PR reconciliation
 
