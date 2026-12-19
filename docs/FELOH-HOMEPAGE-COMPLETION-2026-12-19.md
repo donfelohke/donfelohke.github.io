@@ -4,7 +4,7 @@
 **Repository:** `donfelohke/donfelohke.github.io`  
 **Baseline:** `main` at `9da57d8240ffec42d77cc429ac8281b436a92f92`  
 **Change branch:** `feat/complete-fe-loh-homepage-experience`  
-**Status:** Source changes prepared for review; automated and human release gates tracked separately.
+**Status:** Source changes implemented; automated regression and static validation passed; manual device/accessibility review remains open.
 
 ## Objective
 
@@ -44,14 +44,14 @@ Complete the agreed homepage programme around two primary outcomes:
 
 ## Validation
 
-Automated regression assertions cover the new hero CTA, Loc care navigation, WARENA digital role and voluntary-support/payment separation. GitHub Actions results are recorded in this document after the review branch checks complete.
+Automated regression assertions cover the new hero CTA, NAKEBUSEN navigation, WARENA digital role and voluntary-support/payment separation. GitHub Actions passed on head commit `51e6b8d2eca37ccb05e20fe5a3b01ea22d53976d`: Site checks run `50422147533`, Static site validation run `50422147542`, and GitHub Pages validation run `50422147608`. The Pages workflow's build and deploy jobs were skipped for the pull-request event; this does not publish the review branch.
 
 Still required before production acceptance:
 - Review the rendered page at 320px, 360px, tablet and desktop widths.
 - Keyboard-only and screen-reader review, including focus and fixed-dock obstruction.
 - Reduced-transparency and forced-colour review.
 - Verify call, WhatsApp, email and map destinations.
-- Confirm the GitHub Pages deployment for the merged commit.
+- Confirm the GitHub Pages deployment after the reviewed change is merged.
 - Reconcile the FELOH Corpus ecosystem map through its own governed change.
 
 No claim of measured conversion lift or complete WCAG conformance is made by source changes alone.
