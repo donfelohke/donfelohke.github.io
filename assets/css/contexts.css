@@ -1,0 +1,132 @@
+/* FELOH context systems — distinct visual grammars, shared foundations. */
+:root{
+  --feloh-obsidian:#000000;
+  --feloh-pearl:#F3F0E7;
+  --feloh-jade:#B9D6BE;
+  --grace-clay:#D2A17F;
+  --grace-paper:#EDE4D7;
+  --grit-jade:#9BC7A7;
+  --glory-iris:#C7A4F0;
+  --ikai-cyan:#91C9D1;
+  --archive-ochre:#C8A56C;
+}
+html{scroll-padding-bottom:2rem}
+body{background:var(--feloh-obsidian);color:var(--feloh-pearl)}
+/* A more dimensional portal: optical rings, pearl light and restrained chromatic edge. */
+.hero{
+  overflow:hidden;
+  background:
+    radial-gradient(ellipse at 78% 34%,rgba(153,119,210,.12),transparent 31%),
+    radial-gradient(ellipse at 82% 30%,rgba(133,204,161,.18),transparent 42%),
+    radial-gradient(ellipse at 8% 90%,rgba(196,139,98,.12),transparent 35%),
+    #000;
+}
+.hero::before{
+  top:3%;right:clamp(-10rem,-2vw,1rem);
+  width:clamp(19rem,48vw,46rem);
+  border:1px solid rgba(229,226,240,.26);
+  background:
+    radial-gradient(circle at 34% 26%,rgba(255,255,255,.58),transparent 2.2%),
+    radial-gradient(ellipse at 38% 31%,rgba(211,194,247,.26),transparent 18%),
+    radial-gradient(ellipse at 64% 67%,rgba(116,186,143,.2),transparent 28%),
+    radial-gradient(circle at 50% 50%,rgba(31,29,43,.12),rgba(0,0,0,.12) 58%,rgba(190,171,224,.08) 67%,transparent 72%);
+  box-shadow:inset -22px -25px 65px rgba(0,0,0,.82),inset 12px 10px 45px rgba(255,255,255,.08),0 0 100px rgba(124,157,139,.13);
+  animation:pearl-drift 18s ease-in-out infinite alternate;
+}
+.hero::after{
+  top:10%;right:clamp(2rem,12vw,12rem);
+  width:clamp(14rem,34vw,32rem);
+  border-color:rgba(211,194,247,.18);
+  box-shadow:0 0 65px rgba(164,132,218,.07);
+  animation:pearl-orbit 32s linear infinite;
+}
+@keyframes pearl-drift{from{transform:translate3d(0,-.5rem,0) rotate(-4deg)}to{transform:translate3d(-1rem,1rem,0) rotate(5deg)}}
+@keyframes pearl-orbit{to{transform:rotate(360deg)}}
+.hero h1{font-family:Georgia,"Iowan Old Style","Palatino Linotype",serif;font-weight:500;letter-spacing:-.055em}
+.hero h1 em{font-family:var(--sans);font-weight:650;letter-spacing:-.075em;text-transform:uppercase}
+.hero .eyebrow,.hero-index,.card-kicker,.practice-meta,.practice-index{font-family:var(--mono);letter-spacing:.12em}
+.hero .digital-bridge{border-left-color:var(--feloh-jade);background:linear-gradient(100deg,rgba(185,214,190,.1),rgba(199,164,240,.035),transparent)}
+/* Each practice is a different environment, not a recoloured duplicate card. */
+.practice-list{gap:.8rem;border:0}
+.practice-card{
+  position:relative;isolation:isolate;overflow:hidden;
+  display:grid;grid-template-columns:minmax(7rem,.55fr) minmax(0,2fr) auto;
+  gap:clamp(1rem,3vw,2.5rem);
+  padding:clamp(1.25rem,3vw,2.4rem);
+  border:1px solid var(--context-line);
+  border-radius:1.15rem;
+  background:var(--context-surface);
+  transition:transform .25s ease,border-color .25s ease,background .25s ease;
+}
+.practice-card::after{
+  content:"";position:absolute;z-index:-1;right:-4rem;top:-7rem;
+  width:clamp(12rem,28vw,23rem);aspect-ratio:1;border-radius:50%;
+  border:1px solid var(--context-orbit);
+  background:radial-gradient(circle at 32% 30%,var(--context-glow),transparent 56%);
+  box-shadow:inset 0 0 55px var(--context-glow),0 0 75px var(--context-glow);
+  pointer-events:none;
+}
+.practice-card:hover{transform:translateY(-3px);border-color:var(--context-accent)}
+.practice-grace{--context-accent:#D2A17F;--context-line:rgba(210,161,127,.34);--context-orbit:rgba(237,206,174,.24);--context-glow:rgba(174,112,76,.13);--context-surface:linear-gradient(115deg,#211914,#171310 65%,#100E0D);font-family:Georgia,"Iowan Old Style",serif}
+.practice-grace .practice-meta,.practice-grace .practice-line,.practice-grace .practice-link{color:#E5B995}
+.practice-grace .practice-main h3{font-family:Georgia,"Iowan Old Style",serif;font-size:clamp(2rem,5vw,4rem);letter-spacing:-.055em}
+.practice-grit{--context-accent:#9BC7A7;--context-line:rgba(155,199,167,.3);--context-orbit:rgba(177,220,187,.2);--context-glow:rgba(88,157,108,.13);--context-surface:linear-gradient(115deg,#101C16,#0B120E 68%,#080B09)}
+.practice-grit .practice-meta,.practice-grit .practice-line,.practice-grit .practice-link{color:#B8DCC0}
+.practice-grit .practice-main h3{font-family:var(--sans);font-weight:800;letter-spacing:-.075em}
+.practice-glory{--context-accent:#C7A4F0;--context-line:rgba(199,164,240,.34);--context-orbit:rgba(213,184,250,.24);--context-glow:rgba(149,104,196,.16);--context-surface:linear-gradient(115deg,#21172B,#15101D 68%,#0C0910)}
+.practice-glory .practice-meta,.practice-glory .practice-line,.practice-glory .practice-link{color:#D8BFF6}
+.practice-glory .practice-main h3{font-family:Impact,"Arial Black",var(--sans);font-weight:900;letter-spacing:-.065em;text-transform:uppercase}
+.practice-index{color:var(--context-accent)}
+.practice-main p{max-width:55rem}
+.practice-link{display:inline-flex;min-height:44px;align-items:center;gap:.5rem;text-underline-offset:.25em}
+.boundary-note{border-radius:0 1rem 1rem 0}
+/* NAKEBUSEN deliberately shifts away from the portal's cold glass language. */
+.nakebusen{
+  background:
+    radial-gradient(ellipse at 92% 10%,rgba(166,111,80,.13),transparent 35%),
+    linear-gradient(145deg,#17130F,#100E0B 62%,#080807);
+  border-top:1px solid rgba(210,161,127,.2);
+  border-bottom:1px solid rgba(210,161,127,.2);
+}
+.nakebusen .section-heading h2{font-family:Georgia,"Iowan Old Style",serif;font-weight:500;letter-spacing:-.055em}
+.nakebusen .business-location,.nakebusen .payment-card,.nakebusen .visit-card{
+  border-color:rgba(210,161,127,.28);
+  background:linear-gradient(145deg,rgba(210,161,127,.09),rgba(255,255,255,.015));
+}
+.nakebusen .service-row{border-color:rgba(210,161,127,.23)}
+.nakebusen .service-price{color:#E5B995}
+.nakebusen .service-cta{border-color:rgba(210,161,127,.5);color:#F0D3B9}
+.nakebusen .service-cta:hover{background:#D2A17F;color:#17110D}
+/* Supporting contexts inherit the same foundations but receive their own signals. */
+.practice-grit .practice-index,.practice-glory .practice-index{font-family:var(--mono)}
+.ecosystem-grid article:nth-child(1){border-color:rgba(200,165,108,.35);background:linear-gradient(145deg,rgba(200,165,108,.1),rgba(255,255,255,.012))}
+.ecosystem-grid article:nth-child(1)>span{color:#D7B77F}
+.ecosystem-grid article:nth-child(2){border-color:rgba(145,201,209,.35);background:linear-gradient(145deg,rgba(145,201,209,.1),rgba(255,255,255,.012))}
+.ecosystem-grid article:nth-child(2)>span{color:#A9DCE1}
+.ecosystem-grid article:nth-child(3){border-color:rgba(190,198,201,.25);background:linear-gradient(145deg,rgba(190,198,201,.065),rgba(255,255,255,.012))}
+.ecosystem-grid article:nth-child(3)>span{color:#C9D1D2}
+.register-group:nth-child(3){padding:1.2rem;border:1px solid rgba(200,165,108,.22);border-radius:1rem;background:linear-gradient(145deg,rgba(200,165,108,.055),transparent 75%)}
+.register-group:nth-child(3) .register-label{color:#D7B77F}
+/* Navigation is intentionally non-persistent at the bottom: the footer is the destination index. */
+.mobile-dock{display:none!important}
+.footer{padding-bottom:2.5rem}
+.footer-links a{min-height:42px}
+@media(max-width:720px){
+  .practice-card{grid-template-columns:1fr;gap:.85rem}
+  .practice-meta{display:flex;justify-content:space-between}
+  .practice-index{position:absolute;right:1.1rem;top:1.15rem;opacity:.8}
+  .practice-main h3{padding-right:3rem}
+  .hero::before{right:-8rem;top:9%;opacity:.8}
+  .hero::after{right:-4rem;top:14%}
+}
+@media(prefers-reduced-motion:reduce){
+  .hero::before,.hero::after{animation:none}
+  .practice-card{transition:none}
+}
+@media(prefers-reduced-transparency:reduce){
+  .practice-card{background:var(--context-surface)}
+}
+@media(forced-colors:active){
+  .practice-card{border:1px solid CanvasText}
+  .practice-card::after,.hero::before,.hero::after{display:none}
+}

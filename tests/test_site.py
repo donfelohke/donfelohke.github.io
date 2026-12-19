@@ -8,6 +8,7 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 HTML = (ROOT / "index.html").read_text(encoding="utf-8")
 CSS = (ROOT / "assets/css/site.css").read_text(encoding="utf-8")
+CONTEXT_CSS = (ROOT / "assets/css/contexts.css").read_text(encoding="utf-8")
 
 
 class PageParser(HTMLParser):
@@ -45,9 +46,9 @@ class SiteTests(unittest.TestCase):
         self.assertEqual(len(self.parser.ids), len(set(self.parser.ids)))
 
     def test_fe_loh_identity_and_metadata(self):
-        for phrase in ("FELOH", "F3L0H", "@donfelohke", "#HISGENJENESS",
-                       "Beautiful Roots.", "Sovereign Systems.", "FOUNDER · CTO · LOCTICIAN · CREATIVE TECHNOLOGIST",
-                       "ROOTED · SOVEREIGN · OPEN", "Ideas. Systems. Expression.",
+        for phrase in ("FELOH", "F3L0H", "@donfelohke", "#HisGenjeness",
+                       "GENJE ZA WARENA", "THE BLACK PEARL", "FOUNDER · CTO · LOCTICIAN · CREATIVE TECHNOLOGIST",
+                       "ROOTED · SOVEREIGN · OPEN", "GRACE · GRIT · GLORY",
                        'property="og:title"', 'rel="canonical"'):
             self.assertIn(phrase, HTML)
         self.assertIn("<title>FELOH", HTML)
@@ -57,9 +58,12 @@ class SiteTests(unittest.TestCase):
         for anchor in ("about", "practices", "ideas", "projects", "ecosystem",
                        "connect", "nakebusen", "closing"):
             self.assertIn(f'id="{anchor}"', HTML)
-        for anchor in ("about", "practices", "ideas", "ecosystem", "connect", "nakebusen"):
+        for anchor in ("about", "practices", "ideas", "ecosystem", "connect"):
             self.assertIn(f'href="#{anchor}"', HTML)
-        self.assertIn("<a href=\"#nakebusen\">NAKEBUSEN</a>", HTML)
+        self.assertIn('class="brand-route" href="#nakebusen"', HTML)
+        self.assertIn("EVERYTHING ELSE", HTML)
+        self.assertIn("EXPLORE LOC SERVICES", HTML)
+        self.assertNotIn('class="mobile-dock"', HTML)
         for href in self.parser.hrefs:
             if href.startswith("#"):
                 self.assertIn(href[1:], self.parser.ids, href)
@@ -123,9 +127,14 @@ class SiteTests(unittest.TestCase):
         self.assertIn("OPEN-SOURCE COMMUNITY", HTML)
         self.assertIn("PARTNERS &amp; OTHER IDEAS", HTML)
         self.assertIn("SUPPORT INDEPENDENT WORK", HTML)
-        self.assertIn("voluntary support", HTML)
-        self.assertIn("Support is separate from NAKEBUSEN service payments", HTML)
+        self.assertIn("There are ways to support FELOH without spending", HTML)
+        self.assertIn('aria-label="Share FELOH through WhatsApp"', HTML)
+        self.assertIn('href="https://wa.me/?text=Explore%20FELOH', HTML)
+        self.assertIn("Contribute on GitHub", HTML)
+        self.assertIn("Ask about voluntary support", HTML)
+        self.assertIn("separate from NAKEBUSEN service payments", HTML)
         self.assertIn("mailto:mela9ine@proton.me?subject=Voluntary%20support", HTML)
+        self.assertIn(".support-actions", CSS)
 
     def test_no_decorative_or_embedded_graphics(self):
         self.assertNotRegex(HTML.lower(), r"<(img|picture|video|canvas)\b")
@@ -139,14 +148,14 @@ class SiteTests(unittest.TestCase):
                        "overflow-x:auto", "backdrop-filter:blur"):
             self.assertIn(phrase, CSS)
         self.assertIn('name="viewport"', HTML)
-        self.assertIn('aria-label="Primary navigation"', HTML)
+        self.assertNotIn('class="mobile-dock"', HTML)
         self.assertIn('aria-labelledby="hero-title"', HTML)
         self.assertIn('href="#main"', HTML)
         self.assertIn("@media(max-width:720px)", CSS)
         self.assertIn("@media(max-width:440px)", CSS)
 
     def test_no_remote_runtime_dependencies_or_tracking(self):
-        combined = (HTML + CSS).lower()
+        combined = (HTML + CSS + CONTEXT_CSS).lower()
         for phrase in ("fonts.googleapis.com", "fonts.gstatic.com", "@import",
                        "googletagmanager", "google-analytics", "cdn.jsdelivr.net",
                        "unpkg.com", "<script", "gtag(", "hotjar"):
@@ -154,37 +163,68 @@ class SiteTests(unittest.TestCase):
 
     def test_palette_contrast_tokens_and_single_root(self):
         self.assertIn("--paper:#F3F0E7", CSS)
-        self.assertIn("--ink:#1D2420", CSS)
-        self.assertIn("--forest:#24523E", CSS)
+        self.assertIn("--ink:#030504", CSS)
+        self.assertIn("--forest:#B9D6BE", CSS)
+        self.assertIn("color-scheme:dark", CSS)
+        self.assertIn("background:#000", CSS)
+        self.assertIn("radial-gradient(ellipse at 78% 18%", CSS)
+        self.assertIn('href="/assets/css/contexts.css"', HTML)
         self.assertEqual(1, len(re.findall(r"(?m)^:root\s*\{", CSS)))
+
+    def test_seo_metadata_matches_current_positioning(self):
+        self.assertIn('<meta name="color-scheme" content="dark">', HTML)
+        self.assertIn('<meta name="theme-color" content="#000000">', HTML)
+        self.assertIn("GENJE ZA WARENA | The Black Pearl", HTML)
+        description = re.search(r'<meta name="description" content="([^"]+)"', HTML).group(1)
+        title = re.search(r"<title>(.*?)</title>", HTML).group(1)
+        self.assertLessEqual(len(description), 155)
+        self.assertLessEqual(len(title), 60)
+        self.assertIn("Better experiences for NAKEBUSEN", HTML)
+        self.assertIn("Stronger foundations for FELOH", HTML)
 
 
     def test_call_is_primary_nakebusen_action(self):
-        self.assertIn('<a class="nav-action" href="tel:+254719635415">CALL NAKEBUSEN', HTML)
+        self.assertIn('class="brand-route" href="#nakebusen"', HTML)
+        self.assertIn('class="call-icon" href="tel:+254719635415"', HTML)
+        self.assertIn('aria-label="Call NAKEBUSEN at +254 719 635 415"', HTML)
+        self.assertIn("<svg", HTML)
+        self.assertIn("Powered by WARENA", HTML)
+        self.assertNotIn('class="nav-action"', HTML)
         self.assertIn('href="https://wa.me/254719635415', HTML)
         self.assertIn("ALTERNATIVE · WHATSAPP", HTML)
+        self.assertIn(".topbar-actions", CSS)
+        self.assertIn("prefers-reduced-transparency:reduce", CSS)
 
     def test_only_expected_public_language_switch_is_removed(self):
         self.assertNotIn("language-radio", HTML)
         self.assertNotIn("language-switch", HTML)
-        self.assertIn("Ideas. Systems. Expression.", HTML)
+        self.assertIn("GENJE ZA WARENA", HTML)
+        self.assertIn("THE BLACK PEARL", HTML)
         self.assertIn("Digital, powered by WARENA.", HTML)
-        self.assertIn("Explore NAKEBUSEN loc care", HTML)
+        self.assertIn("EXPLORE LOC SERVICES", HTML)
 
 
 
-    def test_mobile_practice_dock_is_real_accessible_navigation(self):
-        for phrase in ('<nav class="mobile-dock" aria-label="Practice shortcuts">',
-                       'href="#nakebusen"', 'href="#warena"', 'href="#genje"',
-                       'aria-label="NAKEBUSEN loc care"', 'aria-label="WARENA engineering"',
-                       'aria-label="GENJE live creative practice"'):
-            self.assertIn(phrase, HTML)
+
+    def test_contexts_have_distinct_visual_grammars(self):
+        for token in ("--grace-clay:#D2A17F", "--grit-jade:#9BC7A7",
+                      "--glory-iris:#C7A4F0", "--ikai-cyan:#91C9D1",
+                      "--archive-ochre:#C8A56C", "pearl-drift",
+                      ".practice-grace", ".practice-grit", ".practice-glory",
+                      ".nakebusen", "prefers-reduced-motion:reduce",
+                      "prefers-reduced-transparency:reduce", "forced-colors:active"):
+            self.assertIn(token, CONTEXT_CSS)
+
+    def test_mobile_navigation_uses_footer_not_persistent_dock(self):
+        self.assertNotIn('class="mobile-dock"', HTML)
+        for href in ('href="#about"','href="#ideas"','href="#ecosystem"','href="#connect"'):
+            self.assertIn(href, HTML)
         self.assertIn('id="warena"', HTML)
         self.assertIn('id="genje"', HTML)
-        self.assertIn("min-height:48px", CSS)
-        self.assertIn("prefers-reduced-transparency:reduce", CSS)
-        self.assertIn("forced-colors:active", CSS)
-        self.assertIn("scroll-padding-bottom:6.5rem", CSS)
+        self.assertIn('href="/assets/css/contexts.css"', HTML)
+        footer = HTML[HTML.index("<footer"):HTML.index("</footer>")]
+        for href in ('href="#about"','href="#ideas"','href="#ecosystem"','href="#connect"'):
+            self.assertIn(href, footer)
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

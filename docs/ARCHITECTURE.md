@@ -25,8 +25,8 @@ It is an editorial–ecosystem hybrid: intellectual depth with clear project dis
 
 ## Narrative and page hierarchy
 
-1. FELOH masthead and global navigation.
-2. Hero: Beautiful Roots. Sovereign Systems. / Ideas. Systems. Expression.
+1. Floating FELOH / #HisGenjeness identity and NAKEBUSEN / Powered by WARENA commercial route.
+2. Hero: GENJE ZA WARENA / THE BLACK PEARL, with Grace · Grit · Glory and a loc-services conversion path.
 3. Founder and worldview: ROOTED · SOVEREIGN · OPEN.
 4. Three practices: NAKEBUSEN, WARENA, GENJE.
 5. Editorial model: ideas, research and projects.
@@ -41,6 +41,13 @@ It is an editorial–ecosystem hybrid: intellectual depth with clear project dis
 Ideas and perspectives lead to research and investigation; research informs projects and experiments; work generates new evidence and questions. These are connected content types, not isolated silos.
 
 Public entries distinguish authored opinion, research findings, established practice positions, proposals, maturity and evidence. A repository is not automatically a released project.
+
+## Visual system
+
+- True-black AMOLED portal foundation with a prismatic Black Pearl treatment; pearl, jade, violet and amber optical accents.
+- Context-specific visual grammars: NAKEBUSEN uses warm mineral/pearl editorial surfaces; WARENA uses modular graphite/jade engineering surfaces; GENJE uses expressive plum/iris display treatments; IKAI uses reflective blue/cyan research cues; Corpus uses documentary paper/ink conventions.
+- Distinct typography roles and compositions use local/system font stacks; no remote fonts, imagery or runtime dependencies.
+- The floating header retains identity and direct NAKEBUSEN call/route. There is no persistent bottom dock; the footer is the expanded grouped navigation surface.
 
 ## Runtime and trust boundaries
 
@@ -73,3 +80,26 @@ The NAKEBUSEN enterprise service catalogue controls service names, prices and sc
 Semantic landmarks, one H1, skip link, logical headings, visible focus, responsive reflow, large touch targets, reduced-motion and reduced-transparency support are requirements. Automated source checks do not replace manual browser, screen-reader, contrast, mobile and deployed-page acceptance.
 
 A passing test is not proof of deployment. Pages artifact creation, manual deployment authorization, deployment result and post-deployment inspection are separate evidence stages.
+
+
+## Navigation model — floating identity / footer-led discovery
+
+The global navigation is deliberately non-redundant and has three roles:
+
+- **Floating top-left identity:** FELOH / #HisGenjeness returns to the homepage. It identifies the author, not a fourth practice.
+- **Floating top-right commercial route:** NAKEBUSEN / Powered by WARENA links directly to the loc-care customer journey. It is the only transaction route.
+- **Hero conversion and discovery:** GENJE ZA WARENA / THE BLACK PEARL is the editorial hero. The primary action opens LOCS services; the secondary action opens Everything Else.
+
+The page body and section hierarchy provide discovery; the footer exposes grouped Explore, Work, Ecosystem and Connect destinations. No persistent bottom dock is used, avoiding competition with the floating identity, direct-call control and content.
+
+Navigation is anchor-based and requires no JavaScript. Sticky/floating surfaces retain visible focus, reduced-transparency fallbacks, safe-area spacing and scroll offsets. The full footer remains the expanded navigation surface.
+
+
+## Direct-call affordance — 19 December 2026
+
+A compact circular telephone action sits beside the NAKEBUSEN / Powered by WARENA route in the floating header. It opens the device's native dialler using the verified public NAKEBUSEN contact number. The icon is labelled for assistive technology, retains a 44px+ touch target, has visible focus, and includes reduced-transparency and forced-colors fallbacks. It does not create a booking or bypass the human-confirmation process. WhatsApp remains the alternative enquiry route within the NAKEBUSEN service section.
+
+
+## Participation and support routes — 19 December 2026
+
+The FELOH support card separates no-cost participation from voluntary financial support. Visitors can share the public homepage through WhatsApp, explore contribution routes on GitHub, or email to ask about voluntary support. These are independent routes; none is a NAKEBUSEN service payment or appointment mechanism.
