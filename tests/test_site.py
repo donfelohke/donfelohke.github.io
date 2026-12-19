@@ -61,7 +61,7 @@ class SiteTests(unittest.TestCase):
         for anchor in ("about", "practices", "ideas", "ecosystem", "connect"):
             self.assertIn(f'href="#{anchor}"', HTML)
         self.assertIn('class="brand-route" href="#nakebusen"', HTML)
-        self.assertIn("DISCOVER FELOH", HTML)
+        self.assertIn("EXPLORE THE PRACTICES", HTML)
         self.assertIn("VIEW LOC CARE + PRICES", HTML)
         self.assertNotIn('class="mobile-dock"', HTML)
         for href in self.parser.hrefs:
@@ -76,7 +76,7 @@ class SiteTests(unittest.TestCase):
         self.assertIn("https://github.com/donfelohke/WARENA", HTML)
         self.assertIn("https://github.com/donfelohke/Genje", HTML)
         self.assertIn("https://github.com/donfelohke/feloh-corpus", HTML)
-        self.assertIn("WARENA provides the technical foundations behind FELOH projects", HTML)
+        self.assertIn("Engineering practical digital systems", HTML)
 
     def test_repository_directory_has_ten_roles(self):
         repos = ("donfelohke.github.io", "donfelohke</h3>", "NAKEBUSEN",
@@ -115,8 +115,8 @@ class SiteTests(unittest.TestCase):
         for phrase in ("NAKEBUSEN · WARENA POWERED", "Retouch &amp; Styling", "Sisterlocs Retie",
                        "Artificial Locs Installation", "KES <strong>700</strong>",
                        "KES <strong>1,500</strong>", "KES <strong>3,500</strong>",
-                       "finished mid-back length", "Required installation materials are included",
-                       "Braiding and nail care are private/on-demand enquiries"):
+                       "finished mid-back length", "required installation materials included",
+                       "private, on-demand enquiries"):
             self.assertIn(phrase, HTML)
         self.assertEqual(3, HTML.count('<article class="service-row">'))
         self.assertNotRegex(HTML, r"(?i)KES\s*[0-9,]+\+")
@@ -206,8 +206,8 @@ class SiteTests(unittest.TestCase):
         title = re.search(r"<title>(.*?)</title>", HTML).group(1)
         self.assertLessEqual(len(description), 155)
         self.assertLessEqual(len(title), 60)
-        self.assertIn("Better experiences for NAKEBUSEN", HTML)
-        self.assertIn("Stronger foundations for FELOH", HTML)
+        self.assertIn("Loc care in Eldoret", HTML)
+        self.assertIn("Independent engineering", HTML)
 
 
     def test_call_is_primary_nakebusen_action(self):
@@ -227,7 +227,7 @@ class SiteTests(unittest.TestCase):
         self.assertNotIn("language-switch", HTML)
         self.assertIn("GENJE ZA WARENA", HTML)
         self.assertIn("THE BLACK PEARL", HTML)
-        self.assertIn("Digital, powered by WARENA.", HTML)
+        self.assertIn("Powered by WARENA", HTML)
         self.assertIn("VIEW LOC CARE + PRICES", HTML)
 
 
@@ -255,8 +255,8 @@ class SiteTests(unittest.TestCase):
 
 
     def test_service_first_navigation_and_audience_routes(self):
-        ordered = ("home", "nakebusen", "about", "practices", "ideas",
-                   "projects", "ecosystem", "connect", "closing")
+        ordered = ("home", "nakebusen", "practices", "ideas",
+                   "projects", "ecosystem", "connect", "about", "closing")
         positions = [HTML.index(f'id="{anchor}"') for anchor in ordered]
         self.assertEqual(positions, sorted(positions))
         header = HTML[HTML.index("<header"):HTML.index("</header>")]
@@ -273,13 +273,13 @@ class SiteTests(unittest.TestCase):
             self.assertIn(phrase, HTML)
 
     def test_brand_meaning_and_distinct_engagement_routes(self):
-        for phrase in ("Beautiful · Formidable · Great",
-                       "NAKEBUSEN makes beauty tangible through considered loc care",
-                       "WARENA turns collective capability into working systems",
-                       "GENJE pursues greatness through creative expression",
-                       "#HisGenjeness", "PERSONAL ENGAGEMENTS",
-                       "Engage FELOH.", "Contact FELOH directly",
-                       "Discuss a GENJE collaboration",
+        for phrase in ("Beautiful Roots. Considered Loc Care.",
+                       "Loc care shaped by skill",
+                       "Engineering practical digital systems",
+                       "Genge-rooted creative expression",
+                       "#HisGenjeness", "Engage FELOH directly",
+                       "Email FELOH",
+                       "GENJE creative collaboration",
                        "Personal and creative engagements are direct conversations"):
             self.assertIn(phrase, HTML)
         self.assertIn("ONLY NAKEBUSEN TRANSACTS", HTML)
@@ -287,9 +287,9 @@ class SiteTests(unittest.TestCase):
     def test_hero_copy_is_concise_and_audience_led(self):
         hero = HTML[HTML.index('<section class="hero"'):HTML.index('</section>', HTML.index('<section class="hero"'))]
         self.assertIn("@donfelohke", hero)
-        self.assertIn("Beautiful · Formidable · Great.", hero)
-        self.assertIn('href="#nakebusen">VIEW LOC CARE + PRICES', hero)
-        self.assertIn('href="#about">DISCOVER FELOH', hero)
+        self.assertIn("The pursuit of greatness.", hero)
+        self.assertIn('href="#loc-services">VIEW LOC CARE + PRICES', hero)
+        self.assertIn('href="#practices">EXPLORE THE PRACTICES', hero)
         self.assertNotIn("EVERYTHING ELSE", hero)
 
     def test_footer_is_a_deeper_directory_not_a_duplicate_header(self):
@@ -375,7 +375,7 @@ class SiteTests(unittest.TestCase):
     def test_closing_has_two_distinct_audience_routes(self):
         closing = HTML[HTML.index('<section class="closing"'):HTML.index('</section>', HTML.index('<section class="closing"'))]
         self.assertIn("Start where", closing)
-        self.assertIn('href="#nakebusen">VIEW LOC CARE + PRICES', closing)
+        self.assertIn('href="#loc-services">VIEW LOC CARE + PRICES', closing)
         self.assertIn('href="#ideas">EXPLORE RESEARCH &amp; PROJECTS', closing)
 
     def test_privacy_copy_does_not_overclaim_no_data_processing(self):
