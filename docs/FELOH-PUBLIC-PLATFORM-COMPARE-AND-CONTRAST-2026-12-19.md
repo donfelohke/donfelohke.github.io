@@ -12,7 +12,7 @@ The merged page resolves the central information-architecture conflict: FELOH is
 
 The strongest direction is a **two-speed editorial service platform**. It is not a generic corporate brochure, an app shell or a single catalogue that collapses every practice into one business.
 
-**Current repository status:** merged into `main`. **Deployment status:** not confirmed by this document; verify the GitHub Pages workflow before describing the new page as live.
+**Current repository status:** merged into `main`. **Deployment status:** live check after merge still returned the old page; deployment is behind main.
 
 ## 2. Before / after
 
@@ -120,3 +120,8 @@ No WCAG conformance, conversion uplift or live deployment is claimed without evi
 ## 9. Final recommendation
 
 Keep the merged architecture. Do not add more sections, another navigation dock, decorative complexity or unsupported claims. Improve the page through accurate bilingual content, real browser/device testing, validated service facts and observed visitor tasks.
+
+
+## 10. Live deployment contrast
+
+After PR #264 merged, a fresh fetch of the public homepage still returned the older deployed version. It retained the full multi-item header, earlier hero, “Care” customer-journey label and previous Till / merchant instructions. The merged `main/index.html` contains the revised compact header, updated service-fit and confirmation flow, selected research cards and no public Till / merchant identifiers. Therefore source and deployment are out of sync. The main-branch change is real; the visitor-facing rollout is not yet complete. Do not describe the redesigned page as live until a fresh public fetch confirms the new version.
