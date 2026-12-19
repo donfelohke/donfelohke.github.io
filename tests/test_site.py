@@ -8,6 +8,7 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 HTML = (ROOT / "index.html").read_text(encoding="utf-8")
 CSS = (ROOT / "assets/css/site.css").read_text(encoding="utf-8")
+CONTEXT_CSS = (ROOT / "assets/css/contexts.css").read_text(encoding="utf-8")
 
 
 class PageParser(HTMLParser):
@@ -154,7 +155,7 @@ class SiteTests(unittest.TestCase):
         self.assertIn("@media(max-width:440px)", CSS)
 
     def test_no_remote_runtime_dependencies_or_tracking(self):
-        combined = (HTML + CSS).lower()
+        combined = (HTML + CSS + CONTEXT_CSS).lower()
         for phrase in ("fonts.googleapis.com", "fonts.gstatic.com", "@import",
                        "googletagmanager", "google-analytics", "cdn.jsdelivr.net",
                        "unpkg.com", "<script", "gtag(", "hotjar"):
@@ -203,6 +204,16 @@ class SiteTests(unittest.TestCase):
         self.assertIn("EXPLORE LOC SERVICES", HTML)
 
 
+
+
+    def test_contexts_have_distinct_visual_grammars(self):
+        for token in ("--grace-clay:#D2A17F", "--grit-jade:#9BC7A7",
+                      "--glory-iris:#C7A4F0", "--ikai-cyan:#91C9D1",
+                      "--archive-ochre:#C8A56C", "pearl-drift",
+                      ".practice-grace", ".practice-grit", ".practice-glory",
+                      ".nakebusen", "prefers-reduced-motion:reduce",
+                      "prefers-reduced-transparency:reduce", "forced-colors:active"):
+            self.assertIn(token, CONTEXT_CSS)
 
     def test_mobile_navigation_uses_footer_not_persistent_dock(self):
         self.assertNotIn('class="mobile-dock"', HTML)
