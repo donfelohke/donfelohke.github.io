@@ -61,8 +61,8 @@ class SiteTests(unittest.TestCase):
         for anchor in ("about", "practices", "ideas", "ecosystem", "connect"):
             self.assertIn(f'href="#{anchor}"', HTML)
         self.assertIn('class="brand-route" href="#nakebusen"', HTML)
-        self.assertIn("EVERYTHING ELSE", HTML)
-        self.assertIn("EXPLORE LOC SERVICES", HTML)
+        self.assertIn("DISCOVER FELOH", HTML)
+        self.assertIn("VIEW LOC CARE + PRICES", HTML)
         self.assertNotIn('class="mobile-dock"', HTML)
         for href in self.parser.hrefs:
             if href.startswith("#"):
@@ -201,7 +201,7 @@ class SiteTests(unittest.TestCase):
         self.assertIn("GENJE ZA WARENA", HTML)
         self.assertIn("THE BLACK PEARL", HTML)
         self.assertIn("Digital, powered by WARENA.", HTML)
-        self.assertIn("EXPLORE LOC SERVICES", HTML)
+        self.assertIn("VIEW LOC CARE + PRICES", HTML)
 
 
 
@@ -238,22 +238,22 @@ class SiteTests(unittest.TestCase):
         self.assertIn('class="brand-route" href="#nakebusen"', header)
         self.assertNotIn("3511456", header)
         footer = HTML[HTML.index("<footer"):HTML.index("</footer>")]
-        for phrase in ("NAKEBUSEN · services", "Eldoret · service location",
-                       "Call NAKEBUSEN", "Participate &amp; support"):
+        for phrase in ("NAKEBUSEN · loc care", "Eldoret · service location",
+                       "Call NAKEBUSEN", "PARTICIPATE"):
             self.assertIn(phrase, footer)
-        for phrase in ("founder-led body of work", "primary evidence",
+        for phrase in ("founder-led ecosystem", "primary evidence",
                        "proof of production readiness", "human-confirmed appointment"):
             self.assertIn(phrase, HTML)
 
     def test_brand_meaning_and_distinct_engagement_routes(self):
         for phrase in ("Beautiful · Formidable · Great",
-                       "NAKEBUSEN expresses beauty through care",
+                       "NAKEBUSEN makes beauty tangible through considered loc care",
                        "WARENA turns collective capability into working systems",
                        "GENJE pursues greatness through creative expression",
                        "#HisGenjeness", "PERSONAL ENGAGEMENTS",
                        "Engage FELOH.", "Contact FELOH directly",
                        "Discuss a GENJE collaboration",
-                       "Personal and creative engagements are handled directly"):
+                       "Personal and creative engagements are direct conversations"):
             self.assertIn(phrase, HTML)
         self.assertIn("ONLY NAKEBUSEN TRANSACTS", HTML)
 
@@ -261,7 +261,7 @@ class SiteTests(unittest.TestCase):
         hero = HTML[HTML.index('<section class="hero"'):HTML.index('</section>', HTML.index('<section class="hero"'))]
         self.assertIn("@donfelohke", hero)
         self.assertIn("Beautiful · Formidable · Great.", hero)
-        self.assertIn('href="#nakebusen">EXPLORE NAKEBUSEN', hero)
+        self.assertIn('href="#nakebusen">VIEW LOC CARE + PRICES', hero)
         self.assertIn('href="#about">DISCOVER FELOH', hero)
         self.assertNotIn("EVERYTHING ELSE", hero)
 
@@ -277,3 +277,17 @@ class SiteTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
+
+    def test_amoled_surfaces_and_navigation_spacing(self):
+        self.assertIn("background:rgba(0,0,0,.92)", CONTEXT_CSS)
+        self.assertIn("background:#050706", CONTEXT_CSS)
+        self.assertIn("scroll-padding-bottom:2rem", CSS)
+        self.assertNotIn("scroll-padding-bottom:7.4rem", CSS)
+
+    def test_primary_actions_name_the_destination(self):
+        for label in ("VIEW LOC CARE + PRICES",
+                      "Enquire about Retouch & Styling",
+                      "Enquire about Sisterlocs Retie",
+                      "Enquire about Artificial Locs Installation",
+                      "View loc-care services &amp; prices"):
+            self.assertIn(label, HTML)
