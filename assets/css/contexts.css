@@ -107,9 +107,59 @@ body{background:var(--feloh-obsidian);color:var(--feloh-pearl)}
 .ecosystem-grid article:nth-child(3)>span{color:#C9D1D2}
 .register-group:nth-child(3){padding:1.2rem;border:1px solid rgba(200,165,108,.22);border-radius:1rem;background:linear-gradient(145deg,rgba(200,165,108,.055),transparent 75%)}
 .register-group:nth-child(3) .register-label{color:#D7B77F}
-/* Navigation is intentionally non-persistent at the bottom: the footer is the destination index. */
-.mobile-dock{display:none!important}
-.footer{padding-bottom:2.5rem}
+/* Persistent mobile destination dock: four stable routes, kept out of desktop layouts. */
+.mobile-dock{display:none}
+@media(max-width:720px){
+  html{scroll-padding-bottom:calc(6.6rem + env(safe-area-inset-bottom))}
+  section[id]{scroll-margin-bottom:calc(6.6rem + env(safe-area-inset-bottom))}
+  .mobile-dock{
+    position:fixed;z-index:70;left:50%;
+    bottom:calc(.55rem + env(safe-area-inset-bottom));
+    width:min(32rem,calc(100% - 1rem));
+    display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.22rem;
+    padding:.32rem;
+    border:1px solid rgba(185,214,190,.27);border-radius:1.05rem;
+    background:rgba(5,9,7,.94);color:#F3F0E7;
+    box-shadow:0 12px 36px rgba(0,0,0,.48),inset 0 1px 0 rgba(255,255,255,.08);
+    -webkit-backdrop-filter:blur(20px) saturate(145%);backdrop-filter:blur(20px) saturate(145%);
+    transform:translateX(-50%);
+  }
+  .mobile-dock a{
+    min-width:0;min-height:50px;display:flex;flex-direction:column;
+    align-items:center;justify-content:center;gap:.22rem;
+    padding:.35rem .15rem;border:1px solid transparent;border-radius:.75rem;
+    color:#D5E0D7;text-decoration:none;
+    font:700 .59rem/1 var(--mono);letter-spacing:.055em;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .mobile-dock a svg{width:17px;height:17px;flex:none;fill:none;stroke:currentColor;
+    stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+  .mobile-dock a:hover,.mobile-dock a:focus-visible{
+    border-color:rgba(185,214,190,.42);background:rgba(185,214,190,.12);color:#FFF
+  }
+  .mobile-dock a:focus-visible{outline:2px solid #D9B77F;outline-offset:2px}
+  .footer{padding-bottom:calc(7.25rem + env(safe-area-inset-bottom))}
+  body:has(#nakebusen:target) .mobile-dock a[href="#nakebusen"],
+  body:has(#warena:target) .mobile-dock a[href="#warena"],
+  body:has(#ideas:target) .mobile-dock a[href="#ideas"],
+  body:has(#connect:target) .mobile-dock a[href="#connect"]{
+    border-color:rgba(185,214,190,.4);background:rgba(185,214,190,.14);color:#FFF
+  }
+}
+@media(max-width:360px){
+  .mobile-dock{width:calc(100% - .75rem);gap:.12rem;padding:.25rem}
+  .mobile-dock a{font-size:.53rem;letter-spacing:.025em}
+  .mobile-dock a svg{width:16px;height:16px}
+}
+@media(prefers-reduced-motion:reduce){.mobile-dock a{transition:none}}
+@media(prefers-reduced-transparency:reduce){
+  .mobile-dock{background:#080D0A;-webkit-backdrop-filter:none;backdrop-filter:none}
+}
+@media(forced-colors:active){
+  .mobile-dock{border:1px solid CanvasText;background:Canvas;color:CanvasText;-webkit-backdrop-filter:none;backdrop-filter:none}
+  .mobile-dock a{color:CanvasText}
+  .mobile-dock a:focus-visible{outline:2px solid Highlight}
+}
 .footer-links a{min-height:44px}
 @media(max-width:720px){
   .practice-card{grid-template-columns:1fr;gap:.85rem}
