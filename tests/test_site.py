@@ -76,7 +76,7 @@ class SiteTests(unittest.TestCase):
         self.assertIn("https://github.com/donfelohke/WARENA", HTML)
         self.assertIn("https://github.com/donfelohke/Genje", HTML)
         self.assertIn("https://github.com/donfelohke/feloh-corpus", HTML)
-        self.assertIn("WARENA powers FELOH", HTML)
+        self.assertIn("WARENA provides the technical foundations behind FELOH projects", HTML)
 
     def test_repository_directory_has_ten_roles(self):
         repos = ("donfelohke.github.io", "donfelohke</h3>", "NAKEBUSEN",
@@ -91,7 +91,7 @@ class SiteTests(unittest.TestCase):
         for phrase in ("IDEAS &amp; PERSPECTIVES", "RESEARCH &amp; INVESTIGATION",
                        "PROJECTS &amp; EXPERIMENTS", "work in progress",
                        "not a released product", "not an automatically published image portfolio",
-                       "Specialist repositories remain authoritative"):
+                       "Each specialist repository is the working authority"):
             self.assertIn(phrase, HTML)
 
     def test_nakebusen_services_and_fixed_prices(self):
