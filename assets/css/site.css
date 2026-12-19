@@ -285,8 +285,8 @@ section[id],article[id]{scroll-margin-top:7.5rem}
 .mobile-dock{display:none}
 
 @media(max-width:720px){
-  html{scroll-padding-top:8.5rem;scroll-padding-bottom:6.5rem}
-  body{padding-bottom:calc(5.6rem + env(safe-area-inset-bottom))}
+  html{scroll-padding-top:8.5rem;scroll-padding-bottom:2rem}
+  body{padding-bottom:0}
   .mobile-dock{
     position:fixed;
     z-index:70;
@@ -564,7 +564,7 @@ body::before{
 
 
 /* 2026-12-19 — floating identity + bottom navigation / footer fusion */
-html{scroll-padding-top:6.5rem;scroll-padding-bottom:6.5rem}
+html{scroll-padding-top:6.5rem;scroll-padding-bottom:2rem}
 section[id],article[id]{scroll-margin-top:6.5rem}
 .topbar{
   position:sticky;
@@ -711,7 +711,7 @@ section[id],article[id]{scroll-margin-top:6.5rem}
 
 
 /* 2026-12-19 — true-black reflective portal visual system */
-html{background:#000;scroll-padding-top:6.5rem;scroll-padding-bottom:7rem}
+html{background:#000;scroll-padding-top:6.5rem;scroll-padding-bottom:2rem}
 body{background:#000;color:#F3F0E7}
 .site-shell,main{background:#000}
 .topbar{background:transparent;border:0;box-shadow:none}
