@@ -92,3 +92,8 @@ The global navigation is deliberately non-redundant and has three roles:
 The mobile bottom dock exposes four section destinations: Explore, Work, Ecosystem and Connect. At the page end, the footer expands these same destinations into grouped links. The dock does not repeat NAKEBUSEN, WARENA or GENJE as competing practice shortcuts. Desktop uses the expanded footer groups without a persistent bottom dock.
 
 Navigation is anchor-based and requires no JavaScript. Sticky/floating surfaces retain visible focus, reduced-transparency fallbacks, safe-area spacing and scroll offsets. The full footer remains the expanded navigation surface.
+
+
+## Direct-call affordance — 19 December 2026
+
+A compact circular telephone action sits beside the NAKEBUSEN / Powered by WARENA route in the floating header. It opens the device's native dialler using the verified public NAKEBUSEN contact number. The icon is labelled for assistive technology, retains a 44px+ touch target, has visible focus, and includes reduced-transparency and forced-colors fallbacks. It does not create a booking or bypass the human-confirmation process. WhatsApp remains the alternative enquiry route within the NAKEBUSEN service section.
