@@ -1,0 +1,33 @@
+/* Editorial layer: restrained hierarchy, service-first conversion and mobile navigation. */
+.hero .hero-inner{padding-block:clamp(2rem,5vw,4.5rem)}
+.hero h1{font-size:clamp(2.7rem,7vw,6.5rem);line-height:.96;letter-spacing:-.055em}
+.hero h1 em{display:inline-block;font-size:.43em;line-height:1.15;letter-spacing:-.025em;margin-top:.35em}
+.hero .hero-lead{margin-top:1rem}
+.hero .hero-position{font-size:clamp(1rem,1.6vw,1.2rem);max-width:34rem}
+.hero .hero-practice-index{font-family:var(--mono);font-size:.72rem;letter-spacing:.13em}
+.nakebusen .section-heading{margin-bottom:1.5rem}
+.nakebusen .service-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.nakebusen .service-cards .service-row{display:flex;flex-direction:column;align-items:flex-start;gap:.8rem;padding:1.25rem;border:1px solid rgba(185,214,190,.3);border-radius:1rem;background:#101b14;min-width:0}
+.nakebusen .service-cards .service-row h3{font-size:1.35rem;line-height:1.2}
+.nakebusen .service-cards .service-price{margin-top:auto;font-size:1rem}
+.nakebusen .service-cards .service-price strong{font-size:1.9rem}
+.nakebusen .service-cards .service-cta{display:inline-flex;align-items:center;min-height:44px;padding:.55rem .85rem;border-radius:.5rem;background:#dce9d8;color:#101b14;text-decoration:none;font-weight:700}
+.nakebusen .service-cards .service-cta:hover{text-decoration:underline}
+.nakebusen .scope-note{max-width:75ch}
+#practices .practice-list{gap:1rem}
+#practices .practice-card{border-radius:1rem}
+#ideas .editorial-card{border-radius:1rem}
+@media(max-width:900px){.nakebusen .service-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){
+ .hero .hero-inner{padding-block:1.5rem}
+ .hero h1{font-size:clamp(2.4rem,10vw,3.8rem)}
+ .nakebusen .service-cards{grid-template-columns:1fr;gap:.75rem}
+ .nakebusen .service-cards .service-row{padding:1rem}
+ .nakebusen .service-cards .service-cta{width:100%;justify-content:center}
+ .conversion-dock{left:.5rem;right:.5rem;bottom:calc(.4rem + env(safe-area-inset-bottom,0px));border:1px solid #65766b;border-radius:1rem;background:#142019;box-shadow:0 4px 22px #0008;padding:.35rem}
+ .conversion-dock a{border-radius:.55rem}
+ .site-shell{padding-bottom:calc(6rem + env(safe-area-inset-bottom,0px))}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(forced-colors:active){.nakebusen .service-cards .service-row,.conversion-dock{border:1px solid CanvasText}.nakebusen .service-cards .service-cta{background:Canvas;color:LinkText}}
+@media print{.conversion-dock{display:none!important}.site-shell{padding-bottom:0}}
