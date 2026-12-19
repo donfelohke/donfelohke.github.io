@@ -8,7 +8,7 @@
 - Align title, description and social metadata with the public FELOH identity and the loc-care / digital-practice pathways.
 - Extend regression coverage for the direct commercial route, WARENA-powered digital positioning and support/payment separation.
 - Preserve static HTML/CSS, AMOLED presentation, privacy constraints, contact facts, service prices and human-confirmation safeguards.
-- This change is prepared on a review branch. Automated checks, manual device/accessibility review and post-merge publication verification remain separate release gates.
+- Dependency-free site tests, static validation and the Pages validation job passed on the review branch; the Pages build/deploy jobs were skipped for the pull-request event. Manual device/accessibility review and post-merge publication verification remain separate release gates.
 
 ## 2026-12-19 — FELOH AMOLED visual refinement
 
