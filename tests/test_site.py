@@ -402,7 +402,7 @@ class SiteTests(unittest.TestCase):
     def test_mobile_dock_has_four_clear_routes_and_accessible_spacing(self):
         self.assertIn('class="mobile-dock" aria-label="Quick destinations"', HTML)
         for href, label in (("#nakebusen", "LOCS"), ("#warena", "TECH"),
-                            ("#ideas", "WORK"), ("#connect", "CONTACT")):
+                            ("#ideas", "EXPLORE"), ("#connect", "CONTACT")):
             self.assertIn(f'href="{href}"', HTML)
             self.assertIn(f"<span>{label}</span>", HTML)
         self.assertIn("min-height:50px", CONTEXT_CSS)
