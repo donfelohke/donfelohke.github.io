@@ -106,10 +106,15 @@ class SiteTests(unittest.TestCase):
         self.assertNotIn("starting at", HTML.lower())
 
     def test_payment_integrity(self):
-        for phrase in ("3511456", "FELIX LWOVA", "Never share your PIN",
-                       "one-time code", "Payment does not book or confirm an appointment",
-                       "An enquiry is not a booking", "verify the displayed merchant and amount"):
+        for phrase in ("PAYMENT AFTER AGREEMENT",
+                       "request the current payment instructions directly",
+                       "verify the recipient name and exact amount",
+                       "Never share your PIN", "one-time code",
+                       "Payment does not book or confirm an appointment",
+                       "An enquiry is not a booking"):
             self.assertIn(phrase, HTML)
+        self.assertNotIn("3511456", HTML)
+        self.assertNotIn("FELIX LWOVA", HTML)
 
     def test_location_and_customer_contact(self):
         for phrase in ("Beside King's Square", "Kisumu Road", "Eldoret Town",
@@ -290,6 +295,13 @@ class SiteTests(unittest.TestCase):
                       "Enquire about Artificial Locs Installation",
                       "View loc-care services &amp; prices"):
             self.assertIn(label, HTML)
+
+    def test_no_residual_mobile_dock_spacing(self):
+        self.assertNotIn("padding-bottom:calc(5.6rem", CSS)
+        self.assertNotIn("scroll-padding-bottom:6.5rem", CSS)
+        self.assertNotIn("scroll-padding-bottom:7rem", CSS)
+        self.assertIn("scroll-padding-bottom:2rem", CSS)
+        self.assertNotIn('class="mobile-dock"', HTML)
 
     def test_search_and_social_titles_match_visible_positioning(self):
         self.assertIn('<title>FELOH — GENJE ZA WARENA | The Pursuit of Greatness</title>', HTML)
