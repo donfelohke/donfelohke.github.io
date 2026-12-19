@@ -103,8 +103,10 @@ body{background:var(--feloh-obsidian);color:var(--feloh-pearl)}
 .ecosystem-grid article:nth-child(1)>span{color:#D7B77F}
 .ecosystem-grid article:nth-child(2){border-color:rgba(145,201,209,.35);background:linear-gradient(145deg,rgba(145,201,209,.1),rgba(255,255,255,.012))}
 .ecosystem-grid article:nth-child(2)>span{color:#A9DCE1}
-.ecosystem-grid article:nth-child(3){border-color:rgba(199,164,240,.3);background:linear-gradient(145deg,rgba(199,164,240,.08),rgba(255,255,255,.012))}
-.ecosystem-grid article:nth-child(3)>span{color:#D8BFF6}
+.ecosystem-grid article:nth-child(3){border-color:rgba(190,198,201,.25);background:linear-gradient(145deg,rgba(190,198,201,.065),rgba(255,255,255,.012))}
+.ecosystem-grid article:nth-child(3)>span{color:#C9D1D2}
+.register-group:nth-child(3){padding:1.2rem;border:1px solid rgba(200,165,108,.22);border-radius:1rem;background:linear-gradient(145deg,rgba(200,165,108,.055),transparent 75%)}
+.register-group:nth-child(3) .register-label{color:#D7B77F}
 /* Navigation is intentionally non-persistent at the bottom: the footer is the destination index. */
 .mobile-dock{display:none!important}
 .footer{padding-bottom:2.5rem}
@@ -122,7 +124,7 @@ body{background:var(--feloh-obsidian);color:var(--feloh-pearl)}
   .practice-card{transition:none}
 }
 @media(prefers-reduced-transparency:reduce){
-  .practice-card{background:#101510}
+  .practice-card{background:var(--context-surface)}
 }
 @media(forced-colors:active){
   .practice-card{border:1px solid CanvasText}
