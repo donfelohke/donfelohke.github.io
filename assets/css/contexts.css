@@ -145,3 +145,12 @@ body{background:var(--feloh-obsidian);color:var(--feloh-pearl)}
 .practices .section-heading h2 em,.participate .section-heading h2 em{color:#B9D6BE}
 .practices .section-heading .eyebrow,.participate .section-heading .eyebrow{color:#B9D6BE}
 .practices .section-intro,.participate .section-intro{color:#C4CFC6}
+
+
+/* Dark context surfaces require light links and emphasis, not inherited ink colours. */
+.practices .boundary-note strong{color:#F3F0E7}
+.participate .connect-grid a{color:#E5F0E4}
+.participate .connect-grid a:hover{color:#B9D6BE}
+.footer-privacy{grid-column:1/-1;margin:0;color:#BFCBC1;font-size:.68rem;line-height:1.75}
+.footer-privacy strong{color:#B9D6BE}
+.footer-privacy a{color:#E5F0E4}
