@@ -71,3 +71,13 @@ html{scroll-padding-top:6rem}
  .hero .hero-actions{gap:.5rem 1rem;margin-top:.9rem}
  .topbar .topbar-inner{min-height:4.5rem}
 }
+
+/* Five actual destinations; keep the floating rail consistent across mobile widths. */
+@media (max-width:720px){
+ .conversion-dock{position:fixed;z-index:90;left:50%;right:auto;bottom:calc(.5rem + env(safe-area-inset-bottom,0px));transform:translateX(-50%);width:min(32rem,calc(100% - 1rem));display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.15rem;padding:.3rem;border:1px solid #62776a;border-radius:1rem;background:#101813;box-shadow:0 8px 30px #0008}
+ .conversion-dock a{min-width:0;min-height:48px;display:flex;align-items:center;justify-content:center;padding:.15rem;font-size:clamp(.65rem,2.8vw,.85rem);white-space:nowrap;border-radius:.65rem}
+ .site-shell{padding-bottom:calc(6rem + env(safe-area-inset-bottom,0px))}
+ html{scroll-padding-bottom:calc(6rem + env(safe-area-inset-bottom,0px))}
+}
+@media (forced-colors:active){.conversion-dock{background:Canvas;border:1px solid CanvasText}.conversion-dock a:last-child{background:Canvas;color:LinkText}}
+@media print{.conversion-dock{display:none!important}.site-shell{padding-bottom:0}}
