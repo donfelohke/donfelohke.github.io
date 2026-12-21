@@ -240,10 +240,16 @@ class SiteTests(unittest.TestCase):
         self.assertNotIn("WALK-IN · DIRECTIONS BY PHONE", HTML)
 
     def test_location_and_contact_are_accurate(self):
-        for phrase in ("Beside King's Square", "Kisumu Road", "Eldoret Town",
-                       "Uasin Gishu County", "call if you need help identifying the entrance",
+        for phrase in ("Find NAKEBUSEN in Eldoret.", "Beside King's Square",
+                       "Kisumu Road", "Eldoret Town", "Uasin Gishu County",
+                       "call if you need help identifying the entrance",
+                       "appointments are confirmed directly by a person",
                        "mela9ine@proton.me", "+254719635415"):
             self.assertIn(phrase, HTML)
+        visit = HTML.split('id="visit"', 1)[1].split('id="practices"', 1)[0]
+        self.assertNotIn("WALK IN", visit)
+        self.assertNotIn("Walk in at", visit)
+        self.assertIn('class="visit-card visit-location"', visit)
         self.assertNotIn("Lodwar", HTML)
         self.assertNotIn("home visit", HTML.lower())
 
