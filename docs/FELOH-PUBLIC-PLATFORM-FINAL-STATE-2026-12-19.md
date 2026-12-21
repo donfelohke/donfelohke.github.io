@@ -1,3 +1,5 @@
+> **Superseding factual corrections — 21 December 2026:** This 19 December snapshot is retained as historical implementation provenance, not current portfolio authority. The verified @donfelohke portfolio contains **eight owned repositories**; the two Guile projects are external references under `engstrand-config`, not owned repositories. The directory and validation statements below describing ten owned repositories are superseded. The M-PESA Buy Goods Till **3511456** / merchant **FELIX LWOVA** is confirmed for voluntary **Independent Works support only**, not NAKEBUSEN service payments. Braiding is available on demand only and is not a standard front-page service; no shaving. Current facts are governed by the Corpus ownership audit and `INDEPENDENT-WORKS-PAYMENTS-AND-SUPPORT-2026-12-21.md`.
+
 # FELOH Public Platform — Final-State Record
 
 **Date:** 19 December 2026  
