@@ -154,7 +154,7 @@ class SiteTests(unittest.TestCase):
         self.assertIn('<a class="call call-icon" id="call-nakebusen" href="tel:+254719635415"', HTML)
         self.assertIn('aria-label="Call NAKEBUSEN"', HTML)
         self.assertIn('<svg viewBox="0 0 24 24" aria-hidden="true"', HTML)
-        self.assertIn('</a><small>Powered by WARENA</small>', HTML)
+        self.assertIn('<small class="power-badge">Powered by WARENA</small>', HTML)
         self.assertIn('href="https://wa.me/254719635415', HTML)
         self.assertIn("Enquire on WhatsApp", HTML)
         self.assertIn("No appointment is held or confirmed automatically", HTML)
