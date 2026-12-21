@@ -4,7 +4,8 @@ This index routes contributors to the current public-platform architecture, appr
 
 ## Current public-platform authority
 
-- [Homepage Completion Record](FELOH-HOMEPAGE-COMPLETION-2026-12-19.md) — conversion, WARENA-powered digital positioning, support boundary and validation record.
+- [Homepage Completion Record](FELOH-HOMEPAGE-COMPLETION-2026-12-19.md) — conversion, WARENA-powered digital positioning and validation record.
+- [Independent Works — Payments & Support](INDEPENDENT-WORKS-PAYMENTS-AND-SUPPORT-2026-12-21.md) — owner-confirmed M-PESA support route and separation from NAKEBUSEN service transactions.
 
 - [FELOH Public Platform — Current-State Audit](FELOH-PUBLIC-PLATFORM-CURRENT-STATE-AUDIT-2026-12-19.md) — preserved before-state against main commit `ebde43e`.
 - [FELOH Public Platform — Final-State Record](FELOH-PUBLIC-PLATFORM-FINAL-STATE-2026-12-19.md) — implemented architecture and release boundaries.

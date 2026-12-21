@@ -23,15 +23,15 @@ Supporting ecosystem:
 - **IKAI:** reflective-computing research / work in progress; not a released product or commercial service.
 - **Gallery:** asset rights, consent, provenance and publication governance; not an automatic public image library.
 
-**ONLY NAKEBUSEN TRANSACTS.**
+**ONLY NAKEBUSEN TRANSACTS COMMERCIALLY.**
 
-Digital capability across FELOH is powered by WARENA: it strengthens NAKEBUSEN experiences and enables the systems behind FELOH research and creative expression. Voluntary support for independent work is distinct from NAKEBUSEN service payments. The public platform does not imply a donation processor or repurpose a service-payment channel.
+Digital capability across FELOH is powered by WARENA: it strengthens NAKEBUSEN experiences and enables the systems behind FELOH research and creative expression. Voluntary support for independent works has its own published M-PESA Buy Goods route and is explicitly separate from NAKEBUSEN service transactions. **ONLY NAKEBUSEN TRANSACTS commercially; independent-work support is voluntary, not a service sale or booking.**
 
 ## Current release state
 
-The research-led homepage and its documentation were merged into `main` through [PR #264](https://github.com/donfelohke/donfelohke.github.io/pull/264) at merge commit `cfdc517a40afb31a28e9f36da07d140f000193c2` on 19 December 2026. The main-branch source contains the revised hero, service-fit guide, four selected research records and the corrected customer journey. The page source omits the old Till number and merchant name pending owner verification.
+The homepage and its documentation are maintained on `main` through reviewed pull requests. The current source includes the FELOH editorial architecture, NAKEBUSEN service journey, compact tap-to-reveal FAQ and a distinct independent-works support section. The latest payment correction is documented in [Independent Works — Payments & Support](docs/INDEPENDENT-WORKS-PAYMENTS-AND-SUPPORT-2026-12-21.md).
 
-**Repository merge is confirmed; live deployment is not updated yet.** A live check after the merge still returned the older page, including the former “Care” step and old Till / merchant instructions. The merged source omits those payment identifiers pending owner verification. Do not assume the public URL has adopted the new source until a fresh live check confirms it. See the [quality review](docs/FELOH-PUBLIC-PLATFORM-QUALITY-REVIEW-AND-REDESIGN-2026-12-19.md), [before/after comparison](docs/FELOH-PUBLIC-PLATFORM-COMPARE-AND-CONTRAST-2026-12-19.md) and [release reconciliation](docs/FELOH-PUBLIC-PLATFORM-RELEASE-RECONCILIATION-2026-12-19.md).
+**Deployment status must be checked against the latest successful GitHub Pages run and a fresh public-site fetch.** A source merge alone is not proof that the live URL has updated.
 
 ## Editorial model
 
@@ -84,7 +84,8 @@ Do not describe either repository as a FELOH-owned fork, assign its commits or p
 - Call / WhatsApp: **+254 719 635 415**.
 - Email: **mela9ine@proton.me**.
 - An enquiry is not a booking. A person confirms suitability, scope, availability, timing and price.
-- **Manual M-PESA service payment (owner-confirmed):** Lipa na M-PESA → Buy Goods and Services → Till **3511456**. Confirm the displayed merchant name is **FELIX LWOVA** and the amount exactly matches what NAKEBUSEN agreed with you. Pay only after service scope and total are agreed. If the merchant name or amount differs, stop and contact NAKEBUSEN directly. Never share your PIN or one-time code. Payment does not book or confirm an appointment.
+- NAKEBUSEN service payment instructions are provided directly after service scope and total are agreed. Do not conflate these with the separate independent-works support route.
+- **Independent Works — voluntary support:** M-PESA Lipa na M-PESA → Buy Goods and Services → Till **3511456**; verify merchant display name **FELIX LWOVA**. Enter only the contribution amount you intend to make. Stop if the displayed Till or merchant differs; verify directly by email. Never share PIN or one-time password. This support does not purchase a NAKEBUSEN service or confirm an appointment.
 
 The NAKEBUSEN service catalogue in the enterprise repository is the controlling source for service names, prices and scope.
 
@@ -108,6 +109,7 @@ The NAKEBUSEN service catalogue in the enterprise repository is the controlling 
 - [Current site architecture](docs/SITE-ARCHITECTURE.md).
 - [Navigation and content hierarchy](docs/NAV-STRUCTURE.md).
 - [Content governance](docs/CONTENT-GOVERNANCE.md).
+- [Independent Works — Payments & Support](docs/INDEPENDENT-WORKS-PAYMENTS-AND-SUPPORT-2026-12-21.md).
 - [Current-state audit](docs/FELOH-PUBLIC-PLATFORM-CURRENT-STATE-AUDIT-2026-12-19.md).
 - [Final-state record](docs/FELOH-PUBLIC-PLATFORM-FINAL-STATE-2026-12-19.md).
 - [Current quality review](docs/FELOH-PUBLIC-PLATFORM-QUALITY-REVIEW-AND-REDESIGN-2026-12-19.md).
