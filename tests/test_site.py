@@ -2,6 +2,7 @@
 """Dependency-free regression checks for the dual-purpose FELOH public homepage."""
 from html.parser import HTMLParser
 from pathlib import Path
+import json
 import re
 import unittest
 
@@ -37,7 +38,8 @@ class SiteTests(unittest.TestCase):
         self.assertIn('<html lang="en">', HTML)
         self.assertIn('<main id="main">', HTML)
         self.assertEqual(1, self.parser.h1)
-        self.assertEqual(0, self.parser.scripts)
+        self.assertEqual(1, self.parser.scripts)
+        self.assertIn('<script type="application/ld+json">', HTML)
         self.assertEqual(0, self.parser.forms)
         self.assertEqual(0, self.parser.media)
         self.assertIn('class="skip" href="#main"', HTML)
@@ -67,12 +69,27 @@ class SiteTests(unittest.TestCase):
                        "NAKEBUSEN · LOCS · ELDORET, KENYA",
                        'property="og:title"', 'rel="canonical"'):
             self.assertIn(phrase, HTML)
-        self.assertIn("<title>NAKEBUSEN", HTML)
-        self.assertIn("Specialist loc care in Eldoret", HTML)
+        self.assertIn("<title>Loc Care in Eldoret, Kenya | NAKEBUSEN</title>", HTML)
+        self.assertIn("NAKEBUSEN offers loc care in Eldoret", HTML)
         self.assertIn("WARENA", HTML)
         self.assertIn("GENJE", HTML)
         description = re.search(r'<meta name="description" content="([^"]+)"', HTML).group(1)
         self.assertLessEqual(len(description), 155)
+
+    def test_local_business_structured_data_matches_published_services(self):
+        match = re.search(r'<script type="application/ld\\+json">(.*?)</script>', HTML, re.S)
+        self.assertIsNotNone(match)
+        data = json.loads(match.group(1))
+        self.assertEqual("HairSalon", data["@type"])
+        self.assertEqual("NAKEBUSEN", data["name"])
+        self.assertEqual("Eldoret", data["areaServed"]["name"])
+        offers = data["hasOfferCatalog"]["itemListElement"]
+        self.assertEqual(
+            [("Retouch & Styling", "700"), ("Sisterlocs Retie", "1500"),
+             ("Artificial Locs Installation", "3500")],
+            [(offer["itemOffered"]["name"], offer["price"]) for offer in offers],
+        )
+        self.assertTrue(all(offer["priceCurrency"] == "KES" for offer in offers))
 
     def test_loc_conversion_precedes_portfolio_discovery(self):
         order = ("home", "nakebusen", "practices", "digital-creative", "work", "github")
@@ -211,8 +228,10 @@ class SiteTests(unittest.TestCase):
         lowered = HTML.lower()
         for phrase in ("fonts.googleapis.com", "fonts.gstatic.com", "@import",
                        "googletagmanager", "google-analytics", "cdn.jsdelivr.net",
-                       "unpkg.com", "<script", "<img", "<picture", "<video", "<canvas"):
+                       "unpkg.com", "<img", "<picture", "<video", "<canvas"):
             self.assertNotIn(phrase, lowered)
+        self.assertEqual(1, len(re.findall(r"<script\\b", lowered)))
+        self.assertNotRegex(lowered, r"<script(?! type=\"application/ld\\+json\")")
         self.assertNotRegex(HTML, r'\sstyle="')
 
     def test_no_bottom_dock_or_fake_booking_system(self):
