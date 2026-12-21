@@ -280,7 +280,7 @@ class SiteTests(unittest.TestCase):
         self.assertIn('class="mobile-enquiry"', HTML)
         self.assertIn('href="https://wa.me/254719635415?text=Hello%20NAKEBUSEN.%20I%20would%20like%20to%20enquire%20about%20loc%20care."', HTML)
         self.assertIn("@media(max-width:60rem)", HTML)
-        self.assertIn("position:fixed", HTML[HTML.index(".mobile-enquiry{"):HTML.index("@media(max-width:47.99rem)")])
+        self.assertIn("position:fixed", HTML[HTML.index(".mobile-enquiry{\n    position:fixed"):HTML.index(".mobile-enquiry .button{")])
         self.assertNotIn("booking engine", HTML.lower())
         self.assertNotIn("<form", HTML.lower())
         self.assertNotIn("calendar widget", HTML.lower())
@@ -387,7 +387,7 @@ class SiteTests(unittest.TestCase):
     def test_tablet_uses_same_single_enquiry_action_as_mobile(self):
         self.assertIn("@media(min-width:48rem) and (max-width:60rem)", HTML)
         tablet = HTML.split("@media(min-width:48rem) and (max-width:60rem)", 1)[1].split("@media(hover:hover)", 1)[0]
-        self.assertIn(".top-nav{display:none}", HTML[HTML.index("@media(max-width:60rem)"):HTML.index("@media(max-width:47.99rem)")])
+        self.assertIn("@media(max-width:60rem){\n  body{padding-bottom:7rem}\n  .top-nav{display:none}", HTML)
         self.assertIn(".top{grid-template-columns:minmax(0,1fr) auto auto", tablet)
         self.assertNotIn(".dock", HTML)
         self.assertIn(".mobile-enquiry", HTML)
