@@ -329,6 +329,28 @@ footer{padding:2rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px so
 }
 @media(prefers-reduced-transparency:reduce){.top .wordmark,.top-nav a,.top-right,.dock a{background:var(--surface)}}
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.top .wordmark,.top-nav a,.top-right,.dock a{background:var(--surface)}}
+
+/* Compact navigation at tablet widths prevents the floating controls competing for one row */
+@media(min-width:48rem) and (max-width:60rem){
+  body{padding-bottom:7rem}
+  .top{grid-template-columns:minmax(0,1fr) auto auto;gap:.45rem}
+  .top-nav{display:none}
+  .dock{
+    position:fixed;z-index:35;left:50%;transform:translateX(-50%);
+    bottom:max(.55rem,env(safe-area-inset-bottom));width:min(calc(100% - 1rem),30rem);
+    display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.45rem;padding:0;
+    border:0;border-radius:0;background:transparent;box-shadow:none
+  }
+  .dock a{display:flex;align-items:center;justify-content:center;min-height:46px;padding:.35rem .2rem;
+    border:1px solid rgba(240,223,195,.12);border-radius:.95rem;background:var(--glass);box-shadow:0 10px 26px rgba(0,0,0,.31),inset 0 1px rgba(255,255,255,.05);
+    color:var(--muted);font-size:.75rem;font-weight:750;text-decoration:none;white-space:nowrap;
+    backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);transition:background .16s ease,color .16s ease}
+  .dock a:hover,.dock a:focus-visible{background:var(--surface-raised);color:var(--pearl);transform:translateY(-2px);box-shadow:0 14px 30px rgba(0,0,0,.38)}
+  .dock a:active{transform:translateY(0) scale(.97)}
+  .dock a:last-child{background:var(--pearl);color:#171711}
+  footer{padding-bottom:7rem}
+}
+
 @media(forced-colors:active){
   .top .wordmark,.top-nav a,.commercial,.contact-panel,.dock a,.practice,.work-item,.capability{border:1px solid CanvasText}
   .call,.button.primary{border:1px solid ButtonText}
