@@ -228,6 +228,8 @@ footer{padding:2rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px so
   .service{grid-template-columns:minmax(0,1fr) auto}
   .service a{grid-column:1/-1}
   .repo-list li{align-items:flex-start}
+  .steps{grid-template-columns:1fr 1fr}
+  .faq-list{grid-template-columns:1fr}
   .dock{
     position:fixed;z-index:35;left:50%;transform:translateX(-50%);
     bottom:max(.55rem,env(safe-area-inset-bottom));width:min(calc(100% - 1rem),30rem);
@@ -252,6 +254,7 @@ footer{padding:2rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px so
   .top-mid small{font-size:.45rem}
   .call{width:42px;height:42px;min-height:42px}
   .dock a{font-size:.69rem}
+  .steps{grid-template-columns:1fr}
 }
 @media(hover:hover){
   .service:hover{padding-inline:.75rem;background:rgba(255,255,255,.025)}
