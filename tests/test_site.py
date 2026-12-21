@@ -379,5 +379,14 @@ class SiteTests(unittest.TestCase):
         self.assertIn("display:grid;grid-template-columns:repeat(5,minmax(0,1fr))", tablet)
         self.assertIn("min-height:46px", tablet)
 
+
+    def test_document_has_unique_ids_valid_internal_targets_and_one_primary_heading(self):
+        ids = re.findall(r'\\bid="([^"]+)"', HTML)
+        self.assertEqual(len(ids), len(set(ids)), "Duplicate HTML id attributes")
+        targets = set(ids)
+        for target in re.findall(r'href="#([^"]+)"', HTML):
+            self.assertIn(target, targets, f"Missing internal target: #{target}")
+        self.assertEqual(1, len(re.findall(r"<h1\\b", HTML, re.IGNORECASE)))
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
