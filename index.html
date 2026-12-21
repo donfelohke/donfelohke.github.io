@@ -330,6 +330,9 @@ footer{padding:2rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px so
 @media(min-width:48rem) and (max-width:60rem){
   .top{grid-template-columns:minmax(0,1fr) auto auto auto;gap:.45rem}
 }
+@media(max-width:28rem){
+  .top-right-group .top-right{display:none}
+}
 @media(max-width:22rem){
   .top{width:calc(100% - .65rem);padding:0;gap:.2rem}
   .top .wordmark{padding:.45rem .5rem;border-radius:.82rem}
