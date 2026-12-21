@@ -95,7 +95,10 @@ class SiteTests(unittest.TestCase):
 
     def test_loc_care_conversion_routes_and_human_confirmation(self):
         self.assertIn('href="tel:+254719635415"', HTML)
-        self.assertIn('<button class="call" id="call-nakebusen" type="button"', HTML)
+        self.assertIn('<button class="call call-icon" id="call-nakebusen" type="button"', HTML)
+        self.assertIn('aria-label="Call NAKEBUSEN"', HTML)
+        self.assertIn('<svg viewBox="0 0 24 24" aria-hidden="true"', HTML)
+        self.assertIn('</button><small>Powered by WARENA</small>', HTML)
         self.assertIn("""onclick="window.location.href='tel:+254719635415'""", HTML)
         self.assertIn('href="https://wa.me/254719635415', HTML)
         self.assertIn("Enquire on WhatsApp", HTML)

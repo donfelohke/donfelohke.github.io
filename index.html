@@ -323,14 +323,26 @@ footer{
  .hero-signature span:first-child{font-size:.53rem}
  .hero-signature span+span{font-size:.5rem}
 }
+
+/* TOP-BAR BRAND STACK — GRACE / NAKEBUSEN / THE BLACK PEARL */
+.top-brand .top-brand-signature{margin-top:.08rem;color:var(--pearl);font-size:.55rem;font-weight:650;letter-spacing:.15em;line-height:1.15}
+@media(max-width:47.99rem){.top-brand .top-brand-signature{font-size:.5rem;letter-spacing:.12em}}
+@media(max-width:22rem){.top-brand .top-brand-signature{font-size:.45rem;letter-spacing:.09em}}
+
+/* ICON-ONLY CALL CONTROL; WARENA ENDORSEMENT RETAINED BELOW */
+.call.call-icon{width:46px;height:46px;min-height:46px;padding:0;border-radius:50%;flex:0 0 46px}
+.call.call-icon svg{display:block;width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.top-mid>small{display:block;text-align:center;white-space:nowrap;font-size:.58rem;letter-spacing:.025em}
+@media(max-width:47.99rem){.call.call-icon{width:42px;height:42px;min-height:42px;flex-basis:42px}.top-mid>small{font-size:.49rem;letter-spacing:0}}
+@media(max-width:22rem){.call.call-icon{width:38px;height:38px;min-height:38px;flex-basis:38px}.top-mid>small{font-size:.43rem}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top" aria-label="Site identity and primary actions">
-<a class="wordmark top-brand" href="#home" aria-label="NAKEBUSEN — Grace, Grit, Glory"><small>GRACE · GRIT · GLORY</small><strong>NAKEBUSEN</strong></a>
+<a class="wordmark top-brand" href="#home" aria-label="NAKEBUSEN — The Black Pearl — Grace, Grit, Glory"><small>GRACE · GRIT · GLORY</small><strong>NAKEBUSEN</strong><small class="top-brand-signature">The Black Pearl</small></a>
 <nav class="top-nav" aria-label="Primary navigation"><a href="#nakebusen">Services</a><a href="#practices">Practices</a><a href="#work">Work</a><a href="#about">About</a></nav>
-<div class="top-mid"><button class="call" id="call-nakebusen" type="button" aria-label="Call NAKEBUSEN" onclick="window.location.href='tel:+254719635415'">CALL NAKEBUSEN</button><small>Powered by WARENA</small></div>
+<div class="top-mid"><button class="call call-icon" id="call-nakebusen" type="button" aria-label="Call NAKEBUSEN" title="Call NAKEBUSEN" onclick="window.location.href='tel:+254719635415'"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.2 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.35 1.9.69 2.8a2 2 0 0 1-.45 2.11L8.08 9.92a16 16 0 0 0 6 6l1.29-1.27a2 2 0 0 1 2.11-.45c.9.34 1.84.57 2.8.69A2 2 0 0 1 22 16.92Z"/></svg></button><small>Powered by WARENA</small></div>
 <a class="wordmark top-right" href="#about"><strong class="mono">F3L0H</strong><small>@donfelohke · #HisGenjeness</small></a>
 </header>
 <main id="main">
