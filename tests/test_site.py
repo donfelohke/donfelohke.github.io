@@ -63,13 +63,14 @@ class SiteTests(unittest.TestCase):
 
     def test_dual_purpose_positioning_and_metadata(self):
         for phrase in ("F3L0H", "NAKEBUSEN", "GRACE · GRIT · GLORY", "#HisGenjeness",
-                       "Beautiful Roots.", "Sovereign Systems.",
+                       "Beautiful Roots.", "Considered Loc Care.",
+                       "NAKEBUSEN · LOCS · ELDORET, KENYA",
                        'property="og:title"', 'rel="canonical"'):
             self.assertIn(phrase, HTML)
-        self.assertIn("<title>F3L0H", HTML)
-        self.assertIn("NAKEBUSEN loc care", HTML)
-        self.assertIn("WARENA engineering", HTML)
-        self.assertIn("GENJE creative practice", HTML)
+        self.assertIn("<title>NAKEBUSEN", HTML)
+        self.assertIn("Specialist loc care in Eldoret", HTML)
+        self.assertIn("WARENA", HTML)
+        self.assertIn("GENJE", HTML)
         description = re.search(r'<meta name="description" content="([^"]+)"', HTML).group(1)
         self.assertLessEqual(len(description), 155)
 
@@ -162,12 +163,12 @@ class SiteTests(unittest.TestCase):
                          "IKAI-MIRROR-M1-ENGINEERING-VALIDATION-2026-11-18.md"):
             self.assertIn(filename, HTML)
 
-    def test_github_directory_distinguishes_owned_and_external_repositories(self):
+    def test_github_directory_contains_only_owned_repositories(self):
         urls = re.findall(r'href="https://github\.com/donfelohke/([^"/?#]+)"', HTML)
         owned = {"donfelohke.github.io", "NAKEBUSEN", "WARENA", "Genje",
                  "feloh-corpus", "Ikai", "Gallery"}
         self.assertTrue(owned.issubset(set(urls)))
-        self.assertIn("Founder profile", HTML)
+        self.assertIn('href="https://github.com/donfelohke"', HTML)
         self.assertNotIn("dwl", HTML.lower())
         self.assertNotIn("engstrand-config", HTML)
         self.assertIn("https://github.com/donfelohke/feloh-corpus/blob/main/docs/THE-LAND-BEFORE-KENYA-MASTER-SYNTHESIS-2026-12-11.md", HTML)
