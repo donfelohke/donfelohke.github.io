@@ -162,7 +162,7 @@ details p{padding:0 0 .7rem;color:var(--muted);font-size:.88rem;line-height:1.7}
 /* Customer journey and service FAQs */
 .service-process{margin-top:1.5rem;padding-top:1.35rem;border-top:1px solid rgba(210,221,208,.16)}
 .service-process>.eyebrow{margin-bottom:.9rem}
-.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.75rem}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem}
 .steps article{min-width:0;padding:1rem;border:1px solid rgba(190,204,191,.14);border-radius:.8rem;background:rgba(255,255,255,.025)}
 .steps article>span{display:block;margin-bottom:.45rem;color:var(--gold);font:700 .7rem ui-monospace,monospace;letter-spacing:.12em}
 .steps h3{margin-bottom:.35rem}
@@ -178,15 +178,6 @@ details p{padding:0 0 .7rem;color:var(--muted);font-size:.88rem;line-height:1.7}
 .faq-list details{margin:0;border-top:0;border-bottom:1px solid var(--line)}
 .faq-list summary{font-size:.9rem}
 .faq-list details p{padding:.1rem 0 .85rem}
-/* Repository directory */
-.repo-groups{display:grid;grid-template-columns:1fr;gap:1.5rem}
-.repo-group{padding-top:1rem;border-top:1px solid var(--line)}
-.repo-group h3{margin-bottom:.55rem;font-size:1rem}
-.repo-list{margin:0;padding:0;list-style:none}
-.repo-list li{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;padding:.55rem 0;border-top:1px solid rgba(48,59,51,.8)}
-.repo-list a{color:var(--jade);font-weight:700}
-.repo-list span{color:var(--muted);font-size:.78rem;text-align:right}
-
 /* Independent-work support and contact */
 .support-panel{padding:clamp(1.4rem,4vw,2.5rem);border:1px solid rgba(199,169,119,.38);border-radius:1.2rem;background:radial-gradient(ellipse at 100% 0%,rgba(199,169,119,.11),transparent 45%),linear-gradient(145deg,rgba(25,34,27,.98),rgba(13,19,15,.98));box-shadow:0 18px 55px rgba(0,0,0,.2),inset 0 1px rgba(255,255,255,.05)}
 .support-panel h2{margin:.5rem 0 .9rem}
@@ -221,7 +212,6 @@ footer{padding:2rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px so
   .practice .linkrow{grid-column:1/-1}
   .capabilities{grid-template-columns:1fr 1fr}
   .grid{grid-template-columns:1fr 1fr;gap:1rem}
-  .repo-groups{grid-template-columns:1fr 1fr;gap:2rem}
   .service{grid-template-columns:minmax(0,1fr) auto auto;align-items:center}
   .service a{grid-column:auto}
 }
@@ -244,7 +234,6 @@ footer{padding:2rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px so
   .section{padding:4rem 0;scroll-margin-top:6.8rem}
   .service{grid-template-columns:minmax(0,1fr) auto}
   .service a{grid-column:1/-1}
-  .repo-list li{align-items:flex-start}
   .steps{grid-template-columns:1fr 1fr}
   .faq-list{grid-template-columns:1fr}
   .dock{
@@ -300,9 +289,9 @@ footer{padding:2rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px so
 <a class="skip" href="#main">Skip to content</a>
 <header class="top" aria-label="Site identity and primary actions">
 <a class="wordmark top-brand" href="#home" aria-label="NAKEBUSEN — The Black Pearl — Grace, Grit, Glory"><small>GRACE · GRIT · GLORY</small><strong>NAKEBUSEN</strong><small class="top-brand-signature">The Black Pearl</small></a>
-<nav class="top-nav" aria-label="Primary navigation"><a href="#nakebusen">Services</a><a href="#practices">Practices</a><a href="#work">Work</a><a href="#support">Support</a><a href="#about">About</a></nav>
+<nav class="top-nav" aria-label="Primary navigation"><a href="#nakebusen">Services</a><a href="#practices">Practices</a><a href="#work">Work</a><a href="#contact">Contact</a></nav>
 <div class="top-mid"><button class="call call-icon" id="call-nakebusen" type="button" aria-label="Call NAKEBUSEN" title="Call NAKEBUSEN" onclick="window.location.href='tel:+254719635415'"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.2 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.35 1.9.69 2.8a2 2 0 0 1-.45 2.11L8.08 9.92a16 16 0 0 0 6 6l1.29-1.27a2 2 0 0 1 2.11-.45c.9.34 1.84.57 2.8.69A2 2 0 0 1 22 16.92Z"/></svg></button><small>Powered by WARENA</small></div>
-<a class="wordmark top-right" href="#about"><strong class="mono">F3L0H</strong><small>@donfelohke</small><small>#HisGenjeness</small></a>
+<a class="wordmark top-right" href="#practices"><strong class="mono">F3L0H</strong><small>@donfelohke</small><small>#HisGenjeness</small></a>
 </header>
 <main id="main">
 <section class="hero" id="home"><div class="wrap">
@@ -313,38 +302,35 @@ footer{padding:2rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px so
 <div class="hero-foot"><span>ROOTED · SOVEREIGN · OPEN</span><span>GRACE · GRIT · GLORY</span><span>NAKEBUSEN · WARENA · GENJE</span></div>
 </div></section>
 <section class="section" id="nakebusen"><div class="wrap"><div class="commercial">
-<p class="eyebrow">GRACE · NAKEBUSEN · ELDORET, KENYA</p><h2>Beautiful Roots.</h2><p class="intro">Considered loc care. Specialist maintenance, Sisterlocs reties and artificial loc installation. Clear prices, direct conversation and human-confirmed appointments.</p>
+<p class="eyebrow">NAKEBUSEN · SERVICES &amp; PRICING</p><h2>Loc care,<br>considered.</h2><p class="intro">Specialist maintenance, Sisterlocs reties and artificial loc installation in Eldoret. Clear prices, thoughtful craft and direct conversation.</p>
 <div class="service"><div><h3>Retouch &amp; Styling</h3><p>Maintenance and styling for existing locs.</p></div><span class="price">KES 700</span><a href="https://wa.me/254719635415?text=Hello%20NAKEBUSEN.%20I%20would%20like%20to%20enquire%20about%20Retouch%20%26%20Styling.">Enquire about retouch ↗</a></div>
 <div class="service"><div><h3>Sisterlocs Retie</h3><p>Retie maintenance for established Sisterlocs.</p></div><span class="price">KES 1,500</span><a href="https://wa.me/254719635415?text=Hello%20NAKEBUSEN.%20I%20would%20like%20to%20enquire%20about%20Sisterlocs%20Retie.">Enquire about retie ↗</a></div>
 <div class="service"><div><h3>Artificial Locs Installation</h3><p>Mid-back length; required materials included.</p></div><span class="price">KES 3,500</span><a href="https://wa.me/254719635415?text=Hello%20NAKEBUSEN.%20I%20would%20like%20to%20enquire%20about%20Artificial%20Locs%20Installation.">Enquire about installation ↗</a></div>
-<p class="fine">Additional work or non-standard lengths require a separate quote and your approval. Braiding is available on request; enquire for a quote. No enquiry or payment automatically reserves an appointment.</p>
+<p class="fine">Additional work or non-standard lengths are quoted separately and require your approval. Braiding is available on request.</p>
 <div class="service-process">
-<p class="eyebrow">THE CUSTOMER JOURNEY</p>
+<p class="eyebrow">HOW APPOINTMENTS WORK</p>
 <div class="steps">
-<article><span>01</span><h3>Discover</h3><p>Compare services, fixed prices and scope.</p></article>
-<article><span>02</span><h3>Enquire</h3><p>Tell NAKEBUSEN which service you are considering and what you need.</p></article>
-<article><span>03</span><h3>Agree</h3><p>A person confirms suitability, scope, availability, timing and total.</p></article>
-<article><span>04</span><h3>Confirm</h3><p>NAKEBUSEN confirms the appointment directly.</p></article>
+<article><span>01</span><h3>Enquire</h3><p>Tell us which service you need and briefly describe it.</p></article>
+<article><span>02</span><h3>Agree</h3><p>Confirm suitability, scope, availability, timing and total.</p></article>
+<article><span>03</span><h3>Confirm</h3><p>NAKEBUSEN confirms your appointment directly.</p></article>
 </div>
-<p class="booking-boundary"><strong>An enquiry is not a booking.</strong> Payment does not confirm an appointment; a person confirms the appointment separately.</p>
-<p class="enquiry-guidance"><strong>Make the first message useful.</strong> Name the service you are considering and briefly describe what you need. A photo is optional; enquiry photos are not publication consent.</p>
+<p class="booking-boundary"><strong>An enquiry is not a booking.</strong> Your appointment is confirmed by a person after the details are agreed.</p>
+<p class="enquiry-guidance">A photo is optional for an enquiry. Sharing one does not grant permission to publish it.</p>
 </div>
 <details class="faq-disclosure"><summary>Common questions · Tap to reveal</summary><div class="faq-list" aria-label="NAKEBUSEN service questions">
 <details><summary>Are the published prices fixed?</summary><p>Yes. KES 700, KES 1,500 and KES 3,500 are fixed for the listed service scopes. Additional work is explained and agreed separately.</p></details>
 <details><summary>What is included in Artificial Locs Installation?</summary><p>The KES 3,500 package covers a finished mid-back length and includes required installation materials. Longer lengths and non-standard specifications are separately agreed.</p></details>
-<details><summary>Is washing, detox or repair included?</summary><p>Do not assume an inclusion that is not stated in your agreed service scope.</p></details>
 <details><summary>Does a WhatsApp enquiry confirm an appointment?</summary><p>No. A person at NAKEBUSEN confirms suitability, scope, availability, timing and price directly with you.</p></details>
-<details><summary>Can I enquire about braiding or nail care?</summary><p>These are on-demand enquiries, not public headline services or public prices.</p></details>
+<details><summary>Can I enquire about braiding?</summary><p>Braiding is available on request and quoted separately.</p></details>
 <details><summary>Can I send a photo of my locs?</summary><p>A photo may be shared when useful for an enquiry. Sharing a photo is not permission to publish it; identifiable client images require separate, explicit permission.</p></details>
 </div></details>
 <div class="hero-actions"><a class="button primary" href="https://wa.me/254719635415?text=Hello%20NAKEBUSEN.%20I%20would%20like%20to%20enquire%20about%20loc%20care.">Enquire on WhatsApp ↗</a><a class="button" href="tel:+254719635415">Call NAKEBUSEN</a></div>
-<div class="split space-top"><div><h3>Visit</h3><p class="note">Beside King's Square · Kisumu Road · Eldoret Town, Uasin Gishu County, Kenya.</p><p class="note">Request the exact entrance when confirming your appointment. Lodwar is NAKEBUSEN's place of honour and provenance, not a second operating branch.</p></div><div><h3>Contact &amp; payment</h3><p class="note">Email: <a href="mailto:mela9ine@proton.me">mela9ine@proton.me</a></p><details><summary>NAKEBUSEN service payment guidance</summary><p>Service payment instructions are confirmed directly with NAKEBUSEN only after the service, scope and exact total are agreed. Do not assume the independent-works support route is a NAKEBUSEN service-payment channel. Verify the recipient and amount before authorising. Never share your M-PESA PIN or one-time code. Payment does not confirm an appointment; a person confirms it separately.</p></details></div></div>
+<div class="split space-top"><div><h3>Visit</h3><p class="note">Beside King's Square · Kisumu Road · Eldoret Town, Uasin Gishu County, Kenya. Exact entrance details are confirmed directly.</p></div><div><h3>Contact &amp; payment</h3><p class="note">Email: <a href="mailto:mela9ine@proton.me">mela9ine@proton.me</a></p><details><summary>Service payment guidance</summary><p>Payment instructions are shared after the service, scope and total are agreed. Verify the recipient and amount before authorising. Never share your M-PESA PIN or one-time code. Payment alone does not reserve an appointment.</p></details></div></div>
 </div></div></section>
-<section class="section" id="practices"><div class="wrap"><div class="section-head"><p class="eyebrow">Three practices · One research frontier</p><h2>Different disciplines.<br>Distinct purposes.</h2><p>FELOH is the author and connecting identity. Each practice has its own work, audience and authority.</p></div>
-<div class="practice"><div class="practice-top"><h3>GRACE — NAKEBUSEN</h3><span class="role">Beauty · Enterprise</span></div><p>A specialist loc-care practice built around dignity, craft, clarity and considered service. The commercial home for loc care and approved beauty experiences.</p><div class="linkrow"><a class="text-link" href="#nakebusen">Services &amp; enquiries ↗</a><a class="text-link" href="https://github.com/donfelohke/NAKEBUSEN">Enterprise repository ↗</a></div></div>
-<div class="practice"><div class="practice-top"><h3>GRIT — WARENA</h3><span class="role">Engineering · Digital systems</span></div><p>Libre-first computing, GNU/Linux, infrastructure, reproducible systems, local-first design and engineering research. WARENA powers digital foundations across the ecosystem.</p><div class="linkrow"><a class="text-link" href="#work">Selected engineering work ↓</a><a class="text-link" href="https://github.com/donfelohke/WARENA">WARENA on GitHub ↗</a></div></div>
-<div class="practice"><div class="practice-top"><h3>GLORY — GENJE</h3><span class="role">Creative · Sound · Movement</span></div><p>Genge-rooted music, Benga dialogue, movement, choreography, livecoding and creative technology. A practice for making, performing and exploring new forms of expression.</p><div class="linkrow"><a class="text-link" href="#work">Selected creative work ↓</a><a class="text-link" href="https://github.com/donfelohke/Genje">GENJE on GitHub ↗</a></div></div>
-<div class="practice"><div class="practice-top"><h3>RESEARCH — IKAI</h3><span class="role">Research · Local-first systems</span></div><p>IKAI is a research space for reflective computing, knowledge systems and locally grounded technology. Research status is stated plainly; proposals are not presented as released products.</p><div class="linkrow"><a class="text-link" href="https://github.com/donfelohke/Ikai">Inspect IKAI research ↗</a></div></div>
+<section class="section" id="practices"><div class="wrap"><div class="section-head"><p class="eyebrow">THE WIDER FELOH ECOSYSTEM</p><h2>Different disciplines.<br>Distinct purposes.</h2><p>F3L0H is the connecting founder identity. Grace is NAKEBUSEN; Grit is WARENA; Glory is GENJE. Only NAKEBUSEN transacts commercially.</p></div>
+<div class="practice"><div class="practice-top"><h3>GRIT — WARENA</h3><span class="role">Engineering · Digital systems</span></div><p>Libre-first computing, GNU/Linux, infrastructure and local-first systems. WARENA develops the engineering foundations.</p><div class="linkrow"><a class="text-link" href="#digital-creative">Capabilities ↓</a><a class="text-link" href="https://github.com/donfelohke/WARENA">WARENA on GitHub ↗</a></div></div>
+<div class="practice"><div class="practice-top"><h3>GLORY — GENJE</h3><span class="role">Creative · Sound · Movement</span></div><p>Genge-rooted sound, Benga dialogue, choreography, livecoding and creative technology.</p><div class="linkrow"><a class="text-link" href="#digital-creative">Capabilities ↓</a><a class="text-link" href="https://github.com/donfelohke/Genje">GENJE on GitHub ↗</a></div></div>
+<div class="practice"><div class="practice-top"><h3>IKAI — RESEARCH</h3><span class="role">Local-first · Knowledge systems</span></div><p>Research into reflective computing and locally grounded technology. Proposals are labelled as research, not released products.</p><div class="linkrow"><a class="text-link" href="https://github.com/donfelohke/Ikai">IKAI research ↗</a></div></div>
 </div></section>
 <section class="section" id="digital-creative"><div class="wrap"><div class="section-head"><p class="eyebrow">Digital · Engineering · Creative</p><h2>Build. Connect. Create.</h2><p>Explore the capabilities and practices behind WARENA and GENJE. These are areas for project discussion and collaboration, not instant checkout or automated bookings.</p></div><div class="capabilities"><article class="capability"><h3>Digital &amp; engineering · WARENA</h3><p>Linux &amp; systems administration · Networks &amp; connectivity · Servers &amp; infrastructure · Websites &amp; applications · Business systems &amp; automation · Backup &amp; recovery · Deployment &amp; maintenance · Technical consulting &amp; training.</p><a class="text-link" href="mailto:mela9ine@proton.me?subject=WARENA%20digital%20project%20enquiry">Discuss a digital project ↗</a><a class="text-link" href="https://github.com/donfelohke/WARENA">Inspect WARENA on GitHub ↗</a></article><article class="capability"><h3>Creative &amp; experience · GENJE</h3><p>Genge-rooted sound · Benga and electronic music research · Choreography &amp; movement · Livecoding · Creative technology · Performance concepts and collaborative making.</p><a class="text-link" href="mailto:mela9ine@proton.me?subject=GENJE%20creative%20collaboration">Discuss a creative collaboration ↗</a><a class="text-link" href="https://github.com/donfelohke/Genje">Explore GENJE on GitHub ↗</a></article></div><p class="note space-top">Engagement scope is discussed directly. No public rate card, availability claim or automated payment route is implied.</p></div></section>
 
@@ -355,28 +341,13 @@ footer{padding:2rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px so
 <article class="work-item"><p class="meta">GENJE · Creative systems research</p><h3>Movement Notation &amp; Interoperability</h3><p>A proposed validation protocol distinguishing choreography, notation, observation, sensing, animation and event timelines. No completed parser or benchmark is claimed.</p><a href="https://github.com/donfelohke/Genje/blob/main/docs/GENJE-MOVEMENT-NOTATION-AND-INTEROPERABILITY-VALIDATION-2026-11-24.md">Read the research record ↗</a></article>
 <article class="work-item"><p class="meta">IKAI · Research / work in progress</p><h3>Mirror M1 Engineering Validation</h3><p>A proposed local-first reflective-computing engineering plan. Physical reflection is primary; digital information is secondary; sensing is optional. Not a released product.</p><a href="https://github.com/donfelohke/Ikai/blob/main/docs/IKAI-MIRROR-M1-ENGINEERING-VALIDATION-2026-11-18.md">Read the research record ↗</a></article>
 </div></div></section>
-<section class="section" id="github"><div class="wrap"><div class="section-head"><p class="eyebrow">GitHub · Source · Project directory</p><h2>Follow the work<br>to its source.</h2><p>The website is the public front door. GitHub is where source, project history and contribution paths live. Repository presence alone does not imply a finished or released project.</p><p><a class="text-link" href="https://github.com/donfelohke">Explore @donfelohke on GitHub ↗</a></p></div>
-<div class="repo-groups">
-<div class="repo-group"><h3>Public platform &amp; practices</h3><ul class="repo-list">
-<li><a href="https://github.com/donfelohke/donfelohke.github.io">Public platform</a><span>This website</span></li>
-<li><a href="https://github.com/donfelohke/NAKEBUSEN">NAKEBUSEN</a><span>Loc-care enterprise</span></li>
-<li><a href="https://github.com/donfelohke/WARENA">WARENA</a><span>Engineering</span></li>
-<li><a href="https://github.com/donfelohke/Genje">GENJE</a><span>Creative practice</span></li>
-</ul></div>
-<div class="repo-group"><h3>Research &amp; shared ecosystem</h3><ul class="repo-list">
-<li><a href="https://github.com/donfelohke/feloh-corpus">FELOH Corpus</a><span>Governance &amp; evidence</span></li>
-<li><a href="https://github.com/donfelohke/Ikai">IKAI</a><span>Reflective-computing research</span></li>
-<li><a href="https://github.com/donfelohke/Gallery">Gallery</a><span>Asset governance</span></li>
-</ul></div>
-<div class="repo-group"><h3>Working principles</h3><p class="note">Libre-first · Local-first · Offline-capable · Reproducible · Evidence-led. Distinguish live implementations, prototypes, research, proposals and unknowns. Specialist repositories remain authoritative for their own work.</p></div>
-</div></div></section>
-<section class="section" id="about"><div class="wrap split"><div><p class="eyebrow">About the author</p><h2>F3L0H 🇰🇪</h2><p class="mono">#HisGenjeness</p><p class="space-top">Founder · CTO · Loctician · Creative Technologist</p></div><div><p class="eyebrow">The connecting idea</p><h3>ROOTED · SOVEREIGN · OPEN</h3><p class="note">Grace is NAKEBUSEN. Grit is WARENA. Glory is GENJE. FELOH connects the practices without collapsing their purposes.</p><p class="note space-top">ONLY NAKEBUSEN TRANSACTS COMMERCIALLY. WARENA provides engineering capability; GENJE is creative expression; IKAI is research.</p></div></div></section>
+<section class="section" id="github"><div class="wrap"><div class="contact-panel"><p class="eyebrow">SOURCE · OPEN WORK · CONTRIBUTION</p><h2>Inspect the work.</h2><p>Selected projects link to their specialist repositories. Browse the wider portfolio, source history and contribution paths on GitHub. Research status is labelled honestly.</p><a class="button secondary space-top" href="https://github.com/donfelohke">Explore @donfelohke on GitHub ↗</a></div></div></section>
+<section class="section" id="contact"><div class="wrap"><div class="contact-panel"><p class="eyebrow">CONTACT · COLLABORATION</p><h2>Start a conversation.</h2><p>For loc care, use NAKEBUSEN WhatsApp. For WARENA, GENJE, research or open-source collaboration, send an email.</p><div class="actions"><a class="button primary" href="https://wa.me/254719635415?text=Hello%20NAKEBUSEN.%20I%20would%20like%20to%20enquire%20about%20loc%20care.">NAKEBUSEN · WhatsApp ↗</a><a class="button secondary" href="mailto:mela9ine@proton.me?subject=F3L0H%20%E2%80%94%20Collaboration%20enquiry">Professional enquiry ↗</a></div></div></div></section>
 <section class="section" id="support"><div class="wrap"><div class="support-panel"><p class="eyebrow">Independent works · Voluntary support</p><h2>Support the work<br>behind the work.</h2><p>Independent support helps sustain work across WARENA engineering, GENJE creative practice and ongoing research. It is separate from NAKEBUSEN loc-care services and is not a service purchase, booking, investment or promise of a specific deliverable.</p><p class="support-boundary"><strong>Independent works support is voluntary.</strong> NAKEBUSEN service enquiries and payments remain a separate customer journey.</p><div class="support-actions"><a class="button primary" href="mailto:mela9ine@proton.me?subject=Independent%20Works%20Support">Ask about independent works ↗</a><a class="button secondary" href="https://github.com/donfelohke">Explore the work ↗</a></div><div class="support-payment"><details class="faq-disclosure"><summary>Payments &amp; Support · M-PESA details · Tap to reveal</summary><div class="faq-list"><p class="note">Use these details only when voluntarily supporting independent works:</p><div class="payment-facts"><div><span>Payment method</span><strong>M-PESA · Buy Goods</strong></div><div><span>Till number</span><strong>3511456</strong></div><div><span>Merchant name</span><strong>FELIX LWOVA</strong></div><div><span>Purpose</span><strong>Independent works</strong></div></div><p class="note">In M-PESA, choose <strong>Lipa na M-PESA → Buy Goods and Services</strong>, enter Till <strong>3511456</strong>, then check that the displayed merchant is exactly <strong>FELIX LWOVA</strong> before authorising. Enter only the amount you intend to contribute. If the Till or merchant display differs, stop and verify directly by email before proceeding.</p><p class="note">Never share your M-PESA PIN or one-time password. Keep your transaction confirmation for your own records. A contribution does not purchase a NAKEBUSEN service, reserve an appointment or create an automatic entitlement to a project deliverable.</p></div></details></div></div></div></section>
-<section class="section" id="contact"><div class="wrap"><div class="contact-panel"><p class="eyebrow">Start a conversation</p><h2>What brings you here?</h2><p>For loc care, contact NAKEBUSEN directly. For engineering, creative work, research or open-source collaboration, get in touch by email or explore the project sources.</p><div class="actions"><a class="button primary" href="https://wa.me/254719635415?text=Hello%20NAKEBUSEN.%20I%20would%20like%20to%20enquire%20about%20loc%20care.">NAKEBUSEN · WhatsApp ↗</a><a class="button" href="mailto:mela9ine@proton.me?subject=F3L0H%20%E2%80%94%20Collaboration%20enquiry">Professional enquiry ↗</a><a class="button" href="https://github.com/donfelohke">GitHub ↗</a></div></div></div></section>
 </main>
 <nav class="dock" aria-label="Mobile section navigation"><a href="#home">Home</a><a href="#nakebusen">Services</a><a href="#work">Work</a><a href="#contact">Contact</a></nav>
 <footer><div class="wrap"><div class="foot-top"><a class="wordmark" href="#home"><strong>F3L0H 🇰🇪</strong><small>#HisGenjeness</small></a><a class="wordmark align-right" href="#nakebusen"><strong>NAKEBUSEN</strong><small>Powered by WARENA</small></a></div>
-<nav class="foot-links" aria-label="Footer navigation"><a href="#nakebusen">Services</a><a href="#practices">Practices</a><a href="#digital-creative">Capabilities</a><a href="#work">Work</a><a href="#support">Support</a><a href="#github">GitHub</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<nav class="foot-links" aria-label="Footer navigation"><a href="#nakebusen">Services</a><a href="#practices">Practices</a><a href="#digital-creative">Capabilities</a><a href="#work">Work</a><a href="#github">GitHub</a><a href="#contact">Contact</a><a href="#support">Support</a></nav>
 <p class="footnote">GRACE · GRIT · GLORY</p><p class="footnote">NAKEBUSEN · WARENA POWERED</p><p class="footnote">LOCS · LINUX · LIVE · <a href="https://github.com/donfelohke/donfelohke.github.io/blob/main/LICENSE">GPL-3.0 source</a></p></div></footer>
 </body>
 </html>
