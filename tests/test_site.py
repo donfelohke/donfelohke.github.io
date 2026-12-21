@@ -170,7 +170,7 @@ class SiteTests(unittest.TestCase):
 
     def test_only_nakebusen_is_commercial_transaction_route(self):
         self.assertIn("Only NAKEBUSEN transacts commercially", HTML)
-        self.assertIn("not instant checkout or automated bookings", HTML)
+        self.assertIn("there is no instant checkout or automated booking", HTML)
         self.assertIn("No public rate card", HTML)
         self.assertNotIn("WARENA payment", HTML.lower())
         self.assertNotIn("GENJE checkout", HTML.lower())
@@ -192,7 +192,7 @@ class SiteTests(unittest.TestCase):
 
     def test_github_directory_is_a_single_portfolio_entry_point(self):
         self.assertIn('href="https://github.com/donfelohke"', HTML)
-        self.assertIn("Browse the wider portfolio, source history and contribution paths on GitHub", HTML)
+        self.assertIn("This site introduces the work; GitHub holds its source, history and contribution paths", HTML)
         self.assertIn("https://github.com/donfelohke/feloh-corpus/blob/main/docs/THE-LAND-BEFORE-KENYA-MASTER-SYNTHESIS-2026-12-11.md", HTML)
         self.assertNotIn("dwl", HTML.lower())
         self.assertNotIn("engstrand-config", HTML)
