@@ -77,7 +77,7 @@ class SiteTests(unittest.TestCase):
         self.assertLessEqual(len(description), 155)
 
     def test_local_business_structured_data_matches_published_services(self):
-        match = re.search(r'<script type="application/ld\\+json">(.*?)</script>', HTML, re.S)
+        match = re.search(r'<script type="application/ld\+json">(.*?)</script>', HTML, re.S)
         self.assertIsNotNone(match)
         data = json.loads(match.group(1))
         self.assertEqual("HairSalon", data["@type"])
@@ -230,8 +230,8 @@ class SiteTests(unittest.TestCase):
                        "googletagmanager", "google-analytics", "cdn.jsdelivr.net",
                        "unpkg.com", "<img", "<picture", "<video", "<canvas"):
             self.assertNotIn(phrase, lowered)
-        self.assertEqual(1, len(re.findall(r"<script\\b", lowered)))
-        self.assertNotRegex(lowered, r"<script(?! type=\"application/ld\\+json\")")
+        self.assertEqual(1, len(re.findall(r"<script\b", lowered)))
+        self.assertNotRegex(lowered, r"<script(?! type=\"application/ld\+json\")")
         self.assertNotRegex(HTML, r'\sstyle="')
 
     def test_no_bottom_dock_or_fake_booking_system(self):
