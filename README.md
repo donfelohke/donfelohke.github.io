@@ -118,3 +118,9 @@ Substantive changes use a feature branch and pull request. Do not bypass protect
 ## Portfolio operating guide
 
 [Scope, evidence and review boundaries](docs/PORTFOLIO-OPERATING-GUIDE.md).
+
+
+## Portfolio system and design research
+
+- [Public Website Design Research & Implementation Record](docs/PORTFOLIO-DESIGN-RESEARCH-AND-IMPLEMENTATION-2026-12-21.md) — the editorial art direction, motion and accessibility decisions for this iteration.
+- [FELOH Portfolio System & Public Presentation](https://github.com/donfelohke/donfelohke/blob/main/docs/PORTFOLIO-SYSTEM-AND-PUBLIC-PRESENTATION-2026-12-21.md) — canonical ownership, audience journeys, project maturity and evidence rules.

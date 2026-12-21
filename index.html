@@ -84,7 +84,22 @@ h3{font-size:1.18rem;line-height:1.3}
 .hero{position:relative;isolation:isolate;display:flex;align-items:center;min-height:min(900px,100svh);overflow:hidden;padding:10rem 0 6rem}
 .hero:before{content:"";position:absolute;z-index:-1;inset:12% -12% 4% 36%;pointer-events:none;filter:blur(8px);
   background:radial-gradient(ellipse at 60% 42%,rgba(153,181,153,.13),transparent 54%),radial-gradient(ellipse at 68% 48%,rgba(232,211,176,.055),transparent 70%)}
+
 .hero .wrap{position:relative}
+.hero-art{position:absolute;z-index:0;right:-1.5%;top:51%;width:min(39vw,31rem);aspect-ratio:1;transform:translateY(-50%);pointer-events:none;opacity:.92;isolation:isolate}
+.hero-art:before{content:"";position:absolute;inset:16%;border-radius:50%;background:radial-gradient(circle at 35% 28%,rgba(255,245,222,.9) 0,rgba(224,204,166,.62) 5%,rgba(87,111,89,.55) 17%,rgba(13,22,16,.96) 48%,#050806 72%);box-shadow:inset -1.4rem -1.8rem 3rem rgba(0,0,0,.7),0 0 5rem rgba(176,197,173,.12),0 0 1.5rem rgba(222,198,157,.16);border:1px solid rgba(241,225,198,.28);animation:pearl-breathe 8s ease-in-out infinite}
+.hero-art:after{content:"";position:absolute;inset:4%;border:1px solid rgba(226,211,182,.34);border-radius:50%;transform:rotate(-24deg) scaleY(.46);box-shadow:0 0 0 1.8rem rgba(226,211,182,.035),0 0 0 3.8rem rgba(169,197,175,.025);animation:pearl-orbit 32s linear infinite}
+.hero-art .orbit{position:absolute;inset:0;border:1px solid rgba(169,197,175,.22);border-radius:50%;transform:rotate(38deg) scaleY(.72)}
+.hero-art .orbit-two{inset:11%;border-color:rgba(240,223,195,.2);transform:rotate(-52deg) scaleY(.5)}
+.hero-art .art-mark{position:absolute;z-index:2;right:4%;bottom:13%;color:var(--pearl);font:700 .62rem/1.5 ui-monospace,monospace;letter-spacing:.2em;text-align:right;text-shadow:0 2px 12px #000}
+.hero-art .art-mark small{display:block;color:var(--muted);font:400 .52rem/1.5 ui-monospace,monospace;letter-spacing:.13em}
+.hero-art .art-index{position:absolute;left:3%;top:17%;color:var(--jade);font:600 .56rem ui-monospace,monospace;letter-spacing:.16em;writing-mode:vertical-rl}
+.hero .wrap>:not(.hero-art){position:relative;z-index:1}
+.hero h1{max-width:11ch}
+.hero .lead{max-width:43rem}
+@keyframes pearl-breathe{0%,100%{transform:scale(.985);filter:saturate(.9)}50%{transform:scale(1.025);filter:saturate(1.12)}}
+@keyframes pearl-orbit{to{transform:rotate(336deg) scaleY(.46)}}
+
 .eyebrow{color:var(--jade);font-size:.68rem;font-weight:800;letter-spacing:.17em;text-transform:uppercase}
 .hero .eyebrow{display:inline-flex;flex-wrap:wrap;gap:.45rem .9rem;padding:.55rem .8rem;border:1px solid rgba(166,194,173,.26);border-radius:999px;background:rgba(18,29,22,.52)}
 .hero .eyebrow span+span{color:var(--muted)}
@@ -244,6 +259,8 @@ footer{padding:2rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px so
   .call svg{width:18px;height:18px}
   .top-mid small{font-size:.5rem;letter-spacing:.08em}
   .hero{min-height:unset;padding:10rem 0 4.5rem}
+  .hero-art{width:18rem;right:-5.5rem;top:56%;opacity:.25}
+  .hero-art .art-mark,.hero-art .art-index{display:none}
   .hero h1{max-width:11ch;font-size:clamp(3.4rem,13vw,6.4rem)}
   .hero .lead{font-size:1.04rem}
   .hero-foot{gap:.55rem 1rem;margin-top:2.3rem;font-size:.6rem}
@@ -282,6 +299,7 @@ footer{padding:2rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px so
   .service:hover{padding-inline:.75rem;background:rgba(255,255,255,.025)}
 }
 @media(prefers-reduced-motion:reduce){
+  .hero-art:before,.hero-art:after{animation:none!important}
   html{scroll-behavior:auto}
   *,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}
 }
@@ -311,6 +329,7 @@ footer{padding:2rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px so
 </header>
 <main id="main">
 <section class="hero" id="home"><div class="wrap">
+<div class="hero-art" aria-hidden="true"><span class="orbit orbit-one"></span><span class="orbit orbit-two"></span><span class="art-mark">NAKEBUSEN<small>THE BLACK PEARL</small></span><span class="art-index">01 / LOC CARE</span></div>
 <p class="eyebrow hero-signature"><span>NAKEBUSEN · LOCS · ELDORET, KENYA</span><span>F3L0H 🇰🇪 · GENJE ZA WARENA</span></p>
 <h1>Beautiful Roots.<br><span>Considered Loc Care.</span></h1>
 <p class="lead">NAKEBUSEN is a loc-care specialist in Eldoret, Kenya. Thoughtful maintenance, Sisterlocs reties and artificial loc installation — with clear prices and human-confirmed appointments.</p>
@@ -357,7 +376,7 @@ footer{padding:2rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px so
 <article class="work-item"><p class="meta">GENJE · Creative systems research</p><h3>Movement Notation &amp; Interoperability</h3><p>A proposed validation protocol distinguishing choreography, notation, observation, sensing, animation and event timelines. No completed parser or benchmark is claimed.</p><a href="https://github.com/donfelohke/Genje/blob/main/docs/GENJE-MOVEMENT-NOTATION-AND-INTEROPERABILITY-VALIDATION-2026-11-24.md">Read the research record ↗</a></article>
 <article class="work-item"><p class="meta">IKAI · Research / work in progress</p><h3>Mirror M1 · Research plan</h3><p>A proposed local-first reflective-computing engineering plan. Physical reflection is primary; digital information is secondary; sensing is optional. Not a released product.</p><a href="https://github.com/donfelohke/Ikai/blob/main/docs/IKAI-MIRROR-M1-ENGINEERING-VALIDATION-2026-11-18.md">Read the research record ↗</a></article>
 </div></div></section>
-<section class="section" id="github"><div class="wrap"><div class="section-head"><p class="eyebrow">SOURCE · OPEN WORK · CONTRIBUTION</p><h2>Follow the work<br>to its source.</h2><p>The website is the public front door. GitHub is where source, project history and contribution paths live. Repository presence alone does not imply a finished or released project.</p><a class="button secondary space-top" href="https://github.com/donfelohke">Explore @donfelohke on GitHub ↗</a></div>
+<section class="section" id="github"><div class="wrap"><div class="section-head"><p class="eyebrow">SOURCE · OPEN WORK · CONTRIBUTION</p><h2>Follow the work<br>to its source.</h2><p>The website is the public front door. Browse the wider portfolio, source history and contribution paths on GitHub. Repository presence alone does not imply a finished or released project.</p><a class="button secondary space-top" href="https://github.com/donfelohke">Explore @donfelohke on GitHub ↗</a></div>
 <div class="source-directory" aria-label="Public platform and research ecosystem">
 <details><summary>Public platform &amp; practices <span class="source-status">Tap to reveal</span></summary><div class="source-list">
 <article class="source-entry"><strong>This website</strong><p>Public front door · NAKEBUSEN and the wider FELOH ecosystem.</p><a href="https://donfelohke.github.io/">Open website ↗</a></article>
@@ -368,7 +387,8 @@ footer{padding:2rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px so
 <details><summary>Research &amp; shared ecosystem <span class="source-status">Tap to reveal</span></summary><div class="source-list">
 <article class="source-entry"><strong>FELOH Corpus</strong><p>Governance &amp; evidence · Shared source of record and cross-project navigation.</p><a href="https://github.com/donfelohke/feloh-corpus">Source repository ↗</a></article>
 <article class="source-entry"><strong>IKAI</strong><p>Reflective-computing research · Research / work in progress, not a released product.</p><a href="https://github.com/donfelohke/Ikai">Research repository ↗</a><span class="source-status">Research · Work in progress</span></article>
-<article class="source-entry"><strong>Gallery</strong><p>Asset governance · Curated visual records and asset provenance.</p><span class="source-status">Governance area · Repository link not yet published here</span></article>
+<article class="source-entry"><strong>Gallery</strong><p>Asset governance · Rights, consent, provenance and publication approval.</p><a href="https://github.com/donfelohke/Gallery">Governance repository ↗</a></article>
+<article class="source-entry"><strong>F3L0H profile</strong><p>Founder identity · Practice map and portfolio index.</p><a href="https://github.com/donfelohke/donfelohke">Profile README ↗</a></article>
 </div></details>
 </div></div></section>
 <section class="section" id="contact"><div class="wrap"><div class="contact-panel"><p class="eyebrow">CONTACT · COLLABORATION</p><h2>Start a conversation.</h2><p>For loc care, use NAKEBUSEN WhatsApp. For WARENA, GENJE, research or open-source collaboration, send an email.</p><div class="actions"><a class="button primary" href="https://wa.me/254719635415?text=Hello%20NAKEBUSEN.%20I%20would%20like%20to%20enquire%20about%20loc%20care.">NAKEBUSEN · WhatsApp ↗</a><a class="button secondary" href="mailto:mela9ine@proton.me?subject=F3L0H%20%E2%80%94%20Collaboration%20enquiry">Professional enquiry ↗</a></div></div></div></section>

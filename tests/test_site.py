@@ -226,6 +226,15 @@ class SiteTests(unittest.TestCase):
             if href.startswith("http"):
                 self.assertTrue(href.startswith("https://"), href)
 
+    def test_hero_art_and_complete_portfolio_destinations(self):
+        self.assertIn('class="hero-art" aria-hidden="true"', HTML)
+        self.assertIn("@keyframes pearl-breathe", HTML)
+        self.assertIn("@keyframes pearl-orbit", HTML)
+        self.assertIn(".hero-art:before,.hero-art:after{animation:none!important}", HTML)
+        self.assertIn('href="https://github.com/donfelohke/Gallery"', HTML)
+        self.assertIn('href="https://github.com/donfelohke/donfelohke"', HTML)
+        self.assertNotIn("Governance area · Repository link not yet published", HTML)
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
