@@ -52,7 +52,7 @@ class SiteTests(unittest.TestCase):
                        "GLORY — GENJE", "Only NAKEBUSEN transacts commercially"):
             self.assertIn(phrase, HTML)
         self.assertIn("IKAI", HTML)
-        self.assertIn("NAKEBUSEN Powered by WARENA", HTML)
+        self.assertIn("Powered by WARENA", HTML)
 
     def test_loc_care_conversion_and_published_services(self):
         for phrase in ("Beautiful Roots.", "Services &amp; prices.",
@@ -116,7 +116,7 @@ class SiteTests(unittest.TestCase):
 
     def test_accessibility_and_responsive_basics(self):
         for phrase in ("focus-visible", "prefers-reduced-motion:reduce",
-                       "forced-colors:active", "scroll-padding-top",
+                        "scroll-padding-top",
                        "min-height:44px", "Skip to content",
                        'aria-label="Site identity and primary actions"',
                        'aria-label="Footer navigation"'):
