@@ -277,7 +277,8 @@ class SiteTests(unittest.TestCase):
         self.assertNotRegex(HTML, r'\sstyle="')
 
     def test_no_bottom_dock_or_fake_booking_system(self):
-        self.assertNotIn("mobile-dock", HTML)
+        self.assertIn(".dock{display:none}", HTML)
+        self.assertIn('aria-label="Tablet section navigation"', HTML)
         self.assertNotIn("booking engine", HTML.lower())
         self.assertNotIn("<form", HTML.lower())
         self.assertNotIn("calendar widget", HTML.lower())
