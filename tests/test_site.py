@@ -47,7 +47,7 @@ class SiteTests(unittest.TestCase):
                 self.assertIn(href[1:], self.parser.ids, href)
 
     def test_top_bar_identity_is_three_line_stack(self):
-        identity = '<a class="wordmark top-right" href="#about"><strong class="mono">F3L0H</strong><small>@donfelohke</small><small>#HisGenjeness</small></a>'
+        identity = '<a class="wordmark top-right" href="#practices"><strong class="mono">F3L0H</strong><small>@donfelohke</small><small>#HisGenjeness</small></a>'
         self.assertIn(identity, HTML)
         self.assertNotIn('@donfelohke · #HisGenjeness', HTML)
         self.assertIn('GRACE · GRIT · GLORY', HTML)
@@ -81,27 +81,27 @@ class SiteTests(unittest.TestCase):
 
     def test_two_distinct_user_journeys(self):
         for anchor in ("home", "practices", "nakebusen", "digital-creative",
-                       "work", "github", "about", "contact"):
+                       "work", "github", "contact", "support"):
             self.assertIn(f'id="{anchor}"', HTML)
         self.assertIn('href="#nakebusen"', HTML)
         self.assertIn('href="#work"', HTML)
         self.assertIn("Enquire on WhatsApp", HTML)
         self.assertIn("Work you can inspect.", HTML)
-        self.assertIn("ONLY NAKEBUSEN TRANSACTS", HTML)
+        self.assertIn("Only NAKEBUSEN transacts commercially", HTML)
 
     def test_customer_journey_and_service_faq(self):
-        for phrase in ("THE CUSTOMER JOURNEY", "Discover", "Enquire", "Agree", "Confirm",
+        for phrase in ("HOW APPOINTMENTS WORK", "Enquire", "Agree", "Confirm",
                        "An enquiry is not a booking.", "Are the published prices fixed?",
                        "Does a WhatsApp enquiry confirm an appointment?",
                        "Can I send a photo of my locs?"):
             self.assertIn(phrase, HTML)
-        self.assertEqual(4, HTML.count('<article><span>0'))
+        self.assertEqual(3, HTML.count('<article><span>0'))
         self.assertIn('class="faq-list"', HTML)
 
     def test_three_practices_and_brand_boundaries(self):
-        for phrase in ("GRACE — NAKEBUSEN", "GRIT — WARENA", "GLORY — GENJE",
+        for phrase in ("GRIT — WARENA", "GLORY — GENJE", "IKAI — RESEARCH",
                        "ROOTED · SOVEREIGN · OPEN", "GRACE · GRIT · GLORY",
-                       "FELOH is the author and connecting identity"):
+                       "F3L0H is the connecting founder identity"):
             self.assertIn(phrase, HTML)
         for repo in ("https://github.com/donfelohke/NAKEBUSEN",
                      "https://github.com/donfelohke/WARENA",
@@ -128,7 +128,7 @@ class SiteTests(unittest.TestCase):
         self.assertIn('href="https://wa.me/254719635415', HTML)
         self.assertIn("Enquire on WhatsApp", HTML)
         self.assertIn("human-confirmed appointments", HTML)
-        self.assertIn("No enquiry or payment automatically reserves an appointment", HTML)
+        self.assertIn("Your appointment is confirmed by a person", HTML)
 
     def test_digital_and_creative_capabilities_are_visible(self):
         for phrase in ("Digital · Engineering · Creative", "Build. Connect. Create.",
@@ -151,7 +151,7 @@ class SiteTests(unittest.TestCase):
     def test_selected_research_records_are_source_linked_and_caveated(self):
         for phrase in ("The Land Before Kenya", "XR &amp; Spatial Computing",
                        "Movement Notation &amp; Interoperability",
-                       "Mirror M1 Engineering Validation",
+                       "Mirror M1 — Research plan",
                        "Not a completed or singular history",
                        "No device qualification or deployment is claimed",
                        "No completed parser or benchmark is claimed",
@@ -172,12 +172,12 @@ class SiteTests(unittest.TestCase):
         self.assertNotIn("dwl", HTML.lower())
         self.assertNotIn("engstrand-config", HTML)
         self.assertIn("https://github.com/donfelohke/feloh-corpus/blob/main/docs/THE-LAND-BEFORE-KENYA-MASTER-SYNTHESIS-2026-12-11.md", HTML)
-        self.assertIn("Repository presence alone does not imply a finished or released project", HTML)
+        self.assertIn("Browse the wider portfolio, source history and contribution paths on GitHub", HTML)
 
     def test_service_payment_is_separate_from_independent_works_support(self):
-        self.assertIn("NAKEBUSEN service payment guidance", HTML)
-        self.assertIn("Do not assume the independent-works support route is a NAKEBUSEN service-payment channel", HTML)
-        self.assertIn("Payment does not confirm an appointment", HTML)
+        self.assertIn("Service payment guidance", HTML)
+        self.assertIn("Payment alone does not reserve an appointment", HTML)
+        self.assertIn("Independent works · Voluntary support", HTML)
 
     def test_independent_works_support_payment_details_are_owner_confirmed(self):
         for phrase in ("Independent works · Voluntary support",
@@ -193,11 +193,10 @@ class SiteTests(unittest.TestCase):
 
     def test_location_and_contact_are_accurate(self):
         for phrase in ("Beside King's Square", "Kisumu Road", "Eldoret Town",
-                       "Uasin Gishu County", "Request the exact entrance",
-                       "Lodwar is NAKEBUSEN's place of honour and provenance",
+                       "Uasin Gishu County", "Exact entrance details are confirmed directly",
                        "mela9ine@proton.me", "+254719635415"):
             self.assertIn(phrase, HTML)
-        self.assertNotIn("Lodwar branch", HTML.lower())
+        self.assertNotIn("Lodwar", HTML)
 
     def test_accessibility_and_responsive_behaviour(self):
         for phrase in ("focus-visible", "prefers-reduced-motion:reduce",
