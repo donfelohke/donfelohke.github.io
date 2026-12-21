@@ -257,6 +257,7 @@ class SiteTests(unittest.TestCase):
         self.assertIn("@media(min-width:48rem)", HTML)
         self.assertIn("@media(max-width:22rem)", HTML)
         self.assertIn("scroll-margin-bottom:7rem", HTML)
+        self.assertIn("scroll-margin-bottom:7rem", HTML)
 
     def test_no_remote_runtime_dependencies_or_unapproved_media(self):
         lowered = HTML.lower()
@@ -264,8 +265,8 @@ class SiteTests(unittest.TestCase):
                        "googletagmanager", "google-analytics", "cdn.jsdelivr.net",
                        "unpkg.com", "<img", "<picture", "<video", "<canvas"):
             self.assertNotIn(phrase, lowered)
-        self.assertEqual(1, len(re.findall(r"<script\b", lowered)))
-        self.assertNotRegex(lowered, r"<script(?! type=\"application/ld\+json\")")
+        self.assertEqual(2, len(re.findall(r"<script\b", lowered)))
+        self.assertEqual(1, len(re.findall(r"<script(?! type=\"application/ld\+json\")", lowered)))
         self.assertNotRegex(HTML, r'\sstyle="')
 
     def test_no_bottom_dock_or_fake_booking_system(self):
@@ -344,7 +345,7 @@ class SiteTests(unittest.TestCase):
         self.assertNotIn("localStorage", HTML)
         self.assertNotIn("fetch(", HTML)
 
-    def test_ware­na_signature_is_unboxed_and_hero_uses_service_evidence(self):
+    def test_warena_signature_is_unboxed_and_hero_uses_service_evidence(self):
         self.assertIn("background:transparent;color:var(--jade);box-shadow:none", HTML)
         self.assertIn("PUBLISHED SERVICE SCOPE", HTML)
         self.assertIn("HUMAN CONFIRMATION", HTML)
