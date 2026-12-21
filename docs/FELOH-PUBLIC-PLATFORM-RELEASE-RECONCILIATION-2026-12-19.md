@@ -71,3 +71,8 @@ Source tests and static validation are not substitutes for these human and brows
 A live fetch of [https://donfelohke.github.io/](https://donfelohke.github.io/) after the merge still returned the previous published homepage, not the merged source. The live response still showed the older multi-item navigation, the older hero copy, the customer-journey label “Care”, and the previous M-PESA Buy Goods Till / merchant instructions. This means the repository is updated but the public deployment has not yet caught up.
 
 **Operational note:** the currently served page and the updated source now agree on the owner-confirmed Till and merchant values. The rest of the page remains behind the merged source until deployment catches up.
+
+
+## Superseding correction — 21 December 2026
+
+The payment separation described in this historical release record has since been clarified by the owner. The merchant, Till and instructions are confirmed for **Independent Works — Payments & Support**, not as the NAKEBUSEN service-payment route. The confirmed details are M-PESA → Lipa na M-PESA → Buy Goods and Services → Till **3511456**, merchant display name **FELIX LWOVA**. The public homepage and current governance now publish this as voluntary independent-works support, separate from NAKEBUSEN service transactions. See [the current support policy](INDEPENDENT-WORKS-PAYMENTS-AND-SUPPORT-2026-12-21.md). Historical statements above describe the earlier release state and are superseded where they conflict with this correction.
