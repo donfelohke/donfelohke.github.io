@@ -206,10 +206,20 @@ class SiteTests(unittest.TestCase):
     def test_service_payment_is_separate_from_independent_works_support(self):
         self.assertIn("Service payment guidance", HTML)
         self.assertIn("Payment alone does not reserve an appointment", HTML)
-        self.assertNotIn("3511456", HTML)
-        self.assertNotIn("FELIX LWOVA", HTML)
-        self.assertNotIn('id="support"', HTML)
-        self.assertNotIn("Independent works · Voluntary support", HTML)
+        self.assertIn("service-payment instructions", HTML)
+        self.assertIn("Independent works support is voluntary", HTML)
+        self.assertIn("not a service purchase, booking, investment", HTML)
+
+    def test_independent_works_support_payment_details_are_owner_confirmed(self):
+        for phrase in ("INDEPENDENT WORKS · VOLUNTARY SUPPORT",
+                       "Payments &amp; Support · M-PESA details · Tap to reveal",
+                       "Till number", "3511456", "Merchant name", "FELIX LWOVA",
+                       "Lipa na M-PESA", "Buy Goods and Services",
+                       "Never share your M-PESA PIN",
+                       "does not purchase a NAKEBUSEN service"):
+            self.assertIn(phrase, HTML)
+        self.assertIn('id="support"', HTML)
+        self.assertIn('href="#support"', HTML)
 
     def test_home_visits_are_not_advertised_as_a_public_service(self):
         self.assertNotIn("home visit", HTML.lower())
