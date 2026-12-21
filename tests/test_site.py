@@ -96,7 +96,7 @@ class SiteTests(unittest.TestCase):
         self.assertIn("THE BLACK PEARL · NAKEBUSEN", HTML)
         self.assertIn("Locs are personal expression.", HTML)
         self.assertIn("DIGNITY · CRAFT · CLARITY · CONSISTENCY · INTEGRITY", HTML)
-        loc_section = HTML.split('id="locs"', 1)[1].split('id="visit"', 1)[0]
+        loc_section = HTML.split('id="locs"', 1)[1].split('id="nakebusen"', 1)[0]
         self.assertNotIn("Retouch &amp; Styling", loc_section)
         self.assertNotIn("Sisterlocs Retie", loc_section)
         self.assertNotIn("Artificial Locs", loc_section)
@@ -288,6 +288,27 @@ class SiteTests(unittest.TestCase):
         self.assertIn('href="https://github.com/donfelohke/donfelohke"', HTML)
         self.assertNotIn("Governance area · Repository link not yet published", HTML)
 
+
+    def test_editorial_conversion_hierarchy_and_single_price_source(self):
+        order = ("home", "locs", "nakebusen", "visit", "practices", "work")
+        positions = [HTML.index(f'id="{anchor}"') for anchor in order]
+        self.assertEqual(positions, sorted(positions))
+        self.assertIn("Three clearly scoped services", HTML)
+        self.assertIn("Maintenance &amp; styling for established locs", HTML)
+        self.assertEqual(1, HTML.count("KES 700"))
+        self.assertEqual(1, HTML.count("KES 1,500"))
+        self.assertEqual(1, HTML.count("KES 3,500"))
+        self.assertIn("01 / ESTABLISHED LOCS", HTML)
+        self.assertIn("02 / SISTERLOCKS", HTML)
+        self.assertIn("03 / NEW INSTALLATION", HTML)
+
+    def test_pages_build_uses_one_canonical_text_only_document(self):
+        workflow = (ROOT / ".github" / "workflows" / "pages.yml").read_text(encoding="utf-8")
+        self.assertIn("cp index.html _site/index.html", workflow)
+        self.assertNotIn("cp assets/css/site.css", workflow)
+        self.assertFalse((ROOT / "assets" / "css" / "site.css").exists())
+        self.assertNotIn('<link rel="stylesheet"', HTML)
+        self.assertEqual(1, HTML.count("<style>"))
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
