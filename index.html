@@ -450,6 +450,22 @@ html{scroll-padding-bottom:5rem}
 .top .top-actions{display:grid;grid-template-columns:44px 44px;gap:.4rem;justify-content:center;align-items:center}
 .top .top-actions .call,.top .top-actions .language-toggle{width:44px;height:44px;min-width:44px;min-height:44px;justify-self:center;align-self:center;margin:0}
 .top .top-mid .power-badge{align-self:center;text-align:center}
+
+/* Centre the utility stack on the panel axis, independent of identity widths. */
+.top{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);grid-template-rows:auto;align-items:center}
+.top .top-brand{grid-column:1;grid-row:1;justify-self:start}
+.top .top-mid{grid-column:2;grid-row:1;justify-self:center;align-items:center}
+.top .top-right-group{grid-column:3;grid-row:1;justify-self:end}
+.top .top-actions{display:grid;grid-template-columns:repeat(2,44px);gap:.5rem;justify-content:center;align-items:center}
+.top .top-actions .call,.top .top-actions .language-toggle{width:44px;height:44px;min-width:44px;min-height:44px;margin:0}
+.top .top-mid .power-badge{align-self:center;text-align:center}
+/* On narrow screens preserve readable identities and a centred utility row. */
+@media(max-width:36rem){
+  .top{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto auto;gap:.3rem .5rem}
+  .top .top-brand{grid-column:1;grid-row:1}
+  .top .top-right-group{grid-column:2;grid-row:1}
+  .top .top-mid{grid-column:1/-1;grid-row:2;justify-self:center}
+}
 </style>
 <script type="application/ld+json">
 {
