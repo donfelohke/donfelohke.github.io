@@ -49,7 +49,7 @@ Trends are art-direction options, not standards. Adopt only those that improve c
 
 - Keep identity, primary navigation, call action, founder identity and language control as separate floating elements.
 - Provide an English / Kiswahili toggle for the customer-facing loc-care journey. Update the document language and control state; do not persist the choice or call remote services. Founder research / portfolio sections and independent-support payment instructions remain explicitly identified as English until translated and reviewed.
-- Use a compact mobile dock; keep tap targets at least 44 CSS pixels.
+- Use the compact five-link dock on mobile and tablet widths below 60rem; keep navigation and control tap targets at least 44 CSS pixels.
 - Preserve visible keyboard focus, skip navigation, semantic headings, native disclosure controls and reduced-motion behaviour. Add scroll clearance above and below fixed navigation so keyboard focus and anchor targets are not obscured.
 - Keep the WARENA signature unboxed: no black pill or dark rectangle behind white lettering. Use the existing jade/ivory palette and text treatment.
 - The hero should show evidence of the offer: published service scope and human appointment confirmation, not abstract values slogans. Keep actual prices authoritative in the service section only.
