@@ -340,17 +340,22 @@ class SiteTests(unittest.TestCase):
 
 
 
-    def test_bilingual_customer_journey_toggle_is_local_and_accessible(self):
-        self.assertIn('<html lang="en">', HTML)
+    def test_bilingual_page_toggle_is_complete_local_and_accessible(self):
+        self.assertIn('<html lang="en-KE">', HTML)
         self.assertIn('class="language-toggle"', HTML)
         self.assertIn('aria-pressed="false"', HTML)
-        self.assertGreaterEqual(HTML.count("data-sw="), 80)
-        self.assertIn('page.lang = language', HTML)
+        self.assertGreaterEqual(HTML.count("data-sw="), 150)
+        self.assertIn('page.lang = language === "sw" ? "sw-KE" : "en-KE"', HTML)
         self.assertIn('toggle.setAttribute("aria-pressed", String(language === "sw"))', HTML)
         self.assertIn('node.textContent = language === "sw" ? node.dataset.sw : node.dataset.en;', HTML)
-        self.assertIn('lang="en"', HTML.split('id="practices"', 1)[1].split(">", 1)[0])
-        self.assertIn('lang="en"', HTML.split('class="support-payment"', 1)[1].split(">", 1)[0])
-        self.assertNotIn("localStorage", HTML)
+        self.assertIn('window.localStorage.getItem("nakebusen-language")', HTML)
+        self.assertIn('window.localStorage.setItem("nakebusen-language", language)', HTML)
+        self.assertNotIn('id="practices" lang="en"', HTML)
+        self.assertNotIn('id="digital-creative" lang="en"', HTML)
+        self.assertNotIn('id="work" lang="en"', HTML)
+        self.assertNotIn('id="github" lang="en"', HTML)
+        self.assertNotIn('class="support-payment" lang="en"', HTML)
+        self.assertIn('data-sw-aria-label=', HTML)
         self.assertNotIn("fetch(", HTML)
 
     def test_warena_signature_is_unboxed_and_hero_uses_service_evidence(self):
