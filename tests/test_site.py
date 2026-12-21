@@ -312,5 +312,19 @@ class SiteTests(unittest.TestCase):
         self.assertNotIn('<link rel="stylesheet"', HTML)
         self.assertEqual(1, HTML.count("<style>"))
 
+    def test_show_dont_tell_proof_points_are_visible_and_specific(self):
+        section = HTML.split('id="locs"', 1)[1].split('id="nakebusen"', 1)[0]
+        self.assertIn("See the price first.", section)
+        self.assertIn("Agree the work.", section)
+        self.assertIn("A person confirms.", section)
+        self.assertIn("No surprise additions to the agreed scope.", section)
+        self.assertIn("A WhatsApp enquiry is not a booking.", section)
+
+    def test_founder_portfolio_is_not_misrepresented_as_loc_client_work(self):
+        work = HTML.split('id="work"', 1)[1].split('id="github"', 1)[0]
+        self.assertIn("not loc-care client examples", work)
+        self.assertIn("Work you can inspect.", work)
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
