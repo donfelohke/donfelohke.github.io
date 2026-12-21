@@ -25,6 +25,25 @@
   <link rel="stylesheet" href="/assets/css/home-revamp.css">
   <title>FELOH — GENJE ZA WARENA | The Pursuit of Greatness</title>
   <link rel="stylesheet" href="/assets/css/editorial-rebuild.css">
+  <style>
+    .directory-home{background:#f2eee3;color:#182a21;padding:clamp(2rem,6vw,6rem) max(1.2rem,5vw);border-bottom:1px solid #b5b7a7}
+    .directory-wrap{max-width:1200px;margin:auto}
+    .directory-head{display:grid;grid-template-columns:1fr 1fr;column-gap:2rem;align-items:end}
+    .directory-label,.directory-motto,.directory-num,.directory-foot{font:600 .75rem/1.5 ui-monospace,monospace;letter-spacing:.12em}
+    .directory-label{grid-column:1/-1;margin:0 0 1rem;color:#435d4b}
+    .directory-head h1{grid-row:span 2;font:500 clamp(4.5rem,11vw,10rem)/.83 Georgia,serif;letter-spacing:-.075em;margin:0;color:#182a21}
+    .directory-head h1 span{color:#a35335}
+    .directory-motto{color:#80452e;margin:0 0 .6rem}
+    .directory-intro{font-size:clamp(1rem,2vw,1.3rem);line-height:1.5;max-width:32rem;margin:0}
+    .directory-routes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:#a8afa1;border:1px solid #a8afa1;margin-top:2.5rem}
+    .directory-routes a{position:relative;display:flex;flex-direction:column;gap:.5rem;padding:1.25rem 2rem 1.25rem 1rem;background:#e5e5d7;color:#182a21;text-decoration:none;min-height:8rem}
+    .directory-routes a:hover,.directory-routes a:focus-visible{background:#233e30;color:#fff;outline:2px solid #a35335;outline-offset:-2px}
+    .directory-routes strong{font-size:clamp(1.1rem,2vw,1.6rem);letter-spacing:-.03em}
+    .directory-arrow{position:absolute;right:.7rem;top:1rem}
+    .directory-foot{display:flex;justify-content:space-between;gap:1rem;margin-top:1.3rem;flex-wrap:wrap}
+    .directory-foot a{color:#254b35;text-decoration:underline}
+    @media(max-width:700px){.directory-head{display:block}.directory-head h1{margin-bottom:1.5rem}.directory-routes{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:1.5rem}.directory-routes a{padding:.85rem 1.5rem .85rem .75rem;min-height:6.5rem}.directory-home{padding-top:2rem;padding-bottom:2rem}}
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -44,17 +63,21 @@
     </header>
 
     <main id="main">
-      <section class="hero editorial-hero" id="home" aria-labelledby="hero-title">
-        <div class="hero-inner">
-          <p class="eyebrow">F3L0H / KENYA</p>
-          <h1 id="hero-title">GENJE ZA<br>WARENA<span class="hero-period">.</span></h1>
-          <p class="hero-lead">The pursuit of greatness.</p>
-          <p class="hero-position">Loc care, engineering and creative expression.</p>
-          <div class="hero-actions">
-            <a class="button button-light" href="#loc-services">Explore loc care ↓</a>
-            <a class="text-link text-link-light" href="#practices">Explore the work ↓</a>
+      <section class="directory-home" id="home" aria-labelledby="directory-title">
+        <div class="directory-wrap">
+          <div class="directory-head">
+            <p class="directory-label">F3L0H / KENYA</p>
+            <h1 id="directory-title">Work &amp;<br>practice<span>.</span></h1>
+            <p class="directory-motto">GENJE ZA WARENA</p>
+            <p class="directory-intro">Loc care, independent digital systems and creative research. Choose a practice to explore.</p>
           </div>
-          <p class="hero-signature">GRACE · GRIT · GLORY</p>
+          <nav class="directory-routes" aria-label="Explore practices">
+            <a href="#nakebusen"><span class="directory-num">01 / GRACE</span><strong>NAKEBUSEN</strong><span>Loc care · Eldoret</span><span class="directory-arrow" aria-hidden="true">↗</span></a>
+            <a href="#warena"><span class="directory-num">02 / GRIT</span><strong>WARENA</strong><span>Technology &amp; engineering</span><span class="directory-arrow" aria-hidden="true">↗</span></a>
+            <a href="#genje"><span class="directory-num">03 / GLORY</span><strong>GENJE</strong><span>Creative expression</span><span class="directory-arrow" aria-hidden="true">↗</span></a>
+            <a href="#ikai"><span class="directory-num">04 / RESEARCH</span><strong>IKAI</strong><span>Research &amp; inquiry</span><span class="directory-arrow" aria-hidden="true">↗</span></a>
+          </nav>
+          <div class="directory-foot"><span>ROOTED · SOVEREIGN · OPEN</span><a href="#about">About F3L0H ↓</a></div>
         </div>
       </section>
 
