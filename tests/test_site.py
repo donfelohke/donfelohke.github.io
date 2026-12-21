@@ -59,6 +59,11 @@ class SiteTests(unittest.TestCase):
         description = re.search(r'<meta name="description" content="([^"]+)"', HTML).group(1)
         self.assertLessEqual(len(description), 155)
 
+    def test_loc_conversion_precedes_portfolio_discovery(self):
+        order = ("home", "nakebusen", "practices", "digital-creative", "work", "github")
+        positions = [HTML.index(f'id="{anchor}"') for anchor in order]
+        self.assertEqual(positions, sorted(positions))
+
     def test_two_distinct_user_journeys(self):
         for anchor in ("home", "practices", "nakebusen", "digital-creative",
                        "work", "github", "about", "contact"):
