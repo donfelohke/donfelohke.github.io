@@ -46,6 +46,21 @@ class SiteTests(unittest.TestCase):
             if href.startswith("#"):
                 self.assertIn(href[1:], self.parser.ids, href)
 
+    def test_top_bar_identity_is_three_line_stack(self):
+        identity = '<a class="wordmark top-right" href="#about"><strong class="mono">F3L0H</strong><small>@donfelohke</small><small>#HisGenjeness</small></a>'
+        self.assertIn(identity, HTML)
+        self.assertNotIn('@donfelohke · #HisGenjeness', HTML)
+        self.assertIn('GRACE · GRIT · GLORY', HTML)
+        self.assertIn('The Black Pearl', HTML)
+        self.assertIn('class="call call-icon" id="call-nakebusen"', HTML)
+
+    def test_stylesheet_is_one_coherent_system(self):
+        self.assertEqual(1, HTML.count('<style>'))
+        self.assertEqual(1, HTML.count(':root{'))
+        self.assertIn('grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)', HTML)
+        self.assertIn('@media(prefers-reduced-motion:reduce)', HTML)
+        self.assertIn('@media(forced-colors:active)', HTML)
+
     def test_dual_purpose_positioning_and_metadata(self):
         for phrase in ("F3L0H", "NAKEBUSEN", "GRACE · GRIT · GLORY", "#HisGenjeness",
                        "Beautiful Roots.", "Sovereign Systems.",
