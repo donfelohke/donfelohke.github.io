@@ -139,6 +139,9 @@ a{text-decoration-thickness:1px}
  transition:background .25s ease,border-color .25s ease,box-shadow .25s ease;
 }
 .wordmark strong{letter-spacing:.09em}
+.top-brand{gap:.2rem;align-items:flex-start}
+.top-brand small{font-size:.57rem;line-height:1.15;letter-spacing:.17em;color:var(--pearl);font-weight:750;white-space:nowrap}
+.top-brand strong{font-size:clamp(1rem,2.8vw,1.38rem);line-height:1.05;letter-spacing:.095em}
 .wordmark small,.top small{color:#c4c8be}
 .top-nav{gap:clamp(.7rem,1.8vw,1.65rem)}
 .top-nav a{position:relative;font-size:.75rem;letter-spacing:.035em}
@@ -270,6 +273,9 @@ footer{
  .call{min-height:44px;padding:.35rem .65rem;font-size:.64rem;letter-spacing:.025em}
  .top small{font-size:.52rem;letter-spacing:.08em}
  .wordmark strong{font-size:clamp(.72rem,3vw,.94rem)}
+ .top-brand{gap:.16rem}
+ .top-brand small{font-size:.48rem;letter-spacing:.12em}
+ .top-brand strong{font-size:clamp(.78rem,3.2vw,1rem)}
  .wordmark small{font-size:.54rem}
  .hero{min-height:82svh;padding-top:9.5rem;padding-bottom:4.5rem}
  .hero h1{font-size:clamp(3.7rem,14vw,6rem);max-width:10ch}
@@ -303,7 +309,7 @@ footer{
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top" aria-label="Site identity and primary actions">
-<a class="wordmark" href="#home"><strong>NAKEBUSEN</strong><small>The Black Pearl</small></a>
+<a class="wordmark top-brand" href="#home" aria-label="NAKEBUSEN — Grace, Grit, Glory"><small>GRACE · GRIT · GLORY</small><strong>NAKEBUSEN</strong></a>
 <nav class="top-nav" aria-label="Primary navigation"><a href="#nakebusen">Services</a><a href="#practices">Practices</a><a href="#work">Work</a><a href="#about">About</a></nav>
 <div class="top-mid"><button class="call" id="call-nakebusen" type="button" aria-label="Call NAKEBUSEN" onclick="window.location.href='tel:+254719635415'">CALL NAKEBUSEN</button><small>Powered by WARENA</small></div>
 <a class="wordmark top-right" href="#about"><strong class="mono">F3L0H</strong><small>@donfelohke · #HisGenjeness</small></a>
