@@ -26,7 +26,7 @@ Header → Hero → Choose path → Locs → Digital → About → Connect → F
 - No “best / guaranteed / number one” without evidence  
 - Enquiry ≠ booking  
 - IKAI = WIP  
-- No braiding as advertised service  
+- Braiding is on-demand only; do not advertise it as a standard front-page service.  
 
 ## Visual tokens
 
