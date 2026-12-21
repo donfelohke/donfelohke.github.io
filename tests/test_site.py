@@ -168,11 +168,9 @@ class SiteTests(unittest.TestCase):
                  "feloh-corpus", "Ikai", "Gallery"}
         self.assertTrue(owned.issubset(set(urls)))
         self.assertIn("Founder profile", HTML)
-        self.assertIn("https://github.com/engstrand-config/dwl-guile", HTML)
-        self.assertIn("https://github.com/engstrand-config/home-service-dwl-guile", HTML)
-        self.assertIn("not portfolio-owned", HTML)
-        self.assertNotIn("https://github.com/donfelohke/dwl-guile", HTML)
-        self.assertNotIn("https://github.com/donfelohke/home-service-dwl-guile", HTML)
+        self.assertNotIn("dwl", HTML.lower())
+        self.assertNotIn("engstrand-config", HTML)
+        self.assertIn("https://github.com/donfelohke/feloh-corpus/blob/main/docs/THE-LAND-BEFORE-KENYA-MASTER-SYNTHESIS-2026-12-11.md", HTML)
         self.assertIn("Repository presence alone does not imply a finished or released project", HTML)
 
     def test_service_payment_is_separate_from_independent_works_support(self):
