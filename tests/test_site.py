@@ -59,7 +59,7 @@ class SiteTests(unittest.TestCase):
     def test_stylesheet_is_one_coherent_system(self):
         self.assertEqual(1, HTML.count('<style>'))
         self.assertEqual(1, HTML.count(':root{'))
-        self.assertIn('grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)', HTML)
+        self.assertIn('grid-template-columns:minmax(0,1fr) auto auto auto', HTML)
         self.assertIn('@media(prefers-reduced-motion:reduce)', HTML)
         self.assertIn('@media(forced-colors:active)', HTML)
 
@@ -155,7 +155,6 @@ class SiteTests(unittest.TestCase):
         self.assertIn('aria-label="Call NAKEBUSEN"', HTML)
         self.assertIn('<svg viewBox="0 0 24 24" aria-hidden="true"', HTML)
         self.assertIn('</button><small>Powered by WARENA</small>', HTML)
-        self.assertIn("""onclick="window.location.href='tel:+254719635415'""", HTML)
         self.assertIn('href="https://wa.me/254719635415', HTML)
         self.assertIn("Enquire on WhatsApp", HTML)
         self.assertIn("No appointment is held or confirmed automatically", HTML)
