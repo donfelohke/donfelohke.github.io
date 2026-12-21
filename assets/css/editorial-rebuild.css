@@ -1,0 +1,30 @@
+/* Homepage editorial rebuild: readable hierarchy and compact service discovery. */
+:root{--home-ink:#151713;--home-paper:#eee9db;--home-forest:#243d2d;--home-ochre:#c6a66d}
+.hero.editorial-hero{background:var(--home-ink);padding:clamp(2rem,5vw,5rem) max(5vw,1rem);border-bottom:0}
+.hero.editorial-hero::before{display:none}
+.editorial-hero .hero-inner{max-width:80rem;border:0;padding:0;display:block}
+.editorial-hero h1{font-family:Georgia,'Times New Roman',serif;font-weight:500;font-size:clamp(4rem,10vw,9rem);line-height:.85;letter-spacing:-.065em;color:var(--home-paper);margin:1rem 0}
+.editorial-hero .hero-lead{font-size:clamp(1.2rem,2.5vw,2rem);letter-spacing:-.02em;color:var(--home-paper);text-transform:none;margin:.8rem 0}
+.editorial-hero .hero-position{font-size:1.05rem;line-height:1.5;color:#d5d3c7;margin:.5rem 0;max-width:32rem}
+.editorial-hero .hero-signature{font:500 .72rem/1.5 monospace;letter-spacing:.15em;color:var(--home-ochre);margin:1.4rem 0 0}
+.editorial-hero .hero-actions .button{background:var(--home-paper);color:var(--home-forest);border-radius:4px;text-transform:none}
+.editorial-hero .hero-actions .text-link{text-transform:none;color:var(--home-paper)}
+.section.nakebusen{background:var(--home-paper);color:var(--home-ink)}
+.nakebusen .section-heading h2{color:var(--home-forest)}
+.nakebusen .section-heading{margin-bottom:1rem}
+.nakebusen .service-fit-note{display:none}
+.nakebusen .scope-note{margin:1rem 0;font-size:.9rem}
+.nakebusen .service-list{gap:.65rem}
+.nakebusen .service-row{border-radius:6px}
+.section-heading h2{letter-spacing:-.045em}
+@media(min-width:850px){
+ .editorial-hero .hero-inner::after{content:"F3L0H / 01";position:absolute;right:0;top:0;color:var(--home-ochre);font:500 .8rem monospace;letter-spacing:.14em}
+ .editorial-hero .hero-inner{padding-left:2rem;border-left:2px solid var(--home-ochre)}
+}
+@media(max-width:600px){
+ .hero.editorial-hero{padding:1.5rem 1rem}
+ .editorial-hero h1{font-size:clamp(3.5rem,15vw,5.5rem);margin:.7rem 0}
+ .editorial-hero .hero-actions{margin:.8rem 0}
+ .editorial-hero .hero-signature{margin:.7rem 0 0}
+ .editorial-hero .hero-position{font-size:1rem}
+}
