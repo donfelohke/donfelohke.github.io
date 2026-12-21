@@ -87,7 +87,7 @@ Apply these principles:
 | Sisterlocs Retie | KES 1,500 |
 | Artificial Locs Installation | KES 3,500 |
 
-No braiding or shaving. Do not invent hours, availability, home visits, credentials, testimonials, warranties, guarantees, service inclusions or compliance status. Additional work, materials and scope changes are discussed and agreed before work begins.
+Braiding is available on demand only and is not a standard front-page service. No shaving. Do not invent hours, availability, home visits, credentials, testimonials, warranties, guarantees, service inclusions or compliance status. Additional work, materials and scope changes are discussed and agreed before work begins.
 
 ## 8. Editorial recommendations
 
