@@ -72,7 +72,7 @@ class SiteTests(unittest.TestCase):
                        "KES 1,500", "KES 3,500", "Mid-back length",
                        "required materials included"):
             self.assertIn(phrase, HTML)
-        self.assertNotRegex(HTML, r"(?i)KES\\s*[0-9,]+\\+")
+        self.assertNotRegex(HTML, r"(?i)KES\s*[0-9,]+\+")
         self.assertNotIn("starting at", HTML.lower())
 
     def test_contact_location_and_human_booking_safeguards(self):
@@ -83,7 +83,7 @@ class SiteTests(unittest.TestCase):
                        "wa.me/254719635415", "A person confirms your appointment",
                        "does not reserve a time"):
             self.assertIn(phrase, HTML)
-        self.assertNotIn("Lodwar branch", HTML.lower())
+        self.assertNotIn("lodwar branch", HTML.lower())
 
     def test_manual_payment_safeguards(self):
         for phrase in ("Buy Goods Till", "3511456", "FELIX LWOVA",
@@ -100,7 +100,8 @@ class SiteTests(unittest.TestCase):
         self.assertIn('href="#services"', HTML)
         self.assertIn('href="#visit"', HTML)
         self.assertIn('href="#about"', HTML)
-        self.assertNotRegex(HTML, r'<nav[^>]*class="dock"[^>]*>[^<]*<a[^>]*href="tel:')
+        dock = HTML.split('<nav class="dock"', 1)[1].split("</nav>", 1)[0]
+        self.assertNotIn("tel:", dock)
 
     def test_accessibility_responsive_and_reduced_motion(self):
         for phrase in ("focus-visible", "prefers-reduced-motion:no-preference",
