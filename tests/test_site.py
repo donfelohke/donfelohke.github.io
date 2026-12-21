@@ -136,7 +136,7 @@ class SiteTests(unittest.TestCase):
             self.assertIn(filename, HTML)
 
     def test_github_directory_distinguishes_owned_and_external_repositories(self):
-        urls = re.findall(r'href="https://github\\.com/donfelohke/([^"/?#]+)"', HTML)
+        urls = re.findall(r'href="https://github\.com/donfelohke/([^"/?#]+)"', HTML)
         owned = {"donfelohke.github.io", "NAKEBUSEN", "WARENA", "Genje",
                  "feloh-corpus", "Ikai", "Gallery"}
         self.assertTrue(owned.issubset(set(urls)))
