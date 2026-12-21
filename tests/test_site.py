@@ -69,8 +69,8 @@ class SiteTests(unittest.TestCase):
                        "NAKEBUSEN · LOCS · ELDORET, KENYA",
                        'property="og:title"', 'rel="canonical"'):
             self.assertIn(phrase, HTML)
-        self.assertIn("<title>Loc Care in Eldoret, Kenya | NAKEBUSEN</title>", HTML)
-        self.assertIn("NAKEBUSEN offers loc care in Eldoret", HTML)
+        self.assertIn("<title>NAKEBUSEN | Loc Care, Eldoret Kenya</title>", HTML)
+        self.assertIn("NAKEBUSEN is an Eldoret loc-care practice", HTML)
         self.assertIn("WARENA", HTML)
         self.assertIn("GENJE", HTML)
         description = re.search(r'<meta name="description" content="([^"]+)"', HTML).group(1)
@@ -90,6 +90,15 @@ class SiteTests(unittest.TestCase):
             [(offer["itemOffered"]["name"], offer["price"]) for offer in offers],
         )
         self.assertTrue(all(offer["priceCurrency"] == "KES" for offer in offers))
+
+    def test_loc_practice_and_services_are_distinct(self):
+        self.assertIn('id="locs"', HTML)
+        self.assertIn("Locs are the focus.", HTML)
+        self.assertIn("not a catch-all salon menu", HTML)
+        self.assertIn("id=\"nakebusen\"", HTML)
+        self.assertIn("SERVICES · SCOPE &amp; PRICING", HTML)
+        self.assertIn("Choose your", HTML)
+        self.assertLess(HTML.index('id="locs"'), HTML.index('id="nakebusen"'))
 
     def test_loc_conversion_precedes_portfolio_discovery(self):
         order = ("home", "nakebusen", "practices", "digital-creative", "work", "github")
@@ -118,7 +127,7 @@ class SiteTests(unittest.TestCase):
     def test_three_practices_and_brand_boundaries(self):
         for phrase in ("GRIT — WARENA", "GLORY — GENJE", "IKAI — RESEARCH",
                        "ROOTED · SOVEREIGN · OPEN", "GRACE · GRIT · GLORY",
-                       "F3L0H is the connecting founder identity",
+                       "F3L0H connects the work",
                        "Only NAKEBUSEN transacts commercially"):
             self.assertIn(phrase, HTML)
         for repo in ("https://github.com/donfelohke/WARENA",
@@ -130,7 +139,7 @@ class SiteTests(unittest.TestCase):
         for phrase in ("Beautiful Roots.", "Retouch &amp; Styling", "Sisterlocs Retie",
                        "Artificial Locs Installation", "KES 700", "KES 1,500",
                        "KES 3,500", "Mid-back length", "required materials included",
-                       "Braiding is available on request"):
+                       "Braiding is a separate on-request service"):
             self.assertIn(phrase, HTML)
         self.assertEqual(3, HTML.count('<div class="service">'))
         self.assertNotRegex(HTML, r"(?i)KES\s*[0-9,]+\+")
@@ -145,8 +154,8 @@ class SiteTests(unittest.TestCase):
         self.assertIn("""onclick="window.location.href='tel:+254719635415'""", HTML)
         self.assertIn('href="https://wa.me/254719635415', HTML)
         self.assertIn("Enquire on WhatsApp", HTML)
-        self.assertIn("human-confirmed appointments", HTML)
-        self.assertIn("Your appointment is confirmed by a person", HTML)
+        self.assertIn("No appointment is held or confirmed automatically", HTML)
+        self.assertIn("A person at NAKEBUSEN confirms it", HTML)
 
     def test_digital_and_creative_capabilities_are_visible(self):
         for phrase in ("Digital · Engineering · Creative", "Build. Connect. Create.",
