@@ -17,8 +17,8 @@ The authenticated GitHub inventory contains ten public repositories:
 6. [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) — ROOT loc-care practice and sole commercial interface.
 7. [Gallery](https://github.com/donfelohke/Gallery) — supporting asset provenance, rights, consent and approval.
 8. [donfelohke](https://github.com/donfelohke/donfelohke) — public profile and portfolio navigation.
-9. [dwl-guile](https://github.com/donfelohke/dwl-guile) — supporting Wayland/Guile compositor fork.
-10. [home-service-dwl-guile](https://github.com/donfelohke/home-service-dwl-guile) — supporting Guix Home service fork.
+9. [dwl-guile](https://github.com/engstrand-config/dwl-guile) — external fork of djpohly/dwl; not FELOH-owned.
+10. [home-service-dwl-guile](https://github.com/engstrand-config/home-service-dwl-guile) — external Guix Home integration; not FELOH-owned.
 
 The inventory returned ten repositories at this review. No new repository was created. The profile README links the website, six principal portfolio destinations and both supporting Guile repositories.
 
@@ -81,3 +81,8 @@ The founder reconfirmed that the first two published prices are fixed figures, n
 ## Verification status
 
 This record documents repository inspection and the intended source changes. Automated tests, GitHub Actions, Pages deployment, live browser inspection, keyboard review and assistive-technology review must be checked independently. A merged commit or passing source test is not a substitute for those separate forms of evidence.
+
+
+## Repository ownership correction — 21 December 2026
+
+A current authenticated GitHub inventory for @donfelohke returns **eight repositories**, not ten. The earlier ten-entry directory incorrectly attributed two external repositories to this account. Both names resolve under [engstrand-config](https://github.com/engstrand-config): [dwl-guile](https://github.com/engstrand-config/dwl-guile), a fork of djpohly/dwl, and [home-service-dwl-guile](https://github.com/engstrand-config/home-service-dwl-guile), an independently maintained repository. Neither is owned by @donfelohke. Treat the old ten-entry list as a historical research-scope inventory, not an authenticated ownership list. See the [repository ownership and dependency audit](https://github.com/donfelohke/feloh-corpus/blob/main/docs/REPOSITORY-OWNERSHIP-AND-DEPENDENCY-AUDIT-2026-12-21.md).

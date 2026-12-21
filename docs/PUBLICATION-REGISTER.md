@@ -16,7 +16,7 @@
 | GENJE-01 | Sound, movement and code | GENJE | Creative-practice source repository | [GENJE](https://github.com/donfelohke/Genje) | Linked source repository; not a publication claim | — |
 | IKAI-WIP | Reflective computing research | IKAI | Work in progress | [IKAI](https://github.com/donfelohke/Ikai) | Research status only | — |
 | WAR-SMS | Sovereign Movement Systems | WARENA | Research | [WARENA](https://github.com/donfelohke/WARENA) | Not yet a curated publication | — |
-| WAR-DWL | dwl-guile / home-service | WARENA | Engineering research / forks | GitHub source repositories | Engineering source only | — |
+| WAR-DWL | dwl-guile / home-service | WARENA | External engineering references; not portfolio-owned | [engstrand-config/dwl-guile](https://github.com/engstrand-config/dwl-guile) · [engstrand-config/home-service-dwl-guile](https://github.com/engstrand-config/home-service-dwl-guile) | Link only; no ownership or implementation claim | 2026-12-21 |
 
 ## Publication controls
 

@@ -54,3 +54,8 @@ No repository is created, renamed, archived or deleted by this integration.
 - Independently verify the M-PESA merchant display before accepting any payment; do not treat source text as merchant verification.
 
 Source tests and CI do not replace these manual checks.
+
+
+## Repository ownership correction — 21 December 2026
+
+A current authenticated GitHub inventory for @donfelohke returns **eight repositories**, not ten. The earlier ten-entry directory incorrectly attributed two external repositories to this account. Both names resolve under [engstrand-config](https://github.com/engstrand-config): [dwl-guile](https://github.com/engstrand-config/dwl-guile), a fork of djpohly/dwl, and [home-service-dwl-guile](https://github.com/engstrand-config/home-service-dwl-guile), an independently maintained repository. Neither is owned by @donfelohke. Treat the old ten-entry list as a historical research-scope inventory, not an authenticated ownership list. See the [repository ownership and dependency audit](https://github.com/donfelohke/feloh-corpus/blob/main/docs/REPOSITORY-OWNERSHIP-AND-DEPENDENCY-AUDIT-2026-12-21.md).

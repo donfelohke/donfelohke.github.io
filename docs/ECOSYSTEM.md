@@ -19,7 +19,7 @@ The three practices are distinct. FELOH connects them without becoming a fourth 
 - **IKAI:** reflective-computing research / work in progress; not a released product.
 - **Gallery:** asset provenance, rights, consent, attribution, integrity and publication approval; not a public image CDN.
 
-## Ten-repository public directory
+## Eight-repository owned portfolio
 
 | Repository | Role | Practice / domain |
 |---|---|---|
@@ -31,10 +31,17 @@ The three practices are distinct. FELOH connects them without becoming a fourth 
 | [feloh-corpus](https://github.com/donfelohke/feloh-corpus) | Shared identity and governance | Corpus |
 | [Ikai](https://github.com/donfelohke/Ikai) | Reflective-computing research | Research |
 | [Gallery](https://github.com/donfelohke/Gallery) | Asset governance and publication approval | Governance |
-| [dwl-guile](https://github.com/donfelohke/dwl-guile) | Supporting compositor engineering | WARENA |
-| [home-service-dwl-guile](https://github.com/donfelohke/home-service-dwl-guile) | Supporting GNU Guix Home integration | WARENA |
 
-This is the ten-repository inventory recorded in the FELOH ecosystem register. It is a role map, not a claim that all entries are independent products or deployed projects. Each specialist repository remains authoritative for its own details.
+This is the authenticated eight-repository @donfelohke portfolio inventory as checked on 21 December 2026. Repository presence does not imply release maturity. Each specialist repository remains authoritative for its own details.
+
+## External engineering references
+
+The following repositories are relevant technical references in WARENA research. They are **not owned by @donfelohke** and are not part of the eight-repository portfolio:
+
+- [engstrand-config/dwl-guile](https://github.com/engstrand-config/dwl-guile) — an externally maintained fork of [djpohly/dwl](https://github.com/djpohly/dwl).
+- [engstrand-config/home-service-dwl-guile](https://github.com/engstrand-config/home-service-dwl-guile) — an independently maintained Guix Home integration repository.
+
+Do not describe either repository as a FELOH-owned fork, assign its commits or pull requests to @donfelohke, or count it as an owned portfolio repository.
 
 ## Public and source-of-truth boundaries
 

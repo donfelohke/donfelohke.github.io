@@ -137,3 +137,8 @@ The FELOH Corpus ecosystem map currently describes this website as NAKEBUSEN-fir
 ## 10. Release boundary
 
 This record documents the implemented feature-branch state. It is not proof of merge or deployment. The protected `main` branch must be updated through the repository's review process. Do not bypass protection, force-push, merge or deploy without the required review and explicit authorization.
+
+
+## Repository ownership correction — 21 December 2026
+
+A current authenticated GitHub inventory for @donfelohke returns **eight repositories**, not ten. The earlier ten-entry directory incorrectly attributed two external repositories to this account. Both names resolve under [engstrand-config](https://github.com/engstrand-config): [dwl-guile](https://github.com/engstrand-config/dwl-guile), a fork of djpohly/dwl, and [home-service-dwl-guile](https://github.com/engstrand-config/home-service-dwl-guile), an independently maintained repository. Neither is owned by @donfelohke. Treat the old ten-entry list as a historical research-scope inventory, not an authenticated ownership list. See the [repository ownership and dependency audit](https://github.com/donfelohke/feloh-corpus/blob/main/docs/REPOSITORY-OWNERSHIP-AND-DEPENDENCY-AUDIT-2026-12-21.md).
