@@ -82,7 +82,7 @@ Semantic landmarks, one H1, skip link, logical headings, visible focus, responsi
 A passing test is not proof of deployment. Pages artifact creation, manual deployment authorization, deployment result and post-deployment inspection are separate evidence stages.
 
 
-## Navigation model — floating identity / footer-led discovery
+## Navigation model — independent floating controls and mobile dock
 
 The navigation uses separate, independently legible controls rather than one oversized universal bar:
 
