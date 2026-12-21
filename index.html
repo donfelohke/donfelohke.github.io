@@ -65,7 +65,11 @@ h3{font-size:1.18rem;line-height:1.3}
 .top-brand>small:first-child{color:var(--pearl);font-size:.59rem;font-weight:800;letter-spacing:.16em;white-space:nowrap}
 .top-brand strong{font-size:clamp(1rem,2.7vw,1.38rem)}
 .top-brand .top-brand-signature{color:var(--muted);font-family:Georgia,"Times New Roman",serif;font-size:.78rem;font-style:italic;letter-spacing:.025em}
+.primary-nav{position:relative;min-width:0}
+.primary-nav>summary{display:none;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:.45rem .65rem;border:1px solid var(--line);border-radius:.7rem;color:var(--pearl);font-size:.72rem;font-weight:700;cursor:pointer;list-style:none;white-space:nowrap}
+.primary-nav>summary::-webkit-details-marker{display:none}
 .top-nav{display:flex;align-items:center;gap:.45rem}
+.primary-nav:not([open])>.top-nav{display:flex}
 .top-nav a{position:relative;display:inline-flex;align-items:center;min-height:44px;padding:.45rem .68rem;border:0;border-radius:0;background:transparent;box-shadow:none;color:var(--muted);font-size:.76rem;font-weight:700;text-decoration:none;white-space:nowrap;transition:color .18s ease}
 .top-nav a::after{content:"";position:absolute;right:.68rem;bottom:.35rem;left:.68rem;height:1px;background:var(--jade);transform:scaleX(0);transform-origin:left;transition:transform .18s ease}
 .top-nav a:hover,.top-nav a:focus-visible{color:var(--pearl)}
@@ -272,7 +276,16 @@ footer{padding:2rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px so
 }
 @media(max-width:60rem){
   body{padding-bottom:7rem}
-  .top-nav{display:none}
+  .primary-nav>summary{display:flex}
+  .primary-nav:not([open])>.top-nav{display:none}
+  .primary-nav[open]>.top-nav{
+    position:absolute;top:calc(100% + .55rem);left:0;z-index:2;
+    display:flex;flex-direction:column;align-items:stretch;gap:.15rem;
+    width:min(14rem,calc(100vw - 2rem));padding:.45rem;
+    border:1px solid var(--line);border-radius:.85rem;background:var(--surface);
+    box-shadow:0 14px 34px rgba(0,0,0,.42)
+  }
+  .primary-nav .top-nav a{min-height:44px;padding:.65rem .75rem}
   .mobile-enquiry{
     position:fixed;z-index:40;left:50%;transform:translateX(-50%);
     bottom:max(.65rem,env(safe-area-inset-bottom));width:min(calc(100% - 2rem),24rem);
@@ -285,7 +298,7 @@ footer{padding:2rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px so
   footer{padding-bottom:7rem}
 }
 @media(max-width:47.99rem){
-  .top{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:.35rem;padding:0}
+  .top{grid-template-columns:minmax(0,1fr) auto auto auto;gap:.35rem;padding:0}
   .top-brand>small:first-child{font-size:.52rem;letter-spacing:.12em}
   .top-brand strong{font-size:clamp(.78rem,3.4vw,1rem)}
   .top-brand .top-brand-signature{font-size:.69rem}
@@ -315,7 +328,7 @@ footer{padding:2rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px so
   .foot-links{grid-template-columns:1fr 1fr;gap:1.1rem 1rem}
 }
 @media(min-width:48rem) and (max-width:60rem){
-  .top{grid-template-columns:minmax(0,1fr) auto auto;gap:.45rem}
+  .top{grid-template-columns:minmax(0,1fr) auto auto auto;gap:.45rem}
 }
 @media(max-width:22rem){
   .top{width:calc(100% - .65rem);padding:0;gap:.2rem}
@@ -405,7 +418,7 @@ footer{padding:2rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px so
 <a class="skip" href="#main" data-sw="Ruka hadi kwenye maudhui">Skip to content</a>
 <header class="top" aria-label="Site identity and primary actions" data-sw-aria-label="Utambulisho wa tovuti na vitendo vikuu">
 <a class="wordmark top-brand" href="#home" aria-label="NAKEBUSEN — The Black Pearl — Grace, Grit, Glory" data-sw-aria-label="NAKEBUSEN — The Black Pearl — Grace, Grit, Glory"><small>GRACE · GRIT · GLORY</small><strong>NAKEBUSEN</strong><small class="top-brand-signature">The Black Pearl</small></a>
-<nav class="top-nav" aria-label="Primary navigation" data-sw-aria-label="Urambazaji mkuu"><a href="#locs" data-sw="Mbinu">Approach</a><a href="#nakebusen" data-sw="Huduma">Services</a><a href="#visit" data-sw="Mahali">Visit</a><a href="#work" data-sw="Kazi">Work</a></nav>
+<details class="primary-nav"><summary data-sw="Menyu">Menu</summary><nav class="top-nav" aria-label="Primary navigation" data-sw-aria-label="Urambazaji mkuu"><a href="#locs" data-sw="Mbinu">Approach</a><a href="#nakebusen" data-sw="Huduma">Services</a><a href="#visit" data-sw="Mahali">Visit</a><a href="#work" data-sw="Kazi">Work</a></nav></details>
 <div class="top-mid"><div class="top-actions"><a class="call call-icon" id="call-nakebusen" href="tel:+254719635415" aria-label="Call NAKEBUSEN" data-sw-aria-label="Piga simu NAKEBUSEN" title="Call NAKEBUSEN"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.2 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.35 1.9.69 2.8a2 2 0 0 1-.45 2.11L8.08 9.92a16 16 0 0 0 6 6l1.29-1.27a2 2 0 0 1 2.11-.45c.9.34 1.84.57 2.8.69A2 2 0 0 1 22 16.92Z"/></svg></a><button class="language-toggle" type="button" aria-label="Change page language" aria-pressed="false">SW</button></div><small class="power-badge">Powered by WARENA</small></div>
 <div class="top-right-group"><a class="wordmark top-right" href="#practices"><strong class="mono">F3L0H</strong><small>@donfelohke</small><small>#HisGenjeness</small></a></div>
 </header>
