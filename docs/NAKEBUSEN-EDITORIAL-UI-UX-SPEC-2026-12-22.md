@@ -47,9 +47,12 @@ Trends are art-direction options, not standards. Adopt only those that improve c
 
 ## Interaction and responsive behaviour
 
-- Keep identity, primary navigation, call action and founder identity as separate floating elements.
+- Keep identity, primary navigation, call action, founder identity and language control as separate floating elements.
+- Provide an English / Kiswahili toggle for the customer-facing loc-care journey. Update the document language and control state; do not persist the choice or call remote services. Founder research / portfolio sections and independent-support payment instructions remain explicitly identified as English until translated and reviewed.
 - Use a compact mobile dock; keep tap targets at least 44 CSS pixels.
-- Preserve visible keyboard focus, skip navigation, semantic headings, native disclosure controls and reduced-motion behaviour.
+- Preserve visible keyboard focus, skip navigation, semantic headings, native disclosure controls and reduced-motion behaviour. Add scroll clearance above and below fixed navigation so keyboard focus and anchor targets are not obscured.
+- Keep the WARENA signature unboxed: no black pill or dark rectangle behind white lettering. Use the existing jade/ivory palette and text treatment.
+- The hero should show evidence of the offer: published service scope and human appointment confirmation, not abstract values slogans. Keep actual prices authoritative in the service section only.
 - Do not introduce a framework, tracking, analytics, remote dependencies, booking engine, payment automation or fake interactive controls.
 
 ## Quality baseline
@@ -61,7 +64,7 @@ Trends are art-direction options, not standards. Adopt only those that improve c
 
 ## Implementation record
 
-This specification accompanies the editorial refinement that removes duplicate hero pricing, gives the hero service index a navigational role, places the detailed service menu before the visit section, and establishes one canonical inline stylesheet for the text-only homepage. The obsolete, unused stylesheet is removed from the repository and Pages staging.
+This specification accompanies the editorial refinement that removes duplicate hero pricing, gives the hero service index a navigational role, places the detailed service menu before the visit section, and establishes one canonical inline stylesheet for the text-only homepage. The obsolete, unused stylesheet is removed from the repository and Pages staging. The follow-up implementation adds a local English / Kiswahili toggle for the commercial loc-care journey, an unboxed WARENA signature, a proof-led hero footer and additional scroll clearance for fixed navigation. The language toggle is the only runtime JavaScript; the language choice is not stored and no network requests are made.
 
 ## Research references
 
