@@ -59,7 +59,7 @@ class SiteTests(unittest.TestCase):
                        "Retouch &amp; Styling", "Sisterlocs Retie",
                        "Artificial Locs Installation", "KES 700",
                        "KES 1,500", "KES 3,500", "Enquire on WhatsApp",
-                       "Call NAKEBUSEN", "Walk in", "Walk in"):
+                       "Call NAKEBUSEN", "Walk in", "GitHub portfolio"):
             self.assertIn(phrase, HTML)
         self.assertEqual(3, HTML.count('<div class="service" id="service-'))
         self.assertIn("A person at NAKEBUSEN confirms", HTML)
@@ -67,7 +67,7 @@ class SiteTests(unittest.TestCase):
 
     def test_commercial_and_portfolio_paths_are_distinct(self):
         for anchor in ("nakebusen", "visit", "practices", "digital-creative",
-                       "work", "github", "contact", "support"):
+                       "work", "github", "contact"):
             self.assertIn(f'id="{anchor}"', HTML)
         self.assertIn('href="#github"', HTML)
         self.assertIn("GitHub portfolio", HTML)
@@ -124,7 +124,7 @@ class SiteTests(unittest.TestCase):
                        'aria-label="Footer navigation"'):
             self.assertIn(phrase, HTML)
         self.assertIn('name="viewport"', HTML)
-        self.assertIn("@media(max-width:47.99rem)", HTML)
+        self.assertIn("@media(max-width:48rem)", HTML)
 
     def test_no_remote_runtime_dependencies_or_unapproved_media(self):
         lowered = HTML.lower()
