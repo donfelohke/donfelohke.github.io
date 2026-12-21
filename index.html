@@ -367,6 +367,15 @@ footer{padding:2rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px so
   .commercial,.contact-panel{background:white;color:black;box-shadow:none;border:1px solid black}
   .commercial p,.contact-panel p,.note,.fine{color:#222}
 }
+
+/* Storefront: compact hero and prominent service actions */
+.hero{min-height:auto;padding:clamp(8rem,15vw,12rem) 0 clamp(3rem,6vw,5rem)}
+.hero .wrap{row-gap:.2rem}
+.hero .hero-actions{margin-top:1.25rem}
+.hero .hero-foot{margin-top:1.5rem}
+.hero-proof{border-color:var(--glass-border);background:linear-gradient(145deg,var(--surface-raised),var(--surface));box-shadow:var(--shadow)}
+.hero-proof .proof-row{min-height:60px}
+@media(max-width:47.99rem){.hero{padding-top:7rem}.hero .hero-actions .primary{flex:1 1 100%}.hero-proof{margin-top:1rem}.hero .hero-foot{display:none}}
 </style>
 <script type="application/ld+json">
 {
@@ -426,30 +435,30 @@ footer{padding:2rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px so
 <section class="hero" id="home"><div class="wrap">
 <p class="eyebrow hero-signature"><span>NAKEBUSEN · LOCS · ELDORET, KENYA</span><span>WALK IN · HOME VISITS</span></p>
 <h1>Beautiful Roots.<br><span>Considered Loc Care.</span></h1>
-<p class="lead">Loc retouching, Sisterlocks reties and artificial loc installation. Walk in beside King’s Square, Kisumu Road, Eldoret, or enquire about a home visit within Eldoret.</p>
+<p class="lead">Loc retouch &amp; styling, Sisterlocks reties and artificial loc installation. Visit us in Eldoret or enquire about a home visit.</p>
 <aside class="hero-proof" aria-label="NAKEBUSEN loc services and published prices">
-<div class="hero-proof-head"><strong>THE LOC MENU</strong><span>Published prices · KES</span></div>
+<div class="hero-proof-head"><strong>LOC SERVICES</strong><span>KES</span></div>
 <a class="proof-row" href="#service-retouch"><strong>Retouch &amp; Styling</strong><small>Established locs</small><b>700</b></a>
 <a class="proof-row" href="#service-sisterlocs"><strong>Sisterlocs Retie</strong><small>Established Sisterlocks</small><b>1,500</b></a>
 <a class="proof-row" href="#service-artificial"><strong>Artificial Locs Installation</strong><small>Mid-back · materials included</small><b>3,500</b></a>
 </aside>
-<div class="hero-actions"><a class="button primary" href="https://wa.me/254719635415?text=Hello%20NAKEBUSEN.%20I%20would%20like%20to%20enquire%20about%20loc%20care.">Enquire on WhatsApp ↗</a><a class="button secondary" href="tel:+254719635415">Call NAKEBUSEN</a><a class="button secondary" href="https://www.google.com/maps/dir/?api=1&amp;destination=NAKEBUSEN%2C%20Beside%20King%27s%20Square%2C%20Kisumu%20Road%2C%20Eldoret%2C%20Kenya&amp;travelmode=driving" target="_blank" rel="noopener noreferrer">Get directions ↗</a><a class="text-link" href="#work">Explore portfolio ↓</a></div>
-<div class="hero-foot"><span>BESIDE KING’S SQUARE · KISUMU ROAD</span><span>HOME VISITS · BY ARRANGEMENT</span><span>GRACE · GRIT · GLORY</span></div>
+<div class="hero-actions"><a class="button primary" href="https://wa.me/254719635415?text=Hello%20NAKEBUSEN.%20I%20would%20like%20to%20enquire%20about%20loc%20care.">Enquire on WhatsApp ↗</a><a class="button secondary" href="tel:+254719635415">Call NAKEBUSEN</a><a class="button secondary" href="https://www.google.com/maps/dir/?api=1&amp;destination=NAKEBUSEN%2C%20Beside%20King%27s%20Square%2C%20Kisumu%20Road%2C%20Eldoret%2C%20Kenya&amp;travelmode=driving" target="_blank" rel="noopener noreferrer">Get directions ↗</a><a class="text-link" href="#work">View portfolio ↓</a></div>
+<div class="hero-foot"><span>BESIDE KING’S SQUARE · KISUMU ROAD</span><span>HOME VISITS · ELDORET</span><span>GRACE · GRIT · GLORY</span></div>
 </div></section>
-<section class="section" id="locs"><div class="wrap"><div class="section-head"><p class="eyebrow">LOCS · THREE DISTINCT SERVICES</p><h2>Know what you’re choosing.</h2><p>Each service starts from a different loc state. Select a service to see its scope and enquire.</p></div>
+<section class="section" id="locs"><div class="wrap"><div class="section-head"><p class="eyebrow">LOCS · THREE DISTINCT SERVICES</p><h2>Loc services.</h2><p>Select a service to view details and enquire.</p></div>
 <div class="loc-index" aria-label="NAKEBUSEN service distinctions">
 <article><span>01 · ESTABLISHED LOCS</span><h3>Retouch &amp; Styling</h3><p>Maintenance and styling for an existing loc set. The finish is discussed before service.</p><a href="#service-retouch">See service scope ↓</a></article>
 <article><span>02 · ESTABLISHED SISTERLOCKS</span><h3>Sisterlocs Retie</h3><p>Retightening maintenance for an existing Sisterlocks installation.</p><a href="#service-sisterlocs">See service scope ↓</a></article>
 <article><span>03 · NEW INSTALLATION</span><h3>Artificial Locs</h3><p>Mid-back installation with the required materials included in the listed price.</p><a href="#service-artificial">See service scope ↓</a></article>
 </div></div></section>
 <section class="section visit-section" id="visit" aria-labelledby="visit-title"><div class="wrap">
-<div class="section-head"><p class="eyebrow">VISIT · ELDORET</p><h2 id="visit-title">Care, where it works.</h2><p>Walk in at the Eldoret location, call for directions or enquire about an in-home loc-care appointment within Eldoret.</p></div>
+<div class="section-head"><p class="eyebrow">VISIT · ELDORET</p><h2 id="visit-title">Visit or request a home visit.</h2><p>Walk in at the Eldoret location, call for directions or enquire about an in-home loc-care appointment within Eldoret.</p></div>
 <div class="visit-grid">
 <article class="visit-card visit-home"><p class="eyebrow">01 · HOME VISIT</p><h3>At your place.</h3><p>Call to ask about a home visit within Eldoret. Share your area and the service you need; any travel cost is discussed before you decide.</p><a class="button primary" href="tel:+254719635415">Call about a home visit</a><span class="visit-note">Within Eldoret · By arrangement</span></article>
 <article class="visit-card visit-walkin"><p class="eyebrow">02 · WALK IN</p><h3>Come by in Eldoret.</h3><p>Find NAKEBUSEN beside King’s Square on Kisumu Road, Eldoret Town. Open directions before setting out; call if you need help identifying the entrance.</p><div class="visit-actions"><a class="button primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=NAKEBUSEN%2C%20Beside%20King%27s%20Square%2C%20Kisumu%20Road%2C%20Eldoret%2C%20Kenya&amp;travelmode=driving" target="_blank" rel="noopener noreferrer">Get directions ↗</a><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=NAKEBUSEN%2C%20Beside%20King%27s%20Square%2C%20Kisumu%20Road%2C%20Eldoret%2C%20Kenya" target="_blank" rel="noopener noreferrer">Open map ↗</a></div><span class="visit-note">Beside King’s Square · Kisumu Road · Eldoret Town</span></article>
 </div></div></section>
 <section class="section" id="nakebusen"><div class="wrap"><div class="commercial">
-<p class="eyebrow">SERVICES · SCOPE &amp; PRICING</p><h2>Choose your<br>loc service.</h2><p class="intro">Choose your service below. Any additional work is discussed and agreed before service.</p>
+<p class="eyebrow">SERVICES · SCOPE &amp; PRICING</p><h2>Services &amp; prices.</h2><p class="intro">Choose your service below. Any additional work is discussed and agreed before service.</p>
 <div class="service" id="service-retouch"><div><h3>Retouch &amp; Styling</h3><p>Loc maintenance and styling for established locs, with the finish discussed before service.</p></div><span class="price">KES 700</span><a href="https://wa.me/254719635415?text=Hello%20NAKEBUSEN.%20I%20would%20like%20to%20enquire%20about%20Retouch%20%26%20Styling.">Enquire about Retouch &amp; Styling ↗</a></div>
 <div class="service" id="service-sisterlocs"><div><h3>Sisterlocs Retie</h3><p>Retightening maintenance for established Sisterlocks. Suitability and scope are discussed before service.</p></div><span class="price">KES 1,500</span><a href="https://wa.me/254719635415?text=Hello%20NAKEBUSEN.%20I%20would%20like%20to%20enquire%20about%20Sisterlocs%20Retie.">Enquire about Sisterlocs Retie ↗</a></div>
 <div class="service" id="service-artificial"><div><h3>Artificial Locs Installation</h3><p>A mid-back installation, with required materials included in the listed price.</p></div><span class="price">KES 3,500</span><a href="https://wa.me/254719635415?text=Hello%20NAKEBUSEN.%20I%20would%20like%20to%20enquire%20about%20Artificial%20Locs%20Installation.">Enquire about Artificial Locs Installation ↗</a></div>
