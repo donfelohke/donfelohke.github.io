@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#070908">
+<meta name="theme-color" content="#080a08">
 <meta name="description" content="F3L0H brings together distinct practices: NAKEBUSEN loc care in Eldoret, WARENA engineering and GENJE creative work.">
 <meta property="og:title" content="F3L0H | Ideas, Systems &amp; Expression">
 <meta property="og:description" content="F3L0H brings together distinct practices: NAKEBUSEN loc care in Eldoret, WARENA engineering and GENJE creative work.">
@@ -78,7 +78,7 @@ h3{font-size:1.18rem;line-height:1.3}
 /* Hero */
 .hero{position:relative;isolation:isolate;display:flex;align-items:center;min-height:min(900px,100svh);overflow:hidden;padding:10rem 0 6rem}
 .hero:before{content:"";position:absolute;z-index:-1;inset:12% -12% 4% 36%;pointer-events:none;filter:blur(8px);
-  background:radial-gradient(ellipse at 60% 42%,rgba(153,181,153,.13),transparent 54%),radial-gradient(ellipse at 68% 48%,rgba(232,211,176,.055),transparent 70%)}
+  background:radial-gradient(ellipse at 60% 42%,rgba(132,145,129,.13),transparent 54%),radial-gradient(ellipse at 68% 48%,rgba(201,185,156,.055),transparent 70%)}
 
 .hero .wrap{position:relative}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(17rem,.72fr);align-items:center;column-gap:clamp(2rem,5vw,4rem)}
@@ -101,7 +101,7 @@ h3{font-size:1.18rem;line-height:1.3}
 .hero .eyebrow{display:inline-flex;flex-wrap:wrap;gap:.45rem .9rem;padding:0;border:0;border-radius:0;background:transparent}
 .hero .eyebrow span+span{color:var(--muted)}
 .hero h1{max-width:12ch;margin:1.45rem 0 1.25rem;font-size:clamp(3.7rem,10.2vw,8.7rem);line-height:.96;letter-spacing:-.065em;text-wrap:balance}
-.hero h1 span{color:var(--pearl);background:linear-gradient(100deg,#f3e5cd 5%,#b8cdbb 58%,#d2b58a 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero h1 span{color:var(--pearl);background:linear-gradient(100deg,#f0ebdd 5%,#849181 58%,#c9b99c 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
 .hero .lead{max-width:48rem;color:var(--muted);font-size:clamp(1.05rem,2vw,1.34rem);line-height:1.75}
 .hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2rem}
 .button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.72rem 1.2rem;border:1px solid var(--line);border-radius:.78rem;text-decoration:none;font-size:.82rem;font-weight:750;letter-spacing:.02em;transition:transform .18s ease,background .18s ease,border-color .18s ease,color .18s ease,box-shadow .18s ease}
@@ -109,14 +109,14 @@ h3{font-size:1.18rem;line-height:1.3}
 .button:active{transform:translateY(0)}
 .button.primary{background:var(--pearl);border-color:var(--pearl);color:#171711;box-shadow:0 7px 24px rgba(234,220,196,.11),inset 0 1px rgba(255,255,255,.6)}
 .button.primary:hover{background:#fff0d6;border-color:#fff0d6;color:#171711}
-.button.secondary{background:rgba(255,255,255,.025);border-color:rgba(166,194,173,.38);color:var(--ink)}
-.button.secondary:hover{background:rgba(166,194,173,.09);border-color:var(--jade);color:var(--ink)}
+.button.secondary{background:rgba(255,255,255,.025);border-color:rgba(201,185,156,.38);color:var(--ink)}
+.button.secondary:hover{background:rgba(132,145,129,.12);border-color:var(--jade);color:var(--ink)}
 .hero-foot{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:.65rem 1.8rem;max-width:54rem;margin-top:2.1rem;padding-top:1.2rem;border-top:1px solid var(--line);color:var(--muted);font:.66rem/1.5 ui-monospace,monospace;letter-spacing:.12em}
 
 /* Walk-in location and directions */
 .visit-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:1rem}
-.visit-card{display:flex;flex-direction:column;align-items:flex-start;min-width:0;max-width:52rem;padding:clamp(1.35rem,3.5vw,2.25rem);border:0;border-radius:1.2rem;background:linear-gradient(145deg,rgba(23,34,26,.94),rgba(13,20,16,.94));box-shadow:0 18px 48px rgba(0,0,0,.18)}
-.visit-card.visit-walkin{background:radial-gradient(ellipse at 100% 0%,rgba(199,169,119,.1),transparent 48%),linear-gradient(145deg,rgba(25,35,27,.96),rgba(13,20,16,.96))}
+.visit-card{display:flex;flex-direction:column;align-items:flex-start;min-width:0;max-width:52rem;padding:clamp(1.35rem,3.5vw,2.25rem);border:0;border-radius:1.2rem;background:linear-gradient(145deg,rgba(32,36,33,.96),rgba(13,16,14,.98));box-shadow:0 18px 48px rgba(0,0,0,.18)}
+.visit-card.visit-walkin{background:radial-gradient(ellipse at 100% 0%,rgba(143,77,55,.1),transparent 48%),linear-gradient(145deg,rgba(32,36,33,.98),rgba(13,16,14,.98))}
 .visit-card h3{margin:.6rem 0 .7rem;font:400 clamp(1.8rem,3.4vw,2.65rem)/1.08 Georgia,"Times New Roman",serif;letter-spacing:-.035em}
 .visit-card>p:not(.eyebrow){max-width:38rem;color:var(--muted);font-size:.96rem;line-height:1.75}
 .visit-card>.button{margin-top:1.25rem}
@@ -129,15 +129,6 @@ h3{font-size:1.18rem;line-height:1.3}
 .section-head h2{margin:.5rem 0 .9rem}
 .section-head>p:not(.eyebrow){max-width:48rem;color:var(--muted);line-height:1.75}
 .section-head>p+p{margin-top:.7rem}
-.loc-index{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem;margin-top:1.5rem}
-.loc-index article{min-width:0;padding:1.1rem;border-top:2px solid var(--jade);background:rgba(255,255,255,.025)}
-.loc-index article:nth-child(2){border-color:var(--pearl)}
-.loc-index article:nth-child(3){border-color:var(--gold)}
-.loc-index article>span{display:block;color:var(--muted);font:600 .62rem ui-monospace,monospace;letter-spacing:.1em}
-.loc-index h3{margin:.55rem 0 .4rem;font:400 1.45rem/1.15 Georgia,"Times New Roman",serif}
-.loc-index p{min-height:4.6em;color:var(--muted);font-size:.86rem;line-height:1.65}
-.loc-index a{display:inline-flex;align-items:center;min-height:42px;margin-top:.35rem;color:var(--jade);font-size:.82rem;font-weight:700}
-.split{display:grid;grid-template-columns:1fr;gap:1.5rem}
 .service-contact{max-width:42rem;padding-top:1rem;border-top:1px solid var(--line)}
 .service-contact h3{margin-bottom:.35rem}
 .space-top{margin-top:1rem}
@@ -148,28 +139,26 @@ h3{font-size:1.18rem;line-height:1.3}
 
 /* NAKEBUSEN — primary commercial path */
 .commercial{position:relative;overflow:hidden;padding:clamp(1.4rem,5vw,3.5rem);border:0;border-radius:1.55rem;
-  background:radial-gradient(ellipse at 100% 0%,rgba(197,169,119,.13),transparent 38%),linear-gradient(135deg,rgba(25,40,30,.98),rgba(13,20,16,.98) 68%);
+  background:radial-gradient(ellipse at 100% 0%,rgba(143,77,55,.12),transparent 38%),linear-gradient(135deg,rgba(32,36,33,.99),rgba(13,16,14,.99) 68%);
   box-shadow:0 28px 90px rgba(0,0,0,.3),inset 0 1px rgba(255,255,255,.07)}
 .commercial:before{content:"";position:absolute;inset:1px;border:0;border-radius:inherit;pointer-events:none}
 .commercial>.eyebrow{color:var(--pearl)}
 .commercial h2{margin:.55rem 0 1rem;font-size:clamp(3rem,7vw,5.6rem);letter-spacing:-.06em}
 .commercial .intro{max-width:44rem;color:var(--muted);font-size:1.02rem;line-height:1.8}
-.service{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.45rem 1rem;padding:1.25rem .2rem;border-top:1px solid rgba(210,221,208,.16);transition:background .18s ease,padding .18s ease}
+.service{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.45rem 1rem;padding:1.25rem .2rem;border-top:1px solid var(--line);transition:background .18s ease,padding .18s ease}
 .service:first-of-type{margin-top:1.35rem}
 .service h3{font-size:1.14rem}
 .service p{color:var(--muted);font-size:.93rem;line-height:1.65}
-.price{align-self:center;white-space:nowrap;color:#f3dfbd;font:700 1.05rem ui-monospace,monospace;font-variant-numeric:tabular-nums}
+.price{align-self:center;white-space:nowrap;color:var(--gold);font:700 1.05rem ui-monospace,monospace;font-variant-numeric:tabular-nums}
 .service a{grid-column:1/-1;display:inline-flex;align-items:center;min-height:44px;color:var(--pearl);font-weight:700;text-decoration:none}
 .service a:hover{color:#fff0d6}
 .fine{margin-top:1rem;color:var(--muted);font-size:.88rem;line-height:1.7}
 .commercial .hero-actions{margin-top:1.35rem}
-.commercial .split{margin-top:1.5rem;padding-top:1.2rem;border:0}
-.commercial .split h3{margin-bottom:.35rem}
 details{margin-top:.55rem;padding:.45rem 0;border-top:1px solid var(--line)}
 summary{min-height:44px;padding:.55rem 0;cursor:pointer;font-weight:700}
 details p{padding:0 0 .7rem;color:var(--muted);font-size:.88rem;line-height:1.7}
 
-/* Practice, capabilities and work cards */
+/* Practice, capabilities and work — editorial rows */
 .practice{display:grid;grid-template-columns:minmax(0,1fr);gap:.45rem 1.5rem;margin:.75rem 0;padding:1.2rem 0;border:0;border-top:1px solid var(--line);border-radius:0;background:transparent;transition:color .2s ease}
 .practice:hover,.work-item:hover{transform:none;background:transparent}
 .practice-top{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.5rem 1rem}
@@ -191,7 +180,7 @@ details p{padding:0 0 .7rem;color:var(--muted);font-size:.88rem;line-height:1.7}
 .work-item a:hover{color:#fff0d6}
 
 /* Customer journey and service FAQs */
-.service-process{margin-top:1.5rem;padding-top:1.35rem;border-top:1px solid rgba(210,221,208,.16)}
+.service-process{margin-top:1.5rem;padding-top:1.35rem;border-top:1px solid var(--line)}
 .service-process>.eyebrow{margin-bottom:.9rem}
 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem}
 .steps article{min-width:0;padding:1rem 0;border:0;border-top:2px solid var(--jade);border-radius:0;background:transparent}
@@ -253,7 +242,6 @@ footer{padding:2rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px so
 /* Mobile dock complements the desktop navigation and top-bar call action */
 .dock{display:none}
 @media(min-width:48rem){
-  .split{grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,5rem)}
   .practice{grid-template-columns:minmax(12rem,.72fr) minmax(0,1.5fr);gap:.45rem 2rem}
   .practice-top{grid-column:1/-1}
   .practice .linkrow{grid-column:1/-1}
@@ -412,7 +400,7 @@ footer{padding:2rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px so
 <div class="section-head"><p class="eyebrow">VISIT · ELDORET</p><h2 id="visit-title">Find the studio.</h2><p>Walk in at the Eldoret location. Use the map reference for orientation and call if you need help identifying the entrance.</p></div>
 <div class="visit-grid">
 
-<article class="visit-card visit-walkin"><p class="eyebrow">01 · WALK IN</p><h3>Come by in Eldoret.</h3><p>Find NAKEBUSEN beside King’s Square on Kisumu Road, Eldoret Town. Open directions before setting out; call if you need help identifying the entrance.</p><div class="visit-actions"><a class="button primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=NAKEBUSEN%2C%20Beside%20King%27s%20Square%2C%20Kisumu%20Road%2C%20Eldoret%2C%20Kenya&amp;travelmode=driving" target="_blank" rel="noopener noreferrer">Get directions ↗</a><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=NAKEBUSEN%2C%20Beside%20King%27s%20Square%2C%20Kisumu%20Road%2C%20Eldoret%2C%20Kenya" target="_blank" rel="noopener noreferrer">Open map ↗</a></div><span class="visit-note">Beside King’s Square · Kisumu Road · Eldoret Town</span></article>
+<article class="visit-card visit-walkin"><p class="eyebrow">01 · WALK IN</p><h3>Come by in Eldoret.</h3><p>Find NAKEBUSEN beside King's Square on Kisumu Road, Eldoret Town. Open directions before setting out; call if you need help identifying the entrance.</p><div class="visit-actions"><a class="button primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=NAKEBUSEN%2C%20Beside%20King%27s%20Square%2C%20Kisumu%20Road%2C%20Eldoret%2C%20Kenya&amp;travelmode=driving" target="_blank" rel="noopener noreferrer">Get directions ↗</a><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=NAKEBUSEN%2C%20Beside%20King%27s%20Square%2C%20Kisumu%20Road%2C%20Eldoret%2C%20Kenya" target="_blank" rel="noopener noreferrer">Open map ↗</a></div><span class="visit-note">Beside King's Square · Kisumu Road · Eldoret Town</span></article>
 </div></div></section>
 <section class="section" id="nakebusen"><div class="wrap"><div class="commercial">
 <p class="eyebrow">SERVICES · SCOPE &amp; PRICING</p><h2>Choose your<br>loc service.</h2><p class="intro">Three distinct services. Each has a clear purpose, a published price and a direct enquiry route. If your request falls outside the listed scope, we explain the difference before any work is agreed.</p>
