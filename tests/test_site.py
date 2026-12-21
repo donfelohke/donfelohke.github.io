@@ -69,7 +69,7 @@ class SiteTests(unittest.TestCase):
                        "NAKEBUSEN · LOCS · ELDORET, KENYA",
                        'property="og:title"', 'rel="canonical"'):
             self.assertIn(phrase, HTML)
-        self.assertIn("<title>F3L0H | Ideas, Systems &amp; Expression</title>", HTML)
+        self.assertIn("<title>NAKEBUSEN | Loc Care, Eldoret Kenya</title>", HTML)
         self.assertIn("NAKEBUSEN is an Eldoret loc-care practice", HTML)
         self.assertIn("WARENA", HTML)
         self.assertIn("GENJE", HTML)
