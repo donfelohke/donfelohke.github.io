@@ -37,12 +37,14 @@ An enquiry is not a booking. Availability and appointments require human confirm
 
 ## Responsive navigation and persistent action
 
-- Above 60rem, show the four-link desktop primary navigation.
-- At and below 60rem, hide the desktop navigation and show one persistent **Enquire on WhatsApp** action. Do not show a five-link bottom dock.
-- The persistent action is a conversion control, not section navigation. Keep section discovery in page content and the grouped footer.
+- Use one semantic primary-navigation element and one set of four destinations: Approach (`#locs`), Services (`#nakebusen`), Visit (`#visit`) and Work (`#work`).
+- Above 60rem, display those four links inline as the desktop navigation.
+- At and below 60rem, present the same navigation as a native, keyboard-operable `details/summary` disclosure. Do not duplicate the navigation markup or remove section destinations from compact viewports.
+- At and below 60rem, retain one persistent **Enquire on WhatsApp** action as the conversion control. It is not section navigation; do not restore a five-link bottom dock.
 - The persistent action must remain within safe-area bounds, have a practical touch target, and not obscure content or keyboard focus. Reserve bottom clearance in the document and footer.
 - Keep call and SW/EN controls in the top bar on narrow screens. The WARENA signature remains unboxed and directly below those controls.
 - Footer groups stack progressively on narrow screens without changing their semantic order.
+- Adapt composition, not content: the same proposition, prices, appointment boundaries, location, language control and portfolio remain available across viewport sizes.
 
 ## Language behaviour
 
@@ -71,9 +73,13 @@ Do not introduce a framework, tracking, analytics, remote dependencies, booking 
 
 ## Implementation record
 
-This specification records the coordinated navigation refinement: four unboxed desktop destinations; a single persistent WhatsApp enquiry action on mobile and tablet replacing the five-link section dock; grouped footer navigation; and responsive bottom clearance. The current local English / Kiswahili toggle persists the selected language using localStorage and makes no network requests. The WARENA attribution remains unboxed below the call and language controls. The hero, authoritative service menu, Eldoret visit information, founder practices, portfolio records and payment boundaries remain intact.
+This specification records the coordinated navigation refinement: four unboxed desktop destinations; the same four destinations in one native disclosure on mobile and tablet; a single persistent WhatsApp enquiry action on compact viewports replacing the five-link section dock; grouped footer navigation; and responsive bottom clearance. The current local English / Kiswahili toggle persists the selected language using localStorage and makes no network requests. The WARENA attribution remains unboxed below the call and language controls. The hero, authoritative service menu, Eldoret visit information, founder practices, portfolio records and payment boundaries remain intact.
 
-The repository regression tests are updated to validate the new navigation/action relationship and internal destinations. Passing static tests does not establish manual browser, keyboard, screen-reader or WCAG conformance.
+The repository regression tests validate the shared navigation destinations, native compact-view disclosure, persistent enquiry action, safe-area placement and reserved scroll clearance. Passing static tests does not establish manual browser, keyboard, screen-reader or WCAG conformance.
+
+### Responsive QA matrix
+
+Before release, inspect 320×568, 360×800, 390×844, 600×900, 768×1024, 1024×768, 1280×800, 1440×900 and 1920×1080 CSS-pixel viewports. Also test 200% / 400% zoom, short landscape viewports, keyboard-only navigation, touch input, EN/SW switching, reduced motion, forced colours and focus visibility around the fixed enquiry action. These are required manual checks; no result is claimed until performed.
 
 ## Research references
 
