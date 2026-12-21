@@ -88,6 +88,15 @@ class SiteTests(unittest.TestCase):
         self.assertIn("Work you can inspect.", HTML)
         self.assertIn("ONLY NAKEBUSEN TRANSACTS", HTML)
 
+    def test_customer_journey_and_service_faq(self):
+        for phrase in ("THE CUSTOMER JOURNEY", "Discover", "Enquire", "Agree", "Confirm",
+                       "An enquiry is not a booking.", "Are the published prices fixed?",
+                       "Does a WhatsApp enquiry confirm an appointment?",
+                       "Can I send a photo of my locs?"):
+            self.assertIn(phrase, HTML)
+        self.assertEqual(4, HTML.count('<div class="steps">') and HTML.count('<article><span>0'))
+        self.assertIn('class="faq-list"', HTML)
+
     def test_three_practices_and_brand_boundaries(self):
         for phrase in ("GRACE — NAKEBUSEN", "GRIT — WARENA", "GLORY — GENJE",
                        "ROOTED · SOVEREIGN · OPEN", "GRACE · GRIT · GLORY",
