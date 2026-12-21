@@ -111,7 +111,7 @@ Preserve:
 - Sisterlocs Retie — KES 1,500.
 - Artificial Locs Installation — KES 3,500.
 - Loc care · Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu · Kenya. The owner-supplied Google Maps link is orientation only; exact destination and entrance remain unverified. Former F743+R35 / QE9 references are superseded.
-- No braiding or shaving claims.
+- Braiding is on-demand only and must not be presented as a standard front-page service; no shaving.
 - No unverified address, opening hours, availability, certification or customer outcomes.
 - An enquiry does not confirm a booking.
 - Use the verified published M-PESA Buy Goods details: **Till 3511456 · Account / Merchant name FELIX LWOVA**. Any change requires re-verification. Pay only after the service and total amount are agreed; verify the merchant and amount before entering a PIN. Never share a PIN or one-time code.
