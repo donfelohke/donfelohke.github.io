@@ -167,13 +167,14 @@ class SiteTests(unittest.TestCase):
         self.assertIn("Repository presence alone does not imply a finished or released project", HTML)
 
     def test_payment_safeguards(self):
-        for phrase in ("Manual M-PESA payment details", "Buy Goods Till",
-                       "3511456", "FELIX LWOVA",
-                       "Pay only after agreeing the service and exact total",
-                       "Verify the merchant and amount before authorising",
-                       "Never share your PIN or one-time code",
+        for phrase in ("Manual M-PESA payment guidance",
+                       "Request the current payment instructions after agreement",
+                       "Verify the displayed merchant name and amount before authorising",
+                       "Never share your M-PESA PIN or one-time code",
                        "Payment does not confirm an appointment"):
             self.assertIn(phrase, HTML)
+        self.assertNotIn("3511456", HTML)
+        self.assertNotIn("FELIX LWOVA", HTML)
 
     def test_location_and_contact_are_accurate(self):
         for phrase in ("Beside King's Square", "Kisumu Road", "Eldoret Town",
