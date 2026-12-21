@@ -1,13 +1,14 @@
 # NAKEBUSEN — Editorial UI/UX specification
 
 **Date:** 2026-12-22  
-**Scope:** Public static homepage, commercial loc-care journey and founder portfolio.
+**Scope:** Public static homepage, commercial loc-care journey and founder portfolio.  
+**Status:** Coordinated responsive navigation and enquiry refinement.
 
 ## Design objective
 
-Present NAKEBUSEN as a credible, distinctive loc-care practice. The page must make the offer, service scope, published prices, location and enquiry route easy to understand while retaining the wider FELOH portfolio as a separate discovery path.
+Present NAKEBUSEN as a credible, distinctive loc-care practice. Make the offer, service scope, published prices, location and enquiry route easy to understand while retaining the wider FELOH portfolio as a separate discovery path.
 
-The design is editorial rather than template-driven: strong type hierarchy, disciplined spacing, quiet surfaces, clear content grouping and individual floating controls.
+The page is one coordinated system: identity establishes the brand, navigation orients, content explains and proves, the persistent mobile action converts, and the footer completes the journey. No element should compete with or obscure another.
 
 ## Brand and visual system
 
@@ -23,52 +24,67 @@ The page remains text-first and text-only. No stock, generated, unapproved or em
 
 ## Page and conversion hierarchy
 
-1. **Hero:** one clear loc-care promise, a concise three-service index and a direct WhatsApp enquiry.
-2. **Loc-care position:** explain the practice and its standards without repeating the service menu.
-3. **Services:** one authoritative price source, with service scope, price and enquiry action.
-4. **Visit:** Eldoret location and directions after the visitor understands the offer.
-5. **Founder practices:** WARENA, GENJE and IKAI remain separate from NAKEBUSEN services.
-6. **Selected work:** source-linked projects with accurate maturity labels.
-7. **GitHub and support:** developer discovery and voluntary independent-works support remain distinct from service payment.
-8. **Contact and footer:** clear routes to the correct practice.
+1. **Top / identity:** NAKEBUSEN is the primary commercial identity. Keep the call and language controls together, with the unboxed WARENA attribution directly beneath; F3L0H remains the founder identity.
+2. **Primary navigation:** four destinations only — Approach (`#locs`), Services (`#nakebusen`), Visit (`#visit`) and Work (`#work`). Each label must describe its actual destination. Do not duplicate destinations or place independent-works support in the primary salon navigation.
+3. **Hero:** one clear loc-care promise, a concise service index and a direct WhatsApp enquiry. The hero demonstrates the offer and human confirmation rather than relying on abstract values slogans.
+4. **Loc-care position and services:** explain standards, then provide one authoritative source for published prices and service scope.
+5. **Visit:** Eldoret location and directions after the visitor understands the offer.
+6. **Founder practices and selected work:** WARENA, GENJE and IKAI remain distinct from NAKEBUSEN services; work records are source-linked and accurately labelled.
+7. **Support and contact:** independent-works support remains separate from service payment and appointment enquiries.
+8. **Footer:** three grouped destinations — NAKEBUSEN, Work & practices, and Support & contact. It complements the primary navigation with a grouped secondary route structure.
 
 An enquiry is not a booking. Availability and appointments require human confirmation. Do not invent opening hours, exact entrance details, service scope, testimonials or customer outcomes.
 
-## 2026 design trends: selective adoption
+## Responsive navigation and persistent action
 
-Trends are art-direction options, not standards. Adopt only those that improve clarity and brand distinction:
+- Use one semantic primary-navigation element and one set of four destinations: Approach (`#locs`), Services (`#nakebusen`), Visit (`#visit`) and Work (`#work`).
+- Keep one semantic primary-navigation element and one set of four destinations at every width.
+- Above 60rem, display the four links inline; at and below 60rem, use the native `details/summary` disclosure. This is a content-fit breakpoint for the complete masthead, not a claim that all tablets are mobile devices.
+- Keep the call and SW/EN controls visible in the masthead. Preserve the F3L0H founder identity at narrow widths by giving it a compact second row rather than removing it.
+- At and below 60rem, retain one persistent **Enquire on WhatsApp** action on ordinary-height compact viewports. It is a conversion control, not section navigation; do not restore the five-link dock.
+- On short landscape viewports (≤34rem high), move the enquiry action into normal document flow. Do not reserve overlay clearance or obscure reading space when the viewport is height-constrained.
+- For fixed-action layouts, reserve bottom clearance and verify safe-area placement and keyboard focus. Footer groups stack progressively without changing semantic order.
+- Footer groups stack progressively on narrow screens without changing their semantic order.
+- Adapt composition, not content: the same proposition, prices, appointment boundaries, location, language control and portfolio remain available across viewport sizes.
 
-- Editorial typography and asymmetric composition: adopt.
-- Modular / bento grouping: use only where content relationships justify it.
-- Tactile, material-led presentation: express through copy and restrained surfaces, not unapproved media.
-- Kinetic typography and scroll effects: avoid unless a demonstrated usability benefit exists.
-- Glass effects: keep limited to individual floating controls; preserve opaque fallbacks.
-- Generic AI imagery, excessive gradients, scroll-jacking and decorative card grids: reject.
+## Language behaviour
 
-## Interaction and responsive behaviour
+Provide an English / Kiswahili toggle. The current implementation changes the document language and accessible control labels, and persists the user's choice using the local `nakebusen-language` storage key. It makes no network requests. All customer-facing and portfolio/support text with reviewed translations may use `data-sw`; keep proper names, technical labels and brand signatures unchanged where translation would reduce clarity. Kiswahili wording still requires human editorial review.
 
-- Keep identity, primary navigation, call action, founder identity and language control as separate floating elements.
-- Provide an English / Kiswahili toggle for the customer-facing loc-care journey. Update the document language and control state; do not persist the choice or call remote services. Founder research / portfolio sections and independent-support payment instructions remain explicitly identified as English until translated and reviewed.
-- Use the compact five-link dock on mobile and tablet widths below 60rem; keep navigation and control tap targets at least 44 CSS pixels.
-- Preserve visible keyboard focus, skip navigation, semantic headings, native disclosure controls and reduced-motion behaviour. Add scroll clearance above and below fixed navigation so keyboard focus and anchor targets are not obscured.
-- Keep the WARENA signature unboxed: no black pill or dark rectangle behind white lettering. Use the existing jade/ivory palette and text treatment.
-- The hero should show evidence of the offer: published service scope and human appointment confirmation, not abstract values slogans. Keep actual prices authoritative in the service section only.
-- Do not introduce a framework, tracking, analytics, remote dependencies, booking engine, payment automation or fake interactive controls.
+## Visual and interaction principles
 
-## Quality baseline
+- Editorial typography, asymmetric composition, disciplined spacing and restrained material surfaces.
+- Use bento / modular grouping only when it explains a real content relationship.
+- Keep glass effects limited to individual controls and provide opaque fallbacks.
+- Avoid kinetic typography, scroll-jacking, generic AI imagery, excessive gradients and decorative card grids.
+- Avoid unnecessary borders and boxes; use hierarchy, spacing and type before adding containers.
+- Do not add competing CTAs, redundant navigation, repeated copy or unapproved imagery.
 
-- Target **WCAG 2.2 AA**: https://www.w3.org/TR/WCAG22/
+## Accessibility and quality baseline
+
+- Target **WCAG 2.2 AA**: https://www.w3.org/TR/WCAG22/ — a target, not a conformance claim.
+- Preserve semantic landmarks, one primary heading, visible keyboard focus, skip navigation, native disclosure controls and reduced-motion behaviour.
+- Verify text contrast (4.5:1 normal text; 3:1 large text), keyboard operation, zoom, narrow viewports, safe-area insets and fixed-action focus clearance.
 - Core Web Vitals good thresholds: LCP ≤ 2.5 s, INP ≤ 200 ms, CLS ≤ 0.1 at the 75th percentile: https://web.dev/articles/vitals
-- Use responsive layouts, semantic HTML, descriptive metadata, valid internal anchors and compressed local resources if approved assets are ever introduced.
-- Static tests do not replace manual keyboard, screen-reader, narrow-viewport and live-browser checks.
+- Static tests do not replace manual keyboard, screen-reader and live-browser checks.
+
+## Non-goals and constraints
+
+Do not introduce a framework, tracking, analytics, remote dependencies, booking engine, payment automation, fake availability or fake interactive controls. Do not imply walk-in availability or an exact entrance location. Service payment instructions remain separate from voluntary independent-works support.
 
 ## Implementation record
 
-This specification accompanies the editorial refinement that removes duplicate hero pricing, gives the hero service index a navigational role, places the detailed service menu before the visit section, and establishes one canonical inline stylesheet for the text-only homepage. The obsolete, unused stylesheet is removed from the repository and Pages staging. The follow-up implementation adds a local English / Kiswahili toggle for the commercial loc-care journey, an unboxed WARENA signature, a proof-led hero footer and additional scroll clearance for fixed navigation. The language toggle is the only runtime JavaScript; the language choice is not stored and no network requests are made. The Eldoret visit section describes the location and directions without implying walk-in availability; customers are asked to contact NAKEBUSEN to confirm a suitable time, and appointments remain human-confirmed.
+This specification records the coordinated navigation refinement: four unboxed desktop destinations; the same four destinations in one native disclosure on mobile and tablet; a single persistent WhatsApp enquiry action on compact viewports replacing the five-link section dock; grouped footer navigation; and responsive bottom clearance. The current local English / Kiswahili toggle persists the selected language using localStorage and makes no network requests. The WARENA attribution remains unboxed below the call and language controls. The hero, authoritative service menu, Eldoret visit information, founder practices, portfolio records and payment boundaries remain intact.
+
+The repository regression tests validate shared navigation destinations, native compact-view disclosure, founder identity retention, ordinary-height fixed enquiry placement and short-landscape in-flow behaviour. Passing static tests does not establish manual browser, keyboard, screen-reader or WCAG conformance.
+
+### Responsive QA matrix
+
+Before release, inspect 320×568, 360×800, 390×844, 600×900, 768×1024, 1024×768, 1280×800, 1440×900 and 1920×1080 CSS-pixel viewports. Also test 200% / 400% zoom, short landscape viewports, keyboard-only navigation, touch input, EN/SW switching, reduced motion, forced colours and focus visibility around both fixed and in-flow enquiry action states. These are required manual checks; no result is claimed until performed.
 
 ## Research references
 
-- Figma, 2026 design trends: https://www.figma.com/resource-library/design-trends/
+- Figma, design trends: https://www.figma.com/resource-library/design-trends/
 - W3C, Web Content Accessibility Guidelines 2.2: https://www.w3.org/TR/WCAG22/
 - Google web.dev, Web Vitals: https://web.dev/articles/vitals
 - MDN, Responsive web design: https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Responsive_Design

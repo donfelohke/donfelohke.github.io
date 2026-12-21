@@ -225,12 +225,11 @@ class SiteTests(unittest.TestCase):
         self.assertIn('id="support"', HTML)
         self.assertIn('href="#support"', HTML)
 
-    def test_support_is_reachable_from_all_navigation_surfaces(self):
-        for nav in ('<nav class="top-nav"', '<nav class="dock"',
-                    '<nav class="foot-links"'):
-            start = HTML.index(nav)
-            end = HTML.index("</nav>", start)
-            self.assertIn('href="#support"', HTML[start:end])
+    def test_support_is_reachable_without_competing_with_primary_navigation(self):
+        footer_start = HTML.index('<nav class="foot-links"')
+        footer_end = HTML.index("</nav>", footer_start)
+        self.assertIn('href="#support"', HTML[footer_start:footer_end])
+        self.assertNotIn('href="#support"', HTML[HTML.index('<nav class="top-nav"'):HTML.index("</nav>", HTML.index('<nav class="top-nav"'))])
         self.assertLess(HTML.index('id="support"'), HTML.index('id="contact"'))
 
     def test_home_visits_are_not_advertised_as_a_public_service(self):
@@ -276,9 +275,12 @@ class SiteTests(unittest.TestCase):
         self.assertEqual(1, len(re.findall(r"<script(?! type=\"application/ld\+json\")", lowered)))
         self.assertNotRegex(HTML, r'\sstyle="')
 
-    def test_no_bottom_dock_or_fake_booking_system(self):
-        self.assertIn(".dock{display:none}", HTML)
-        self.assertIn('aria-label="Tablet section navigation"', HTML)
+    def test_single_mobile_enquiry_action_replaces_persistent_section_dock(self):
+        self.assertNotIn('class="dock"', HTML)
+        self.assertIn('class="mobile-enquiry"', HTML)
+        self.assertIn('href="https://wa.me/254719635415?text=Hello%20NAKEBUSEN.%20I%20would%20like%20to%20enquire%20about%20loc%20care."', HTML)
+        self.assertIn("@media(max-width:60rem)", HTML)
+        self.assertIn("position:fixed", HTML[HTML.index(".mobile-enquiry{\n    position:fixed"):HTML.index(".mobile-enquiry .button{")])
         self.assertNotIn("booking engine", HTML.lower())
         self.assertNotIn("<form", HTML.lower())
         self.assertNotIn("calendar widget", HTML.lower())
@@ -382,15 +384,63 @@ class SiteTests(unittest.TestCase):
         self.assertFalse((ROOT / "assets" / "css" / "site.css").exists())
 
 
-    def test_tablet_navigation_switches_to_compact_dock(self):
+    def test_tablet_uses_same_single_enquiry_action_and_navigation_as_mobile(self):
         self.assertIn("@media(min-width:48rem) and (max-width:60rem)", HTML)
-        tablet = HTML.split("@media(min-width:48rem) and (max-width:60rem)", 1)[1].split("@media(forced-colors:active)", 1)[0]
-        self.assertIn(".top-nav{display:none}", tablet)
-        self.assertIn(".top{grid-template-columns:minmax(0,1fr) auto auto", tablet)
-        self.assertIn(".dock{", tablet)
-        self.assertIn("display:grid;grid-template-columns:repeat(5,minmax(0,1fr))", tablet)
-        self.assertIn("min-height:46px", tablet)
+        tablet = HTML.split("@media(min-width:48rem) and (max-width:60rem)", 1)[1].split("@media(max-width:22rem)", 1)[0]
+        self.assertIn("@media(max-width:60rem)", HTML)
+        self.assertIn(".primary-nav>summary{display:flex}", HTML)
+        self.assertIn(".primary-nav:not([open])>.top-nav{display:none}", HTML)
+        self.assertIn(".top{grid-template-columns:minmax(0,1fr) auto auto auto", tablet)
+        self.assertNotIn('class="dock"', HTML)
+        self.assertIn(".mobile-enquiry", HTML)
+        self.assertIn("width:100%;min-height:52px", HTML)
 
+    def test_mobile_navigation_is_native_and_preserves_desktop_destinations(self):
+        self.assertIn('<details class="primary-nav"><summary data-sw="Menyu">Menu</summary>', HTML)
+        self.assertIn(".primary-nav[open]>.top-nav", HTML)
+        self.assertIn("position:absolute;top:calc(100% + .55rem)", HTML)
+        self.assertIn("min-height:44px;padding:.65rem .75rem", HTML)
+        start = HTML.index('<nav class="top-nav"')
+        end = HTML.index("</nav>", start)
+        nav = HTML[start:end]
+        footer_start = HTML.index('<nav class="foot-links"')
+        footer_end = HTML.index("</nav>", footer_start)
+        footer = HTML[footer_start:footer_end]
+        for target in ("#locs", "#nakebusen", "#visit", "#work"):
+            self.assertIn(f'href="{target}"', nav)
+            self.assertIn(f'href="{target}"', footer)
+        self.assertEqual(1, HTML.count('<nav class="top-nav"'))
+        self.assertNotIn('class="dock"', HTML)
+        self.assertIn("summary:focus-visible", HTML)
+        self.assertIn("@media(max-width:28rem)", HTML)
+        self.assertIn(".top-right-group .top-right{display:flex;flex-direction:row;align-items:center;gap:.4rem;padding:.25rem .5rem}", HTML)
+        self.assertNotIn(".top-right-group .top-right{display:none}", HTML)
+
+    def test_mobile_enquiry_action_has_safe_area_and_reserved_clearance(self):
+        self.assertIn("bottom:max(.65rem,env(safe-area-inset-bottom))", HTML)
+        self.assertIn("width:min(calc(100% - 2rem),24rem)", HTML)
+        self.assertIn("width:100%;min-height:52px", HTML)
+        self.assertIn("body{padding-bottom:7rem}", HTML)
+        self.assertIn("scroll-padding-bottom:7rem", HTML)
+        self.assertIn("footer{padding-bottom:7rem}", HTML)
+        self.assertIn("@media(max-width:60rem) and (max-height:34rem)", HTML)
+        short = HTML.split("@media(max-width:60rem) and (max-height:34rem)", 1)[1].split("@media(max-width:47.99rem)", 1)[0]
+        self.assertIn(".mobile-enquiry{position:static;transform:none", short)
+        self.assertIn("body{padding-bottom:0}", short)
+        self.assertIn("footer{padding-bottom:calc(2rem + env(safe-area-inset-bottom))}", short)
+
+
+    def test_navigation_and_footer_are_complementary(self):
+        top_start = HTML.index('<nav class="top-nav"')
+        top_end = HTML.index("</nav>", top_start)
+        primary = HTML[top_start:top_end]
+        for target in ('#locs', '#nakebusen', '#visit', '#work'):
+            self.assertIn(f'href="{target}"', primary)
+        self.assertEqual(4, primary.count("<a "))
+        self.assertIn('class="foot-group"', HTML)
+        self.assertIn("Work &amp; practices", HTML)
+        self.assertIn("Support &amp; contact", HTML)
+        self.assertIn("Approach", HTML)
 
     def test_document_has_unique_ids_valid_internal_targets_and_one_primary_heading(self):
         ids = re.findall(r'\bid="([^"]+)"', HTML)

@@ -28,7 +28,7 @@
   --radius:1rem;--pad:clamp(1.1rem,5vw,4rem);--content:78rem;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:8rem;scroll-padding-bottom:7rem}
+html{scroll-behavior:smooth;scroll-padding-top:8rem;scroll-padding-bottom:2rem}
 body{
   margin:0;background:
     radial-gradient(ellipse at 78% 7%,rgba(132,145,129,.12),transparent 34rem),
@@ -65,9 +65,15 @@ h3{font-size:1.18rem;line-height:1.3}
 .top-brand>small:first-child{color:var(--pearl);font-size:.59rem;font-weight:800;letter-spacing:.16em;white-space:nowrap}
 .top-brand strong{font-size:clamp(1rem,2.7vw,1.38rem)}
 .top-brand .top-brand-signature{color:var(--muted);font-family:Georgia,"Times New Roman",serif;font-size:.78rem;font-style:italic;letter-spacing:.025em}
+.primary-nav{position:relative;min-width:0}
+.primary-nav>summary{display:none;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:.45rem .65rem;border:1px solid var(--line);border-radius:.7rem;color:var(--pearl);font-size:.72rem;font-weight:700;cursor:pointer;list-style:none;white-space:nowrap}
+.primary-nav>summary::-webkit-details-marker{display:none}
 .top-nav{display:flex;align-items:center;gap:.45rem}
-.top-nav a{display:inline-flex;align-items:center;min-height:46px;padding:.48rem .82rem;border:1px solid rgba(240,223,195,.11);border-radius:.92rem;background:var(--glass);box-shadow:0 9px 25px rgba(0,0,0,.27),inset 0 1px rgba(255,255,255,.045);color:var(--muted);font-size:.75rem;font-weight:700;text-decoration:none;white-space:nowrap;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);transition:color .18s ease,background .18s ease,transform .18s ease,box-shadow .18s ease}
-.top-nav a:hover,.top-nav a:focus-visible{color:var(--pearl);background:var(--surface-raised);transform:translateY(-3px);box-shadow:0 14px 28px rgba(0,0,0,.34),inset 0 1px rgba(255,255,255,.07)}
+.primary-nav:not([open])>.top-nav{display:flex}
+.top-nav a{position:relative;display:inline-flex;align-items:center;min-height:44px;padding:.45rem .68rem;border:0;border-radius:0;background:transparent;box-shadow:none;color:var(--muted);font-size:.76rem;font-weight:700;text-decoration:none;white-space:nowrap;transition:color .18s ease}
+.top-nav a::after{content:"";position:absolute;right:.68rem;bottom:.35rem;left:.68rem;height:1px;background:var(--jade);transform:scaleX(0);transform-origin:left;transition:transform .18s ease}
+.top-nav a:hover,.top-nav a:focus-visible{color:var(--pearl)}
+.top-nav a:hover::after,.top-nav a:focus-visible::after{transform:scaleX(1)}
 .top-mid{display:flex;flex-direction:column;align-items:center;gap:.3rem}
 .top-actions{display:flex;align-items:center;justify-content:center;gap:.45rem}
 .top-mid .power-badge{display:inline-flex;align-items:center;justify-content:center;padding:0;border:0;border-radius:0;background:transparent;color:var(--jade);box-shadow:none;font-size:clamp(.48rem,1.1vw,.6rem);font-weight:750;letter-spacing:.12em;line-height:1.2;text-transform:uppercase;white-space:nowrap}
@@ -249,14 +255,16 @@ details p{padding:0 0 .7rem;color:var(--muted);font-size:.88rem;line-height:1.7}
 .contact-panel .actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.1rem}
 footer{padding:2rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px solid var(--line)}
 .foot-top{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem}
-.foot-links{display:flex;flex-wrap:wrap;gap:.25rem 1.1rem;margin:1.25rem 0;padding:.75rem 0;border:0}
-.foot-links a{display:inline-flex;align-items:center;min-height:44px;color:var(--muted);font-weight:650;text-decoration:none}
+.foot-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem;margin:1.5rem 0;padding:1rem 0;border:0}
+.foot-group{display:flex;flex-direction:column;align-items:flex-start;gap:.12rem;min-width:0}
+.foot-group>strong{margin:0 0 .35rem;color:var(--jade);font:700 .66rem/1.4 var(--mono);letter-spacing:.1em;text-transform:uppercase}
+.foot-links a{display:inline-flex;align-items:center;min-height:40px;color:var(--muted);font-weight:650;text-decoration:none}
 .foot-links a:hover{color:var(--pearl)}
 .footnote{color:var(--muted);font-size:.8rem;line-height:1.65}
 .footnote+.footnote{margin-top:.18rem}
 
-/* Tablet dock complements desktop navigation and the top-bar call action */
-.dock{display:none}
+/* Responsive layout and one persistent enquiry action */
+.mobile-enquiry{display:none}
 @media(min-width:48rem){
   .practice{grid-template-columns:minmax(12rem,.72fr) minmax(0,1.5fr);gap:.45rem 2rem}
   .practice-top{grid-column:1/-1}
@@ -266,15 +274,46 @@ footer{padding:2rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px so
   .service{grid-template-columns:minmax(0,1fr) auto auto;align-items:center}
   .service a{grid-column:auto}
 }
-@media(max-width:47.99rem){
+@media(max-width:60rem){
   body{padding-bottom:7rem}
-  .top{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:.35rem;padding:0}
-  .top-nav{display:none}
+  html{scroll-padding-bottom:7rem}
+  .primary-nav>summary{display:flex}
+  .primary-nav:not([open])>.top-nav{display:none}
+  .primary-nav[open]>.top-nav{
+    position:absolute;top:calc(100% + .55rem);left:0;z-index:2;
+    display:flex;flex-direction:column;align-items:stretch;gap:.15rem;
+    width:min(14rem,calc(100vw - 2rem));padding:.45rem;
+    border:1px solid var(--line);border-radius:.85rem;background:var(--surface);
+    box-shadow:0 14px 34px rgba(0,0,0,.42)
+  }
+  .primary-nav .top-nav a{min-height:44px;padding:.65rem .75rem}
+  .mobile-enquiry{
+    position:fixed;z-index:40;left:50%;transform:translateX(-50%);
+    bottom:max(.65rem,env(safe-area-inset-bottom));width:min(calc(100% - 2rem),24rem);
+    display:block
+  }
+  .mobile-enquiry .button{
+    width:100%;min-height:52px;border-radius:999px;
+    box-shadow:0 10px 28px rgba(0,0,0,.42),inset 0 1px rgba(255,255,255,.6)
+  }
+  footer{padding-bottom:7rem}
+}
+/* Short landscape viewports: keep the enquiry action in document flow. */
+@media(max-width:60rem) and (max-height:34rem){
+  html{scroll-padding-bottom:2rem}
+  body{padding-bottom:0}
+  .mobile-enquiry{position:static;transform:none;width:min(calc(100% - 2rem),24rem);margin:0 auto 1.5rem}
+  footer{padding-bottom:calc(2rem + env(safe-area-inset-bottom))}
+}
+@media(max-width:47.99rem){
+  .top{grid-template-columns:minmax(0,1fr) auto auto auto;gap:.35rem;padding:0}
   .top-brand>small:first-child{font-size:.52rem;letter-spacing:.12em}
   .top-brand strong{font-size:clamp(.78rem,3.4vw,1rem)}
   .top-brand .top-brand-signature{font-size:.69rem}
   .top-right strong{font-size:clamp(.9rem,3.5vw,1.12rem)}
-  .top-right small{font-size:clamp(.52rem,2.1vw,.63rem);letter-spacing:.015em}.top-right-group{gap:.25rem}.language-toggle{min-height:44px;padding:.45rem .5rem;font-size:.58rem}
+  .top-right small{font-size:clamp(.52rem,2.1vw,.63rem);letter-spacing:.015em}
+  .top-right-group{gap:.25rem}
+  .language-toggle{min-height:44px;padding:.45rem .5rem;font-size:.58rem}
   .call{width:44px;height:44px;min-height:44px}
   .call svg{width:18px;height:18px}
   .top-mid small{font-size:.5rem;letter-spacing:.08em}
@@ -294,34 +333,32 @@ footer{padding:2rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px so
   .steps{grid-template-columns:1fr 1fr}
   .proof-points{grid-template-columns:1fr 1fr}
   .faq-list{grid-template-columns:1fr}
-  .dock{
-    position:fixed;z-index:35;left:50%;transform:translateX(-50%);
-    bottom:max(.55rem,env(safe-area-inset-bottom));width:min(calc(100% - 1rem),30rem);
-    display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.45rem;padding:0;
-    border:0;border-radius:0;background:transparent;box-shadow:none
-  }
-  .dock a{display:flex;align-items:center;justify-content:center;min-height:46px;padding:.35rem .2rem;
-    border:1px solid rgba(240,223,195,.12);border-radius:.95rem;background:var(--glass);box-shadow:0 10px 26px rgba(0,0,0,.31),inset 0 1px rgba(255,255,255,.05);
-    color:var(--muted);font-size:.75rem;font-weight:750;text-decoration:none;white-space:nowrap;
-    backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);transition:background .16s ease,color .16s ease}
-  .dock a:hover,.dock a:focus-visible{background:var(--surface-raised);color:var(--pearl);transform:translateY(-2px);box-shadow:0 14px 30px rgba(0,0,0,.38)}
-   .dock a:active{transform:translateY(0) scale(.97)}
-  .dock a:last-child{background:var(--pearl);color:#171711}
-  footer{padding-bottom:7rem}
+  .foot-links{grid-template-columns:1fr 1fr;gap:1.1rem 1rem}
+}
+@media(min-width:48rem) and (max-width:60rem){
+  .top{grid-template-columns:minmax(0,1fr) auto auto auto;gap:.45rem}
+}
+@media(max-width:28rem){
+  .top{grid-template-columns:minmax(0,1fr) auto auto;grid-template-rows:auto auto;row-gap:.15rem}
+  .top-right-group{grid-column:1/-1;justify-self:end}
+  .top-right-group .top-right{display:flex;flex-direction:row;align-items:center;gap:.4rem;padding:.25rem .5rem}
+  .top-right small{font-size:.58rem;letter-spacing:0}
 }
 @media(max-width:22rem){
   .top{width:calc(100% - .65rem);padding:0;gap:.2rem}
   .top .wordmark{padding:.45rem .5rem;border-radius:.82rem}
-   .top-brand>small:first-child{font-size:.46rem;letter-spacing:.08em}
+  .top-brand>small:first-child{font-size:.46rem;letter-spacing:.08em}
   .top-brand strong{font-size:.75rem}
   .top-brand .top-brand-signature{font-size:.62rem}
-  .top-right strong{font-size:.84rem}.top-right-group .top-right{display:none}.language-toggle{min-height:44px}
+  .top-right strong{font-size:.84rem}
+  .top-right-group .top-right{display:flex}
   .top-right small{font-size:.49rem;letter-spacing:0}
+  .language-toggle{min-height:44px}
   .top-mid small{font-size:.45rem}
   .call{width:42px;height:42px;min-height:42px}
-  .dock a{font-size:.69rem}
   .steps{grid-template-columns:1fr}
   .proof-points{grid-template-columns:1fr;gap:1.1rem}
+  .foot-links{grid-template-columns:1fr}
 }
 @media(hover:hover){
   .service:hover{padding-inline:.75rem;background:rgba(255,255,255,.025)}
@@ -330,37 +367,15 @@ footer{padding:2rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px so
   html{scroll-behavior:auto}
   *,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}
 }
-@media(prefers-reduced-transparency:reduce){.top .wordmark,.top-nav a,.top-right,.dock a{background:var(--surface)}}
-@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.top .wordmark,.top-nav a,.top-right,.dock a{background:var(--surface)}}
-
-/* Compact navigation at tablet widths prevents the floating controls competing for one row */
-@media(min-width:48rem) and (max-width:60rem){
-  body{padding-bottom:7rem}
-  .top{grid-template-columns:minmax(0,1fr) auto auto;gap:.45rem}
-  .top-nav{display:none}
-  .dock{
-    position:fixed;z-index:35;left:50%;transform:translateX(-50%);
-    bottom:max(.55rem,env(safe-area-inset-bottom));width:min(calc(100% - 1rem),30rem);
-    display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.45rem;padding:0;
-    border:0;border-radius:0;background:transparent;box-shadow:none
-  }
-  .dock a{display:flex;align-items:center;justify-content:center;min-height:46px;padding:.35rem .2rem;
-    border:1px solid rgba(240,223,195,.12);border-radius:.95rem;background:var(--glass);box-shadow:0 10px 26px rgba(0,0,0,.31),inset 0 1px rgba(255,255,255,.05);
-    color:var(--muted);font-size:.75rem;font-weight:750;text-decoration:none;white-space:nowrap;
-    backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);transition:background .16s ease,color .16s ease}
-  .dock a:hover,.dock a:focus-visible{background:var(--surface-raised);color:var(--pearl);transform:translateY(-2px);box-shadow:0 14px 30px rgba(0,0,0,.38)}
-  .dock a:active{transform:translateY(0) scale(.97)}
-  .dock a:last-child{background:var(--pearl);color:#171711}
-  footer{padding-bottom:7rem}
-}
+@media(prefers-reduced-transparency:reduce){.top .wordmark,.top-right{background:var(--surface)}}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.top .wordmark,.top-right{background:var(--surface)}}
 
 @media(forced-colors:active){
-  .top .wordmark,.top-nav a,.commercial,.contact-panel,.dock a,.practice,.work-item,.capability{border:1px solid CanvasText}
+  .top .wordmark,.top-nav a,.commercial,.contact-panel,.mobile-enquiry .button,.practice,.work-item,.capability{border:1px solid CanvasText}
   .call,.button.primary{border:1px solid ButtonText}
-  .dock a{color:LinkText}
 }
 @media print{
-  .top,.dock,.skip{display:none}
+  .top,.mobile-enquiry,.skip{display:none}
   body{background:white;color:black;padding:0}
   .hero,.section,footer{padding:1rem 0}
   .commercial,.contact-panel{background:white;color:black;box-shadow:none;border:1px solid black}
@@ -417,7 +432,7 @@ footer{padding:2rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px so
 <a class="skip" href="#main" data-sw="Ruka hadi kwenye maudhui">Skip to content</a>
 <header class="top" aria-label="Site identity and primary actions" data-sw-aria-label="Utambulisho wa tovuti na vitendo vikuu">
 <a class="wordmark top-brand" href="#home" aria-label="NAKEBUSEN — The Black Pearl — Grace, Grit, Glory" data-sw-aria-label="NAKEBUSEN — The Black Pearl — Grace, Grit, Glory"><small>GRACE · GRIT · GLORY</small><strong>NAKEBUSEN</strong><small class="top-brand-signature">The Black Pearl</small></a>
-<nav class="top-nav" aria-label="Primary navigation" data-sw-aria-label="Urambazaji mkuu"><a href="#locs" data-sw="Huduma za Loc">Locs</a><a href="#nakebusen" data-sw="Huduma">Services</a><a href="#visit" data-sw="Mahali">Visit</a><a href="#work" data-sw="Kazi">Work</a><a href="#support" data-sw="Msaada">Support</a></nav>
+<details class="primary-nav"><summary data-sw="Menyu">Menu</summary><nav class="top-nav" aria-label="Primary navigation" data-sw-aria-label="Urambazaji mkuu"><a href="#locs" data-sw="Mbinu">Approach</a><a href="#nakebusen" data-sw="Huduma">Services</a><a href="#visit" data-sw="Mahali">Visit</a><a href="#work" data-sw="Kazi">Work</a></nav></details>
 <div class="top-mid"><div class="top-actions"><a class="call call-icon" id="call-nakebusen" href="tel:+254719635415" aria-label="Call NAKEBUSEN" data-sw-aria-label="Piga simu NAKEBUSEN" title="Call NAKEBUSEN"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.2 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.35 1.9.69 2.8a2 2 0 0 1-.45 2.11L8.08 9.92a16 16 0 0 0 6 6l1.29-1.27a2 2 0 0 1 2.11-.45c.9.34 1.84.57 2.8.69A2 2 0 0 1 22 16.92Z"/></svg></a><button class="language-toggle" type="button" aria-label="Change page language" aria-pressed="false">SW</button></div><small class="power-badge">Powered by WARENA</small></div>
 <div class="top-right-group"><a class="wordmark top-right" href="#practices"><strong class="mono">F3L0H</strong><small>@donfelohke</small><small>#HisGenjeness</small></a></div>
 </header>
@@ -499,9 +514,9 @@ footer{padding:2rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px so
 </div></div></section>
 <section class="section" id="support"><div class="wrap"><div class="support-panel"><p class="eyebrow" data-sw="KAZI HURU · MSAADA WA HIARI">INDEPENDENT WORKS · VOLUNTARY SUPPORT</p><h2><span data-sw="Saidia kazi">Support the work</span><br><span data-sw="inayowezesha kazi nyingine.">behind the work.</span></h2><p data-sw="Msaada wa hiari huchangia kuendeleza uhandisi wa WARENA, ubunifu wa GENJE na utafiti unaoendelea. Ni tofauti na huduma za utunzaji wa loc za NAKEBUSEN; si ununuzi wa huduma, nafasi ya miadi, uwekezaji au ahadi ya matokeo maalumu.">Independent support helps sustain work across WARENA engineering, GENJE creative practice and ongoing research. It is separate from NAKEBUSEN loc-care services and is not a service purchase, booking, investment or promise of a specific deliverable.</p><p class="support-boundary"><strong data-sw="Msaada wa kazi huru ni wa hiari.">Independent works support is voluntary.</strong> <span data-sw="Maswali na malipo ya huduma za NAKEBUSEN ni mchakato tofauti.">NAKEBUSEN service enquiries and payments remain a separate customer journey.</span></p><div class="support-actions"><a class="button primary" href="mailto:mela9ine@proton.me?subject=Independent%20Works%20Support" data-sw="Uliza kuhusu kazi huru ↗">Ask about independent works ↗</a><a class="button secondary" href="https://github.com/donfelohke" data-sw="Chunguza kazi ↗">Explore the work ↗</a></div><div class="support-payment"><details class="faq-disclosure"><summary><span data-sw="Malipo na msaada · Maelezo ya M-PESA">Payments &amp; Support · M-PESA details</span> · <span data-sw="Gusa ili kufungua">Tap to reveal</span></summary><div class="faq-list"><p class="note" data-sw="Tumia maelezo haya kwa hiari tu unapotoa msaada kwa kazi huru:">Use these details only when voluntarily supporting independent works:</p><div class="payment-facts"><div><span data-sw="Njia ya malipo">Payment method</span><strong>M-PESA · Buy Goods</strong></div><div><span data-sw="Nambari ya Till">Till number</span><strong>3511456</strong></div><div><span data-sw="Jina la mfanyabiashara">Merchant name</span><strong>FELIX LWOVA</strong></div><div><span data-sw="Madhumuni">Purpose</span><strong data-sw="Kazi huru">Independent works</strong></div></div><p class="note"><span data-sw="Kwenye M-PESA, chagua">In M-PESA, choose</span> <strong>Lipa na M-PESA → Buy Goods and Services</strong><span data-sw=", weka Till">, enter Till</span> <strong>3511456</strong><span data-sw=", kisha hakikisha jina la mfanyabiashara linaloonyeshwa ni">, then check that the displayed merchant is exactly</span> <strong>FELIX LWOVA</strong><span data-sw=" kabla ya kuidhinisha. Weka kiasi unachokusudia kuchangia pekee. Ikiwa nambari ya Till au jina la mfanyabiashara ni tofauti, simama na uthibitishe kwa barua pepe kabla ya kuendelea."> before authorising. Enter only the amount you intend to contribute. If the Till or merchant display differs, stop and verify directly by email before proceeding.</span></p><p class="note" data-sw="Usishiriki kamwe PIN ya M-PESA au nenosiri la matumizi ya mara moja. Hifadhi uthibitisho wa muamala kwa kumbukumbu zako. Mchango haununui huduma ya NAKEBUSEN, hauhifadhi miadi wala kutoa haki ya moja kwa moja ya kupata kazi fulani ya mradi.">Never share your M-PESA PIN or one-time password. Keep your transaction confirmation for your own records. A contribution does not purchase a NAKEBUSEN service, reserve an appointment or create an automatic entitlement to a project deliverable.</p></div></details></div></div></div></section>
 <section class="section" id="contact"><div class="wrap"><div class="contact-panel"><p class="eyebrow" data-sw="MAWASILIANO · USHIRIKIANO">CONTACT · COLLABORATION</p><h2 data-sw="Anzisha mazungumzo.">Start a conversation.</h2><p data-sw="Kwa huduma za loc, wasiliana moja kwa moja na NAKEBUSEN. Kwa uhandisi, ubunifu, utafiti au ushirikiano wa Free Software, tumia barua pepe ya kikazi.">For loc services, contact NAKEBUSEN directly. For engineering, creative practice, research or Free Software collaboration, use the professional email route.</p><div class="actions"><a class="button primary" href="https://wa.me/254719635415?text=Hello%20NAKEBUSEN.%20I%20would%20like%20to%20enquire%20about%20loc%20care." data-sw="NAKEBUSEN · WhatsApp ↗">NAKEBUSEN · WhatsApp ↗</a><a class="button secondary" href="mailto:mela9ine@proton.me?subject=F3L0H%20%E2%80%94%20Collaboration%20enquiry" data-sw="Ombi la kikazi ↗">Professional enquiry ↗</a></div></div></div></section>
-<nav class="dock" aria-label="Tablet section navigation" data-sw-aria-label="Urambazaji wa sehemu kwenye kompyuta kibao"><a href="#home" data-sw="Mwanzo">Home</a><a href="#nakebusen" data-sw="Huduma">Services</a><a href="#visit" data-sw="Mahali">Visit</a><a href="#support" data-sw="Msaada">Support</a><a href="#contact" data-sw="Mawasiliano">Contact</a></nav>
+<div class="mobile-enquiry"><a class="button primary" href="https://wa.me/254719635415?text=Hello%20NAKEBUSEN.%20I%20would%20like%20to%20enquire%20about%20loc%20care." data-sw="Uliza kupitia WhatsApp ↗">Enquire on WhatsApp ↗</a></div>
 <footer><div class="wrap"><div class="foot-top"><a class="wordmark" href="#home"><strong>F3L0H 🇰🇪</strong><small>#HisGenjeness</small></a><a class="wordmark align-right" href="#nakebusen"><strong>NAKEBUSEN</strong><small>Powered by WARENA</small></a></div>
-<nav class="foot-links" aria-label="Footer navigation" data-sw-aria-label="Urambazaji wa sehemu ya chini"><a href="#nakebusen" data-sw="Huduma">Services</a><a href="#practices" data-sw="Taaluma">Practices</a><a href="#digital-creative" data-sw="Uwezo">Capabilities</a><a href="#work" data-sw="Kazi">Work</a><a href="#support" data-sw="Msaada">Support</a><a href="#github">GitHub</a><a href="#contact" data-sw="Mawasiliano">Contact</a></nav>
+<nav class="foot-links" aria-label="Footer navigation" data-sw-aria-label="Urambazaji wa sehemu ya chini"><div class="foot-group"><strong data-sw="NAKEBUSEN">NAKEBUSEN</strong><a href="#locs" data-sw="Mbinu">Approach</a><a href="#nakebusen" data-sw="Huduma">Services</a><a href="#visit" data-sw="Mahali">Visit</a></div><div class="foot-group"><strong data-sw="Kazi na taaluma">Work &amp; practices</strong><a href="#practices" data-sw="Taaluma">Practices</a><a href="#digital-creative" data-sw="Uwezo">Capabilities</a><a href="#work" data-sw="Kazi">Work</a><a href="#github">GitHub</a></div><div class="foot-group"><strong data-sw="Msaada na mawasiliano">Support &amp; contact</strong><a href="#support" data-sw="Msaada">Support</a><a href="#contact" data-sw="Mawasiliano">Contact</a></div></nav>
 <p class="footnote">GRACE · GRIT · GLORY</p><p class="footnote">NAKEBUSEN · WARENA POWERED</p><p class="footnote">LOCS · LINUX · LIVE · <a href="https://github.com/donfelohke/donfelohke.github.io/blob/main/LICENSE" data-sw="Chanzo GPL-3.0">GPL-3.0 source</a></p></div></footer>
 <script>
 (() => {
