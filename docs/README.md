@@ -62,3 +62,9 @@ The verified @donfelohke portfolio contains **eight owned repositories**. The tw
 
 - [Current main-vs-proposed comparison](FELOH-PUBLIC-PLATFORM-COMPARE-AND-CONTRAST-2026-12-19.md) — current `main` against proposed PR #264, navigation alternatives, research and release gates.
 - [Release reconciliation](FELOH-PUBLIC-PLATFORM-RELEASE-RECONCILIATION-2026-12-19.md) — exact branch state, stale payment documentation, evidence boundaries and remaining acceptance.
+
+
+## Portfolio design and cross-repository alignment
+
+- [Public Website Design Research & Implementation Record](PORTFOLIO-DESIGN-RESEARCH-AND-IMPLEMENTATION-2026-12-21.md) — design research, art direction, applied decisions and evidence boundaries.
+- [FELOH Portfolio System & Public Presentation](https://github.com/donfelohke/donfelohke/blob/main/docs/PORTFOLIO-SYSTEM-AND-PUBLIC-PRESENTATION-2026-12-21.md) — canonical practice architecture, repository ownership map, maturity vocabulary and cross-project presentation rules.
