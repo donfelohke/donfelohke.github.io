@@ -101,11 +101,12 @@ class SiteTests(unittest.TestCase):
     def test_three_practices_and_brand_boundaries(self):
         for phrase in ("GRIT — WARENA", "GLORY — GENJE", "IKAI — RESEARCH",
                        "ROOTED · SOVEREIGN · OPEN", "GRACE · GRIT · GLORY",
-                       "F3L0H is the connecting founder identity"):
+                       "F3L0H is the connecting founder identity",
+                       "Only NAKEBUSEN transacts commercially"):
             self.assertIn(phrase, HTML)
-        for repo in ("https://github.com/donfelohke/NAKEBUSEN",
-                     "https://github.com/donfelohke/WARENA",
-                     "https://github.com/donfelohke/Genje"):
+        for repo in ("https://github.com/donfelohke/WARENA",
+                     "https://github.com/donfelohke/Genje",
+                     "https://github.com/donfelohke/Ikai"):
             self.assertIn(repo, HTML)
 
     def test_nakebusen_services_and_fixed_prices(self):
@@ -142,7 +143,7 @@ class SiteTests(unittest.TestCase):
             self.assertIn(phrase, HTML)
 
     def test_only_nakebusen_is_commercial_transaction_route(self):
-        self.assertIn("ONLY NAKEBUSEN TRANSACTS", HTML)
+        self.assertIn("Only NAKEBUSEN transacts commercially", HTML)
         self.assertIn("not instant checkout or automated bookings", HTML)
         self.assertIn("No public rate card", HTML)
         self.assertNotIn("WARENA payment", HTML.lower())
@@ -163,16 +164,13 @@ class SiteTests(unittest.TestCase):
                          "IKAI-MIRROR-M1-ENGINEERING-VALIDATION-2026-11-18.md"):
             self.assertIn(filename, HTML)
 
-    def test_github_directory_contains_only_owned_repositories(self):
-        urls = re.findall(r'href="https://github\.com/donfelohke/([^"/?#]+)"', HTML)
-        owned = {"donfelohke.github.io", "NAKEBUSEN", "WARENA", "Genje",
-                 "feloh-corpus", "Ikai", "Gallery"}
-        self.assertTrue(owned.issubset(set(urls)))
+    def test_github_directory_is_a_single_portfolio_entry_point(self):
         self.assertIn('href="https://github.com/donfelohke"', HTML)
+        self.assertIn("Browse the wider portfolio, source history and contribution paths on GitHub", HTML)
+        self.assertIn("https://github.com/donfelohke/feloh-corpus/blob/main/docs/THE-LAND-BEFORE-KENYA-MASTER-SYNTHESIS-2026-12-11.md", HTML)
         self.assertNotIn("dwl", HTML.lower())
         self.assertNotIn("engstrand-config", HTML)
-        self.assertIn("https://github.com/donfelohke/feloh-corpus/blob/main/docs/THE-LAND-BEFORE-KENYA-MASTER-SYNTHESIS-2026-12-11.md", HTML)
-        self.assertIn("Browse the wider portfolio, source history and contribution paths on GitHub", HTML)
+        self.assertNotIn("repo-groups", HTML)
 
     def test_service_payment_is_separate_from_independent_works_support(self):
         self.assertIn("Service payment guidance", HTML)
