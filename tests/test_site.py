@@ -294,6 +294,8 @@ class SiteTests(unittest.TestCase):
         positions = [HTML.index(f'id="{anchor}"') for anchor in order]
         self.assertEqual(positions, sorted(positions))
         self.assertIn("Three clearly scoped services", HTML)
+        self.assertIn("NAKEBUSEN’s three loc-care services", HTML)
+        self.assertNotIn("<b>700</b>", HTML)
         self.assertIn("Maintenance &amp; styling for established locs", HTML)
         self.assertEqual(1, HTML.count("KES 700"))
         self.assertEqual(1, HTML.count("KES 1,500"))
