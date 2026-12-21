@@ -376,6 +376,36 @@ footer{padding:2rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px so
 .hero-proof{border-color:var(--glass-border);background:linear-gradient(145deg,var(--surface-raised),var(--surface));box-shadow:var(--shadow)}
 .hero-proof .proof-row{min-height:60px}
 @media(max-width:47.99rem){.hero{padding-top:7rem}.hero .hero-actions .primary{flex:1 1 100%}.hero-proof{margin-top:1rem}.hero .hero-foot{display:none}}
+
+/* Editorial front door: restrained navigation, service-first hierarchy. */
+.top{position:sticky;top:0;left:auto;transform:none;margin:0 auto;width:100%;max-width:none;border-radius:0;border:0;border-bottom:1px solid var(--line);padding:.65rem var(--pad);grid-template-columns:1fr auto auto auto;background:#0b100d}
+.top-brand>small:first-child,.top-brand .top-brand-signature{display:none}
+.top-mid small{display:none}
+.top-right small{font-size:.7rem}
+.hero{min-height:0;padding:clamp(3.5rem,8vw,7rem) 0 clamp(2.5rem,5vw,4rem);background:radial-gradient(ellipse at 85% 35%,#263b2c 0%,transparent 53%)}
+.hero .wrap{grid-template-columns:minmax(0,1.35fr) minmax(16rem,.8fr);gap:0 clamp(2rem,5vw,5rem)}
+.hero .eyebrow{padding:0;border:0;background:none;letter-spacing:.16em}
+.hero h1{font-size:clamp(3.1rem,7.2vw,6.7rem);max-width:13ch;margin:1.1rem 0 1rem}
+.hero h1 span{background:none;-webkit-text-fill-color:var(--pearl);color:var(--pearl)}
+.hero .lead{font-size:clamp(1rem,1.7vw,1.2rem);line-height:1.65;max-width:39rem}
+.hero-proof{padding:1.5rem;background:#142019;border:1px solid #3a4c3d;box-shadow:0 18px 45px #0003}
+.proof-row{padding:1.1rem 0}
+.hero-foot a{color:var(--jade);text-underline-offset:.2em}
+.visit-section{background:#101813}
+.service{padding:1.4rem 0}
+.service h3{font-size:1.25rem}
+.service a{width:fit-content;text-decoration:underline;text-underline-offset:.22em}
+@media(max-width:47.99rem){
+ .top{grid-template-columns:1fr auto auto;gap:.6rem;padding:.55rem 1rem}
+ .top-nav{display:none}
+ .top-right small{font-size:.58rem}
+ .hero .wrap{grid-template-columns:1fr}
+ .hero-proof{grid-column:1;grid-row:auto;margin-top:1.5rem}
+ .hero h1{font-size:clamp(3rem,11vw,4.5rem)}
+ .hero-actions{margin-top:1.3rem}
+ .hero-foot{margin-top:1.4rem}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
 </style>
 <script type="application/ld+json">
 {
@@ -433,17 +463,15 @@ footer{padding:2rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px so
 </header>
 <main id="main">
 <section class="hero" id="home"><div class="wrap">
-<p class="eyebrow hero-signature"><span>NAKEBUSEN · LOCS · ELDORET, KENYA</span><span>WALK IN · HOME VISITS</span></p>
+<p class="eyebrow hero-signature">NAKEBUSEN · ELDORET, KENYA</p>
 <h1>Beautiful Roots.<br><span>Considered Loc Care.</span></h1>
-<p class="lead">Loc retouch &amp; styling, Sisterlocks reties and artificial loc installation. Visit us in Eldoret or enquire about a home visit.</p>
-<aside class="hero-proof" aria-label="NAKEBUSEN loc services and published prices">
-<div class="hero-proof-head"><strong>LOC SERVICES</strong><span>KES</span></div>
+<p class="lead">Loc maintenance, Sisterlocks retightening and artificial loc installation. Walk in at our Eldoret studio or call about a home visit.</p>
+<div class="hero-actions"><a class="button primary" href="https://wa.me/254719635415?text=Hello%20NAKEBUSEN.%20I%20would%20like%20to%20enquire%20about%20loc%20care.">Enquire on WhatsApp ↗</a><a class="button secondary" href="tel:+254719635415">Call NAKEBUSEN</a><a class="text-link" href="#nakebusen">Services &amp; prices ↓</a></div>
+<aside class="hero-proof" aria-label="Loc services and prices"><div class="hero-proof-head"><strong>LOC SERVICES</strong><span>KES</span></div>
 <a class="proof-row" href="#service-retouch"><strong>Retouch &amp; Styling</strong><small>Established locs</small><b>700</b></a>
-<a class="proof-row" href="#service-sisterlocs"><strong>Sisterlocs Retie</strong><small>Established Sisterlocks</small><b>1,500</b></a>
-<a class="proof-row" href="#service-artificial"><strong>Artificial Locs Installation</strong><small>Mid-back · materials included</small><b>3,500</b></a>
-</aside>
-<div class="hero-actions"><a class="button primary" href="https://wa.me/254719635415?text=Hello%20NAKEBUSEN.%20I%20would%20like%20to%20enquire%20about%20loc%20care.">Enquire on WhatsApp ↗</a><a class="button secondary" href="tel:+254719635415">Call NAKEBUSEN</a><a class="button secondary" href="https://www.google.com/maps/dir/?api=1&amp;destination=NAKEBUSEN%2C%20Beside%20King%27s%20Square%2C%20Kisumu%20Road%2C%20Eldoret%2C%20Kenya&amp;travelmode=driving" target="_blank" rel="noopener noreferrer">Get directions ↗</a><a class="text-link" href="#work">View portfolio ↓</a></div>
-<div class="hero-foot"><span>BESIDE KING’S SQUARE · KISUMU ROAD</span><span>HOME VISITS · ELDORET</span><span>GRACE · GRIT · GLORY</span></div>
+<a class="proof-row" href="#service-sisterlocs"><strong>Sisterlocs Retie</strong><small>Retightening</small><b>1,500</b></a>
+<a class="proof-row" href="#service-artificial"><strong>Artificial Locs Installation</strong><small>Mid-back · materials included</small><b>3,500</b></a></aside>
+<div class="hero-foot"><span>WALK-INS · BESIDE KING’S SQUARE</span><span>HOME VISITS · ELDORET</span><a href="#visit">Visit &amp; directions ↓</a></div>
 </div></section>
 <section class="section visit-section" id="visit" aria-labelledby="visit-title"><div class="wrap">
 <div class="section-head"><p class="eyebrow">VISIT · ELDORET</p><h2 id="visit-title">Visit NAKEBUSEN.</h2><p>Walk in at the Eldoret location, call for directions or enquire about an in-home loc-care appointment within Eldoret.</p></div>
