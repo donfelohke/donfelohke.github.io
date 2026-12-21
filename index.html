@@ -253,7 +253,7 @@ footer{padding:2rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px so
 .foot-top{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem}
 .foot-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem;margin:1.5rem 0;padding:1rem 0;border:0}
 .foot-group{display:flex;flex-direction:column;align-items:flex-start;gap:.12rem;min-width:0}
-.foot-group h2{margin:0 0 .35rem;color:var(--jade);font:700 .66rem/1.4 var(--mono);letter-spacing:.1em;text-transform:uppercase}
+.foot-group>strong{margin:0 0 .35rem;color:var(--jade);font:700 .66rem/1.4 var(--mono);letter-spacing:.1em;text-transform:uppercase}
 .foot-links a{display:inline-flex;align-items:center;min-height:40px;color:var(--muted);font-weight:650;text-decoration:none}
 .foot-links a:hover{color:var(--pearl)}
 .footnote{color:var(--muted);font-size:.8rem;line-height:1.65}
@@ -348,7 +348,7 @@ footer{padding:2rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px so
   .call,.button.primary{border:1px solid ButtonText}
 }
 @media print{
-  .top,.dock,.skip{display:none}
+  .top,.mobile-enquiry,.skip{display:none}
   body{background:white;color:black;padding:0}
   .hero,.section,footer{padding:1rem 0}
   .commercial,.contact-panel{background:white;color:black;box-shadow:none;border:1px solid black}
@@ -489,7 +489,7 @@ footer{padding:2rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px so
 <section class="section" id="contact"><div class="wrap"><div class="contact-panel"><p class="eyebrow" data-sw="MAWASILIANO · USHIRIKIANO">CONTACT · COLLABORATION</p><h2 data-sw="Anzisha mazungumzo.">Start a conversation.</h2><p data-sw="Kwa huduma za loc, wasiliana moja kwa moja na NAKEBUSEN. Kwa uhandisi, ubunifu, utafiti au ushirikiano wa Free Software, tumia barua pepe ya kikazi.">For loc services, contact NAKEBUSEN directly. For engineering, creative practice, research or Free Software collaboration, use the professional email route.</p><div class="actions"><a class="button primary" href="https://wa.me/254719635415?text=Hello%20NAKEBUSEN.%20I%20would%20like%20to%20enquire%20about%20loc%20care." data-sw="NAKEBUSEN · WhatsApp ↗">NAKEBUSEN · WhatsApp ↗</a><a class="button secondary" href="mailto:mela9ine@proton.me?subject=F3L0H%20%E2%80%94%20Collaboration%20enquiry" data-sw="Ombi la kikazi ↗">Professional enquiry ↗</a></div></div></div></section>
 <div class="mobile-enquiry"><a class="button primary" href="https://wa.me/254719635415?text=Hello%20NAKEBUSEN.%20I%20would%20like%20to%20enquire%20about%20loc%20care." data-sw="Uliza kupitia WhatsApp ↗">Enquire on WhatsApp ↗</a></div>
 <footer><div class="wrap"><div class="foot-top"><a class="wordmark" href="#home"><strong>F3L0H 🇰🇪</strong><small>#HisGenjeness</small></a><a class="wordmark align-right" href="#nakebusen"><strong>NAKEBUSEN</strong><small>Powered by WARENA</small></a></div>
-<nav class="foot-links" aria-label="Footer navigation" data-sw-aria-label="Urambazaji wa sehemu ya chini"><div class="foot-group"><h2 data-sw="NAKEBUSEN">NAKEBUSEN</h2><a href="#locs" data-sw="Mbinu">Approach</a><a href="#nakebusen" data-sw="Huduma">Services</a><a href="#visit" data-sw="Mahali">Visit</a></div><div class="foot-group"><h2 data-sw="Kazi na taaluma">Work &amp; practices</h2><a href="#practices" data-sw="Taaluma">Practices</a><a href="#digital-creative" data-sw="Uwezo">Capabilities</a><a href="#work" data-sw="Kazi">Work</a><a href="#github">GitHub</a></div><div class="foot-group"><h2 data-sw="Msaada na mawasiliano">Support &amp; contact</h2><a href="#support" data-sw="Msaada">Support</a><a href="#contact" data-sw="Mawasiliano">Contact</a></div></nav>
+<nav class="foot-links" aria-label="Footer navigation" data-sw-aria-label="Urambazaji wa sehemu ya chini"><div class="foot-group"><strong data-sw="NAKEBUSEN">NAKEBUSEN</strong><a href="#locs" data-sw="Mbinu">Approach</a><a href="#nakebusen" data-sw="Huduma">Services</a><a href="#visit" data-sw="Mahali">Visit</a></div><div class="foot-group"><strong data-sw="Kazi na taaluma">Work &amp; practices</strong><a href="#practices" data-sw="Taaluma">Practices</a><a href="#digital-creative" data-sw="Uwezo">Capabilities</a><a href="#work" data-sw="Kazi">Work</a><a href="#github">GitHub</a></div><div class="foot-group"><strong data-sw="Msaada na mawasiliano">Support &amp; contact</strong><a href="#support" data-sw="Msaada">Support</a><a href="#contact" data-sw="Mawasiliano">Contact</a></div></nav>
 <p class="footnote">GRACE · GRIT · GLORY</p><p class="footnote">NAKEBUSEN · WARENA POWERED</p><p class="footnote">LOCS · LINUX · LIVE · <a href="https://github.com/donfelohke/donfelohke.github.io/blob/main/LICENSE" data-sw="Chanzo GPL-3.0">GPL-3.0 source</a></p></div></footer>
 <script>
 (() => {
