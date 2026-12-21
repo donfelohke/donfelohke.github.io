@@ -401,6 +401,43 @@ html{scroll-padding-bottom:5rem}
 .dock-menu-panel a:hover,.dock-menu-panel a:focus-visible{background:var(--surface-raised)}
 @media(max-width:32rem){.action-dock{flex-wrap:wrap}.dock-menu-panel{left:0}.action-dock>a{padding:.4rem .35rem}}
 @media(max-height:34rem){.dock-menu-panel{bottom:auto;top:calc(100% + .5rem)}}
+/* Unified top panel: one surface, not separate floating cards */
+.top{
+  width:min(calc(100% - 1.5rem),82rem);
+  grid-template-columns:minmax(0,1fr) auto auto;
+  grid-template-rows:auto;
+  gap:clamp(.4rem,1.5vw,1.2rem);
+  padding:.55rem .85rem;
+  border:1px solid var(--glass-border);
+  border-radius:1.1rem;
+  background:var(--glass);
+  box-shadow:var(--shadow);
+  backdrop-filter:blur(18px);
+  -webkit-backdrop-filter:blur(18px);
+  pointer-events:auto
+}
+.top .wordmark,.top .wordmark:hover{
+  padding:0;border:0;border-radius:0;background:transparent;
+  box-shadow:none;backdrop-filter:none;transform:none
+}
+.top .top-right-group{grid-column:auto;justify-self:end}
+.top .top-right-group .top-right{display:flex;flex-direction:column;align-items:flex-end;gap:.08rem}
+.top .top-mid{gap:.1rem}
+.top .top-mid .power-badge{display:inline-flex}
+.top .language-toggle{border-radius:.5rem}
+@media(max-width:36rem){
+  .top{width:calc(100% - .65rem);padding:.4rem .55rem;gap:.3rem;grid-template-columns:minmax(0,1fr) auto auto;grid-template-rows:auto}
+  .top .top-brand>small:first-child{font-size:.48rem}
+  .top .top-brand strong{font-size:clamp(.8rem,3.4vw,1rem)}
+  .top .top-brand .top-brand-signature{font-size:.65rem}
+  .top .top-right strong{font-size:.85rem}
+  .top .top-right small{font-size:.5rem}
+  .top .top-mid .power-badge{font-size:.42rem;letter-spacing:.04em}
+  .top .language-toggle{min-width:44px;min-height:44px}
+}
+@media(prefers-reduced-transparency:reduce){.top{background:var(--surface)}}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.top{background:var(--surface)}}
+@media print{.top{display:none}}
 </style>
 <script type="application/ld+json">
 {
