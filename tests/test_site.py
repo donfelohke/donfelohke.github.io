@@ -219,7 +219,7 @@ class SiteTests(unittest.TestCase):
 
     def test_location_and_contact_are_accurate(self):
         for phrase in ("Beside King's Square", "Kisumu Road", "Eldoret Town",
-                       "Uasin Gishu County", "Exact entrance details are confirmed directly",
+                       "Uasin Gishu County", "call if you need help identifying the entrance",
                        "mela9ine@proton.me", "+254719635415"):
             self.assertIn(phrase, HTML)
         self.assertNotIn("Lodwar", HTML)
