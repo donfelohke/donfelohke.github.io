@@ -221,6 +221,14 @@ class SiteTests(unittest.TestCase):
         self.assertIn('id="support"', HTML)
         self.assertIn('href="#support"', HTML)
 
+    def test_support_is_reachable_from_all_navigation_surfaces(self):
+        for nav in ('<nav class="top-nav"', '<nav class="dock"',
+                    '<nav class="foot-links"'):
+            start = HTML.index(nav)
+            end = HTML.index("</nav>", start)
+            self.assertIn('href="#support"', HTML[start:end])
+        self.assertLess(HTML.index('id="support"'), HTML.index('id="contact"'))
+
     def test_home_visits_are_not_advertised_as_a_public_service(self):
         self.assertNotIn("home visit", HTML.lower())
         self.assertNotIn("home service", HTML.lower())
