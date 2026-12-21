@@ -116,7 +116,7 @@ class SiteTests(unittest.TestCase):
         self.assertIn("Only NAKEBUSEN transacts commercially", HTML)
 
     def test_customer_journey_and_service_faq(self):
-        for phrase in ("HOW APPOINTMENTS WORK", "Enquire", "Agree", "Confirm",
+        for phrase in ("FROM ENQUIRY TO APPOINTMENT", "Tell us", "Discuss", "Confirm",
                        "An enquiry is not a booking.", "Are the published prices fixed?",
                        "Does a WhatsApp enquiry confirm an appointment?",
                        "Can I send a photo of my locs?"):
@@ -126,7 +126,7 @@ class SiteTests(unittest.TestCase):
 
     def test_three_practices_and_brand_boundaries(self):
         for phrase in ("GRIT — WARENA", "GLORY — GENJE", "IKAI — RESEARCH",
-                       "ROOTED · SOVEREIGN · OPEN", "GRACE · GRIT · GLORY",
+                       "LOCS · THE SPECIALIST PRACTICE", "GRACE · GRIT · GLORY",
                        "F3L0H connects the work",
                        "Only NAKEBUSEN transacts commercially"):
             self.assertIn(phrase, HTML)
@@ -136,7 +136,7 @@ class SiteTests(unittest.TestCase):
             self.assertIn(repo, HTML)
 
     def test_nakebusen_services_and_fixed_prices(self):
-        for phrase in ("Beautiful Roots.", "Retouch &amp; Styling", "Sisterlocs Retie",
+        for phrase in ("Beautiful Roots. Considered Loc Care.", "Retouch &amp; Styling", "Sisterlocs Retie",
                        "Artificial Locs Installation", "KES 700", "KES 1,500",
                        "KES 3,500", "Mid-back length", "required materials included",
                        "Braiding is a separate on-request service"):
