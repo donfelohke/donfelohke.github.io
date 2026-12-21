@@ -94,16 +94,19 @@ class SiteTests(unittest.TestCase):
     def test_loc_practice_and_services_are_distinct(self):
         self.assertIn('id="locs"', HTML)
         self.assertIn("THE BLACK PEARL · NAKEBUSEN", HTML)
-        self.assertIn("Locs are personal expression.", HTML)
-        self.assertIn("DIGNITY · CRAFT · CLARITY · CONSISTENCY · INTEGRITY", HTML)
         loc_section = HTML.split('id="locs"', 1)[1].split('id="nakebusen"', 1)[0]
+        for phrase in ("See the price first.", "Agree the work.",
+                       "A person confirms.", "No surprise additions to the agreed scope.",
+                       "Length, suitability and any work outside the listed service are discussed before proceeding."):
+            self.assertIn(phrase, loc_section)
         self.assertNotIn("Retouch &amp; Styling", loc_section)
         self.assertNotIn("Sisterlocs Retie", loc_section)
         self.assertNotIn("Artificial Locs", loc_section)
-        self.assertIn("id=\"nakebusen\"", HTML)
+        self.assertIn('id="nakebusen"', HTML)
         self.assertIn("SERVICES · SCOPE &amp; PRICING", HTML)
         self.assertIn("Choose your", HTML)
         self.assertLess(HTML.index('id="locs"'), HTML.index('id="nakebusen"'))
+
 
     def test_loc_conversion_precedes_portfolio_discovery(self):
         order = ("home", "nakebusen", "practices", "digital-creative", "work", "github")
