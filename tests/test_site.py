@@ -214,8 +214,8 @@ class SiteTests(unittest.TestCase):
             self.assertIn(phrase, HTML)
         self.assertIn('id="support"', HTML)
         self.assertIn('href="#support"', HTML)
-        self.assertIn("It does not buy a NAKEBUSEN service, reserve a loc-care appointment",
-                       "constitute an investment or promise a specific deliverable", HTML)
+        self.assertIn("It does not buy a NAKEBUSEN service, reserve a loc-care appointment", HTML)
+        self.assertIn("constitute an investment or promise a specific deliverable", HTML)
 
     def test_location_and_contact_are_accurate(self):
         for phrase in ("Beside King's Square", "Kisumu Road", "Eldoret Town",
