@@ -33,7 +33,26 @@
 .space-top{margin-top:1.25rem}
 .capability .text-link{display:flex}
 @media(min-width:48rem){.hero .wrap{min-height:22rem;justify-content:center}}
+/* Individual navigation surfaces: no enclosing bar. */
+.top{align-items:center;gap:.55rem}
+.top-nav{margin-left:auto}
+.top-nav a{min-height:48px}
+.top a:focus-visible,.dock a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media(max-width:47.99rem){
+ .dock{grid-template-columns:repeat(3,minmax(0,1fr));width:min(calc(100% - 1.5rem),30rem);gap:.5rem}
+ .dock a{min-height:48px}
+ .dock a:last-child{background:var(--pearl);color:var(--bg)}
+ .top .call{margin-left:auto}
+}
+@media(max-width:22rem){
+ .top{gap:.35rem}
+ .top .wordmark{padding:.4rem .5rem}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 </style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"NAKEBUSEN","url":"https://donfelohke.github.io/","telephone":"+254719635415","address":{"@type":"PostalAddress","streetAddress":"Beside King's Square, Kisumu Road","addressLocality":"Eldoret","addressRegion":"Uasin Gishu County","addressCountry":"KE"}}
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
