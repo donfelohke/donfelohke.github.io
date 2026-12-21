@@ -258,6 +258,7 @@ class SiteTests(unittest.TestCase):
         self.assertIn("@media(min-width:48rem)", HTML)
         self.assertIn("@media(max-width:22rem)", HTML)
         self.assertIn("scroll-margin-bottom:7rem", HTML)
+        self.assertIn(".language-toggle{min-height:44px", HTML)
 
     def test_no_remote_runtime_dependencies_or_unapproved_media(self):
         lowered = HTML.lower()
