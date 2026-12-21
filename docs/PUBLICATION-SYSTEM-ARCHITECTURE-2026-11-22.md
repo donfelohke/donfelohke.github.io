@@ -37,9 +37,9 @@ All three prices are fixed for their listed service scopes. Any work outside an 
 
 Location: **Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu County · Kenya.** The owner-supplied [shared Google Maps link](https://maps.app.goo.gl/wAYL1wGaq2jzgAtz7?g_st=ac) is an orientation reference only; the exact destination and shop entrance remain unverified. Do not use the former F743+R35 Plus Code or QE9 map link as the business destination.
 
-No braiding or shaving. The founder does not cut clients' natural hair. Booking boundary: “An enquiry does not confirm a booking. Availability and final terms are agreed directly.”
+Braiding is available on demand only and is not a standard front-page service. No shaving; the founder does not cut clients' natural hair. Booking boundary: “An enquiry does not confirm a booking. Availability and final terms are agreed directly.”
 
-The footer retains M-PESA Buy Goods Till 3511456 and account / merchant name FELIX LWOVA. Payment is manual and only after service and total amount are agreed directly. Never request or share a PIN or one-time code. No API, STK push, automated verification, checkout or payment-success state. Voluntary Support Us remains separate from service payments and in the footer.
+**Superseding payment clarification — 21 December 2026:** M-PESA Buy Goods Till **3511456**, with merchant display name **FELIX LWOVA**, is the owner-confirmed route for **voluntary support for independent works only**. It must not be described as a NAKEBUSEN service-payment route. Independent support is separate from service purchases and appointments. NAKEBUSEN service payments are agreed directly with the business after service scope and total are confirmed; do not publish or infer a service Till from the independent-works support record. No API, STK push, automated verification, checkout or payment-success state. See [Independent Works — Payments & Support](INDEPENDENT-WORKS-PAYMENTS-AND-SUPPORT-2026-12-21.md).
 
 ## 2. DIGITAL — WARENA capability
 
