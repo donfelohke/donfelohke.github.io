@@ -34,7 +34,7 @@ Improve the existing single-page website through evidence-led copy, hierarchy an
 - NAKEBUSEN leads the commercial relationship; WARENA supplies distinct technical capability.
 - **ONLY NAKEBUSEN TRANSACTS.**
 - Published loc-care prices: Retouch & Styling — KES 700; Sisterlocs Retie — KES 1,500; Artificial Locs Installation — KES 3,500. Each amount is fixed for its listed scope.
-- No braiding or shaving claims are introduced.
+- Braiding is on-demand only and is not a standard front-page service; no shaving.
 - An enquiry does not confirm a booking.
 - Manual M-PESA service-payment information and separate Support Us language remain unchanged.
 - IKAI remains research / work in progress; GENJE remains creative practice.
