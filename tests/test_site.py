@@ -384,14 +384,42 @@ class SiteTests(unittest.TestCase):
         self.assertFalse((ROOT / "assets" / "css" / "site.css").exists())
 
 
-    def test_tablet_uses_same_single_enquiry_action_as_mobile(self):
+    def test_tablet_uses_same_single_enquiry_action_and_navigation_as_mobile(self):
         self.assertIn("@media(min-width:48rem) and (max-width:60rem)", HTML)
-        tablet = HTML.split("@media(min-width:48rem) and (max-width:60rem)", 1)[1].split("@media(hover:hover)", 1)[0]
-        self.assertIn("@media(max-width:60rem){\n  body{padding-bottom:7rem}\n  .top-nav{display:none}", HTML)
-        self.assertIn(".top{grid-template-columns:minmax(0,1fr) auto auto", tablet)
-        self.assertNotIn(".dock", HTML)
+        tablet = HTML.split("@media(min-width:48rem) and (max-width:60rem)", 1)[1].split("@media(max-width:22rem)", 1)[0]
+        self.assertIn("@media(max-width:60rem)", HTML)
+        self.assertIn(".primary-nav>summary{display:flex}", HTML)
+        self.assertIn(".primary-nav:not([open])>.top-nav{display:none}", HTML)
+        self.assertIn(".top{grid-template-columns:minmax(0,1fr) auto auto auto", tablet)
+        self.assertNotIn('class="dock"', HTML)
         self.assertIn(".mobile-enquiry", HTML)
         self.assertIn("width:100%;min-height:52px", HTML)
+
+    def test_mobile_navigation_is_native_and_preserves_desktop_destinations(self):
+        self.assertIn('<details class="primary-nav"><summary data-sw="Menyu">Menu</summary>', HTML)
+        self.assertIn(".primary-nav[open]>.top-nav", HTML)
+        self.assertIn("position:absolute;top:calc(100% + .55rem)", HTML)
+        self.assertIn("min-height:44px;padding:.65rem .75rem", HTML)
+        start = HTML.index('<nav class="top-nav"')
+        end = HTML.index("</nav>", start)
+        nav = HTML[start:end]
+        footer_start = HTML.index('<nav class="foot-links"')
+        footer_end = HTML.index("</nav>", footer_start)
+        footer = HTML[footer_start:footer_end]
+        for target in ("#locs", "#nakebusen", "#visit", "#work"):
+            self.assertIn(f'href="{target}"', nav)
+            self.assertIn(f'href="{target}"', footer)
+        self.assertEqual(1, HTML.count('<nav class="top-nav"'))
+        self.assertNotIn('class="dock"', HTML)
+        self.assertIn("summary:focus-visible", HTML)
+
+    def test_mobile_enquiry_action_has_safe_area_and_reserved_clearance(self):
+        self.assertIn("bottom:max(.65rem,env(safe-area-inset-bottom))", HTML)
+        self.assertIn("width:min(calc(100% - 2rem),24rem)", HTML)
+        self.assertIn("width:100%;min-height:52px", HTML)
+        self.assertIn("body{padding-bottom:7rem}", HTML)
+        self.assertIn("scroll-padding-bottom:7rem", HTML)
+        self.assertIn("footer{padding-bottom:7rem}", HTML)
 
 
     def test_navigation_and_footer_are_complementary(self):
