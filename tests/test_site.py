@@ -93,11 +93,13 @@ class SiteTests(unittest.TestCase):
 
     def test_loc_practice_and_services_are_distinct(self):
         self.assertIn('id="locs"', HTML)
-        self.assertIn("Know what you’re choosing.", HTML)
-        self.assertIn("LOCS · THREE DISTINCT SERVICES", HTML)
-        self.assertIn("ESTABLISHED LOCS", HTML)
-        self.assertIn("ESTABLISHED SISTERLOCKS", HTML)
-        self.assertIn("NEW INSTALLATION", HTML)
+        self.assertIn("THE BLACK PEARL · NAKEBUSEN", HTML)
+        self.assertIn("Locs are personal expression.", HTML)
+        self.assertIn("DIGNITY · CRAFT · CLARITY · CONSISTENCY · INTEGRITY", HTML)
+        loc_section = HTML.split('id="locs"', 1)[1].split('id="visit"', 1)[0]
+        self.assertNotIn("Retouch &amp; Styling", loc_section)
+        self.assertNotIn("Sisterlocs Retie", loc_section)
+        self.assertNotIn("Artificial Locs", loc_section)
         self.assertIn("id=\"nakebusen\"", HTML)
         self.assertIn("SERVICES · SCOPE &amp; PRICING", HTML)
         self.assertIn("Choose your", HTML)
@@ -130,7 +132,7 @@ class SiteTests(unittest.TestCase):
 
     def test_three_practices_and_brand_boundaries(self):
         for phrase in ("GRIT — WARENA", "GLORY — GENJE", "IKAI — RESEARCH",
-                       "LOCS · THREE DISTINCT SERVICES", "GRACE · GRIT · GLORY",
+                       "THE BLACK PEARL · NAKEBUSEN", "GRACE · GRIT · GLORY",
                        "F3L0H connects the work",
                        "Only NAKEBUSEN transacts commercially"):
             self.assertIn(phrase, HTML)
@@ -143,7 +145,7 @@ class SiteTests(unittest.TestCase):
         for phrase in ("Beautiful Roots.", "Considered Loc Care.", "Retouch &amp; Styling", "Sisterlocs Retie",
                        "Artificial Locs Installation", "KES 700", "KES 1,500",
                        "KES 3,500", "Mid-back length", "required materials included",
-                       "Braiding is a separate on-request service"):
+                       "Braiding is available by private enquiry only"):
             self.assertIn(phrase, HTML)
         self.assertEqual(3, HTML.count('<div class="service" id="service-'))
         self.assertNotRegex(HTML, r"(?i)KES\s*[0-9,]+\+")
@@ -204,19 +206,38 @@ class SiteTests(unittest.TestCase):
     def test_service_payment_is_separate_from_independent_works_support(self):
         self.assertIn("Service payment guidance", HTML)
         self.assertIn("Payment alone does not reserve an appointment", HTML)
-        self.assertNotIn("3511456", HTML)
-        self.assertNotIn("FELIX LWOVA", HTML)
-        self.assertNotIn('id="support"', HTML)
-        self.assertNotIn("Independent works · Voluntary support", HTML)
+        self.assertIn("Service payment instructions are provided after the service, scope and total are agreed", HTML)
+        self.assertIn("Independent works support is voluntary", HTML)
+        self.assertIn("not a service purchase, booking, investment", HTML)
+
+    def test_independent_works_support_payment_details_are_owner_confirmed(self):
+        for phrase in ("INDEPENDENT WORKS · VOLUNTARY SUPPORT",
+                       "Payments &amp; Support · M-PESA details · Tap to reveal",
+                       "Till number", "3511456", "Merchant name", "FELIX LWOVA",
+                       "Lipa na M-PESA", "Buy Goods and Services",
+                       "Never share your M-PESA PIN",
+                       "does not purchase a NAKEBUSEN service"):
+            self.assertIn(phrase, HTML)
+        self.assertIn('id="support"', HTML)
+        self.assertIn('href="#support"', HTML)
+
+    def test_support_is_reachable_from_all_navigation_surfaces(self):
+        for nav in ('<nav class="top-nav"', '<nav class="dock"',
+                    '<nav class="foot-links"'):
+            start = HTML.index(nav)
+            end = HTML.index("</nav>", start)
+            self.assertIn('href="#support"', HTML[start:end])
+        self.assertLess(HTML.index('id="support"'), HTML.index('id="contact"'))
 
     def test_home_visits_are_not_advertised_as_a_public_service(self):
         self.assertNotIn("home visit", HTML.lower())
         self.assertNotIn("home service", HTML.lower())
-        self.assertIn("WALK-IN · DIRECTIONS BY PHONE", HTML)
+        self.assertIn("ELDORET · KENYA", HTML)
+        self.assertNotIn("WALK-IN · DIRECTIONS BY PHONE", HTML)
 
     def test_location_and_contact_are_accurate(self):
         for phrase in ("Beside King's Square", "Kisumu Road", "Eldoret Town",
-                       "Uasin Gishu County", "Exact entrance details are confirmed directly",
+                       "Uasin Gishu County", "call if you need help identifying the entrance",
                        "mela9ine@proton.me", "+254719635415"):
             self.assertIn(phrase, HTML)
         self.assertNotIn("Lodwar", HTML)
