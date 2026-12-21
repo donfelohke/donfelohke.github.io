@@ -413,7 +413,8 @@ class SiteTests(unittest.TestCase):
         self.assertNotIn('class="dock"', HTML)
         self.assertIn("summary:focus-visible", HTML)
         self.assertIn("@media(max-width:28rem)", HTML)
-        self.assertIn(".top-right-group .top-right{display:none}", HTML)
+        self.assertIn(".top-right-group .top-right{display:flex;flex-direction:row;align-items:center;gap:.4rem;padding:.25rem .5rem}", HTML)
+        self.assertNotIn("@media(max-width:28rem){\n  .top-right-group .top-right{display:none}", HTML)
 
     def test_mobile_enquiry_action_has_safe_area_and_reserved_clearance(self):
         self.assertIn("bottom:max(.65rem,env(safe-area-inset-bottom))", HTML)
@@ -422,6 +423,11 @@ class SiteTests(unittest.TestCase):
         self.assertIn("body{padding-bottom:7rem}", HTML)
         self.assertIn("scroll-padding-bottom:7rem", HTML)
         self.assertIn("footer{padding-bottom:7rem}", HTML)
+        self.assertIn("@media(max-width:60rem) and (max-height:34rem)", HTML)
+        short = HTML.split("@media(max-width:60rem) and (max-height:34rem)", 1)[1].split("@media(max-width:47.99rem)", 1)[0]
+        self.assertIn(".mobile-enquiry{position:static;transform:none", short)
+        self.assertIn("body{padding-bottom:0}", short)
+        self.assertIn("footer{padding-bottom:calc(2rem + env(safe-area-inset-bottom))}", short)
 
 
     def test_navigation_and_footer_are_complementary(self):
