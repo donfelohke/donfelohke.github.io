@@ -69,7 +69,7 @@ class SiteTests(unittest.TestCase):
                        "NAKEBUSEN · LOCS · ELDORET, KENYA",
                        'property="og:title"', 'rel="canonical"'):
             self.assertIn(phrase, HTML)
-        self.assertIn("<title>NAKEBUSEN | Loc Care, Eldoret Kenya</title>", HTML)
+        self.assertIn("<title>F3L0H | Ideas, Systems &amp; Expression</title>", HTML)
         self.assertIn("NAKEBUSEN is an Eldoret loc-care practice", HTML)
         self.assertIn("WARENA", HTML)
         self.assertIn("GENJE", HTML)
@@ -93,11 +93,13 @@ class SiteTests(unittest.TestCase):
 
     def test_loc_practice_and_services_are_distinct(self):
         self.assertIn('id="locs"', HTML)
-        self.assertIn("Know what you’re choosing.", HTML)
-        self.assertIn("LOCS · THREE DISTINCT SERVICES", HTML)
-        self.assertIn("ESTABLISHED LOCS", HTML)
-        self.assertIn("ESTABLISHED SISTERLOCKS", HTML)
-        self.assertIn("NEW INSTALLATION", HTML)
+        self.assertIn("THE BLACK PEARL · NAKEBUSEN", HTML)
+        self.assertIn("Locs are personal expression.", HTML)
+        self.assertIn("DIGNITY · CRAFT · CLARITY · CONSISTENCY · INTEGRITY", HTML)
+        loc_section = HTML.split('id="locs"', 1)[1].split('id="visit"', 1)[0]
+        self.assertNotIn("Retouch &amp; Styling", loc_section)
+        self.assertNotIn("Sisterlocs Retie", loc_section)
+        self.assertNotIn("Artificial Locs", loc_section)
         self.assertIn("id=\"nakebusen\"", HTML)
         self.assertIn("SERVICES · SCOPE &amp; PRICING", HTML)
         self.assertIn("Choose your", HTML)
@@ -130,7 +132,7 @@ class SiteTests(unittest.TestCase):
 
     def test_three_practices_and_brand_boundaries(self):
         for phrase in ("GRIT — WARENA", "GLORY — GENJE", "IKAI — RESEARCH",
-                       "LOCS · THREE DISTINCT SERVICES", "GRACE · GRIT · GLORY",
+                       "THE BLACK PEARL · NAKEBUSEN", "GRACE · GRIT · GLORY",
                        "F3L0H connects the work",
                        "Only NAKEBUSEN transacts commercially"):
             self.assertIn(phrase, HTML)
@@ -143,7 +145,7 @@ class SiteTests(unittest.TestCase):
         for phrase in ("Beautiful Roots.", "Considered Loc Care.", "Retouch &amp; Styling", "Sisterlocs Retie",
                        "Artificial Locs Installation", "KES 700", "KES 1,500",
                        "KES 3,500", "Mid-back length", "required materials included",
-                       "Braiding is a separate on-request service"):
+                       "Braiding is available by private enquiry only"):
             self.assertIn(phrase, HTML)
         self.assertEqual(3, HTML.count('<div class="service" id="service-'))
         self.assertNotRegex(HTML, r"(?i)KES\s*[0-9,]+\+")
@@ -212,7 +214,8 @@ class SiteTests(unittest.TestCase):
     def test_home_visits_are_not_advertised_as_a_public_service(self):
         self.assertNotIn("home visit", HTML.lower())
         self.assertNotIn("home service", HTML.lower())
-        self.assertIn("WALK-IN · DIRECTIONS BY PHONE", HTML)
+        self.assertIn("ELDORET · KENYA", HTML)
+        self.assertNotIn("WALK-IN · DIRECTIONS BY PHONE", HTML)
 
     def test_location_and_contact_are_accurate(self):
         for phrase in ("Beside King's Square", "Kisumu Road", "Eldoret Town",
