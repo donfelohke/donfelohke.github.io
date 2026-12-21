@@ -369,5 +369,15 @@ class SiteTests(unittest.TestCase):
         self.assertNotIn("cp assets/css/site.css", workflow)
         self.assertFalse((ROOT / "assets" / "css" / "site.css").exists())
 
+
+    def test_tablet_navigation_switches_to_compact_dock(self):
+        self.assertIn("@media(min-width:48rem) and (max-width:60rem)", HTML)
+        tablet = HTML.split("@media(min-width:48rem) and (max-width:60rem)", 1)[1].split("@media(forced-colors:active)", 1)[0]
+        self.assertIn(".top-nav{display:none}", tablet)
+        self.assertIn(".top{grid-template-columns:minmax(0,1fr) auto auto", tablet)
+        self.assertIn(".dock{", tablet)
+        self.assertIn("display:grid;grid-template-columns:repeat(5,minmax(0,1fr))", tablet)
+        self.assertIn("min-height:46px", tablet)
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
