@@ -360,5 +360,14 @@ class SiteTests(unittest.TestCase):
         self.assertIn("min-height:44px", HTML)
         self.assertIn("prefers-reduced-motion:reduce", HTML)
 
+
+    def test_pages_build_creates_staging_directory_without_legacy_stylesheet(self):
+        workflow = (ROOT / ".github" / "workflows" / "pages.yml").read_text(encoding="utf-8")
+        self.assertIn("mkdir -p _site", workflow)
+        self.assertIn("cp index.html _site/index.html", workflow)
+        self.assertNotIn("mkdir -p _site/assets/css", workflow)
+        self.assertNotIn("cp assets/css/site.css", workflow)
+        self.assertFalse((ROOT / "assets" / "css" / "site.css").exists())
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
