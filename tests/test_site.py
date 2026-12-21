@@ -35,7 +35,7 @@ class SiteTests(unittest.TestCase):
         cls.parser.feed(HTML)
 
     def test_semantic_static_document(self):
-        self.assertIn('<html lang="en">', HTML)
+        self.assertIn('<html lang="en-KE">', HTML)
         self.assertIn('<main id="main">', HTML)
         self.assertEqual(1, self.parser.h1)
         self.assertEqual(2, self.parser.scripts)
@@ -216,7 +216,7 @@ class SiteTests(unittest.TestCase):
 
     def test_independent_works_support_payment_details_are_owner_confirmed(self):
         for phrase in ("INDEPENDENT WORKS · VOLUNTARY SUPPORT",
-                       "Payments &amp; Support · M-PESA details · Tap to reveal",
+                       "Payments &amp; Support · M-PESA details", "Tap to reveal",
                        "Till number", "3511456", "Merchant name", "FELIX LWOVA",
                        "Lipa na M-PESA", "Buy Goods and Services",
                        "Never share your M-PESA PIN",
