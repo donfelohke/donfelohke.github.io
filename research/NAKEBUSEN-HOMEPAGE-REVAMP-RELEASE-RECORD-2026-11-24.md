@@ -26,7 +26,7 @@ The owner approved the Rooted Editorial Service Portal design and copy direction
 - Retouch & Styling — **KES 700**
 - Sisterlocs Retie — **KES 1,500**
 - Artificial Locs Installation — **KES 3,500**
-- No braiding or shaving; the founder does not cut clients' natural hair.
+- Braiding is available on demand only and is not a standard front-page service; no shaving; the founder does not cut clients' natural hair.
 - An enquiry does not confirm a booking. Availability and final terms are agreed directly.
 - Existing location, map references, phone, WhatsApp and email remain unchanged.
 - The footer's manual M-PESA payment instructions, Till, account / merchant name, safety wording and separate voluntary Support Us content are unchanged.
