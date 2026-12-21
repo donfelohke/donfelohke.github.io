@@ -38,8 +38,9 @@ class SiteTests(unittest.TestCase):
         self.assertIn('<html lang="en">', HTML)
         self.assertIn('<main id="main">', HTML)
         self.assertEqual(1, self.parser.h1)
-        self.assertEqual(1, self.parser.scripts)
+        self.assertEqual(2, self.parser.scripts)
         self.assertIn('<script type="application/ld+json">', HTML)
+        self.assertEqual(1, len(re.findall(r"<script(?! type=)", HTML)))
         self.assertEqual(0, self.parser.forms)
         self.assertEqual(0, self.parser.media)
         self.assertIn('class="skip" href="#main"', HTML)
@@ -94,16 +95,19 @@ class SiteTests(unittest.TestCase):
     def test_loc_practice_and_services_are_distinct(self):
         self.assertIn('id="locs"', HTML)
         self.assertIn("THE BLACK PEARL · NAKEBUSEN", HTML)
-        self.assertIn("Locs are personal expression.", HTML)
-        self.assertIn("DIGNITY · CRAFT · CLARITY · CONSISTENCY · INTEGRITY", HTML)
-        loc_section = HTML.split('id="locs"', 1)[1].split('id="visit"', 1)[0]
+        loc_section = HTML.split('id="locs"', 1)[1].split('id="nakebusen"', 1)[0]
+        for phrase in ("See the price first.", "Agree the work.",
+                       "A person confirms.", "No surprise additions to the agreed scope.",
+                       "Length, suitability and any work outside the listed service are discussed before proceeding."):
+            self.assertIn(phrase, loc_section)
         self.assertNotIn("Retouch &amp; Styling", loc_section)
         self.assertNotIn("Sisterlocs Retie", loc_section)
         self.assertNotIn("Artificial Locs", loc_section)
-        self.assertIn("id=\"nakebusen\"", HTML)
+        self.assertIn('id="nakebusen"', HTML)
         self.assertIn("SERVICES · SCOPE &amp; PRICING", HTML)
         self.assertIn("Choose your", HTML)
         self.assertLess(HTML.index('id="locs"'), HTML.index('id="nakebusen"'))
+
 
     def test_loc_conversion_precedes_portfolio_discovery(self):
         order = ("home", "nakebusen", "practices", "digital-creative", "work", "github")
@@ -236,23 +240,31 @@ class SiteTests(unittest.TestCase):
         self.assertNotIn("WALK-IN · DIRECTIONS BY PHONE", HTML)
 
     def test_location_and_contact_are_accurate(self):
-        for phrase in ("Beside King's Square", "Kisumu Road", "Eldoret Town",
-                       "Uasin Gishu County", "call if you need help identifying the entrance",
+        for phrase in ("Find NAKEBUSEN in Eldoret.", "Beside King's Square",
+                       "Kisumu Road", "Eldoret Town", "Uasin Gishu County",
+                       "call if you need help identifying the entrance",
+                       "appointments are confirmed directly by a person",
                        "mela9ine@proton.me", "+254719635415"):
             self.assertIn(phrase, HTML)
+        visit = HTML.split('id="visit"', 1)[1].split('id="practices"', 1)[0]
+        self.assertNotIn("WALK IN", visit)
+        self.assertNotIn("Walk in at", visit)
+        self.assertIn('class="visit-card visit-location"', visit)
         self.assertNotIn("Lodwar", HTML)
         self.assertNotIn("home visit", HTML.lower())
 
     def test_accessibility_and_responsive_behaviour(self):
         for phrase in ("focus-visible", "prefers-reduced-motion:reduce",
                        "prefers-reduced-transparency:reduce", "forced-colors:active",
-                       "scroll-padding-top", "min-height:44px", "Skip to content",
+                       "scroll-padding-top", "scroll-padding-bottom", "min-height:44px", "Skip to content",
                        'aria-label="Site identity and primary actions"',
                        'aria-label="Footer navigation"'):
             self.assertIn(phrase, HTML)
         self.assertIn('name="viewport"', HTML)
         self.assertIn("@media(min-width:48rem)", HTML)
         self.assertIn("@media(max-width:22rem)", HTML)
+        self.assertIn("scroll-margin-bottom:7rem", HTML)
+        self.assertIn(".language-toggle{min-height:44px", HTML)
 
     def test_no_remote_runtime_dependencies_or_unapproved_media(self):
         lowered = HTML.lower()
@@ -260,12 +272,13 @@ class SiteTests(unittest.TestCase):
                        "googletagmanager", "google-analytics", "cdn.jsdelivr.net",
                        "unpkg.com", "<img", "<picture", "<video", "<canvas"):
             self.assertNotIn(phrase, lowered)
-        self.assertEqual(1, len(re.findall(r"<script\b", lowered)))
-        self.assertNotRegex(lowered, r"<script(?! type=\"application/ld\+json\")")
+        self.assertEqual(2, len(re.findall(r"<script\b", lowered)))
+        self.assertEqual(1, len(re.findall(r"<script(?! type=\"application/ld\+json\")", lowered)))
         self.assertNotRegex(HTML, r'\sstyle="')
 
     def test_no_bottom_dock_or_fake_booking_system(self):
-        self.assertNotIn("mobile-dock", HTML)
+        self.assertIn(".dock{display:none}", HTML)
+        self.assertIn('aria-label="Tablet section navigation"', HTML)
         self.assertNotIn("booking engine", HTML.lower())
         self.assertNotIn("<form", HTML.lower())
         self.assertNotIn("calendar widget", HTML.lower())
@@ -276,7 +289,7 @@ class SiteTests(unittest.TestCase):
                 self.assertTrue(href.startswith("https://"), href)
 
     def test_hero_proof_replaces_decorative_art_with_real_offer_evidence(self):
-        self.assertIn('class="hero-proof" aria-label="NAKEBUSEN loc services and published prices"', HTML)
+        self.assertIn('class="hero-proof" aria-label="NAKEBUSEN’s three loc-care services"', HTML)
         self.assertIn("THE LOC MENU", HTML)
         for target in ("service-retouch", "service-sisterlocs", "service-artificial"):
             self.assertIn(f'id="{target}"', HTML)
@@ -288,6 +301,99 @@ class SiteTests(unittest.TestCase):
         self.assertIn('href="https://github.com/donfelohke/donfelohke"', HTML)
         self.assertNotIn("Governance area · Repository link not yet published", HTML)
 
+
+    def test_editorial_conversion_hierarchy_and_single_price_source(self):
+        order = ("home", "locs", "nakebusen", "visit", "practices", "work")
+        positions = [HTML.index(f'id="{anchor}"') for anchor in order]
+        self.assertEqual(positions, sorted(positions))
+        self.assertIn("Three clearly scoped services", HTML)
+        self.assertIn("NAKEBUSEN’s three loc-care services", HTML)
+        self.assertNotIn("<b>700</b>", HTML)
+        self.assertIn("Maintenance &amp; styling for established locs", HTML)
+        self.assertEqual(1, HTML.count('<span class="price">KES 700</span>'))
+        self.assertEqual(1, HTML.count('<span class="price">KES 1,500</span>'))
+        self.assertEqual(1, HTML.count('<span class="price">KES 3,500</span>'))
+        self.assertIn("01 / ESTABLISHED LOCS", HTML)
+        self.assertIn("02 / SISTERLOCKS", HTML)
+        self.assertIn("03 / NEW INSTALLATION", HTML)
+
+    def test_pages_build_uses_one_canonical_text_only_document(self):
+        workflow = (ROOT / ".github" / "workflows" / "pages.yml").read_text(encoding="utf-8")
+        self.assertIn("cp index.html _site/index.html", workflow)
+        self.assertNotIn("cp assets/css/site.css", workflow)
+        self.assertFalse((ROOT / "assets" / "css" / "site.css").exists())
+        self.assertNotIn('<link rel="stylesheet"', HTML)
+        self.assertEqual(1, HTML.count("<style>"))
+
+    def test_show_dont_tell_proof_points_are_visible_and_specific(self):
+        section = HTML.split('id="locs"', 1)[1].split('id="nakebusen"', 1)[0]
+        self.assertIn("See the price first.", section)
+        self.assertIn("Agree the work.", section)
+        self.assertIn("A person confirms.", section)
+        self.assertIn("No surprise additions to the agreed scope.", section)
+        self.assertIn("A WhatsApp enquiry is not a booking.", section)
+
+    def test_founder_portfolio_is_not_misrepresented_as_loc_client_work(self):
+        work = HTML.split('id="work"', 1)[1].split('id="github"', 1)[0]
+        self.assertIn("not loc-care client examples", work)
+        self.assertIn("Work you can inspect.", work)
+
+
+
+    def test_bilingual_customer_journey_toggle_is_local_and_accessible(self):
+        self.assertIn('<html lang="en">', HTML)
+        self.assertIn('class="language-toggle"', HTML)
+        self.assertIn('aria-pressed="false"', HTML)
+        self.assertGreaterEqual(HTML.count("data-sw="), 80)
+        self.assertIn('page.lang = language', HTML)
+        self.assertIn('toggle.setAttribute("aria-pressed", String(language === "sw"))', HTML)
+        self.assertIn('node.textContent = language === "sw" ? node.dataset.sw : node.dataset.en;', HTML)
+        self.assertIn('lang="en"', HTML.split('id="practices"', 1)[1].split(">", 1)[0])
+        self.assertIn('lang="en"', HTML.split('class="support-payment"', 1)[1].split(">", 1)[0])
+        self.assertNotIn("localStorage", HTML)
+        self.assertNotIn("fetch(", HTML)
+
+    def test_warena_signature_is_unboxed_and_hero_uses_service_evidence(self):
+        self.assertIn("background:transparent;color:var(--jade);box-shadow:none", HTML)
+        self.assertIn("PUBLISHED SERVICE SCOPE", HTML)
+        self.assertIn("HUMAN CONFIRMATION", HTML)
+        self.assertNotIn("DIGNITY · CRAFT · CLARITY", HTML)
+        self.assertNotIn("background:#080a08;color:#fff", HTML)
+
+    def test_mobile_focus_clearance_and_language_control_are_visible(self):
+        self.assertIn("scroll-padding-bottom:7rem", HTML)
+        self.assertIn("scroll-margin-bottom:7rem", HTML)
+        self.assertIn(".language-toggle{", HTML)
+        self.assertIn("min-height:44px", HTML)
+        self.assertIn("prefers-reduced-motion:reduce", HTML)
+
+
+    def test_pages_build_creates_staging_directory_without_legacy_stylesheet(self):
+        workflow = (ROOT / ".github" / "workflows" / "pages.yml").read_text(encoding="utf-8")
+        self.assertIn("mkdir -p _site", workflow)
+        self.assertIn("cp index.html _site/index.html", workflow)
+        self.assertNotIn("mkdir -p _site/assets/css", workflow)
+        self.assertNotIn("cp assets/css/site.css", workflow)
+        self.assertFalse((ROOT / "assets" / "css" / "site.css").exists())
+
+
+    def test_tablet_navigation_switches_to_compact_dock(self):
+        self.assertIn("@media(min-width:48rem) and (max-width:60rem)", HTML)
+        tablet = HTML.split("@media(min-width:48rem) and (max-width:60rem)", 1)[1].split("@media(forced-colors:active)", 1)[0]
+        self.assertIn(".top-nav{display:none}", tablet)
+        self.assertIn(".top{grid-template-columns:minmax(0,1fr) auto auto", tablet)
+        self.assertIn(".dock{", tablet)
+        self.assertIn("display:grid;grid-template-columns:repeat(5,minmax(0,1fr))", tablet)
+        self.assertIn("min-height:46px", tablet)
+
+
+    def test_document_has_unique_ids_valid_internal_targets_and_one_primary_heading(self):
+        ids = re.findall(r'\bid="([^"]+)"', HTML)
+        self.assertEqual(len(ids), len(set(ids)), "Duplicate HTML id attributes")
+        targets = set(ids)
+        for target in re.findall(r'href="#([^"]+)"', HTML):
+            self.assertIn(target, targets, f"Missing internal target: #{target}")
+        self.assertEqual(1, len(re.findall(r"<h1\b", HTML, re.IGNORECASE)))
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

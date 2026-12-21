@@ -1,8 +1,8 @@
 # FELOH Public Platform Architecture
 
-**Status:** Current target architecture · 19 December 2026  
+**Status:** Current target architecture · 22 December 2026  
 **Public surface:** https://donfelohke.github.io/  
-**Runtime:** Static HTML + CSS; no application JavaScript.
+**Runtime:** Static HTML/CSS with one local JavaScript language toggle; no application framework or remote runtime.
 
 ## Purpose
 
@@ -25,16 +25,15 @@ It is an editorial–ecosystem hybrid: intellectual depth with clear project dis
 
 ## Narrative and page hierarchy
 
-1. Floating FELOH / #HisGenjeness identity and NAKEBUSEN / Powered by WARENA commercial route.
-2. Hero: GENJE ZA WARENA / THE BLACK PEARL, with Grace · Grit · Glory and a loc-services conversion path.
-3. Founder and worldview: ROOTED · SOVEREIGN · OPEN.
-4. Three practices: NAKEBUSEN, WARENA, GENJE.
-5. Editorial model: ideas, research and projects.
-6. Curated ten-repository directory, grouped by role.
-7. Supporting ecosystem: FELOH Corpus, IKAI, Gallery.
-8. Contextual participation routes.
-9. Complete NAKEBUSEN customer journey: services, scope, process, FAQ, payment safeguards, location and contacts.
-10. Closing invitation and footer.
+1. Floating FELOH identity, primary section navigation, direct NAKEBUSEN call action, WARENA signature and English/Kiswahili control.
+2. Hero: **Beautiful Roots. Considered Loc Care.** A concise loc-care offer, three-service index and direct enquiry route.
+3. LOCS introduction: The Black Pearl / NAKEBUSEN positioning, service standards and customer trust boundaries.
+4. NAKEBUSEN service catalogue: exact fixed prices, scope, WhatsApp enquiries, human-confirmed appointment process and tap-to-reveal FAQs.
+5. Visit: Eldoret location and map/directions links, with the entrance caveat preserved.
+6. Practices: NAKEBUSEN, WARENA and GENJE remain distinct; only NAKEBUSEN transacts commercially.
+7. Digital and creative capabilities, then selected work and GitHub source/contribution routes.
+8. Independent works support, explicitly separate from NAKEBUSEN service enquiries and payments.
+9. Contact and footer navigation.
 
 ## Editorial model
 
@@ -44,19 +43,20 @@ Public entries distinguish authored opinion, research findings, established prac
 
 ## Visual system
 
-- True-black AMOLED portal foundation with a prismatic Black Pearl treatment; pearl, jade, violet and amber optical accents.
-- Context-specific visual grammars: NAKEBUSEN uses warm mineral/pearl editorial surfaces; WARENA uses modular graphite/jade engineering surfaces; GENJE uses expressive plum/iris display treatments; IKAI uses reflective blue/cyan research cues; Corpus uses documentary paper/ink conventions.
-- Distinct typography roles and compositions use local/system font stacks; no remote fonts, imagery or runtime dependencies.
-- The floating header retains identity and direct NAKEBUSEN call/route. There is no persistent bottom dock; the footer is the expanded grouped navigation surface.
+- Charcoal/near-black foundation with warm ivory, muted jade, clay and restrained ochre/gold accents.
+- Editorial hierarchy: expressive serif headings, legible sans-serif reading text and monospaced prices/metadata. Font stacks are local/system fallbacks; no remote font requests.
+- Independent floating identity, navigation, call and language controls; restrained glass treatment is limited to navigation/identity surfaces.
+- Service, payment and long-form content remain high-contrast and readable. Borders and cards are used only where they clarify grouping; they are not applied as a universal decoration.
+- The text-first page uses no stock imagery or remote embeds. Real loc-care imagery requires provenance, rights and explicit consent.
 
 ## Runtime and trust boundaries
 
-- One hand-authored HTML document: `index.html`.
-- One primary stylesheet: `assets/css/site.css`.
-- No JavaScript, framework, generator, package manager or build step.
-- No external fonts, scripts, analytics, tracking pixels or third-party UI runtime.
-- English-led content; no language-switch control. Kiswahili may appear naturally where appropriate.
-- Native anchors, `details/summary`, telephone, email and WhatsApp links provide interaction.
+- One hand-authored public HTML document: `index.html`, containing the page's single inline stylesheet, structured-data script and one small runtime language-toggle script.
+- No external stylesheet is loaded. The obsolete, unused `assets/css/site.css` is removed; Pages stages the canonical HTML document and approved public metadata files.
+- No framework, package manager, generator, CMS, remote fonts, CDN, analytics, tracking pixels, remote embeds or third-party UI runtime.
+- English is the default. A local English/Kiswahili toggle translates the customer-facing loc-care journey, updates the document language and control state, and makes no network request or persistent storage write. Founder portfolio/research content and detailed independent-support payment instructions remain explicitly English pending human translation and review.
+- Native anchors, `details/summary`, telephone, email and WhatsApp links provide interaction; the language toggle is the only runtime JavaScript.
+- Floating navigation and a compact mobile dock provide anchor-based discovery; the footer remains the expanded navigation surface.
 - No accounts, tracking, visitor profiling, CRM or collection of visitor data.
 - No form, booking engine, calendar, checkout, STK push, payment API or automated payment confirmation.
 - NAKEBUSEN customer enquiries and service transactions remain within NAKEBUSEN.
@@ -82,17 +82,19 @@ Semantic landmarks, one H1, skip link, logical headings, visible focus, responsi
 A passing test is not proof of deployment. Pages artifact creation, manual deployment authorization, deployment result and post-deployment inspection are separate evidence stages.
 
 
-## Navigation model — floating identity / footer-led discovery
+## Navigation model — independent floating controls and mobile dock
 
-The global navigation is deliberately non-redundant and has three roles:
+The navigation uses separate, independently legible controls rather than one oversized universal bar:
 
-- **Floating top-left identity:** FELOH / #HisGenjeness returns to the homepage. It identifies the author, not a fourth practice.
-- **Floating top-right commercial route:** NAKEBUSEN / Powered by WARENA links directly to the loc-care customer journey. It is the only transaction route.
-- **Hero conversion and discovery:** GENJE ZA WARENA / THE BLACK PEARL is the editorial hero. The primary action opens LOCS services; the secondary action opens Everything Else.
+- **Floating identity:** FELOH / @donfelohke / #HisGenjeness.
+- **Primary section navigation:** LOCS, Services, Visit, Work and Support.
+- **Direct-call action:** opens the native dialler for the published NAKEBUSEN number.
+- **Commercial signature:** Powered by WARENA; it endorses the NAKEBUSEN route but is not a separate checkout.
+- **Language control:** switches the customer-facing loc-care journey between English and Kiswahili.
+- **Mobile dock:** Home, Services, Visit, Support and Contact.
+- **Footer:** expanded links to services, practices, capabilities, work, GitHub and contact.
 
-The page body and section hierarchy provide discovery; the footer exposes grouped Explore, Work, Ecosystem and Connect destinations. No persistent bottom dock is used, avoiding competition with the floating identity, direct-call control and content.
-
-Navigation is anchor-based and requires no JavaScript. Sticky/floating surfaces retain visible focus, reduced-transparency fallbacks, safe-area spacing and scroll offsets. The full footer remains the expanded navigation surface.
+All navigation destinations are native anchors. The language control is local-only; fixed surfaces retain visible focus, reduced-transparency fallbacks, safe-area spacing and scroll clearance.
 
 
 ## Direct-call affordance — 19 December 2026

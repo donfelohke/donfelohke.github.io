@@ -2,13 +2,15 @@
 
 **Document ID:** DF-WEB-IS-01  
 **Version:** 1.0 · 27 November 2026  
-**Status:** Owner-approved implementation specification · 27 November 2026  
+**Status:** Superseded on 22 December 2026 by `docs/NAKEBUSEN-EDITORIAL-UI-UX-SPEC-2026-12-22.md`  
 **Repository:** `donfelohke/donfelohke.github.io`  
 **Public site:** https://donfelohke.github.io/  
 **Baseline:** Current `main` source inspected 27 November 2026  
 **Authority:** Don Feloh · @donfelohke
 
 ---
+
+> **Historical specification — not the current implementation authority.** This 27 November 2026 baseline is retained for provenance. Where it conflicts with the 22 December 2026 editorial UI/UX specification and the current `index.html`, the newer specification governs. In particular, the current page uses one inline stylesheet, a small local JavaScript language toggle, a mobile dock, a loc-care-led hero, and one authoritative detailed price list in the service section. The older requirements for an external stylesheet, zero JavaScript, CSS-only language switching and hero price panel are superseded. Service prices, scope boundaries, contact details, payment safeguards and the rule that only NAKEBUSEN transacts remain authoritative unless separately verified and changed.
 
 ## 1. Purpose
 

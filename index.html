@@ -17,6 +17,9 @@
 :root{
   color-scheme:dark;
   --bg:#080a08;--surface:#202421;--surface-raised:#2a302b;
+  --serif:"Cormorant Garamond","Iowan Old Style","Palatino Linotype",Georgia,serif;
+  --sans:Inter,"Helvetica Neue",Arial,system-ui,sans-serif;
+  --mono:"JetBrains Mono","SFMono-Regular",Consolas,monospace;
   --ink:#f0ebdd;--muted:#c9c4b7;--line:rgba(201,185,156,.18);
   --jade:#849181;--pearl:#f0ebdd;--gold:#c9b99c;--clay:#8f4d37;
   --glass:rgba(8,10,8,.86);--glass-border:rgba(201,185,156,.2);
@@ -24,20 +27,20 @@
   --radius:1rem;--pad:clamp(1.1rem,5vw,4rem);--content:78rem;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:7.5rem}
+html{scroll-behavior:smooth;scroll-padding-top:8rem;scroll-padding-bottom:7rem}
 body{
   margin:0;background:
     radial-gradient(ellipse at 78% 7%,rgba(132,145,129,.12),transparent 34rem),
     radial-gradient(ellipse at 8% 38%,rgba(143,77,55,.07),transparent 32rem),
     linear-gradient(180deg,#080a08 0%,#111512 48%,#080a08 100%);
-  color:var(--ink);font:400 1rem/1.65 system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);font:400 1rem/1.65 var(--sans);
   letter-spacing:.005em;
 }
 ::selection{background:rgba(240,223,195,.28);color:var(--ink)}
 a{color:inherit;text-underline-offset:.24em;text-decoration-thickness:1px}
 a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:4px;border-radius:4px}
 h1,h2,h3,p{margin:0}
-h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;line-height:1.03;letter-spacing:-.05em}
+h1,h2{font-family:var(--serif);font-weight:400;line-height:1.03;letter-spacing:-.05em}
 h1{font-size:clamp(3.4rem,9vw,8rem)}
 h2{font-size:clamp(2.6rem,6vw,5rem)}
 h3{font-size:1.18rem;line-height:1.3}
@@ -65,7 +68,7 @@ h3{font-size:1.18rem;line-height:1.3}
 .top-nav a{display:inline-flex;align-items:center;min-height:46px;padding:.48rem .82rem;border:1px solid rgba(240,223,195,.11);border-radius:.92rem;background:var(--glass);box-shadow:0 9px 25px rgba(0,0,0,.27),inset 0 1px rgba(255,255,255,.045);color:var(--muted);font-size:.75rem;font-weight:700;text-decoration:none;white-space:nowrap;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);transition:color .18s ease,background .18s ease,transform .18s ease,box-shadow .18s ease}
 .top-nav a:hover,.top-nav a:focus-visible{color:var(--pearl);background:var(--surface-raised);transform:translateY(-3px);box-shadow:0 14px 28px rgba(0,0,0,.34),inset 0 1px rgba(255,255,255,.07)}
 .top-mid{display:flex;flex-direction:column;align-items:center;gap:.3rem}
-.top-mid .power-badge{display:inline-flex;align-items:center;justify-content:center;padding:.42rem .68rem;border:1px solid rgba(255,255,255,.16);border-radius:.72rem;background:#080a08;color:#fff;box-shadow:0 8px 20px rgba(0,0,0,.38),inset 0 1px rgba(255,255,255,.09);font-size:clamp(.43rem,1.1vw,.58rem);font-weight:750;letter-spacing:.1em;line-height:1.2;text-transform:uppercase;white-space:nowrap}
+.top-mid .power-badge{display:inline-flex;align-items:center;justify-content:center;padding:0;border:0;border-radius:0;background:transparent;color:var(--jade);box-shadow:none;font-size:clamp(.48rem,1.1vw,.6rem);font-weight:750;letter-spacing:.12em;line-height:1.2;text-transform:uppercase;white-space:nowrap}
 .call{width:48px;height:48px;min-height:48px;display:inline-grid;place-items:center;padding:0;border:1px solid rgba(255,255,255,.42);border-radius:1.05rem;background:linear-gradient(135deg,#f4e7d0,#d9c19b);color:#141812;box-shadow:0 10px 26px rgba(218,193,155,.2),inset 0 1px rgba(255,255,255,.7);cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
 .call svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .call:hover{transform:translateY(-3px);background:#fff1d8;box-shadow:0 14px 32px rgba(218,193,155,.3),inset 0 1px rgba(255,255,255,.8)}
@@ -73,7 +76,11 @@ h3{font-size:1.18rem;line-height:1.3}
 .top-right{justify-self:end;text-align:right;align-items:flex-end;gap:.08rem}
 .top-right strong{font-size:clamp(1rem,2.5vw,1.35rem)}
 .top-right small{font-size:.65rem;letter-spacing:.045em}
-.mono{font-family:ui-monospace,"SFMono-Regular",Consolas,monospace;letter-spacing:.1em}
+.top-right-group{display:flex;align-items:center;justify-self:end;gap:.45rem;min-width:0}
+.language-toggle{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:.55rem .7rem;border:1px solid rgba(201,185,156,.32);border-radius:.85rem;background:var(--glass);color:var(--pearl);box-shadow:0 9px 24px rgba(0,0,0,.24);font:700 .66rem/1 var(--mono);letter-spacing:.04em;cursor:pointer;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+.language-toggle:hover,.language-toggle:focus-visible{background:var(--surface-raised);color:var(--pearl)}
+
+.mono{font-family:var(--mono);letter-spacing:.1em}
 
 /* Hero */
 .hero{position:relative;isolation:isolate;display:flex;align-items:center;min-height:min(900px,100svh);overflow:hidden;padding:10rem 0 6rem}
@@ -88,11 +95,10 @@ h3{font-size:1.18rem;line-height:1.3}
 .hero-proof-head{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;padding-bottom:.8rem;border:0}
 .hero-proof-head strong{color:var(--pearl);font:700 .68rem ui-monospace,monospace;letter-spacing:.12em}
 .hero-proof-head span{color:var(--muted);font-size:.68rem}
-.proof-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.25rem .8rem;align-items:center;padding:.9rem 0;border:0;text-decoration:none}
+.proof-row{display:grid;grid-template-columns:minmax(0,1fr);gap:.25rem 0;align-items:start;padding:.9rem 0;border:0;text-decoration:none}
 .proof-row:last-child{border-bottom:0;padding-bottom:.15rem}
 .proof-row strong{font-size:.9rem;line-height:1.35}
 .proof-row small{grid-column:1;color:var(--muted);font-size:.72rem;line-height:1.45}
-.proof-row b{grid-column:2;grid-row:1/3;color:var(--pearl);font:700 .9rem ui-monospace,monospace;white-space:nowrap}
 .proof-row:hover strong,.proof-row:focus-visible strong{color:var(--pearl)}
 .hero h1{max-width:11ch}
 .hero .lead{max-width:43rem}
@@ -101,7 +107,7 @@ h3{font-size:1.18rem;line-height:1.3}
 .hero .eyebrow{display:inline-flex;flex-wrap:wrap;gap:.45rem .9rem;padding:0;border:0;border-radius:0;background:transparent}
 .hero .eyebrow span+span{color:var(--muted)}
 .hero h1{max-width:12ch;margin:1.45rem 0 1.25rem;font-size:clamp(3.7rem,10.2vw,8.7rem);line-height:.96;letter-spacing:-.065em;text-wrap:balance}
-.hero h1 span{color:var(--pearl);background:linear-gradient(100deg,#f0ebdd 5%,#849181 58%,#c9b99c 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero h1 span{color:var(--pearl);background:linear-gradient(100deg,#f0ebdd 5%,#849181 58%,#c9b99c 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}.hero h1 .hero-line-one{background:none;-webkit-text-fill-color:var(--ink);color:var(--ink)}
 .hero .lead{max-width:48rem;color:var(--muted);font-size:clamp(1.05rem,2vw,1.34rem);line-height:1.75}
 .hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2rem}
 .button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.72rem 1.2rem;border:1px solid var(--line);border-radius:.78rem;text-decoration:none;font-size:.82rem;font-weight:750;letter-spacing:.02em;transition:transform .18s ease,background .18s ease,border-color .18s ease,color .18s ease,box-shadow .18s ease}
@@ -113,10 +119,10 @@ h3{font-size:1.18rem;line-height:1.3}
 .button.secondary:hover{background:rgba(132,145,129,.12);border-color:var(--jade);color:var(--ink)}
 .hero-foot{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:.65rem 1.8rem;max-width:54rem;margin-top:2.1rem;padding-top:1.2rem;border-top:1px solid var(--line);color:var(--muted);font:.66rem/1.5 ui-monospace,monospace;letter-spacing:.12em}
 
-/* Walk-in location and directions */
+/* Location and directions */
 .visit-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:1rem}
 .visit-card{display:flex;flex-direction:column;align-items:flex-start;min-width:0;max-width:52rem;padding:clamp(1.35rem,3.5vw,2.25rem);border:0;border-radius:1.2rem;background:linear-gradient(145deg,rgba(32,36,33,.96),rgba(13,16,14,.98));box-shadow:0 18px 48px rgba(0,0,0,.18)}
-.visit-card.visit-walkin{background:radial-gradient(ellipse at 100% 0%,rgba(143,77,55,.1),transparent 48%),linear-gradient(145deg,rgba(32,36,33,.98),rgba(13,16,14,.98))}
+.visit-card.visit-location{background:radial-gradient(ellipse at 100% 0%,rgba(143,77,55,.1),transparent 48%),linear-gradient(145deg,rgba(32,36,33,.98),rgba(13,16,14,.98))}
 .visit-card h3{margin:.6rem 0 .7rem;font:400 clamp(1.8rem,3.4vw,2.65rem)/1.08 Georgia,"Times New Roman",serif;letter-spacing:-.035em}
 .visit-card>p:not(.eyebrow){max-width:38rem;color:var(--muted);font-size:.96rem;line-height:1.75}
 .visit-card>.button{margin-top:1.25rem}
@@ -129,6 +135,12 @@ h3{font-size:1.18rem;line-height:1.3}
 .section-head h2{margin:.5rem 0 .9rem}
 .section-head>p:not(.eyebrow){max-width:48rem;color:var(--muted);line-height:1.75}
 .section-head>p+p{margin-top:.7rem}
+/* Proof points replace abstract value claims with visible service commitments */
+.proof-points{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1rem,2.5vw,2rem);margin-top:2rem;padding-top:1.25rem;border-top:1px solid var(--line)}
+.proof-point{min-width:0}
+.proof-point span{display:block;margin-bottom:.55rem;color:var(--jade);font:700 .64rem/1.4 var(--mono);letter-spacing:.12em}
+.proof-point h3{margin-bottom:.35rem;font-size:1rem}
+.proof-point p{max-width:25rem;color:var(--muted);font-size:.88rem;line-height:1.65}
 .service-contact{max-width:42rem;padding-top:1rem;border-top:1px solid var(--line)}
 .service-contact h3{margin-bottom:.35rem}
 .space-top{margin-top:1rem}
@@ -148,6 +160,7 @@ h3{font-size:1.18rem;line-height:1.3}
 .service{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.45rem 1rem;padding:1.25rem .2rem;border-top:1px solid var(--line);transition:background .18s ease,padding .18s ease}
 .service:first-of-type{margin-top:1.35rem}
 .service h3{font-size:1.14rem}
+.service-index{margin:0 0 .38rem;color:var(--jade);font:700 .62rem/1.4 var(--mono);letter-spacing:.12em;text-transform:uppercase}
 .service p{color:var(--muted);font-size:.93rem;line-height:1.65}
 .price{align-self:center;white-space:nowrap;color:var(--gold);font:700 1.05rem ui-monospace,monospace;font-variant-numeric:tabular-nums}
 .service a{grid-column:1/-1;display:inline-flex;align-items:center;min-height:44px;color:var(--pearl);font-weight:700;text-decoration:none}
@@ -239,7 +252,7 @@ footer{padding:2rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px so
 .footnote{color:var(--muted);font-size:.8rem;line-height:1.65}
 .footnote+.footnote{margin-top:.18rem}
 
-/* Mobile dock complements the desktop navigation and top-bar call action */
+/* Tablet dock complements desktop navigation and the top-bar call action */
 .dock{display:none}
 @media(min-width:48rem){
   .practice{grid-template-columns:minmax(12rem,.72fr) minmax(0,1.5fr);gap:.45rem 2rem}
@@ -251,14 +264,14 @@ footer{padding:2rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px so
   .service a{grid-column:auto}
 }
 @media(max-width:47.99rem){
-  body{padding-bottom:5.6rem}
+  body{padding-bottom:7rem}
   .top{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:.35rem;padding:0}
   .top-nav{display:none}
   .top-brand>small:first-child{font-size:.52rem;letter-spacing:.12em}
   .top-brand strong{font-size:clamp(.78rem,3.4vw,1rem)}
   .top-brand .top-brand-signature{font-size:.69rem}
   .top-right strong{font-size:clamp(.9rem,3.5vw,1.12rem)}
-  .top-right small{font-size:clamp(.52rem,2.1vw,.63rem);letter-spacing:.015em}
+  .top-right small{font-size:clamp(.52rem,2.1vw,.63rem);letter-spacing:.015em}.top-right-group{gap:.25rem}.language-toggle{min-height:44px;padding:.45rem .5rem;font-size:.58rem}
   .call{width:44px;height:44px;min-height:44px}
   .call svg{width:18px;height:18px}
   .top-mid small{font-size:.5rem;letter-spacing:.08em}
@@ -272,10 +285,11 @@ footer{padding:2rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px so
   .loc-index{grid-template-columns:1fr;gap:.55rem}
   .loc-index article{padding:.95rem 1rem}
   .loc-index p{min-height:0}
-  .section{padding:4rem 0;scroll-margin-top:6.8rem}
+  .section{padding:4rem 0;scroll-margin-top:7.5rem;scroll-margin-bottom:7rem}
   .service{grid-template-columns:minmax(0,1fr) auto}
   .service a{grid-column:1/-1}
   .steps{grid-template-columns:1fr 1fr}
+  .proof-points{grid-template-columns:1fr 1fr}
   .faq-list{grid-template-columns:1fr}
   .dock{
     position:fixed;z-index:35;left:50%;transform:translateX(-50%);
@@ -298,12 +312,13 @@ footer{padding:2rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px so
    .top-brand>small:first-child{font-size:.46rem;letter-spacing:.08em}
   .top-brand strong{font-size:.75rem}
   .top-brand .top-brand-signature{font-size:.62rem}
-  .top-right strong{font-size:.84rem}
+  .top-right strong{font-size:.84rem}.top-right-group .top-right{display:none}.language-toggle{min-height:44px}
   .top-right small{font-size:.49rem;letter-spacing:0}
   .top-mid small{font-size:.45rem}
   .call{width:42px;height:42px;min-height:42px}
   .dock a{font-size:.69rem}
   .steps{grid-template-columns:1fr}
+  .proof-points{grid-template-columns:1fr;gap:1.1rem}
 }
 @media(hover:hover){
   .service:hover{padding-inline:.75rem;background:rgba(255,255,255,.025)}
@@ -314,6 +329,28 @@ footer{padding:2rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px so
 }
 @media(prefers-reduced-transparency:reduce){.top .wordmark,.top-nav a,.top-right,.dock a{background:var(--surface)}}
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.top .wordmark,.top-nav a,.top-right,.dock a{background:var(--surface)}}
+
+/* Compact navigation at tablet widths prevents the floating controls competing for one row */
+@media(min-width:48rem) and (max-width:60rem){
+  body{padding-bottom:7rem}
+  .top{grid-template-columns:minmax(0,1fr) auto auto;gap:.45rem}
+  .top-nav{display:none}
+  .dock{
+    position:fixed;z-index:35;left:50%;transform:translateX(-50%);
+    bottom:max(.55rem,env(safe-area-inset-bottom));width:min(calc(100% - 1rem),30rem);
+    display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.45rem;padding:0;
+    border:0;border-radius:0;background:transparent;box-shadow:none
+  }
+  .dock a{display:flex;align-items:center;justify-content:center;min-height:46px;padding:.35rem .2rem;
+    border:1px solid rgba(240,223,195,.12);border-radius:.95rem;background:var(--glass);box-shadow:0 10px 26px rgba(0,0,0,.31),inset 0 1px rgba(255,255,255,.05);
+    color:var(--muted);font-size:.75rem;font-weight:750;text-decoration:none;white-space:nowrap;
+    backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);transition:background .16s ease,color .16s ease}
+  .dock a:hover,.dock a:focus-visible{background:var(--surface-raised);color:var(--pearl);transform:translateY(-2px);box-shadow:0 14px 30px rgba(0,0,0,.38)}
+  .dock a:active{transform:translateY(0) scale(.97)}
+  .dock a:last-child{background:var(--pearl);color:#171711}
+  footer{padding-bottom:7rem}
+}
+
 @media(forced-colors:active){
   .top .wordmark,.top-nav a,.commercial,.contact-panel,.dock a,.practice,.work-item,.capability{border:1px solid CanvasText}
   .call,.button.primary{border:1px solid ButtonText}
@@ -374,75 +411,75 @@ footer{padding:2rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px so
 </script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#main" data-sw="Ruka hadi kwenye maudhui">Skip to content</a>
 <header class="top" aria-label="Site identity and primary actions">
 <a class="wordmark top-brand" href="#home" aria-label="NAKEBUSEN — The Black Pearl — Grace, Grit, Glory"><small>GRACE · GRIT · GLORY</small><strong>NAKEBUSEN</strong><small class="top-brand-signature">The Black Pearl</small></a>
-<nav class="top-nav" aria-label="Primary navigation"><a href="#locs">Locs</a><a href="#nakebusen">Services</a><a href="#visit">Visit</a><a href="#work">Work</a><a href="#support">Support</a></nav>
+<nav class="top-nav" aria-label="Primary navigation"><a href="#locs" data-sw="Huduma za Loc">Locs</a><a href="#nakebusen" data-sw="Huduma">Services</a><a href="#visit" data-sw="Mahali">Visit</a><a href="#work" data-sw="Kazi">Work</a><a href="#support" data-sw="Msaada">Support</a></nav>
 <div class="top-mid"><a class="call call-icon" id="call-nakebusen" href="tel:+254719635415" aria-label="Call NAKEBUSEN" title="Call NAKEBUSEN"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.2 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.35 1.9.69 2.8a2 2 0 0 1-.45 2.11L8.08 9.92a16 16 0 0 0 6 6l1.29-1.27a2 2 0 0 1 2.11-.45c.9.34 1.84.57 2.8.69A2 2 0 0 1 22 16.92Z"/></svg></a><small class="power-badge">Powered by WARENA</small></div>
-<a class="wordmark top-right" href="#practices"><strong class="mono">F3L0H</strong><small>@donfelohke</small><small>#HisGenjeness</small></a>
+<div class="top-right-group"><a class="wordmark top-right" href="#practices"><strong class="mono">F3L0H</strong><small>@donfelohke</small><small>#HisGenjeness</small></a><button class="language-toggle" type="button" aria-label="Change page language" aria-pressed="false">Kiswahili</button></div>
 </header>
 <main id="main">
 <section class="hero" id="home"><div class="wrap">
 <p class="eyebrow hero-signature"><span>NAKEBUSEN · LOCS · ELDORET, KENYA</span><span>F3L0H 🇰🇪 · GENJE ZA WARENA</span></p>
-<h1>Beautiful Roots.<br><span>Considered Loc Care.</span></h1>
-<p class="lead">Specialist loc maintenance, Sisterlocks retightening and artificial loc installation in Eldoret. Walk in at the studio or call for directions.</p>
-<aside class="hero-proof" aria-label="NAKEBUSEN loc services and published prices">
-<div class="hero-proof-head"><strong>THE LOC MENU</strong><span>Published prices · KES</span></div>
-<a class="proof-row" href="#service-retouch"><strong>Retouch &amp; Styling</strong><small>Established locs</small><b>700</b></a>
-<a class="proof-row" href="#service-sisterlocs"><strong>Sisterlocs Retie</strong><small>Established Sisterlocks</small><b>1,500</b></a>
-<a class="proof-row" href="#service-artificial"><strong>Artificial Locs Installation</strong><small>Mid-back · materials included</small><b>3,500</b></a>
+<h1><span class="hero-line-one" data-sw="Mizizi Mizuri.">Beautiful Roots.</span><br><span data-sw="Huduma ya Loc kwa Uangalifu.">Considered Loc Care.</span></h1>
+<p class="lead" data-sw="Huduma maalumu za utunzaji wa loc zilizopo, kukaza Sisterlocks na kufunga loc bandia mjini Eldoret. Kagua maelezo ya huduma na bei zilizowekwa, kisha tuma swali moja kwa moja.">Specialist loc maintenance, Sisterlocks retightening and artificial loc installation in Eldoret. Review the service scope and published prices, then enquire directly.</p>
+<aside class="hero-proof" aria-label="NAKEBUSEN’s three loc-care services">
+<div class="hero-proof-head"><strong data-sw="HUDUMA ZA LOC">THE LOC MENU</strong><span data-sw="Huduma tatu zenye maelezo wazi">Three clearly scoped services</span></div>
+<a class="proof-row" href="#service-retouch"><strong data-sw="Matengenezo na Mitindo">Retouch &amp; Styling</strong><small data-sw="Matengenezo na mitindo ya loc zilizopo">Maintenance &amp; styling for established locs</small></a>
+<a class="proof-row" href="#service-sisterlocs"><strong data-sw="Kukaza Sisterlocks">Sisterlocs Retie</strong><small data-sw="Matengenezo ya kukaza">Retightening maintenance</small></a>
+<a class="proof-row" href="#service-artificial"><strong data-sw="Kufunga Loc Bandia">Artificial Locs Installation</strong><small data-sw="Ufungaji mpya · urefu wa mgongo wa kati">New installation · mid-back</small></a>
 </aside>
-<div class="hero-actions"><a class="button primary" href="https://wa.me/254719635415?text=Hello%20NAKEBUSEN.%20I%20would%20like%20to%20enquire%20about%20loc%20care.">Enquire on WhatsApp ↗</a><a class="button secondary" href="#nakebusen">View services &amp; prices ↓</a></div>
-<div class="hero-foot"><span>ELDORET · KENYA</span><span>DIGNITY · CRAFT · CLARITY</span><span>GRACE · GRIT · GLORY</span></div>
+<div class="hero-actions"><a class="button primary" href="https://wa.me/254719635415?text=Hello%20NAKEBUSEN.%20I%20would%20like%20to%20enquire%20about%20loc%20care." data-sw="Uliza kupitia WhatsApp ↗">Enquire on WhatsApp ↗</a><a class="button secondary" href="#nakebusen" data-sw="Angalia huduma na bei ↓">View services &amp; prices ↓</a></div>
+<div class="hero-foot"><span data-sw="ELDORET · KENYA">ELDORET · KENYA</span><span data-sw="WIGO WA HUDUMA WAZI">PUBLISHED SERVICE SCOPE</span><span data-sw="UTHIBITISHO WA MTU">HUMAN CONFIRMATION</span><span data-sw="GRACE · GRIT · GLORY">GRACE · GRIT · GLORY</span></div>
 </div></section>
-<section class="section" id="locs"><div class="wrap"><div class="section-head"><p class="eyebrow">THE BLACK PEARL · NAKEBUSEN</p><h2>Locs are personal expression.</h2><p>More than a hairstyle, locs deserve care grounded in dignity, considered craft and respect for individuality. NAKEBUSEN’s approach is simple: clear scope, careful work and consistency.</p><p class="note">DIGNITY · CRAFT · CLARITY · CONSISTENCY · INTEGRITY</p></div></div></section>
+<section class="section" id="locs"><div class="wrap"><div class="section-head"><p class="eyebrow">THE BLACK PEARL · NAKEBUSEN</p><h2><span data-sw="Elewa kazi">Know the work</span><br><span data-sw="kabla ya kukubali.">before you agree.</span></h2><p data-sw="Utunzaji wa loc ni wa mtu binafsi. Elewa huduma na bei yake, na ukubaliane kuhusu kazi yoyote ya ziada kabla haijaanza.">Loc care is personal. The practical details should never be a mystery: know the service, know the price, and agree any additional work before it begins.</p></div><div class="proof-points" aria-label="How NAKEBUSEN works"><article class="proof-point"><span>01 / PRICE</span><h3 data-sw="Angalia bei kwanza.">See the price first.</h3><p data-sw="Kila huduma iliyoorodheshwa ina bei yake ya KES. Hakuna gharama za ghafla nje ya makubaliano.">Each listed service has a published KES price. No surprise additions to the agreed scope.</p></article><article class="proof-point"><span>02 / SCOPE</span><h3 data-sw="Kubalianeni kuhusu kazi.">Agree the work.</h3><p data-sw="Urefu, ufaafu na kazi yoyote iliyo nje ya huduma iliyoorodheshwa hujadiliwa kabla ya kuanza.">Length, suitability and any work outside the listed service are discussed before proceeding.</p></article><article class="proof-point"><span>03 / CONFIRMATION</span><h3 data-sw="Mtu anathibitisha miadi.">A person confirms.</h3><p data-sw="Ujumbe wa WhatsApp si nafasi iliyowekwa. NAKEBUSEN huthibitisha miadi moja kwa moja.">A WhatsApp enquiry is not a booking. NAKEBUSEN confirms the appointment directly.</p></article></div></div></section>
+<section class="section" id="nakebusen"><div class="wrap"><div class="commercial">
+<p class="eyebrow">SERVICES · SCOPE &amp; PRICING</p><h2><span data-sw="Chagua">Choose your</span><br><span data-sw="huduma ya loc.">loc service.</span></h2><p class="intro" data-sw="Huduma tatu tofauti. Kila moja ina madhumuni, bei iliyowekwa na njia ya kuuliza moja kwa moja. Ombi likiwa nje ya wigo uliotangazwa, tunaeleza tofauti kabla ya kukubaliana kufanya kazi.">Three distinct services. Each has a clear purpose, a published price and a direct enquiry route. If your request falls outside the listed scope, we explain the difference before any work is agreed.</p>
+<div class="service" id="service-retouch"><div><p class="service-index">01 / ESTABLISHED LOCS</p><h3>Retouch &amp; Styling</h3><p data-sw="Matengenezo na upangaji wa loc zilizokomaa; mwonekano wa mwisho hujadiliwa kabla ya huduma.">Loc maintenance and styling for established locs, with the finish discussed before service.</p></div><span class="price">KES 700</span><a href="https://wa.me/254719635415?text=Hello%20NAKEBUSEN.%20I%20would%20like%20to%20enquire%20about%20Retouch%20%26%20Styling." data-sw="Ulizia Matengenezo na Mitindo ↗">Enquire about Retouch &amp; Styling ↗</a></div>
+<div class="service" id="service-sisterlocs"><div><p class="service-index">02 / SISTERLOCKS</p><h3>Sisterlocs Retie</h3><p data-sw="Matengenezo ya kukaza Sisterlocks zilizokomaa. Ufaafu na wigo wa kazi hujadiliwa kabla ya huduma.">Retightening maintenance for established Sisterlocks. Suitability and scope are discussed before service.</p></div><span class="price">KES 1,500</span><a href="https://wa.me/254719635415?text=Hello%20NAKEBUSEN.%20I%20would%20like%20to%20enquire%20about%20Sisterlocs%20Retie." data-sw="Ulizia Kukaza Sisterlocks ↗">Enquire about Sisterlocs Retie ↗</a></div>
+<div class="service" id="service-artificial"><div><p class="service-index">03 / NEW INSTALLATION</p><h3>Artificial Locs Installation</h3><p data-sw="Ufungaji wa loc hadi urefu wa katikati ya mgongo; vifaa vinavyohitajika vimejumuishwa kwenye bei iliyotangazwa.">A mid-back installation, with required materials included in the listed price.</p></div><span class="price">KES 3,500</span><a href="https://wa.me/254719635415?text=Hello%20NAKEBUSEN.%20I%20would%20like%20to%20enquire%20about%20Artificial%20Locs%20Installation." data-sw="Ulizia Kufunga Loc Bandia ↗">Enquire about Artificial Locs Installation ↗</a></div>
+<p class="fine"><strong data-sw="Nje ya wigo uliotangazwa?">Outside the listed scope?</strong> <span data-sw="Kazi ya ziada na urefu usio wa kawaida hufafanuliwa kando na hufanyika tu kwa idhini yako. Kusuka huombwa kwa mawasiliano binafsi; si sehemu ya orodha ya huduma za umma.">Additional work and non-standard lengths are explained separately and proceed only with your approval. Braiding is available by private enquiry only; it is not part of the public service menu.</span></p>
+<div class="service-process">
+<p class="eyebrow" data-sw="KUANZIA SWALI HADI MIADI">FROM ENQUIRY TO APPOINTMENT</p>
+<div class="steps">
+<article><span>01</span><h3 data-sw="Tuambie">Tell us</h3><p data-sw="Taja huduma unayotaka na utoe maelezo muhimu kuhusu loc zako.">Name the service and share any useful details about your locs.</p></article>
+<article><span>02</span><h3 data-sw="Jadiliana">Discuss</h3><p data-sw="Tunafafanua ufaafu, wigo wa kazi, muda, upatikanaji na jumla ya gharama.">We clarify suitability, scope, timing, availability and the total.</p></article>
+<article><span>03</span><h3 data-sw="Thibitisha">Confirm</h3><p data-sw="NAKEBUSEN itathibitisha miadi yako moja kwa moja.">Your appointment is confirmed directly by NAKEBUSEN.</p></article>
+</div>
+<p class="booking-boundary"><strong data-sw="Swali si miadi iliyowekwa.">An enquiry is not a booking.</strong> <span data-sw="Hakuna miadi inayowekwa au kuthibitishwa kiotomatiki. Mtu wa NAKEBUSEN atathibitisha baada ya kukubaliana kuhusu huduma, wigo na muda.">No appointment is held or confirmed automatically. A person at NAKEBUSEN confirms it after the service, scope and timing are agreed.</span></p>
+<p class="enquiry-guidance" data-sw="Picha si lazima unapotuma swali. Kuituma hakumaanishi kuwa umetupa ruhusa ya kuichapisha.">A photo is optional for an enquiry. Sharing one does not grant permission to publish it.</p>
+</div>
+<details class="faq-disclosure"><summary data-sw="Maswali ya kawaida · Gusa kufungua">Common questions · Tap to reveal</summary><div class="faq-list" aria-label="NAKEBUSEN service questions">
+<details><summary data-sw="Je, bei zilizotangazwa ni za kudumu?">Are the published prices fixed?</summary><p data-sw="Ndiyo. KES 700, KES 1,500 na KES 3,500 ni bei za huduma zilizoelezwa. Kazi ya ziada hufafanuliwa na kukubaliwa kando.">Yes. KES 700, KES 1,500 and KES 3,500 are fixed for the listed service scopes. Additional work is explained and agreed separately.</p></details>
+<details><summary data-sw="Kufunga Loc Bandia kunajumuisha nini?">What is included in Artificial Locs Installation?</summary><p data-sw="Bei ya KES 3,500 inajumuisha ufungaji wa urefu wa katikati ya mgongo pamoja na vifaa vinavyohitajika. Urefu zaidi au mahitaji maalumu hukubaliwa kando.">The KES 3,500 package covers a finished mid-back length and includes required installation materials. Longer lengths and non-standard specifications are separately agreed.</p></details>
+<details><summary data-sw="Je, kuuliza kupitia WhatsApp kunathibitisha miadi?">Does a WhatsApp enquiry confirm an appointment?</summary><p data-sw="Hapana. Mwakilishi wa NAKEBUSEN atajadili nawe ufaafu, wigo wa kazi, upatikanaji, muda na bei, kisha athibitishe miadi.">No. A person at NAKEBUSEN confirms suitability, scope, availability, timing and price directly with you.</p></details>
+<details><summary data-sw="Je, ninaweza kuulizia kusuka?">Can I enquire about braiding?</summary><p data-sw="Kusuka kunaombwa kwa mawasiliano binafsi; si huduma kuu wala bei iliyotangazwa. Ufaafu na upatikanaji huthibitishwa moja kwa moja.">Braiding is a private/on-demand enquiry, not a public headline service or published price. Suitability and availability are confirmed directly.</p></details>
+<details><summary data-sw="Je, ninaweza kutuma picha ya loc zangu?">Can I send a photo of my locs?</summary><p data-sw="Unaweza kutuma picha ikiwa itasaidia kueleza ombi lako. Kutuma picha si ruhusa ya kuichapisha; picha inayomtambulisha mteja inahitaji idhini tofauti na ya wazi.">A photo may be shared when useful for an enquiry. Sharing a photo is not permission to publish it; identifiable client images require separate, explicit permission.</p></details>
+</div></details>
+<div class="hero-actions"><a class="button primary" href="https://wa.me/254719635415?text=Hello%20NAKEBUSEN.%20I%20would%20like%20to%20enquire%20about%20loc%20care." data-sw="Uliza kupitia WhatsApp ↗">Enquire on WhatsApp ↗</a><a class="button" href="tel:+254719635415">Call NAKEBUSEN</a></div>
+<div class="service-contact space-top"><h3 data-sw="Mawasiliano na malipo ya huduma">Service contact &amp; payment</h3><p class="note"><span data-sw="Barua pepe:">Email:</span> <a href="mailto:mela9ine@proton.me">mela9ine@proton.me</a></p><details><summary data-sw="Maelekezo ya malipo ya huduma">Service payment guidance</summary><p data-sw="Maelekezo ya malipo hutolewa baada ya kukubaliana kuhusu huduma, wigo na jumla ya gharama. Hakikisha mpokeaji na kiasi kabla ya kuthibitisha. Usishiriki PIN ya M-PESA au msimbo wa mara moja. Malipo pekee hayahifadhi miadi.">Service payment instructions are provided after the service, scope and total are agreed. Verify the recipient and amount before authorising. Never share your M-PESA PIN or one-time code. Payment alone does not reserve an appointment.</p></details></div>
+</div></div></section>
 <section class="section visit-section" id="visit" aria-labelledby="visit-title"><div class="wrap">
-<div class="section-head"><p class="eyebrow">VISIT · ELDORET</p><h2 id="visit-title">Find the studio.</h2><p>Walk in at the Eldoret location. Use the map reference for orientation and call if you need help identifying the entrance.</p></div>
+<div class="section-head"><p class="eyebrow" data-sw="MAHALI · ELDORET">VISIT · ELDORET</p><h2 id="visit-title" data-sw="Pata NAKEBUSEN Eldoret.">Find NAKEBUSEN in Eldoret.</h2><p data-sw="NAKEBUSEN iko Eldoret, kando ya King's Square, Kisumu Road. Wasiliana nasi kuthibitisha muda unaofaa kabla ya safari; miadi yote huthibitishwa na mtu moja kwa moja.">NAKEBUSEN is in Eldoret, beside King's Square on Kisumu Road. Contact us to confirm a suitable time before travelling; appointments are confirmed directly by a person.</p></div>
 <div class="visit-grid">
 
-<article class="visit-card visit-walkin"><p class="eyebrow">01 · WALK IN</p><h3>Come by in Eldoret.</h3><p>Find NAKEBUSEN beside King's Square on Kisumu Road, Eldoret Town. Open directions before setting out; call if you need help identifying the entrance.</p><div class="visit-actions"><a class="button primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=NAKEBUSEN%2C%20Beside%20King%27s%20Square%2C%20Kisumu%20Road%2C%20Eldoret%2C%20Kenya&amp;travelmode=driving" target="_blank" rel="noopener noreferrer">Get directions ↗</a><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=NAKEBUSEN%2C%20Beside%20King%27s%20Square%2C%20Kisumu%20Road%2C%20Eldoret%2C%20Kenya" target="_blank" rel="noopener noreferrer">Open map ↗</a></div><span class="visit-note">Beside King's Square · Kisumu Road · Eldoret Town</span></article>
+<article class="visit-card visit-location"><p class="eyebrow" data-sw="01 · ENEO">01 · LOCATION</p><h3 data-sw="Kando ya King's Square.">Beside King's Square.</h3><p data-sw="NAKEBUSEN iko kando ya King's Square, Kisumu Road, Eldoret Town, Uasin Gishu County. Fungua ramani kwa mwelekeo na upige simu ukihitaji msaada wa kutambua mlango.">NAKEBUSEN is beside King's Square, Kisumu Road, Eldoret Town, Uasin Gishu County. Use the map for orientation and call if you need help identifying the entrance.</p><div class="visit-actions"><a class="button primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=NAKEBUSEN%2C%20Beside%20King%27s%20Square%2C%20Kisumu%20Road%2C%20Eldoret%2C%20Kenya&amp;travelmode=driving" target="_blank" rel="noopener noreferrer" data-sw="Pata maelekezo ↗">Get directions ↗</a><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=NAKEBUSEN%2C%20Beside%20King%27s%20Square%2C%20Kisumu%20Road%2C%20Eldoret%2C%20Kenya" target="_blank" rel="noopener noreferrer" data-sw="Fungua ramani ↗">Open map ↗</a></div><span class="visit-note" data-sw="Kando ya King's Square · Kisumu Road · Eldoret Town">Beside King's Square · Kisumu Road · Eldoret Town</span></article>
 </div></div></section>
-<section class="section" id="nakebusen"><div class="wrap"><div class="commercial">
-<p class="eyebrow">SERVICES · SCOPE &amp; PRICING</p><h2>Choose your<br>loc service.</h2><p class="intro">Three distinct services. Each has a clear purpose, a published price and a direct enquiry route. If your request falls outside the listed scope, we explain the difference before any work is agreed.</p>
-<div class="service" id="service-retouch"><div><h3>Retouch &amp; Styling</h3><p>Loc maintenance and styling for established locs, with the finish discussed before service.</p></div><span class="price">KES 700</span><a href="https://wa.me/254719635415?text=Hello%20NAKEBUSEN.%20I%20would%20like%20to%20enquire%20about%20Retouch%20%26%20Styling.">Enquire about Retouch &amp; Styling ↗</a></div>
-<div class="service" id="service-sisterlocs"><div><h3>Sisterlocs Retie</h3><p>Retightening maintenance for established Sisterlocks. Suitability and scope are discussed before service.</p></div><span class="price">KES 1,500</span><a href="https://wa.me/254719635415?text=Hello%20NAKEBUSEN.%20I%20would%20like%20to%20enquire%20about%20Sisterlocs%20Retie.">Enquire about Sisterlocs Retie ↗</a></div>
-<div class="service" id="service-artificial"><div><h3>Artificial Locs Installation</h3><p>A mid-back installation, with required materials included in the listed price.</p></div><span class="price">KES 3,500</span><a href="https://wa.me/254719635415?text=Hello%20NAKEBUSEN.%20I%20would%20like%20to%20enquire%20about%20Artificial%20Locs%20Installation.">Enquire about Artificial Locs Installation ↗</a></div>
-<p class="fine"><strong>Outside the listed scope?</strong> Additional work and non-standard lengths are explained separately and proceed only with your approval. Braiding is available by private enquiry only; it is not part of the public service menu.</p>
-<div class="service-process">
-<p class="eyebrow">FROM ENQUIRY TO APPOINTMENT</p>
-<div class="steps">
-<article><span>01</span><h3>Tell us</h3><p>Name the service and share any useful details about your locs.</p></article>
-<article><span>02</span><h3>Discuss</h3><p>We clarify suitability, scope, timing, availability and the total.</p></article>
-<article><span>03</span><h3>Confirm</h3><p>Your appointment is confirmed directly by NAKEBUSEN.</p></article>
-</div>
-<p class="booking-boundary"><strong>An enquiry is not a booking.</strong> No appointment is held or confirmed automatically. A person at NAKEBUSEN confirms it after the service, scope and timing are agreed.</p>
-<p class="enquiry-guidance">A photo is optional for an enquiry. Sharing one does not grant permission to publish it.</p>
-</div>
-<details class="faq-disclosure"><summary>Common questions · Tap to reveal</summary><div class="faq-list" aria-label="NAKEBUSEN service questions">
-<details><summary>Are the published prices fixed?</summary><p>Yes. KES 700, KES 1,500 and KES 3,500 are fixed for the listed service scopes. Additional work is explained and agreed separately.</p></details>
-<details><summary>What is included in Artificial Locs Installation?</summary><p>The KES 3,500 package covers a finished mid-back length and includes required installation materials. Longer lengths and non-standard specifications are separately agreed.</p></details>
-<details><summary>Does a WhatsApp enquiry confirm an appointment?</summary><p>No. A person at NAKEBUSEN confirms suitability, scope, availability, timing and price directly with you.</p></details>
-<details><summary>Can I enquire about braiding?</summary><p>Braiding is a private/on-demand enquiry, not a public headline service or published price. Suitability and availability are confirmed directly.</p></details>
-<details><summary>Can I send a photo of my locs?</summary><p>A photo may be shared when useful for an enquiry. Sharing a photo is not permission to publish it; identifiable client images require separate, explicit permission.</p></details>
-</div></details>
-<div class="hero-actions"><a class="button primary" href="https://wa.me/254719635415?text=Hello%20NAKEBUSEN.%20I%20would%20like%20to%20enquire%20about%20loc%20care.">Enquire on WhatsApp ↗</a><a class="button" href="tel:+254719635415">Call NAKEBUSEN</a></div>
-<div class="service-contact space-top"><h3>Service contact &amp; payment</h3><p class="note">Email: <a href="mailto:mela9ine@proton.me">mela9ine@proton.me</a></p><details><summary>Service payment guidance</summary><p>Service payment instructions are provided after the service, scope and total are agreed. Verify the recipient and amount before authorising. Never share your M-PESA PIN or one-time code. Payment alone does not reserve an appointment.</p></details></div>
-</div></div></section>
-<section class="section" id="practices"><div class="wrap"><div class="section-head"><p class="eyebrow">BEYOND LOC CARE · THE FELOH ECOSYSTEM</p><h2>One founder identity.<br>Distinct practices.</h2><p>F3L0H connects the work, but each practice has its own purpose. Grace is NAKEBUSEN; Grit is WARENA; Glory is GENJE. Only NAKEBUSEN transacts commercially.</p></div>
+<section class="section" id="practices" lang="en"><div class="wrap"><div class="section-head"><p class="eyebrow">BEYOND LOC CARE · THE FELOH ECOSYSTEM</p><h2>One founder identity.<br>Distinct practices.</h2><p>F3L0H connects the work, but each practice has its own purpose. Grace is NAKEBUSEN; Grit is WARENA; Glory is GENJE. Only NAKEBUSEN transacts commercially.</p></div>
 <div class="practice"><div class="practice-top"><h3>GRIT — WARENA</h3><span class="role">Engineering · Digital systems</span></div><p>Free Software principles, GNU/Linux, systems administration, infrastructure and local-first computing. WARENA is the engineering practice.</p><div class="linkrow"><a class="text-link" href="#digital-creative">Capabilities ↓</a><a class="text-link" href="https://github.com/donfelohke/WARENA">WARENA on GitHub ↗</a></div></div>
 <div class="practice"><div class="practice-top"><h3>GLORY — GENJE</h3><span class="role">Creative · Sound · Movement</span></div><p>Genge-rooted sound, Benga dialogue, choreography, livecoding and creative technology. GENJE is the creative practice.</p><div class="linkrow"><a class="text-link" href="#digital-creative">Capabilities ↓</a><a class="text-link" href="https://github.com/donfelohke/Genje">GENJE on GitHub ↗</a></div></div>
 <div class="practice"><div class="practice-top"><h3>IKAI — RESEARCH</h3><span class="role">Local-first · Knowledge systems</span></div><p>IKAI explores reflective computing and locally grounded knowledge systems. Proposals remain clearly labelled as research, not released products.</p><div class="linkrow"><a class="text-link" href="https://github.com/donfelohke/Ikai">IKAI research ↗</a></div></div>
 </div></section>
-<section class="section" id="digital-creative"><div class="wrap"><div class="section-head"><p class="eyebrow">DIGITAL · ENGINEERING · CREATIVE</p><h2>Build. Connect. Create.</h2><p>Separate from NAKEBUSEN’s loc-care services, WARENA and GENJE welcome project conversations and collaborations. Their work is scoped directly; there is no instant checkout or automated booking.</p></div><div class="capabilities"><article class="capability"><h3>Digital &amp; engineering · WARENA</h3><p>Linux &amp; systems administration · Networks &amp; connectivity · Servers &amp; infrastructure · Websites &amp; applications · Business systems &amp; automation · Backup &amp; recovery · Deployment &amp; maintenance · Technical consulting &amp; training.</p><a class="text-link" href="mailto:mela9ine@proton.me?subject=WARENA%20digital%20project%20enquiry">Discuss a digital project ↗</a><a class="text-link" href="https://github.com/donfelohke/WARENA">Inspect WARENA on GitHub ↗</a></article><article class="capability"><h3>Creative &amp; experience · GENJE</h3><p>Genge-rooted sound · Benga and electronic music research · Choreography &amp; movement · Livecoding · Creative technology · Performance concepts and collaborative making.</p><a class="text-link" href="mailto:mela9ine@proton.me?subject=GENJE%20creative%20collaboration">Discuss a creative collaboration ↗</a><a class="text-link" href="https://github.com/donfelohke/Genje">Explore GENJE on GitHub ↗</a></article></div><p class="note space-top">Engagement scope is discussed directly. No public rate card, availability claim or automated payment route is implied.</p></div></section>
+<section class="section" id="digital-creative" lang="en"><div class="wrap"><div class="section-head"><p class="eyebrow">DIGITAL · ENGINEERING · CREATIVE</p><h2>Build. Connect. Create.</h2><p>Separate from NAKEBUSEN’s loc-care services, WARENA and GENJE welcome project conversations and collaborations. Their work is scoped directly; there is no instant checkout or automated booking.</p></div><div class="capabilities"><article class="capability"><h3>Digital &amp; engineering · WARENA</h3><p>Linux &amp; systems administration · Networks &amp; connectivity · Servers &amp; infrastructure · Websites &amp; applications · Business systems &amp; automation · Backup &amp; recovery · Deployment &amp; maintenance · Technical consulting &amp; training.</p><a class="text-link" href="mailto:mela9ine@proton.me?subject=WARENA%20digital%20project%20enquiry">Discuss a digital project ↗</a><a class="text-link" href="https://github.com/donfelohke/WARENA">Inspect WARENA on GitHub ↗</a></article><article class="capability"><h3>Creative &amp; experience · GENJE</h3><p>Genge-rooted sound · Benga and electronic music research · Choreography &amp; movement · Livecoding · Creative technology · Performance concepts and collaborative making.</p><a class="text-link" href="mailto:mela9ine@proton.me?subject=GENJE%20creative%20collaboration">Discuss a creative collaboration ↗</a><a class="text-link" href="https://github.com/donfelohke/Genje">Explore GENJE on GitHub ↗</a></article></div><p class="note space-top">Engagement scope is discussed directly. No public rate card, availability claim or automated payment route is implied.</p></div></section>
 
-<section class="section" id="work"><div class="wrap"><div class="section-head"><p class="eyebrow">Selected engineering · Research · Creative systems</p><h2>Work you can inspect.</h2><p>Selected records from the wider portfolio. Follow each project to its source for methods, current status and working documents. A research plan is not presented as a released product.</p></div>
+<section class="section" id="work" lang="en"><div class="wrap"><div class="section-head"><p class="eyebrow">FOUNDER PORTFOLIO · ENGINEERING · RESEARCH · CREATIVE</p><h2>Work you can inspect.</h2><p>These are founder-led engineering, research and creative records—not loc-care client examples. Follow each project to its source for methods, current status and working documents. A research plan is not presented as a released product.</p></div>
 <div class="grid">
 <article class="work-item"><p class="meta">FELOH Corpus · Research framework</p><h3>The Land Before Kenya</h3><p>A living synthesis framework examining peoples, knowledge, technologies, trade and institutions in the lands now called Kenya within wider African and Indian Ocean histories. Not a completed or singular history.</p><a href="https://github.com/donfelohke/feloh-corpus/blob/main/docs/THE-LAND-BEFORE-KENYA-MASTER-SYNTHESIS-2026-12-11.md">Read the research record ↗</a></article>
 <article class="work-item"><p class="meta">WARENA · Systems research</p><h3>XR &amp; Spatial Computing</h3><p>Research into Linux spatial-computing architecture, runtime boundaries, graphics and device responsibilities. No device qualification or deployment is claimed.</p><a href="https://github.com/donfelohke/WARENA/blob/main/docs/research/WARENA-XR-SPATIAL-COMPUTING-AND-RSI-UPDATE-2026-12-14.md">Read the engineering record ↗</a></article>
 <article class="work-item"><p class="meta">GENJE · Creative systems research</p><h3>Movement Notation &amp; Interoperability</h3><p>A proposed validation protocol distinguishing choreography, notation, observation, sensing, animation and event timelines. No completed parser or benchmark is claimed.</p><a href="https://github.com/donfelohke/Genje/blob/main/docs/GENJE-MOVEMENT-NOTATION-AND-INTEROPERABILITY-VALIDATION-2026-11-24.md">Read the research record ↗</a></article>
 <article class="work-item"><p class="meta">IKAI · Research / work in progress</p><h3>Mirror M1 · Research plan</h3><p>A proposed local-first reflective-computing engineering plan. Physical reflection is primary; digital information is secondary; sensing is optional. Not a released product.</p><a href="https://github.com/donfelohke/Ikai/blob/main/docs/IKAI-MIRROR-M1-ENGINEERING-VALIDATION-2026-11-18.md">Read the research record ↗</a></article>
 </div></div></section>
-<section class="section" id="github"><div class="wrap"><div class="section-head"><p class="eyebrow">FREE SOFTWARE · LIBRE SOURCE · PROJECT RECORDS</p><h2>Follow the work<br>to its source.</h2><p>This site introduces the work; GitHub holds its source, history and contribution paths. For software, inspect each project's licence and release status: a public repository alone does not establish that a project is Free Software.</p><a class="button secondary space-top" href="https://github.com/donfelohke">Explore @donfelohke on GitHub ↗</a></div>
+<section class="section" id="github" lang="en"><div class="wrap"><div class="section-head"><p class="eyebrow">FREE SOFTWARE · LIBRE SOURCE · PROJECT RECORDS</p><h2>Follow the work<br>to its source.</h2><p>This site introduces the work; GitHub holds its source, history and contribution paths. For software, inspect each project's licence and release status: a public repository alone does not establish that a project is Free Software.</p><a class="button secondary space-top" href="https://github.com/donfelohke">Explore @donfelohke on GitHub ↗</a></div>
 <div class="source-directory" aria-label="Public platform and research ecosystem">
 <details><summary>Public platform &amp; practices <span class="source-status">Tap to reveal</span></summary><div class="source-list">
 <article class="source-entry"><strong>This website</strong><p>Public front door · NAKEBUSEN and the wider FELOH ecosystem.</p><a href="https://donfelohke.github.io/">Open website ↗</a></article>
@@ -457,11 +494,31 @@ footer{padding:2rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px so
 <article class="source-entry"><strong>F3L0H profile</strong><p>Founder identity · Practice map and portfolio index.</p><a href="https://github.com/donfelohke/donfelohke">Profile README ↗</a></article>
 </div></details>
 </div></div></section>
-<section class="section" id="support"><div class="wrap"><div class="support-panel"><p class="eyebrow">INDEPENDENT WORKS · VOLUNTARY SUPPORT</p><h2>Support the work<br>behind the work.</h2><p>Independent support helps sustain work across WARENA engineering, GENJE creative practice and ongoing research. It is separate from NAKEBUSEN loc-care services and is not a service purchase, booking, investment or promise of a specific deliverable.</p><p class="support-boundary"><strong>Independent works support is voluntary.</strong> NAKEBUSEN service enquiries and payments remain a separate customer journey.</p><div class="support-actions"><a class="button primary" href="mailto:mela9ine@proton.me?subject=Independent%20Works%20Support">Ask about independent works ↗</a><a class="button secondary" href="https://github.com/donfelohke">Explore the work ↗</a></div><div class="support-payment"><details class="faq-disclosure"><summary>Payments &amp; Support · M-PESA details · Tap to reveal</summary><div class="faq-list"><p class="note">Use these details only when voluntarily supporting independent works:</p><div class="payment-facts"><div><span>Payment method</span><strong>M-PESA · Buy Goods</strong></div><div><span>Till number</span><strong>3511456</strong></div><div><span>Merchant name</span><strong>FELIX LWOVA</strong></div><div><span>Purpose</span><strong>Independent works</strong></div></div><p class="note">In M-PESA, choose <strong>Lipa na M-PESA → Buy Goods and Services</strong>, enter Till <strong>3511456</strong>, then check that the displayed merchant is exactly <strong>FELIX LWOVA</strong> before authorising. Enter only the amount you intend to contribute. If the Till or merchant display differs, stop and verify directly by email before proceeding.</p><p class="note">Never share your M-PESA PIN or one-time password. Keep your transaction confirmation for your own records. A contribution does not purchase a NAKEBUSEN service, reserve an appointment or create an automatic entitlement to a project deliverable.</p></div></details></div></div></div></section>
-<section class="section" id="contact"><div class="wrap"><div class="contact-panel"><p class="eyebrow">CONTACT · COLLABORATION</p><h2>Start a conversation.</h2><p>For loc services, contact NAKEBUSEN directly. For engineering, creative practice, research or Free Software collaboration, use the professional email route.</p><div class="actions"><a class="button primary" href="https://wa.me/254719635415?text=Hello%20NAKEBUSEN.%20I%20would%20like%20to%20enquire%20about%20loc%20care.">NAKEBUSEN · WhatsApp ↗</a><a class="button secondary" href="mailto:mela9ine@proton.me?subject=F3L0H%20%E2%80%94%20Collaboration%20enquiry">Professional enquiry ↗</a></div></div></div></section>
-<nav class="dock" aria-label="Mobile section navigation"><a href="#home">Home</a><a href="#nakebusen">Services</a><a href="#visit">Visit</a><a href="#support">Support</a><a href="#contact">Contact</a></nav>
+<section class="section" id="support"><div class="wrap"><div class="support-panel"><p class="eyebrow">INDEPENDENT WORKS · VOLUNTARY SUPPORT</p><h2><span data-sw="Saidia kazi">Support the work</span><br><span data-sw="inayowezesha kazi nyingine.">behind the work.</span></h2><p data-sw="Msaada wa hiari huchangia kuendeleza uhandisi wa WARENA, ubunifu wa GENJE na utafiti unaoendelea. Ni tofauti na huduma za utunzaji wa loc za NAKEBUSEN; si ununuzi wa huduma, nafasi ya miadi, uwekezaji au ahadi ya matokeo maalumu.">Independent support helps sustain work across WARENA engineering, GENJE creative practice and ongoing research. It is separate from NAKEBUSEN loc-care services and is not a service purchase, booking, investment or promise of a specific deliverable.</p><p class="support-boundary"><strong data-sw="Msaada wa kazi huru ni wa hiari.">Independent works support is voluntary.</strong> <span data-sw="Maswali na malipo ya huduma za NAKEBUSEN ni mchakato tofauti.">NAKEBUSEN service enquiries and payments remain a separate customer journey.</span></p><div class="support-actions"><a class="button primary" href="mailto:mela9ine@proton.me?subject=Independent%20Works%20Support" data-sw="Uliza kuhusu kazi huru ↗">Ask about independent works ↗</a><a class="button secondary" href="https://github.com/donfelohke" data-sw="Chunguza kazi ↗">Explore the work ↗</a></div><div class="support-payment" lang="en"><details class="faq-disclosure"><summary>Payments &amp; Support · M-PESA details · Tap to reveal</summary><div class="faq-list"><p class="note">Use these details only when voluntarily supporting independent works:</p><div class="payment-facts"><div><span>Payment method</span><strong>M-PESA · Buy Goods</strong></div><div><span>Till number</span><strong>3511456</strong></div><div><span>Merchant name</span><strong>FELIX LWOVA</strong></div><div><span>Purpose</span><strong>Independent works</strong></div></div><p class="note">In M-PESA, choose <strong>Lipa na M-PESA → Buy Goods and Services</strong>, enter Till <strong>3511456</strong>, then check that the displayed merchant is exactly <strong>FELIX LWOVA</strong> before authorising. Enter only the amount you intend to contribute. If the Till or merchant display differs, stop and verify directly by email before proceeding.</p><p class="note">Never share your M-PESA PIN or one-time password. Keep your transaction confirmation for your own records. A contribution does not purchase a NAKEBUSEN service, reserve an appointment or create an automatic entitlement to a project deliverable.</p></div></details></div></div></div></section>
+<section class="section" id="contact"><div class="wrap"><div class="contact-panel"><p class="eyebrow">CONTACT · COLLABORATION</p><h2 data-sw="Anzisha mazungumzo.">Start a conversation.</h2><p data-sw="Kwa huduma za loc, wasiliana moja kwa moja na NAKEBUSEN. Kwa uhandisi, ubunifu, utafiti au ushirikiano wa Free Software, tumia barua pepe ya kikazi.">For loc services, contact NAKEBUSEN directly. For engineering, creative practice, research or Free Software collaboration, use the professional email route.</p><div class="actions"><a class="button primary" href="https://wa.me/254719635415?text=Hello%20NAKEBUSEN.%20I%20would%20like%20to%20enquire%20about%20loc%20care." data-sw="NAKEBUSEN · WhatsApp ↗">NAKEBUSEN · WhatsApp ↗</a><a class="button secondary" href="mailto:mela9ine@proton.me?subject=F3L0H%20%E2%80%94%20Collaboration%20enquiry" data-sw="Ombi la kikazi ↗">Professional enquiry ↗</a></div></div></div></section>
+<nav class="dock" aria-label="Tablet section navigation"><a href="#home" data-sw="Mwanzo">Home</a><a href="#nakebusen" data-sw="Huduma">Services</a><a href="#visit" data-sw="Mahali">Visit</a><a href="#support" data-sw="Msaada">Support</a><a href="#contact" data-sw="Mawasiliano">Contact</a></nav>
 <footer><div class="wrap"><div class="foot-top"><a class="wordmark" href="#home"><strong>F3L0H 🇰🇪</strong><small>#HisGenjeness</small></a><a class="wordmark align-right" href="#nakebusen"><strong>NAKEBUSEN</strong><small>Powered by WARENA</small></a></div>
-<nav class="foot-links" aria-label="Footer navigation"><a href="#nakebusen">Services</a><a href="#practices">Practices</a><a href="#digital-creative">Capabilities</a><a href="#work">Work</a><a href="#support">Support</a><a href="#github">GitHub</a><a href="#contact">Contact</a></nav>
+<nav class="foot-links" aria-label="Footer navigation"><a href="#nakebusen" data-sw="Huduma">Services</a><a href="#practices">Practices</a><a href="#digital-creative">Capabilities</a><a href="#work" data-sw="Kazi">Work</a><a href="#support" data-sw="Msaada">Support</a><a href="#github">GitHub</a><a href="#contact" data-sw="Mawasiliano">Contact</a></nav>
 <p class="footnote">GRACE · GRIT · GLORY</p><p class="footnote">NAKEBUSEN · WARENA POWERED</p><p class="footnote">LOCS · LINUX · LIVE · <a href="https://github.com/donfelohke/donfelohke.github.io/blob/main/LICENSE">GPL-3.0 source</a></p></div></footer>
+<script>
+(() => {
+  const page = document.documentElement;
+  const toggle = document.querySelector(".language-toggle");
+  if (!toggle) return;
+  const translated = document.querySelectorAll("[data-sw]");
+  let language = "en";
+  translated.forEach((node) => { node.dataset.en = node.textContent; });
+  toggle.addEventListener("click", () => {
+    language = language === "en" ? "sw" : "en";
+    page.lang = language;
+    translated.forEach((node) => {
+      node.textContent = language === "sw" ? node.dataset.sw : node.dataset.en;
+    });
+    toggle.textContent = language === "en" ? "Kiswahili" : "English";
+    toggle.setAttribute("aria-pressed", String(language === "sw"));
+    toggle.setAttribute("aria-label", language === "en" ? "Switch page to Kiswahili" : "Switch page to English");
+  });
+})();
+</script>
 </body>
 </html>
