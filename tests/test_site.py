@@ -93,8 +93,11 @@ class SiteTests(unittest.TestCase):
 
     def test_loc_practice_and_services_are_distinct(self):
         self.assertIn('id="locs"', HTML)
-        self.assertIn("Locs are the focus.", HTML)
-        self.assertIn("not a catch-all salon menu", HTML)
+        self.assertIn("Know what you’re choosing.", HTML)
+        self.assertIn("LOCS · THREE DISTINCT SERVICES", HTML)
+        self.assertIn("ESTABLISHED LOCS", HTML)
+        self.assertIn("ESTABLISHED SISTERLOCKS", HTML)
+        self.assertIn("NEW INSTALLATION", HTML)
         self.assertIn("id=\"nakebusen\"", HTML)
         self.assertIn("SERVICES · SCOPE &amp; PRICING", HTML)
         self.assertIn("Choose your", HTML)
@@ -121,12 +124,13 @@ class SiteTests(unittest.TestCase):
                        "Does a WhatsApp enquiry confirm an appointment?",
                        "Can I send a photo of my locs?"):
             self.assertIn(phrase, HTML)
-        self.assertEqual(3, HTML.count('<article><span>0'))
+        steps = HTML.split('<div class="steps">', 1)[1].split('</div>', 1)[0]
+        self.assertEqual(3, steps.count('<article><span>'))
         self.assertIn('class="faq-list"', HTML)
 
     def test_three_practices_and_brand_boundaries(self):
         for phrase in ("GRIT — WARENA", "GLORY — GENJE", "IKAI — RESEARCH",
-                       "LOCS · THE SPECIALIST PRACTICE", "GRACE · GRIT · GLORY",
+                       "LOCS · THREE DISTINCT SERVICES", "GRACE · GRIT · GLORY",
                        "F3L0H connects the work",
                        "Only NAKEBUSEN transacts commercially"):
             self.assertIn(phrase, HTML)
@@ -136,12 +140,12 @@ class SiteTests(unittest.TestCase):
             self.assertIn(repo, HTML)
 
     def test_nakebusen_services_and_fixed_prices(self):
-        for phrase in ("Beautiful Roots. Considered Loc Care.", "Retouch &amp; Styling", "Sisterlocs Retie",
+        for phrase in ("Beautiful Roots.", "Considered Loc Care.", "Retouch &amp; Styling", "Sisterlocs Retie",
                        "Artificial Locs Installation", "KES 700", "KES 1,500",
                        "KES 3,500", "Mid-back length", "required materials included",
                        "Braiding is a separate on-request service"):
             self.assertIn(phrase, HTML)
-        self.assertEqual(3, HTML.count('<div class="service">'))
+        self.assertEqual(3, HTML.count('<div class="service" id="service-'))
         self.assertNotRegex(HTML, r"(?i)KES\s*[0-9,]+\+")
         self.assertNotIn("starting at", HTML.lower())
 
@@ -256,11 +260,15 @@ class SiteTests(unittest.TestCase):
             if href.startswith("http"):
                 self.assertTrue(href.startswith("https://"), href)
 
-    def test_hero_art_and_complete_portfolio_destinations(self):
-        self.assertIn('class="hero-art" aria-hidden="true"', HTML)
-        self.assertIn("@keyframes pearl-breathe", HTML)
-        self.assertIn("@keyframes pearl-orbit", HTML)
-        self.assertIn(".hero-art:before,.hero-art:after{animation:none!important}", HTML)
+    def test_hero_proof_replaces_decorative_art_with_real_offer_evidence(self):
+        self.assertIn('class="hero-proof" aria-label="NAKEBUSEN loc services and published prices"', HTML)
+        self.assertIn("THE LOC MENU", HTML)
+        for target in ("service-retouch", "service-sisterlocs", "service-artificial"):
+            self.assertIn(f'id="{target}"', HTML)
+            self.assertIn(f'href="#{target}"', HTML)
+        self.assertNotIn("hero-art", HTML)
+        self.assertNotIn("@keyframes pearl-breathe", HTML)
+        self.assertNotIn("@keyframes pearl-orbit", HTML)
         self.assertIn('href="https://github.com/donfelohke/Gallery"', HTML)
         self.assertIn('href="https://github.com/donfelohke/donfelohke"', HTML)
         self.assertNotIn("Governance area · Repository link not yet published", HTML)
