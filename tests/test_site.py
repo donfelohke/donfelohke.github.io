@@ -47,7 +47,7 @@ class SiteTests(unittest.TestCase):
                 self.assertIn(href[1:], self.parser.ids, href)
 
     def test_dual_purpose_positioning_and_metadata(self):
-        for phrase in ("F3L0H", "NAKEBUSEN", "The Black Pearl", "#HisGenjeness",
+        for phrase in ("F3L0H", "NAKEBUSEN", "GRACE · GRIT · GLORY", "#HisGenjeness",
                        "Beautiful Roots.", "Sovereign Systems.",
                        'property="og:title"', 'rel="canonical"'):
             self.assertIn(phrase, HTML)
