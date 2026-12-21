@@ -59,7 +59,7 @@ class SiteTests(unittest.TestCase):
                        "Retouch &amp; Styling", "Sisterlocs Retie",
                        "Artificial Locs Installation", "KES 700",
                        "KES 1,500", "KES 3,500", "Enquire on WhatsApp",
-                       "Call NAKEBUSEN", "Walk in", "Home visits within Eldoret"):
+                       "Call NAKEBUSEN", "Walk in", "Walk in"):
             self.assertIn(phrase, HTML)
         self.assertEqual(3, HTML.count('<div class="service" id="service-'))
         self.assertIn("A person at NAKEBUSEN confirms", HTML)
@@ -101,18 +101,20 @@ class SiteTests(unittest.TestCase):
         self.assertTrue(all(item["priceCurrency"] == "KES" for item in offers))
 
     def test_location_copy_does_not_overstate_the_entrance(self):
-        for phrase in ("Beside King's Square", "Kisumu Road", "Eldoret Town",
-                       "Uasin Gishu County", "Exact entrance details are confirmed directly",
-                       "call to confirm the exact entrance"):
+        for phrase in ("Beside King’s Square", "Kisumu Road", "Eldoret Town",
+                       "Uasin Gishu County", "exact entrance details are confirmed directly",
+                       "Call to confirm the entrance"):
             self.assertIn(phrase, HTML)
+        self.assertNotIn("home visit", HTML.lower())
         self.assertNotIn("Lodwar", HTML)
 
-    def test_support_is_separate_from_customer_transactions(self):
-        for phrase in ("Independent works · Voluntary support",
-                       "Service payment guidance", "3511456", "FELIX LWOVA",
-                       "Payment alone does not reserve an appointment",
-                       "does not buy a NAKEBUSEN service"):
-            self.assertIn(phrase, HTML)
+    def test_no_unapproved_support_payment_route(self):
+        self.assertIn("Service payment guidance", HTML)
+        self.assertIn("Payment alone does not reserve an appointment", HTML)
+        self.assertNotIn("3511456", HTML)
+        self.assertNotIn("FELIX LWOVA", HTML)
+        self.assertNotIn('id="support"', HTML)
+        self.assertNotIn("Independent works · Voluntary support", HTML)
 
     def test_accessibility_and_responsive_basics(self):
         for phrase in ("focus-visible", "prefers-reduced-motion:reduce",
@@ -134,6 +136,8 @@ class SiteTests(unittest.TestCase):
         self.assertNotRegex(lowered, r'<script(?! type="application/ld\+json")')
         self.assertNotIn("Cormorant Garamond", HTML)
         self.assertNotIn("JetBrains Mono", HTML)
+        self.assertEqual(1, HTML.count(":root{"))
+        self.assertEqual(1, HTML.count("<style>"))
 
     def test_links_use_https_and_no_fake_booking_controls(self):
         for href in self.parser.hrefs:
