@@ -118,7 +118,7 @@ Keep the three approved service entries and published prices visible and scannab
 - Sisterlocs Retie — KES 1,500 (fixed for the listed scope)
 - Artificial Locs Installation — KES 3,500 (fixed for the listed scope)
 
-These are the approved published prices, not starting-price estimates. Discuss any additional work, materials or change in scope directly before work begins. Confirm the agreed scope and amount. No braiding or shaving.
+These are the approved published prices, not starting-price estimates. Discuss any additional work, materials or change in scope directly before work begins. Confirm the agreed scope and amount. Braiding is available on demand only, not as a standard front-page service. No shaving.
 
 ### DIGITAL · WARENA
 
