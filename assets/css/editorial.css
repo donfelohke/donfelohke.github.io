@@ -81,3 +81,12 @@ html{scroll-padding-top:6rem}
 }
 @media (forced-colors:active){.conversion-dock{background:Canvas;border:1px solid CanvasText}.conversion-dock a:last-child{background:Canvas;color:LinkText}}
 @media print{.conversion-dock{display:none!important}.site-shell{padding-bottom:0}}
+
+/* Editorial finish: readable rhythm and accessible touch targets. */
+.hero .hero-inner{max-width:76rem;margin-inline:auto}
+.hero .hero-position{max-width:42rem}
+.hero .hero-actions{align-items:center;flex-wrap:wrap}
+.hero .hero-actions a{min-height:44px;display:inline-flex;align-items:center}
+.research-card p,.practice-main p{line-height:1.6}
+.research-card a:focus-visible,.practice-link:focus-visible{outline:2px solid #e8bd79;outline-offset:4px}
+@media(max-width:600px){.hero .hero-position{font-size:1rem}.hero .hero-actions{gap:.5rem .9rem}.hero .hero-inner{padding-block:1rem}.research-card{overflow-wrap:anywhere}}
