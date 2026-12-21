@@ -64,7 +64,7 @@ Trends are art-direction options, not standards. Adopt only those that improve c
 
 ## Implementation record
 
-This specification accompanies the editorial refinement that removes duplicate hero pricing, gives the hero service index a navigational role, places the detailed service menu before the visit section, and establishes one canonical inline stylesheet for the text-only homepage. The obsolete, unused stylesheet is removed from the repository and Pages staging. The follow-up implementation adds a local English / Kiswahili toggle for the commercial loc-care journey, an unboxed WARENA signature, a proof-led hero footer and additional scroll clearance for fixed navigation. The language toggle is the only runtime JavaScript; the language choice is not stored and no network requests are made.
+This specification accompanies the editorial refinement that removes duplicate hero pricing, gives the hero service index a navigational role, places the detailed service menu before the visit section, and establishes one canonical inline stylesheet for the text-only homepage. The obsolete, unused stylesheet is removed from the repository and Pages staging. The follow-up implementation adds a local English / Kiswahili toggle for the commercial loc-care journey, an unboxed WARENA signature, a proof-led hero footer and additional scroll clearance for fixed navigation. The language toggle is the only runtime JavaScript; the language choice is not stored and no network requests are made. The Eldoret visit section describes the location and directions without implying walk-in availability; customers are asked to contact NAKEBUSEN to confirm a suitable time, and appointments remain human-confirmed.
 
 ## Research references
 
