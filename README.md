@@ -23,7 +23,7 @@ Supporting ecosystem:
 - **IKAI:** reflective-computing research / work in progress; not a released product or commercial service.
 - **Gallery:** asset rights, consent, provenance and publication governance; not an automatic public image library.
 
-**ONLY NAKEBUSEN TRANSACTS.**
+**ONLY NAKEBUSEN TRANSACTS COMMERCIALLY.**
 
 Digital capability across FELOH is powered by WARENA: it strengthens NAKEBUSEN experiences and enables the systems behind FELOH research and creative expression. Voluntary support for independent works has its own published M-PESA Buy Goods route and is explicitly separate from NAKEBUSEN service transactions. **ONLY NAKEBUSEN TRANSACTS commercially; independent-work support is voluntary, not a service sale or booking.**
 
