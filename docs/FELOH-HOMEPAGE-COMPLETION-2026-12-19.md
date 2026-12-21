@@ -18,7 +18,7 @@ Complete the agreed homepage programme around two primary outcomes:
 - **Commercial discovery:** the hero's primary action now opens the full NAKEBUSEN loc-care module. The existing primary-navigation NAKEBUSEN link and footer also expose a direct route. The masthead retains its direct call action.
 - **Digital positioning:** the hero and WARENA practice explain that WARENA powers FELOH's digital foundations—strengthening NAKEBUSEN experiences and enabling FELOH research and creative expression.
 - **Audience participation:** the Connect section now includes a voluntary-support route for sharing, contributing, introductions or asking about support.
-- **Payment integrity:** the support route is email-based. It does not reuse NAKEBUSEN's service Till, imply a donation processor or interfere with the service-payment safeguards.
+- **Payment integrity (superseded 21 December 2026):** the earlier email-only support design was replaced by an owner-confirmed, separately labelled M-PESA Buy Goods route for voluntary independent-works support. It is not the NAKEBUSEN service-payment or appointment channel.
 - **Metadata:** page title, description and Open Graph copy align with the FELOH identity and public pathways.
 - **Visual system:** retain the true-black AMOLED treatment, functional glass navigation, responsive dock and reduced-transparency / forced-colour fallbacks.
 
@@ -55,3 +55,15 @@ Still required before production acceptance:
 - Reconcile the FELOH Corpus ecosystem map through its own governed change.
 
 No claim of measured conversion lift or complete WCAG conformance is made by source changes alone.
+
+
+## Superseding owner correction — 21 December 2026
+
+The earlier email-only support route is superseded. The owner explicitly reconfirmed that the merchant, Till and payment instructions are true for **Payments & Support · Independent Works**:
+
+- M-PESA: Lipa na M-PESA → Buy Goods and Services.
+- Till: **3511456**.
+- Merchant display name: **FELIX LWOVA**.
+- Purpose: voluntary support for independent works, not a NAKEBUSEN service payment, appointment booking or guaranteed deliverable.
+
+The public homepage now presents this as a separate, tap-to-reveal payment section. NAKEBUSEN service payment instructions remain a separate direct-confirmation process. See [the governing support record](INDEPENDENT-WORKS-PAYMENTS-AND-SUPPORT-2026-12-21.md).
