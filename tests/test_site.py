@@ -35,7 +35,7 @@ class SiteTests(unittest.TestCase):
         cls.parser.feed(HTML)
 
     def test_semantic_static_document(self):
-        self.assertIn('<html lang="en">', HTML)
+        self.assertIn('<html lang="en-KE">', HTML)
         self.assertIn('<main id="main">', HTML)
         self.assertEqual(1, self.parser.h1)
         self.assertEqual(2, self.parser.scripts)
@@ -216,7 +216,7 @@ class SiteTests(unittest.TestCase):
 
     def test_independent_works_support_payment_details_are_owner_confirmed(self):
         for phrase in ("INDEPENDENT WORKS · VOLUNTARY SUPPORT",
-                       "Payments &amp; Support · M-PESA details · Tap to reveal",
+                       "Payments &amp; Support · M-PESA details", "Tap to reveal",
                        "Till number", "3511456", "Merchant name", "FELIX LWOVA",
                        "Lipa na M-PESA", "Buy Goods and Services",
                        "Never share your M-PESA PIN",
@@ -340,17 +340,22 @@ class SiteTests(unittest.TestCase):
 
 
 
-    def test_bilingual_customer_journey_toggle_is_local_and_accessible(self):
-        self.assertIn('<html lang="en">', HTML)
+    def test_bilingual_page_toggle_is_complete_local_and_accessible(self):
+        self.assertIn('<html lang="en-KE">', HTML)
         self.assertIn('class="language-toggle"', HTML)
         self.assertIn('aria-pressed="false"', HTML)
-        self.assertGreaterEqual(HTML.count("data-sw="), 80)
-        self.assertIn('page.lang = language', HTML)
+        self.assertGreaterEqual(HTML.count("data-sw="), 150)
+        self.assertIn('page.lang = language === "sw" ? "sw-KE" : "en-KE"', HTML)
         self.assertIn('toggle.setAttribute("aria-pressed", String(language === "sw"))', HTML)
         self.assertIn('node.textContent = language === "sw" ? node.dataset.sw : node.dataset.en;', HTML)
-        self.assertIn('lang="en"', HTML.split('id="practices"', 1)[1].split(">", 1)[0])
-        self.assertIn('lang="en"', HTML.split('class="support-payment"', 1)[1].split(">", 1)[0])
-        self.assertNotIn("localStorage", HTML)
+        self.assertIn('window.localStorage.getItem("nakebusen-language")', HTML)
+        self.assertIn('window.localStorage.setItem("nakebusen-language", language)', HTML)
+        self.assertNotIn('id="practices" lang="en"', HTML)
+        self.assertNotIn('id="digital-creative" lang="en"', HTML)
+        self.assertNotIn('id="work" lang="en"', HTML)
+        self.assertNotIn('id="github" lang="en"', HTML)
+        self.assertNotIn('class="support-payment" lang="en"', HTML)
+        self.assertIn('data-sw-aria-label=', HTML)
         self.assertNotIn("fetch(", HTML)
 
     def test_warena_signature_is_unboxed_and_hero_uses_service_evidence(self):
