@@ -17,8 +17,8 @@ The authenticated GitHub inventory contains ten public repositories:
 6. [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) — ROOT loc-care practice and sole commercial interface.
 7. [Gallery](https://github.com/donfelohke/Gallery) — supporting asset provenance, rights, consent and approval.
 8. [donfelohke](https://github.com/donfelohke/donfelohke) — public profile and portfolio navigation.
-9. [dwl-guile](https://github.com/donfelohke/dwl-guile) — supporting Wayland/Guile compositor fork.
-10. [home-service-dwl-guile](https://github.com/donfelohke/home-service-dwl-guile) — supporting Guix Home service fork.
+9. [dwl-guile](https://github.com/engstrand-config/dwl-guile) — external fork of djpohly/dwl; not FELOH-owned.
+10. [home-service-dwl-guile](https://github.com/engstrand-config/home-service-dwl-guile) — external Guix Home integration; not FELOH-owned.
 
 The inventory returned ten repositories at this review. No new repository was created. The profile README links the website, six principal portfolio destinations and both supporting Guile repositories.
 
