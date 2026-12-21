@@ -84,7 +84,7 @@ Do not add a separate booking form, calendar, checkout, testimonials, customer c
 | Sisterlocs Retie | KES 1,500 |
 | Artificial Locs Installation | KES 3,500 |
 
-The final quote and suitability are agreed directly. No braiding. Service location: **Loc care · Eldoret Town / Karibu Mdosi · Kenya**.
+The final quote and suitability are agreed directly. Braiding is available on demand only and is not a standard front-page service. Service location: **Loc care · Eldoret Town / Karibu Mdosi · Kenya**.
 
 Preserve the published Support Us section and payment information. Do not add API/STK Push, automatic verification, payment success states or new payment flows. Only NAKEBUSEN transacts.
 
