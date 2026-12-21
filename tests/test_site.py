@@ -206,7 +206,7 @@ class SiteTests(unittest.TestCase):
     def test_service_payment_is_separate_from_independent_works_support(self):
         self.assertIn("Service payment guidance", HTML)
         self.assertIn("Payment alone does not reserve an appointment", HTML)
-        self.assertIn("service-payment instructions", HTML)
+        self.assertIn("Service payment instructions are provided after the service, scope and total are agreed", HTML)
         self.assertIn("Independent works support is voluntary", HTML)
         self.assertIn("not a service purchase, booking, investment", HTML)
 
