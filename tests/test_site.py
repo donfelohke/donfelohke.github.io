@@ -135,13 +135,17 @@ class SiteTests(unittest.TestCase):
                          "IKAI-MIRROR-M1-ENGINEERING-VALIDATION-2026-11-18.md"):
             self.assertIn(filename, HTML)
 
-    def test_github_directory_contains_ten_repository_roles(self):
-        urls = re.findall(r'href="https://github\.com/donfelohke/([^"/?#]+)"', HTML)
-        expected = {"donfelohke.github.io", "NAKEBUSEN", "WARENA", "Genje",
-                    "feloh-corpus", "Ikai", "Gallery", "dwl-guile",
-                    "home-service-dwl-guile"}
-        self.assertTrue(expected.issubset(set(urls)))
+    def test_github_directory_distinguishes_owned_and_external_repositories(self):
+        urls = re.findall(r'href="https://github\\.com/donfelohke/([^"/?#]+)"', HTML)
+        owned = {"donfelohke.github.io", "NAKEBUSEN", "WARENA", "Genje",
+                 "feloh-corpus", "Ikai", "Gallery"}
+        self.assertTrue(owned.issubset(set(urls)))
         self.assertIn("Founder profile", HTML)
+        self.assertIn("https://github.com/engstrand-config/dwl-guile", HTML)
+        self.assertIn("https://github.com/engstrand-config/home-service-dwl-guile", HTML)
+        self.assertIn("not portfolio-owned", HTML)
+        self.assertNotIn("https://github.com/donfelohke/dwl-guile", HTML)
+        self.assertNotIn("https://github.com/donfelohke/home-service-dwl-guile", HTML)
         self.assertIn("Repository presence alone does not imply a finished or released project", HTML)
 
     def test_payment_safeguards(self):
