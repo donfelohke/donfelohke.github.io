@@ -2,6 +2,11 @@
 
 This index routes contributors to the current public-platform architecture, approved commercial facts, editorial controls, implementation and release checks. It is a navigation layer, not a second source of truth.
 
+## Portfolio ownership and authority · 21 December 2026
+
+The verified @donfelohke portfolio contains **eight owned repositories**. The two Guile projects under `engstrand-config` are external technical references, not owned repositories. The ten-source research scope means eight owned repositories plus two external references. Shared identity and cross-project governance belong to the FELOH Corpus; each specialist repository remains authoritative for its own work. **ONLY NAKEBUSEN TRANSACTS commercially.** See the [repository ownership and dependency audit](https://github.com/donfelohke/feloh-corpus/blob/main/docs/REPOSITORY-OWNERSHIP-AND-DEPENDENCY-AUDIT-2026-12-21.md).
+
+
 ## Current public-platform authority
 
 - [Homepage Completion Record](FELOH-HOMEPAGE-COMPLETION-2026-12-19.md) — conversion, WARENA-powered digital positioning and validation record.
