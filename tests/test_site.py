@@ -276,7 +276,7 @@ class SiteTests(unittest.TestCase):
                 self.assertTrue(href.startswith("https://"), href)
 
     def test_hero_proof_replaces_decorative_art_with_real_offer_evidence(self):
-        self.assertIn('class="hero-proof" aria-label="NAKEBUSEN loc services and published prices"', HTML)
+        self.assertIn('class="hero-proof" aria-label="NAKEBUSEN’s three loc-care services"', HTML)
         self.assertIn("THE LOC MENU", HTML)
         for target in ("service-retouch", "service-sisterlocs", "service-artificial"):
             self.assertIn(f'id="{target}"', HTML)
