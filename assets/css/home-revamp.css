@@ -1,0 +1,14 @@
+/* Editorial identity: oversized typography, asymmetric composition, warm accents. */
+.hero.editorial-hero{position:relative;isolation:isolate;overflow:hidden;background:#101913;padding:clamp(2rem,5vw,5rem) max(5vw,1rem);border-bottom:1px solid #66725d}
+.editorial-hero::before{content:"";position:absolute;z-index:-1;inset:0;background:repeating-linear-gradient(120deg,transparent 0 48px,rgba(205,173,117,.055) 49px 50px,transparent 51px 90px),radial-gradient(ellipse at 90% 30%,#344936 0%,transparent 58%);pointer-events:none}
+.editorial-hero .hero-inner{max-width:80rem;margin:auto;position:relative}
+.editorial-hero h1{font-size:clamp(3.8rem,11vw,10rem);line-height:.83;letter-spacing:-.065em;font-weight:700;color:#f0e9d9;margin:.7rem 0 1rem}
+.editorial-hero .hero-period{color:#d6ad72}
+.editorial-hero .eyebrow{color:#d6ad72;letter-spacing:.22em}
+.editorial-hero .hero-lead{color:#d6ad72;font-size:.75rem;letter-spacing:.17em}
+.editorial-hero .hero-position{font-size:clamp(1rem,2vw,1.4rem);max-width:34rem;color:#e0e4d6}
+.editorial-hero .hero-actions{margin:1.5rem 0;display:flex;flex-wrap:wrap;align-items:center;gap:1rem}
+.editorial-hero .hero-actions .button{background:#e0bd85;color:#18231a;border-radius:0;padding:.9rem 1.2rem}
+.editorial-hero .hero-actions a:focus-visible{outline:3px solid #fff;outline-offset:4px}
+@media(min-width:850px){.editorial-hero .hero-inner{padding-left:5%;border-left:2px solid #b18d58}.editorial-hero h1{max-width:75%}}
+@media(max-width:600px){.hero.editorial-hero{padding:1.6rem 1rem}.editorial-hero h1{font-size:clamp(3.5rem,16vw,6rem)}.editorial-hero .hero-actions{margin:.9rem 0;gap:.7rem}.editorial-hero .hero-lead:last-child{margin-bottom:0}}
