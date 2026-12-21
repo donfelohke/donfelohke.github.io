@@ -381,12 +381,12 @@ class SiteTests(unittest.TestCase):
 
 
     def test_document_has_unique_ids_valid_internal_targets_and_one_primary_heading(self):
-        ids = re.findall(r'\\bid="([^"]+)"', HTML)
+        ids = re.findall(r'\bid="([^"]+)"', HTML)
         self.assertEqual(len(ids), len(set(ids)), "Duplicate HTML id attributes")
         targets = set(ids)
         for target in re.findall(r'href="#([^"]+)"', HTML):
             self.assertIn(target, targets, f"Missing internal target: #{target}")
-        self.assertEqual(1, len(re.findall(r"<h1\\b", HTML, re.IGNORECASE)))
+        self.assertEqual(1, len(re.findall(r"<h1\b", HTML, re.IGNORECASE)))
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
