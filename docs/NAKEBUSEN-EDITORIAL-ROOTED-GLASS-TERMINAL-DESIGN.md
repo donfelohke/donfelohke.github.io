@@ -159,7 +159,7 @@ Display the exact service names and prices:
 - **Sisterlocs Retie — KES 1,500**
 - **Artificial Locs Installation — KES 3,500**
 
-Use a simple list or three clear rows on mobile; avoid a dense pricing matrix. Include “No braiding” where service scope is explained. Provide a clear enquiry action and the notice: **“An enquiry does not confirm an appointment. Your appointment is confirmed separately.”**
+Use a simple list or three clear rows on mobile; avoid a dense pricing matrix. Do not present braiding as a standard front-page service; it is available on demand only. Provide a clear enquiry action and the notice: **“An enquiry does not confirm an appointment. Your appointment is confirmed separately.”**
 
 Do not add claims about availability, results, timing or guarantees unless verified.
 
