@@ -61,15 +61,6 @@ The verified @donfelohke portfolio contains eight repositories:
 
 Repository presence does not imply release maturity. See the [current repository ownership audit](https://github.com/donfelohke/feloh-corpus/blob/main/docs/REPOSITORY-OWNERSHIP-AND-DEPENDENCY-AUDIT-2026-12-21.md) for the verification basis.
 
-## External engineering references
-
-The following repositories are relevant technical references in WARENA research. They are **not owned by @donfelohke** and are not part of the eight-repository portfolio:
-
-- [engstrand-config/dwl-guile](https://github.com/engstrand-config/dwl-guile) — an externally maintained fork of [djpohly/dwl](https://github.com/djpohly/dwl).
-- [engstrand-config/home-service-dwl-guile](https://github.com/engstrand-config/home-service-dwl-guile) — an independently maintained Guix Home integration repository.
-
-Do not describe either repository as a FELOH-owned fork, assign its commits or pull requests to @donfelohke, or count it as an owned portfolio repository.
-
 ## NAKEBUSEN customer information
 
 **NAKEBUSEN · LOCS · ELDORET, KENYA**  
