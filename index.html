@@ -461,7 +461,8 @@ html{scroll-padding-bottom:5rem}
 .top .top-mid{align-items:center;justify-content:center}
 .top .top-actions{display:grid;grid-template-columns:repeat(2,44px);gap:.5rem;justify-content:center;align-items:center}
 .top .top-mid .power-badge{align-self:center;text-align:center}
-@media(max-width:36rem){
+/* Preserve equal internal gaps while all three groups fit. */
+@media(max-width:24rem){
   .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto auto;gap:.3rem .5rem}
   .top .top-brand{grid-column:1;grid-row:1}
   .top .top-right-group{grid-column:2;grid-row:1;justify-self:end}
