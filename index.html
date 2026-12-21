@@ -50,7 +50,7 @@
 }
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 /* Editorial conversion system: typography, rhythm and independent controls. */
-:root{--display:"Cormorant Garamond",Georgia,serif;--ui:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Consolas,monospace}
+:root{--display:Georgia,"Times New Roman",serif;--ui:system-ui,-apple-system,"Segoe UI",sans-serif;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
 body{font-family:var(--ui)}
 h1,h2,.visit-card h3{font-family:var(--display)}
 .eyebrow,.meta,.role,.footnote,.source-status{font-family:var(--mono)}
@@ -66,7 +66,47 @@ h1,h2,.visit-card h3{font-family:var(--display)}
 @media(max-width:47.99rem){.hero h1{font-size:clamp(3.2rem,12vw,5rem)}.service a{grid-column:1/-1}}
 </style>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"LocalBusiness","name":"NAKEBUSEN","url":"https://donfelohke.github.io/","telephone":"+254719635415","address":{"@type":"PostalAddress","streetAddress":"Beside King's Square, Kisumu Road","addressLocality":"Eldoret","addressRegion":"Uasin Gishu County","addressCountry":"KE"}}
+{
+  "@context": "https://schema.org",
+  "@type": "HairSalon",
+  "name": "NAKEBUSEN",
+  "url": "https://donfelohke.github.io/",
+  "telephone": "+254719635415",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Eldoret",
+    "addressRegion": "Uasin Gishu County",
+    "addressCountry": "KE"
+  },
+  "areaServed": {
+    "@type": "City",
+    "name": "Eldoret"
+  },
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Loc-care services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {"@type": "Service", "name": "Retouch & Styling"},
+        "price": "700",
+        "priceCurrency": "KES"
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {"@type": "Service", "name": "Sisterlocs Retie"},
+        "price": "1500",
+        "priceCurrency": "KES"
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {"@type": "Service", "name": "Artificial Locs Installation"},
+        "price": "3500",
+        "priceCurrency": "KES"
+      }
+    ]
+  }
+}
 </script>
 </head>
 <body>
