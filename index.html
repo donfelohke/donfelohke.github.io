@@ -49,6 +49,21 @@
  .top .wordmark{padding:.4rem .5rem}
 }
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+/* Editorial conversion system: typography, rhythm and independent controls. */
+:root{--display:"Cormorant Garamond",Georgia,serif;--ui:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Consolas,monospace}
+body{font-family:var(--ui)}
+h1,h2,.visit-card h3{font-family:var(--display)}
+.eyebrow,.meta,.role,.footnote,.source-status{font-family:var(--mono)}
+.hero{background:radial-gradient(ellipse at 85% 35%,#263a2c 0%,transparent 58%);padding:clamp(3rem,8vw,7rem) 0}
+.hero h1{font-size:clamp(3.4rem,10vw,8rem);line-height:.95;max-width:14ch}
+.hero .lead{max-width:42rem}
+.section{border-top:0}
+.commercial{background:#151d17;border-radius:0;padding:clamp(1rem,4vw,3rem)}
+.service{border-top:0;padding:1rem 0;gap:.4rem 1rem}
+.service a{grid-column:auto}
+.service .price{align-self:start}
+.visit-card,.practice,.capability,.work-item,.source-entry,.contact-panel,.support-panel{border-radius:0}
+@media(max-width:47.99rem){.hero h1{font-size:clamp(3.2rem,12vw,5rem)}.service a{grid-column:1/-1}}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"LocalBusiness","name":"NAKEBUSEN","url":"https://donfelohke.github.io/","telephone":"+254719635415","address":{"@type":"PostalAddress","streetAddress":"Beside King's Square, Kisumu Road","addressLocality":"Eldoret","addressRegion":"Uasin Gishu County","addressCountry":"KE"}}
@@ -64,9 +79,9 @@
 </header>
 <main id="main">
 <section class="hero" id="home"><div class="wrap">
-<p class="eyebrow">NAKEBUSEN · LOCS · ELDORET</p>
-<h1>The Black Pearl.</h1>
-<p class="lead">Loc maintenance, Sisterlocks retie and artificial loc installation in Eldoret.</p>
+<p class="eyebrow">NAKEBUSEN · THE BLACK PEARL · ELDORET</p>
+<h1>Beautiful Roots.</h1>
+<p class="lead">Considered loc care. Retouch, styling, Sisterlocs retie and artificial loc installation in Eldoret.</p>
 <div class="hero-actions"><a class="button primary" href="https://wa.me/254719635415?text=Hello%20NAKEBUSEN.%20I%20would%20like%20to%20enquire%20about%20loc%20care.">Enquire on WhatsApp ↗</a><a class="button secondary" href="#visit">Visit &amp; directions ↓</a></div>
 <p class="hero-foot">Walk in beside King’s Square · Home visits within Eldoret</p>
 </div></section>
@@ -103,14 +118,14 @@
 </div></section>
 <section class="section" id="digital-creative"><div class="wrap"><div class="section-head"><p class="eyebrow">DIGITAL · ENGINEERING · CREATIVE</p><h2>Engineering &amp; creative</h2><p>Separate from NAKEBUSEN’s loc-care services, WARENA and GENJE welcome project conversations and collaborations. Their work is scoped directly; there is no instant checkout or automated booking.</p></div><div class="capabilities"><article class="capability"><h3>Digital &amp; engineering · WARENA</h3><p>Linux &amp; systems administration · Networks &amp; connectivity · Servers &amp; infrastructure · Websites &amp; applications · Business systems &amp; automation · Backup &amp; recovery · Deployment &amp; maintenance · Technical consulting &amp; training.</p><a class="text-link" href="mailto:mela9ine@proton.me?subject=WARENA%20digital%20project%20enquiry">Discuss a digital project ↗</a><a class="text-link" href="https://github.com/donfelohke/WARENA">Inspect WARENA on GitHub ↗</a></article><article class="capability"><h3>Creative &amp; experience · GENJE</h3><p>Genge-rooted sound · Benga and electronic music research · Choreography &amp; movement · Livecoding · Creative technology · Performance concepts and collaborative making.</p><a class="text-link" href="mailto:mela9ine@proton.me?subject=GENJE%20creative%20collaboration">Discuss a creative collaboration ↗</a><a class="text-link" href="https://github.com/donfelohke/Genje">Explore GENJE on GitHub ↗</a></article></div><p class="note space-top">Engagement scope is discussed directly. No public rate card, availability claim or automated payment route is implied.</p></div></section>
 
-<section class="section" id="work"><div class="wrap"><div class="section-head"><p class="eyebrow">Selected engineering · Research · Creative systems</p><h2>Work you can inspect.</h2><p>Selected records from the wider portfolio. Follow each project to its source for methods, current status and working documents. A research plan is not presented as a released product.</p></div>
+<section class="section" id="work"><div class="wrap"><div class="section-head"><p class="eyebrow">Selected engineering · Research · Creative systems</p><h2>Work &amp; source.</h2><p>Selected records from the wider portfolio. Follow each project to its source for methods, current status and working documents. A research plan is not presented as a released product.</p></div>
 <div class="grid">
 <article class="work-item"><p class="meta">FELOH Corpus · Research framework</p><h3>The Land Before Kenya</h3><p>A living synthesis framework examining peoples, knowledge, technologies, trade and institutions in the lands now called Kenya within wider African and Indian Ocean histories. Not a completed or singular history.</p><a href="https://github.com/donfelohke/feloh-corpus/blob/main/docs/THE-LAND-BEFORE-KENYA-MASTER-SYNTHESIS-2026-12-11.md">Read the research record ↗</a></article>
 <article class="work-item"><p class="meta">WARENA · Systems research</p><h3>XR &amp; Spatial Computing</h3><p>Research into Linux spatial-computing architecture, runtime boundaries, graphics and device responsibilities. No device qualification or deployment is claimed.</p><a href="https://github.com/donfelohke/WARENA/blob/main/docs/research/WARENA-XR-SPATIAL-COMPUTING-AND-RSI-UPDATE-2026-12-14.md">Read the engineering record ↗</a></article>
 <article class="work-item"><p class="meta">GENJE · Creative systems research</p><h3>Movement Notation &amp; Interoperability</h3><p>A proposed validation protocol distinguishing choreography, notation, observation, sensing, animation and event timelines. No completed parser or benchmark is claimed.</p><a href="https://github.com/donfelohke/Genje/blob/main/docs/GENJE-MOVEMENT-NOTATION-AND-INTEROPERABILITY-VALIDATION-2026-11-24.md">Read the research record ↗</a></article>
 <article class="work-item"><p class="meta">IKAI · Research / work in progress</p><h3>Mirror M1 · Research plan</h3><p>A proposed local-first reflective-computing engineering plan. Physical reflection is primary; digital information is secondary; sensing is optional. Not a released product.</p><a href="https://github.com/donfelohke/Ikai/blob/main/docs/IKAI-MIRROR-M1-ENGINEERING-VALIDATION-2026-11-18.md">Read the research record ↗</a></article>
 </div></div></section>
-<section class="section" id="github"><div class="wrap"><div class="section-head"><p class="eyebrow">FREE SOFTWARE · LIBRE SOURCE · PROJECT RECORDS</p><h2>Follow the work<br>to its source.</h2><p>This site introduces the work; GitHub holds its source, history and contribution paths. For software, inspect each project's licence and release status: a public repository alone does not establish that a project is Free Software.</p><a class="button secondary space-top" href="https://github.com/donfelohke">Explore @donfelohke on GitHub ↗</a></div>
+<section class="section" id="github"><div class="wrap"><div class="section-head"><p class="eyebrow">FREE SOFTWARE · LIBRE SOURCE · PROJECT RECORDS</p><h2>Project index.</h2><p>This site introduces the work; GitHub holds its source, history and contribution paths. For software, inspect each project's licence and release status: a public repository alone does not establish that a project is Free Software.</p><a class="button secondary space-top" href="https://github.com/donfelohke">Explore @donfelohke on GitHub ↗</a></div>
 <div class="source-directory" aria-label="Public platform and research ecosystem">
 <details><summary>Public platform &amp; practices</summary><div class="source-list">
 <article class="source-entry"><strong>This website</strong><p>Public front door · NAKEBUSEN and the wider FELOH ecosystem.</p><a href="https://donfelohke.github.io/">Open website ↗</a></article>
