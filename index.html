@@ -78,8 +78,9 @@ h3{font-size:1.18rem;line-height:1.3}
 .top-right strong{font-size:clamp(1rem,2.5vw,1.35rem)}
 .top-right small{font-size:.65rem;letter-spacing:.045em}
 .top-right-group{display:flex;align-items:center;justify-self:end;gap:.45rem;min-width:0}
-.language-toggle{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:.55rem .7rem;border:1px solid rgba(201,185,156,.32);border-radius:.85rem;background:var(--glass);color:var(--pearl);box-shadow:0 9px 24px rgba(0,0,0,.24);font:700 .66rem/1 var(--mono);letter-spacing:.04em;cursor:pointer;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
-.language-toggle:hover,.language-toggle:focus-visible{background:var(--surface-raised);color:var(--pearl)}
+.language-toggle{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:0;border:0;border-radius:0;background:transparent;color:var(--muted);box-shadow:none;font:700 .68rem/1 var(--mono);letter-spacing:.06em;text-decoration:underline;text-decoration-color:transparent;text-underline-offset:.28em;cursor:pointer;transition:color .18s ease,text-decoration-color .18s ease}
+.language-toggle:hover{color:var(--pearl);text-decoration-color:var(--jade)}
+.language-toggle:focus-visible{color:var(--pearl)}
 
 .mono{font-family:var(--mono);letter-spacing:.1em}
 
@@ -416,7 +417,7 @@ footer{padding:2rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px so
 <header class="top" aria-label="Site identity and primary actions">
 <a class="wordmark top-brand" href="#home" aria-label="NAKEBUSEN — The Black Pearl — Grace, Grit, Glory"><small>GRACE · GRIT · GLORY</small><strong>NAKEBUSEN</strong><small class="top-brand-signature">The Black Pearl</small></a>
 <nav class="top-nav" aria-label="Primary navigation"><a href="#locs" data-sw="Huduma za Loc">Locs</a><a href="#nakebusen" data-sw="Huduma">Services</a><a href="#visit" data-sw="Mahali">Visit</a><a href="#work" data-sw="Kazi">Work</a><a href="#support" data-sw="Msaada">Support</a></nav>
-<div class="top-mid"><div class="top-actions"><a class="call call-icon" id="call-nakebusen" href="tel:+254719635415" aria-label="Call NAKEBUSEN" title="Call NAKEBUSEN"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.2 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.35 1.9.69 2.8a2 2 0 0 1-.45 2.11L8.08 9.92a16 16 0 0 0 6 6l1.29-1.27a2 2 0 0 1 2.11-.45c.9.34 1.84.57 2.8.69A2 2 0 0 1 22 16.92Z"/></svg></a><button class="language-toggle" type="button" aria-label="Change page language" aria-pressed="false">Kiswahili</button></div><small class="power-badge">Powered by WARENA</small></div>
+<div class="top-mid"><div class="top-actions"><a class="call call-icon" id="call-nakebusen" href="tel:+254719635415" aria-label="Call NAKEBUSEN" title="Call NAKEBUSEN"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.2 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.35 1.9.69 2.8a2 2 0 0 1-.45 2.11L8.08 9.92a16 16 0 0 0 6 6l1.29-1.27a2 2 0 0 1 2.11-.45c.9.34 1.84.57 2.8.69A2 2 0 0 1 22 16.92Z"/></svg></a><button class="language-toggle" type="button" aria-label="Change page language" aria-pressed="false">SW</button></div><small class="power-badge">Powered by WARENA</small></div>
 <div class="top-right-group"><a class="wordmark top-right" href="#practices"><strong class="mono">F3L0H</strong><small>@donfelohke</small><small>#HisGenjeness</small></a></div>
 </header>
 <main id="main">
@@ -515,7 +516,7 @@ footer{padding:2rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px so
     translated.forEach((node) => {
       node.textContent = language === "sw" ? node.dataset.sw : node.dataset.en;
     });
-    toggle.textContent = language === "en" ? "Kiswahili" : "English";
+    toggle.textContent = language === "en" ? "SW" : "EN";
     toggle.setAttribute("aria-pressed", String(language === "sw"));
     toggle.setAttribute("aria-label", language === "en" ? "Switch page to Kiswahili" : "Switch page to English");
   });
