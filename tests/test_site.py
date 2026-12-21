@@ -48,13 +48,12 @@ class SiteTests(unittest.TestCase):
 
     def test_dual_purpose_positioning_and_metadata(self):
         for phrase in ("F3L0H", "NAKEBUSEN", "The Black Pearl", "#HisGenjeness",
-                       "Beauty.", "Systems.", "Expression.",
-                       "Beauty · Systems · Expression",
+                       "Beautiful Roots.", "Sovereign Systems.",
                        'property="og:title"', 'rel="canonical"'):
             self.assertIn(phrase, HTML)
         self.assertIn("<title>F3L0H", HTML)
         self.assertIn("NAKEBUSEN loc care", HTML)
-        self.assertIn("WARENA digital engineering", HTML)
+        self.assertIn("WARENA engineering", HTML)
         self.assertIn("GENJE creative practice", HTML)
         description = re.search(r'<meta name="description" content="([^"]+)"', HTML).group(1)
         self.assertLessEqual(len(description), 155)
@@ -70,8 +69,8 @@ class SiteTests(unittest.TestCase):
             self.assertIn(f'id="{anchor}"', HTML)
         self.assertIn('href="#nakebusen"', HTML)
         self.assertIn('href="#work"', HTML)
-        self.assertIn("Explore NAKEBUSEN", HTML)
-        self.assertIn("Explore the portfolio", HTML)
+        self.assertIn("Enquire on WhatsApp", HTML)
+        self.assertIn("Work you can inspect.", HTML)
         self.assertIn("ONLY NAKEBUSEN TRANSACTS", HTML)
 
     def test_three_practices_and_brand_boundaries(self):
@@ -169,7 +168,7 @@ class SiteTests(unittest.TestCase):
             self.assertIn(phrase, HTML)
         self.assertIn('name="viewport"', HTML)
         self.assertIn("@media(min-width:48rem)", HTML)
-        self.assertIn("@media(max-width:24rem)", HTML)
+        self.assertIn("@media(max-width:22rem)", HTML)
 
     def test_no_remote_runtime_dependencies_or_unapproved_media(self):
         lowered = HTML.lower()
