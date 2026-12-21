@@ -48,20 +48,27 @@ Distinguish personal opinion, research findings, established practice positions,
 
 ## Public repository directory
 
-The homepage maps the ten-repository inventory recorded in the FELOH ecosystem register:
+The verified @donfelohke portfolio contains eight repositories:
 
-1. `donfelohke.github.io` — public platform.
-2. `NAKEBUSEN` — loc-care enterprise.
-3. `WARENA` — engineering and infrastructure.
-4. `Genje` — creative practice.
-5. `feloh-corpus` — shared governance and evidence.
-6. `Ikai` — reflective-computing research.
-7. `Gallery` — asset governance.
-8. `donfelohke` — founder profile.
-9. `dwl-guile` — supporting WARENA engineering.
-10. `home-service-dwl-guile` — supporting WARENA engineering.
+1. [`donfelohke.github.io`](https://github.com/donfelohke/donfelohke.github.io) — public platform.
+2. [`NAKEBUSEN`](https://github.com/donfelohke/NAKEBUSEN) — loc-care enterprise.
+3. [`WARENA`](https://github.com/donfelohke/WARENA) — engineering and infrastructure.
+4. [`Genje`](https://github.com/donfelohke/Genje) — creative practice.
+5. [`feloh-corpus`](https://github.com/donfelohke/feloh-corpus) — shared governance and evidence.
+6. [`Ikai`](https://github.com/donfelohke/Ikai) — reflective-computing research.
+7. [`Gallery`](https://github.com/donfelohke/Gallery) — asset governance.
+8. [`donfelohke`](https://github.com/donfelohke/donfelohke) — founder profile.
 
-This is a curated repository-role directory, not a claim that every repository is a released project.
+Repository presence does not imply release maturity. See the [current repository ownership audit](https://github.com/donfelohke/feloh-corpus/blob/main/docs/REPOSITORY-OWNERSHIP-AND-DEPENDENCY-AUDIT-2026-12-21.md) for the verification basis.
+
+## External engineering references
+
+The following repositories are relevant technical references in WARENA research. They are **not owned by @donfelohke** and are not part of the eight-repository portfolio:
+
+- [engstrand-config/dwl-guile](https://github.com/engstrand-config/dwl-guile) — an externally maintained fork of [djpohly/dwl](https://github.com/djpohly/dwl).
+- [engstrand-config/home-service-dwl-guile](https://github.com/engstrand-config/home-service-dwl-guile) — an independently maintained Guix Home integration repository.
+
+Do not describe either repository as a FELOH-owned fork, assign its commits or pull requests to @donfelohke, or count it as an owned portfolio repository.
 
 ## NAKEBUSEN customer information
 
