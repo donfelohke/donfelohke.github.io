@@ -175,15 +175,22 @@ class SiteTests(unittest.TestCase):
         self.assertNotIn("https://github.com/donfelohke/home-service-dwl-guile", HTML)
         self.assertIn("Repository presence alone does not imply a finished or released project", HTML)
 
-    def test_payment_safeguards(self):
-        for phrase in ("Manual M-PESA payment guidance",
-                       "Request the current payment instructions after agreement",
-                       "Verify the displayed merchant name and amount before authorising",
-                       "Never share your M-PESA PIN or one-time code",
-                       "Payment does not confirm an appointment"):
+    def test_service_payment_is_separate_from_independent_works_support(self):
+        self.assertIn("NAKEBUSEN service payment guidance", HTML)
+        self.assertIn("Do not assume the independent-works support route is a NAKEBUSEN service-payment channel", HTML)
+        self.assertIn("Payment does not confirm an appointment", HTML)
+
+    def test_independent_works_support_payment_details_are_owner_confirmed(self):
+        for phrase in ("Independent works · Voluntary support",
+                       "Payments &amp; Support · M-PESA details · Tap to reveal",
+                       "Till number", "3511456", "Merchant name", "FELIX LWOVA",
+                       "Lipa na M-PESA", "Buy Goods and Services",
+                       "independent works", "Never share your M-PESA PIN",
+                       "not a service purchase, booking"):
             self.assertIn(phrase, HTML)
-        self.assertNotIn("3511456", HTML)
-        self.assertNotIn("FELIX LWOVA", HTML)
+        self.assertIn('id="support"', HTML)
+        self.assertIn('href="#support"', HTML)
+        self.assertIn("not a service sale or booking", HTML)
 
     def test_location_and_contact_are_accurate(self):
         for phrase in ("Beside King's Square", "Kisumu Road", "Eldoret Town",
