@@ -7,7 +7,7 @@
 
 ## Scope
 
-The authenticated GitHub inventory contains ten public repositories:
+This 23 November research snapshot listed ten source repositories: eight @donfelohke-owned portfolio repositories and two external engineering references. The later authenticated ownership reconciliation (21 December 2026) confirms that the external projects are under engstrand-config, not @donfelohke:
 
 1. [donfelohke.github.io](https://github.com/donfelohke/donfelohke.github.io) — public website and publication controls.
 2. [feloh-corpus](https://github.com/donfelohke/feloh-corpus) — shared canon, governance, evidence and provenance.
@@ -20,7 +20,7 @@ The authenticated GitHub inventory contains ten public repositories:
 9. [dwl-guile](https://github.com/engstrand-config/dwl-guile) — external fork of djpohly/dwl; not FELOH-owned.
 10. [home-service-dwl-guile](https://github.com/engstrand-config/home-service-dwl-guile) — external Guix Home integration; not FELOH-owned.
 
-The inventory returned ten repositories at this review. No new repository was created. The profile README links the website, six principal portfolio destinations and both supporting Guile repositories.
+The ten-entry research inventory did not represent ten owned repositories. No new repository was created. The profile README links the website, six principal portfolio destinations and the two external Guile references.
 
 ## Canonical identity model
 
