@@ -97,7 +97,7 @@ The existing README records these starting prices, subject to confirmation befor
 - Sisterlocs Retie — KES 1,500.
 - Artificial Locs Installation — KES 3,500.
 
-Location phrase: Eldoret Town / Karibu Mdosi. Contact: 0719 635 415. The public site routes enquiries; it does not automatically confirm bookings or process payments. No braiding service should be advertised unless explicitly approved later.
+Location phrase: Eldoret Town / Karibu Mdosi. Contact: 0719 635 415. The public site routes enquiries; it does not automatically confirm bookings or process payments. Braiding is available on demand only; do not present it as a standard public service or headline offer. No shaving.
 
 NAKEBUSEN owns customer-facing bookings and transactions. WARENA can support the digital systems, but a technical project page does not itself create a separate authority to transact.
 
