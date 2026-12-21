@@ -152,7 +152,7 @@ class SiteTests(unittest.TestCase):
     def test_selected_research_records_are_source_linked_and_caveated(self):
         for phrase in ("The Land Before Kenya", "XR &amp; Spatial Computing",
                        "Movement Notation &amp; Interoperability",
-                       "Mirror M1 — Research plan",
+                       "Mirror M1 · Research plan",
                        "Not a completed or singular history",
                        "No device qualification or deployment is claimed",
                        "No completed parser or benchmark is claimed",
