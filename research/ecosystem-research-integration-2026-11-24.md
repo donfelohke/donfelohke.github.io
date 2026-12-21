@@ -38,8 +38,8 @@ The ten existing public repositories remain the approved portfolio:
 6. [Genje](https://github.com/donfelohke/Genje) — creative and embodied practice.
 7. [Gallery](https://github.com/donfelohke/Gallery) — approval-controlled asset provenance.
 8. [donfelohke](https://github.com/donfelohke/donfelohke) — public profile.
-9. [dwl-guile](https://github.com/donfelohke/dwl-guile) — supporting WARENA technical project.
-10. [home-service-dwl-guile](https://github.com/donfelohke/home-service-dwl-guile) — supporting Guix Home integration.
+9. [dwl-guile](https://github.com/engstrand-config/dwl-guile) — external fork of djpohly/dwl; not FELOH-owned.
+10. [home-service-dwl-guile](https://github.com/engstrand-config/home-service-dwl-guile) — external Guix Home integration; not FELOH-owned.
 
 No repository is created, renamed, archived or deleted by this integration.
 
