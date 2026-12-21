@@ -78,14 +78,10 @@ class SiteTests(unittest.TestCase):
         self.assertIn("https://github.com/donfelohke/feloh-corpus", HTML)
         self.assertIn("Engineering practical digital systems", HTML)
 
-    def test_repository_directory_has_ten_roles(self):
-        repos = ("donfelohke.github.io", "donfelohke</h3>", "NAKEBUSEN",
-                 "WARENA", "Genje", "feloh-corpus", "Ikai", "Gallery",
-                 "dwl-guile", "home-service-dwl-guile")
-        for repo in repos:
-            self.assertIn(repo, HTML)
-        self.assertIn("ten-repository inventory", HTML)
-        self.assertIn("repository roles, not release maturity", HTML)
+    def test_homepage_does_not_misattribute_external_repositories(self):
+        self.assertNotIn("https://github.com/donfelohke/dwl-guile", HTML)
+        self.assertNotIn("https://github.com/donfelohke/home-service-dwl-guile", HTML)
+        self.assertNotIn("ten-repository", HTML.lower())
 
     def test_research_and_maturity_boundaries(self):
         for phrase in ("IDEAS &amp; PERSPECTIVES", "RESEARCH &amp; INVESTIGATION",
