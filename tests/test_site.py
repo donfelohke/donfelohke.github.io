@@ -158,7 +158,7 @@ class SiteTests(unittest.TestCase):
         self.assertIn("A person at NAKEBUSEN confirms it", HTML)
 
     def test_digital_and_creative_capabilities_are_visible(self):
-        for phrase in ("Digital · Engineering · Creative", "Build. Connect. Create.",
+        for phrase in ("DIGITAL · ENGINEERING · CREATIVE", "Build. Connect. Create.",
                        "Linux &amp; systems administration", "Networks &amp; connectivity",
                        "Servers &amp; infrastructure", "Websites &amp; applications",
                        "Business systems &amp; automation", "Backup &amp; recovery",
@@ -209,11 +209,13 @@ class SiteTests(unittest.TestCase):
                        "Till number", "3511456", "Merchant name", "FELIX LWOVA",
                        "Lipa na M-PESA", "Buy Goods and Services",
                        "independent works", "Never share your M-PESA PIN",
-                       "not a service purchase, booking"):
+                       "It does not buy a NAKEBUSEN service, reserve a loc-care appointment",
+                       "constitute an investment or promise a specific deliverable"):
             self.assertIn(phrase, HTML)
         self.assertIn('id="support"', HTML)
         self.assertIn('href="#support"', HTML)
-        self.assertIn("not a service purchase, booking", HTML)
+        self.assertIn("It does not buy a NAKEBUSEN service, reserve a loc-care appointment", HTML)
+        self.assertIn("constitute an investment or promise a specific deliverable", HTML)
 
     def test_location_and_contact_are_accurate(self):
         for phrase in ("Beside King's Square", "Kisumu Road", "Eldoret Town",
