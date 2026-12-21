@@ -169,7 +169,12 @@ details p{padding:0 0 .7rem;color:var(--muted);font-size:.88rem;line-height:1.7}
 .steps p{color:var(--muted);font-size:.86rem;line-height:1.65}
 .booking-boundary,.enquiry-guidance{margin-top:.85rem;color:var(--muted);font-size:.88rem;line-height:1.7}
 .booking-boundary strong,.enquiry-guidance strong{color:var(--ink)}
-.faq-list{display:grid;grid-template-columns:1fr 1fr;gap:0 1.5rem;margin-top:1.5rem;border-top:1px solid var(--line)}
+.faq-disclosure{margin-top:1.5rem;padding:.1rem 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.faq-disclosure>summary{display:flex;align-items:center;justify-content:space-between;min-height:48px;padding:.65rem 0;color:var(--pearl);font-size:.9rem;letter-spacing:.015em;list-style:none}
+.faq-disclosure>summary::-webkit-details-marker{display:none}
+.faq-disclosure>summary::after{content:"+";color:var(--gold);font:1.25rem/1 ui-monospace,monospace;transition:transform .18s ease}
+.faq-disclosure[open]>summary::after{content:"−"}
+.faq-list{display:grid;grid-template-columns:1fr 1fr;gap:0 1.5rem;margin:.2rem 0 .7rem;border-top:1px solid var(--line)}
 .faq-list details{margin:0;border-top:0;border-bottom:1px solid var(--line)}
 .faq-list summary{font-size:.9rem}
 .faq-list details p{padding:.1rem 0 .85rem}
@@ -312,14 +317,14 @@ footer{padding:2rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px so
 <p class="booking-boundary"><strong>An enquiry is not a booking.</strong> Payment does not confirm an appointment; a person confirms the appointment separately.</p>
 <p class="enquiry-guidance"><strong>Make the first message useful.</strong> Name the service you are considering and briefly describe what you need. A photo is optional; enquiry photos are not publication consent.</p>
 </div>
-<div class="faq-list" aria-label="NAKEBUSEN service questions">
+<details class="faq-disclosure"><summary>Common questions · Tap to reveal</summary><div class="faq-list" aria-label="NAKEBUSEN service questions">
 <details><summary>Are the published prices fixed?</summary><p>Yes. KES 700, KES 1,500 and KES 3,500 are fixed for the listed service scopes. Additional work is explained and agreed separately.</p></details>
 <details><summary>What is included in Artificial Locs Installation?</summary><p>The KES 3,500 package covers a finished mid-back length and includes required installation materials. Longer lengths and non-standard specifications are separately agreed.</p></details>
 <details><summary>Is washing, detox or repair included?</summary><p>Do not assume an inclusion that is not stated in your agreed service scope.</p></details>
 <details><summary>Does a WhatsApp enquiry confirm an appointment?</summary><p>No. A person at NAKEBUSEN confirms suitability, scope, availability, timing and price directly with you.</p></details>
 <details><summary>Can I enquire about braiding or nail care?</summary><p>These are on-demand enquiries, not public headline services or public prices.</p></details>
 <details><summary>Can I send a photo of my locs?</summary><p>A photo may be shared when useful for an enquiry. Sharing a photo is not permission to publish it; identifiable client images require separate, explicit permission.</p></details>
-</div>
+</div></details>
 <div class="hero-actions"><a class="button primary" href="https://wa.me/254719635415?text=Hello%20NAKEBUSEN.%20I%20would%20like%20to%20enquire%20about%20loc%20care.">Enquire on WhatsApp ↗</a><a class="button" href="tel:+254719635415">Call NAKEBUSEN</a></div>
 <div class="split space-top"><div><h3>Visit</h3><p class="note">Beside King's Square · Kisumu Road · Eldoret Town, Uasin Gishu County, Kenya.</p><p class="note">Request the exact entrance when confirming your appointment. Lodwar is NAKEBUSEN's place of honour and provenance, not a second operating branch.</p></div><div><h3>Contact &amp; payment</h3><p class="note">Email: <a href="mailto:mela9ine@proton.me">mela9ine@proton.me</a></p><details><summary>Manual M-PESA payment guidance</summary><p>Pay only after NAKEBUSEN has confirmed the service, scope and exact total directly. Request the current payment instructions after agreement. Verify the displayed merchant name and amount before authorising. If either differs, stop and contact NAKEBUSEN directly. Never share your M-PESA PIN or one-time code. Payment does not confirm an appointment; a person confirms it separately.</p></details></div></div>
 </div></div></section>
