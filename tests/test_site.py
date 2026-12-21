@@ -249,13 +249,14 @@ class SiteTests(unittest.TestCase):
     def test_accessibility_and_responsive_behaviour(self):
         for phrase in ("focus-visible", "prefers-reduced-motion:reduce",
                        "prefers-reduced-transparency:reduce", "forced-colors:active",
-                       "scroll-padding-top", "min-height:44px", "Skip to content",
+                       "scroll-padding-top", "scroll-padding-bottom", "min-height:44px", "Skip to content",
                        'aria-label="Site identity and primary actions"',
                        'aria-label="Footer navigation"'):
             self.assertIn(phrase, HTML)
         self.assertIn('name="viewport"', HTML)
         self.assertIn("@media(min-width:48rem)", HTML)
         self.assertIn("@media(max-width:22rem)", HTML)
+        self.assertIn("scroll-margin-bottom:7rem", HTML)
 
     def test_no_remote_runtime_dependencies_or_unapproved_media(self):
         lowered = HTML.lower()
@@ -328,6 +329,34 @@ class SiteTests(unittest.TestCase):
         self.assertIn("not loc-care client examples", work)
         self.assertIn("Work you can inspect.", work)
 
+
+
+    def test_bilingual_customer_journey_toggle_is_local_and_accessible(self):
+        self.assertIn('<html lang="en">', HTML)
+        self.assertIn('class="language-toggle"', HTML)
+        self.assertIn('aria-pressed="false"', HTML)
+        self.assertGreaterEqual(HTML.count("data-sw="), 80)
+        self.assertIn('page.lang = language', HTML)
+        self.assertIn('toggle.setAttribute("aria-pressed", String(language === "sw"))', HTML)
+        self.assertIn('node.textContent = language === "sw" ? node.dataset.sw : node.dataset.en;', HTML)
+        self.assertIn('lang="en"', HTML.split('id="practices"', 1)[1].split(">", 1)[0])
+        self.assertIn('lang="en"', HTML.split('class="support-payment"', 1)[1].split(">", 1)[0])
+        self.assertNotIn("localStorage", HTML)
+        self.assertNotIn("fetch(", HTML)
+
+    def test_ware­na_signature_is_unboxed_and_hero_uses_service_evidence(self):
+        self.assertIn("background:transparent;color:var(--jade);box-shadow:none", HTML)
+        self.assertIn("PUBLISHED SERVICE SCOPE", HTML)
+        self.assertIn("HUMAN CONFIRMATION", HTML)
+        self.assertNotIn("DIGNITY · CRAFT · CLARITY", HTML)
+        self.assertNotIn("background:#080a08;color:#fff", HTML)
+
+    def test_mobile_focus_clearance_and_language_control_are_visible(self):
+        self.assertIn("scroll-padding-bottom:7rem", HTML)
+        self.assertIn("scroll-margin-bottom:7rem", HTML)
+        self.assertIn(".language-toggle{", HTML)
+        self.assertIn("min-height:44px", HTML)
+        self.assertIn("prefers-reduced-motion:reduce", HTML)
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
