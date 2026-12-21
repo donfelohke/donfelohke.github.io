@@ -95,6 +95,8 @@ class SiteTests(unittest.TestCase):
 
     def test_loc_care_conversion_routes_and_human_confirmation(self):
         self.assertIn('href="tel:+254719635415"', HTML)
+        self.assertIn('<button class="call" id="call-nakebusen" type="button"', HTML)
+        self.assertIn("""onclick="window.location.href='tel:+254719635415'""", HTML)
         self.assertIn('href="https://wa.me/254719635415', HTML)
         self.assertIn("Enquire on WhatsApp", HTML)
         self.assertIn("human-confirmed appointments", HTML)
