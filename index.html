@@ -360,7 +360,7 @@ footer{padding:2rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px so
   .call,.button.primary{border:1px solid ButtonText}
   .dock a{color:LinkText}
 }
-@media(max-width:47.99rem){.top .call{width:48px;height:48px;min-height:48px}.top-brand>small:first-child{font-size:.5rem;letter-spacing:.06em}.top-right small{font-size:.56rem}.top-mid small{font-size:.5rem}}\n@media print{
+@media print{
   .top,.dock,.skip{display:none}
   body{background:white;color:black;padding:0}
   .hero,.section,footer{padding:1rem 0}
@@ -443,6 +443,54 @@ footer{padding:2rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px so
   .section{scroll-margin-top:10rem}
 }
 @media print{.top{display:none}}
+
+/* Navigation system: independent identity surfaces and a task-oriented mobile dock. */
+:root{--nav-offset:8rem;--dock-space:5.5rem}
+html{scroll-padding-top:var(--nav-offset)}
+.section{scroll-margin-top:0}
+.top{align-items:center;flex-wrap:nowrap;gap:.65rem;top:max(.5rem,env(safe-area-inset-top));}
+.top > *{box-shadow:0 5px 20px #0004,inset 0 1px #ffffff12}
+.top .top-mid{box-shadow:none}
+.top-nav a{min-height:44px}
+.top .call{transition:transform .16s ease,box-shadow .16s ease}
+.top .call:focus-visible,.dock a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.dock{display:none}
+@media(max-width:47.99rem){
+  :root{--nav-offset:6.5rem}
+  .top{flex-wrap:nowrap;justify-content:space-between;gap:.4rem;width:calc(100% - 1rem);margin-top:.35rem}
+  .top .top-brand{flex:0 1 auto}
+  .top .top-right{display:none}
+  .top .top-nav{display:none}
+  .top .top-mid{margin-left:auto}
+  .top .top-brand,.top .top-right{padding:.45rem .65rem}
+  .top .top-brand>small:first-child{font-size:.55rem;letter-spacing:.1em}
+  .top .top-brand strong{font-size:1.05rem}
+  .top .top-brand .top-brand-signature{font-size:.72rem}
+  .hero{padding-top:3rem}
+  body{padding-bottom:calc(var(--dock-space) + env(safe-area-inset-bottom))}
+  footer{padding-bottom:2rem}
+  .dock{
+    position:fixed;z-index:35;left:50%;transform:translateX(-50%);
+    bottom:max(.5rem,env(safe-area-inset-bottom));width:min(calc(100% - 1rem),30rem);
+    display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.4rem;
+    padding:0;background:transparent;border:0;box-shadow:none;backdrop-filter:none;
+  }
+  .dock a{
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.1rem;
+    min-height:52px;padding:.35rem .25rem;border:1px solid var(--glass-border);
+    border-radius:.85rem;background:#142019;color:var(--ink);
+    box-shadow:0 4px 16px #0005;text-decoration:none;font-size:.75rem;font-weight:750;
+    transition:background .16s ease,transform .16s ease;
+  }
+  .dock a:last-child{background:var(--pearl);color:#171711;border-color:var(--pearl)}
+  .dock a:hover{transform:translateY(-2px)}
+  .dock a:active{transform:translateY(0)}
+  .dock svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+}
+@media(prefers-reduced-motion:reduce){.top *, .dock *{transition:none!important;animation:none!important}}
+@media(forced-colors:active){.top > *, .dock a{border:1px solid CanvasText}}
+@media print{.top,.dock{display:none!important}body{padding:0}}
+
 </style>
 <script type="application/ld+json">
 {
@@ -568,7 +616,11 @@ footer{padding:2rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px so
 <section class="section" id="contact"><div class="wrap"><div class="contact-panel"><p class="eyebrow">CONTACT · COLLABORATION</p><h2>Start a conversation.</h2><p>For loc services, contact NAKEBUSEN directly. For engineering, creative practice, research or Free Software collaboration, use the professional email route.</p><div class="actions"><a class="button primary" href="https://wa.me/254719635415?text=Hello%20NAKEBUSEN.%20I%20would%20like%20to%20enquire%20about%20loc%20care.">NAKEBUSEN · WhatsApp ↗</a><a class="button secondary" href="mailto:mela9ine@proton.me?subject=F3L0H%20%E2%80%94%20Collaboration%20enquiry">Professional enquiry ↗</a></div></div></div></section>
 <section class="section" id="support"><div class="wrap"><div class="support-panel"><p class="eyebrow">Independent works · Voluntary support</p><h2>Support independent<br>work in progress.</h2><p>Voluntary support helps sustain WARENA engineering, GENJE creative practice and ongoing research. It does not buy a NAKEBUSEN service, reserve a loc-care appointment, constitute an investment or promise a specific deliverable.</p><p class="support-boundary"><strong>Independent works support is voluntary.</strong> NAKEBUSEN service enquiries and payments remain a separate customer journey.</p><div class="support-actions"><a class="button primary" href="mailto:mela9ine@proton.me?subject=Independent%20Works%20Support">Ask about independent works ↗</a><a class="button secondary" href="https://github.com/donfelohke">Explore the work ↗</a></div><div class="support-payment"><details class="faq-disclosure"><summary>Payments &amp; Support · M-PESA</summary><div class="faq-list"><p class="note">Use these details only when voluntarily supporting independent works:</p><div class="payment-facts"><div><span>Payment method</span><strong>M-PESA · Buy Goods</strong></div><div><span>Till number</span><strong>3511456</strong></div><div><span>Merchant name</span><strong>FELIX LWOVA</strong></div><div><span>Purpose</span><strong>Independent works</strong></div></div><p class="note">In M-PESA, choose <strong>Lipa na M-PESA → Buy Goods and Services</strong>, enter Till <strong>3511456</strong>, then check that the displayed merchant is exactly <strong>FELIX LWOVA</strong> before authorising. Enter only the amount you intend to contribute. If the Till or merchant display differs, stop and verify directly by email before proceeding.</p><p class="note">Never share your M-PESA PIN or one-time password. Keep your transaction confirmation for your own records. A contribution does not purchase a NAKEBUSEN service, reserve an appointment or create an automatic entitlement to a project deliverable.</p></div></details></div></div></div></section>
 </main>
-<nav class="dock" aria-label="Mobile section navigation"><a href="#home">Home</a><a href="#nakebusen">Services</a><a href="#visit">Visit</a><a href="#contact">Contact</a></nav>
+<nav class="dock" aria-label="Quick actions">
+<a href="#nakebusen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>Services</a>
+<a href="#visit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>Visit</a>
+<a href="https://wa.me/254719635415?text=Hello%20NAKEBUSEN.%20I%20would%20like%20to%20enquire%20about%20loc%20care."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a9 9 0 0 1-9 9 9 9 0 0 1-4-.9L3 21l1.4-5A9 9 0 1 1 21 11.5Z"/></svg>Enquire</a>
+</nav>
 <footer><div class="wrap"><div class="foot-top"><a class="wordmark" href="#home"><strong>F3L0H 🇰🇪</strong><small>#HisGenjeness</small></a><a class="wordmark align-right" href="#nakebusen"><strong>NAKEBUSEN</strong><small>Powered by WARENA</small></a></div>
 <nav class="foot-links" aria-label="Footer navigation"><a href="#nakebusen">Services</a><a href="#practices">Practices</a><a href="#digital-creative">Capabilities</a><a href="#work">Work</a><a href="#github">GitHub</a><a href="#contact">Contact</a><a href="#support">Support</a></nav>
 <p class="footnote">GRACE · GRIT · GLORY</p><p class="footnote">NAKEBUSEN · WARENA POWERED</p><p class="footnote">LOCS · LINUX · LIVE · <a href="https://github.com/donfelohke/donfelohke.github.io/blob/main/LICENSE">GPL-3.0 source</a></p></div></footer>
