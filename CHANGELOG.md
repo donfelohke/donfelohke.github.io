@@ -1,3 +1,12 @@
+## 2026-12-21 — Independent Works payments and support correction
+
+- Restore the owner-confirmed M-PESA merchant, Buy Goods Till and payment instructions under a dedicated **Payments & Support · Independent Works** section.
+- Keep the support route voluntary and separate from NAKEBUSEN loc-care service enquiries, service payment instructions and appointment confirmation.
+- Add a compact tap-to-reveal payment disclosure with the confirmed merchant **FELIX LWOVA** and Till **3511456**, plus recipient verification and PIN/OTP safeguards.
+- Correct README, content governance, site architecture and homepage completion documentation; supersede the earlier email-only support statement.
+- Add regression tests that require the support payment details and verify the service/support boundary.
+- Preserve static HTML/CSS, no checkout or payment API, and no automated payment confirmation.
+
 ## 2026-12-19 — Evidence-led FELOH homepage quality pass
 
 - Sharpen the hero copy around the FELOH author identity and the Grace / Grit / Glory distinction; add the thesis “Beauty is the angle. Greatness is the pursuit.”
