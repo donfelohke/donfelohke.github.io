@@ -21,7 +21,7 @@ A green build does not prove the site was deployed. A deployment job does not pr
 
 - [ ] Locs remains the primary commercial path; Digital is secondary.
 - [ ] Public service names, scope and published fixed prices match the NAKEBUSEN source of record.
-- [ ] No braiding service is introduced.
+- [ ] Braiding remains on-demand only and is not presented as a standard front-page service.
 - [ ] Enquiry disclosure remains clear: an enquiry does not confirm a booking.
 - [ ] ONLY NAKEBUSEN TRANSACTS; IKAI, GENJE and WARENA are not alternative checkout surfaces.
 - [ ] M-PESA Support Us remains a manual, user-initiated footer treatment; no API, STK push, automated verification or fabricated success state.
