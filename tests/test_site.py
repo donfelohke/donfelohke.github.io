@@ -412,6 +412,8 @@ class SiteTests(unittest.TestCase):
         self.assertEqual(1, HTML.count('<nav class="top-nav"'))
         self.assertNotIn('class="dock"', HTML)
         self.assertIn("summary:focus-visible", HTML)
+        self.assertIn("@media(max-width:28rem)", HTML)
+        self.assertIn(".top-right-group .top-right{display:none}", HTML)
 
     def test_mobile_enquiry_action_has_safe_area_and_reserved_clearance(self):
         self.assertIn("bottom:max(.65rem,env(safe-area-inset-bottom))", HTML)
