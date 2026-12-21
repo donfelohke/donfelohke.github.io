@@ -37,3 +37,9 @@ Current portfolio and website guidance converges on a small set of durable princ
 - [Codrops — R—K ’26](https://tympanus.net/codrops/2026/04/07/r-k-26-the-thinking-and-code-behind-a-portfolio-led-by-presence/)
 - [Alexander Horner — Portfolio Redesign 2026](https://www.alexanderhorner.com/work/portfolio-2026)
 
+
+## Release verification update
+
+All coordinated repository changes were merged on 2026-12-21. The homepage PR #307 passed static site validation and publication regression tests; the main-branch GitHub Pages workflow completed validation, build and deploy successfully for commit `6b158e59e083a6998438017451855be23df48533`. The public page reader first returned stale cached content on its HTTPS request, then returned the updated homepage after an HTTP-to-HTTPS redirect. Text-level live verification confirms the current three-step appointment flow, updated practice architecture, Mirror M1 research label, and direct Gallery / profile links.
+
+A screenshot-based review of actual desktop and mobile rendering has not been completed. No claim of measured conversion improvement is made.
