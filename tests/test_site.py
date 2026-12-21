@@ -414,7 +414,7 @@ class SiteTests(unittest.TestCase):
         self.assertIn("summary:focus-visible", HTML)
         self.assertIn("@media(max-width:28rem)", HTML)
         self.assertIn(".top-right-group .top-right{display:flex;flex-direction:row;align-items:center;gap:.4rem;padding:.25rem .5rem}", HTML)
-        self.assertNotIn("@media(max-width:28rem){\n  .top-right-group .top-right{display:none}", HTML)
+        self.assertNotIn(".top-right-group .top-right{display:none}", HTML)
 
     def test_mobile_enquiry_action_has_safe_area_and_reserved_clearance(self):
         self.assertIn("bottom:max(.65rem,env(safe-area-inset-bottom))", HTML)
