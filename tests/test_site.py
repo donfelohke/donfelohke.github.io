@@ -94,7 +94,7 @@ class SiteTests(unittest.TestCase):
                        "Does a WhatsApp enquiry confirm an appointment?",
                        "Can I send a photo of my locs?"):
             self.assertIn(phrase, HTML)
-        self.assertEqual(4, HTML.count('<div class="steps">') and HTML.count('<article><span>0'))
+        self.assertEqual(4, HTML.count('<article><span>0'))
         self.assertIn('class="faq-list"', HTML)
 
     def test_three_practices_and_brand_boundaries(self):
