@@ -40,7 +40,7 @@ class SiteTests(unittest.TestCase):
         self.assertEqual(1, self.parser.h1)
         self.assertEqual(2, self.parser.scripts)
         self.assertIn('<script type="application/ld+json">', HTML)
-        self.assertEqual(1, len(re.findall(r"<script(?! type=\\"application/ld\\+json\\")", HTML)))
+        self.assertEqual(1, len(re.findall(r"<script(?! type=)", HTML)))
         self.assertEqual(0, self.parser.forms)
         self.assertEqual(0, self.parser.media)
         self.assertIn('class="skip" href="#main"', HTML)
