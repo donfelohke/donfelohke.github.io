@@ -17,7 +17,7 @@
 <style>
 /* Customer-first editorial composition */
 .hero .wrap{display:block;max-width:var(--content)}
-.hero{padding-block:clamp(2.5rem,7vw,6rem)}
+.hero{padding-block:clamp(8rem,15vw,11rem) clamp(3rem,7vw,6rem)}
 .hero h1{max-width:16ch;line-height:1.03}
 .hero .lead{max-width:43rem}
 .hero-signature{margin-bottom:1.5rem}
@@ -27,6 +27,10 @@
 #work,#practices,#digital-creative,#github,#support{background:var(--bg)}
 @media(min-width:48rem){#nakebusen .service{align-items:start}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* The hero has one content column; keep the fixed header clear of the signature. */
+.hero{min-height:0}
+@media(max-width:47.99rem){.hero{padding-block:8rem 3rem;min-height:0}}
+@media(max-height:34rem){.hero{min-height:0}}
 
 :root{
   color-scheme:dark;
