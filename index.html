@@ -469,7 +469,7 @@ html{scroll-padding-bottom:5rem}
 .action-dock .dock-links a:hover,.action-dock .dock-links a:focus-visible{background:var(--surface-raised);text-decoration:underline}
 .action-dock>a.dock-wa{background:var(--pearl);color:var(--bg)}
 .action-dock a:focus-visible{outline:2px solid var(--jade);outline-offset:-2px}
-@media(max-height:34rem){.action-dock{position:static;transform:none;margin:1rem auto}}
+@media(max-height:34rem){.action-dock{position:static;left:auto;transform:none;margin:1rem auto}}
 @media print{.action-dock{display:none}}
 
 /* Icon navigation: all destinations remain direct; WhatsApp stays pinned. */
@@ -479,16 +479,14 @@ html{scroll-padding-bottom:5rem}
 .action-dock .dock-links a:focus-visible{outline-offset:-2px}
 @media(min-width:70rem){.action-dock .dock-links a,.action-dock>a.dock-wa{flex-direction:row;gap:.4rem;min-height:48px}}
 @media(max-width:24rem){.action-dock .dock-links a,.action-dock>a.dock-wa{min-width:44px;min-height:44px;padding:.35rem}.action-dock a span{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}}
-@media(max-height:34rem){.action-dock{left:auto}}
+
 
 /* Four section links and one distinct enquiry action. No overflow menu. */
 .action-dock{gap:.25rem;justify-content:center;max-width:calc(100% - 1rem);overflow:visible}
 .action-dock .dock-links{overflow:visible;gap:.15rem}
 .action-dock .dock-links a,.action-dock>a.dock-wa{min-width:44px;min-height:56px;padding:.35rem .5rem}
-.action-dock .dock-links a:hover,.action-dock .dock-links a:focus-visible{background:var(--surface-raised);text-decoration:underline}
-.action-dock>a.dock-wa{background:var(--pearl);color:var(--bg)}
-@media(max-width:24rem){.action-dock .dock-links a,.action-dock>a.dock-wa{min-height:44px;padding:.35rem}.action-dock a span{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}}
-@media(max-height:34rem){.action-dock{position:static;transform:none;margin:1rem auto}}
+
+@media(max-height:34rem){.action-dock{position:static;left:auto;transform:none;margin:1rem auto}}
 @media print{.action-dock{display:none}}
 
 /* Direct-link current location: no additional runtime script. */
@@ -503,9 +501,7 @@ html:has(#work:target) .dock-links a[href="#work"]{
   box-shadow:inset 0 -2px 0 var(--jade)
 }
 .action-dock{padding-bottom:max(.35rem,env(safe-area-inset-bottom));}
-@media(max-width:24rem){
-  .action-dock .dock-links a,.action-dock>a.dock-wa{min-width:44px;min-height:44px}
-}
+
 </style>
 <script type="application/ld+json">
 {
