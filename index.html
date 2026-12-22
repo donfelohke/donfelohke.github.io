@@ -416,6 +416,33 @@ html:has(#work:target) .dock-links a[href="#work"]{
   .top,.action-dock{scroll-behavior:auto}
 }
 @media print{.top,.action-dock{display:none}}
+
+/* Editorial loc-care refinement: warm surfaces, clear hierarchy, quiet controls. */
+:root{--bg:#101510;--surface:#202b23;--surface-raised:#304033;--ink:#f5eddb;--muted:#c9cbbd;--jade:#a5b99b;--gold:#e3bd82;--line:rgba(227,189,130,.23);--glass:rgba(17,24,18,.96);--glass-border:rgba(227,189,130,.24)}
+body{background:radial-gradient(ellipse at 80% 12%,#28382a 0,transparent 38rem),linear-gradient(180deg,#101510,#171e17 48%,#101510)}
+.top{border-radius:1rem;box-shadow:0 8px 28px #0004}
+.top .top-brand strong{color:var(--ink)}
+.top .top-mid .power-badge{color:var(--jade)}
+.hero{min-height:min(820px,100svh)}
+.hero h1 span{background:linear-gradient(110deg,#f5eddb 5%,#d9b77d 85%);-webkit-background-clip:text;background-clip:text}
+.hero h1 .hero-line-one{background:none;color:var(--ink)}
+.hero-proof{padding:1.4rem;border:1px solid var(--line);border-radius:1.25rem;background:linear-gradient(145deg,#29382b,#1a231b);box-shadow:0 18px 48px #0003}
+.hero-proof-head{border-bottom:1px solid var(--line)}
+.proof-row{padding:1rem 0;border-bottom:1px solid var(--line)}
+.proof-row:last-child{border-bottom:0}
+.proof-row strong{font-size:1rem;color:var(--ink)}
+.proof-row small{font-size:.82rem;color:var(--muted)}
+.button.primary{background:var(--gold);border-color:var(--gold);color:#171c15}
+.button.primary:hover{background:#f4d5a4;border-color:#f4d5a4}
+.commercial,.visit-card{background:linear-gradient(135deg,#263529,#172018);border:1px solid var(--line)}
+.section-head h2,.commercial h2{color:var(--ink)}
+.service{padding:1.2rem .4rem}
+.price{color:var(--gold)}
+.action-dock .dock-links a{background:#263329;border-color:var(--glass-border);color:var(--ink)}
+.action-dock .dock-links a:hover,.action-dock .dock-links a:focus-visible{background:#354638}
+@media(max-width:47.99rem){.hero{min-height:unset}.hero-proof{padding:1rem}.hero-proof-head{flex-wrap:wrap}.hero h1{font-size:clamp(3rem,12vw,6rem)}}
+@media(forced-colors:active){.hero h1 span{-webkit-text-fill-color:CanvasText}.hero-proof{border:1px solid CanvasText}}
+
 </style>
 <script type="application/ld+json">
 {
