@@ -635,6 +635,30 @@ body{color:var(--ink)}
  .top .top-mid .power-badge{font-size:.45rem;letter-spacing:0}
  .action-dock .dock-links a{padding-inline:.25rem}
 }
+
+/* One floating dock surface; actions are flat within the shared shell. */
+.action-dock{
+ position:fixed;left:50%;bottom:max(.75rem,env(safe-area-inset-bottom));
+ transform:translateX(-50%);display:flex;flex-wrap:nowrap;align-items:center;
+ justify-content:center;gap:.2rem;width:max-content;max-width:calc(100% - 1rem);
+ padding:.35rem .45rem;border:1px solid #365340;border-radius:1.15rem;
+ background:#080d0a;box-shadow:0 12px 32px rgba(0,0,0,.45),inset 0 1px rgba(244,237,218,.12);
+ pointer-events:auto
+}
+.action-dock .dock-links a,.action-dock>a.dock-wa{
+ min-height:44px;border:0;border-radius:.7rem;box-shadow:none;
+ backdrop-filter:none;-webkit-backdrop-filter:none;transform:none
+}
+.action-dock .dock-links a{background:transparent}
+.action-dock>a.dock-wa{background:transparent;color:#83dca7}
+.action-dock>a.dock-wa:hover{background:#203a2e;transform:none}
+@media(max-width:26rem){
+ .action-dock .dock-links a{padding:.45rem .3rem;font-size:.68rem}
+ .action-dock>a.dock-wa{width:44px;min-width:44px;min-height:44px}
+}
+body{padding-bottom:6rem}
+html{scroll-padding-bottom:6rem}
+@media print{.action-dock{display:none}body{padding-bottom:0}}
 </style>
 <script type="application/ld+json">
 {
