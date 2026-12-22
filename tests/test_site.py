@@ -52,17 +52,25 @@ class SiteTests(unittest.TestCase):
     def test_top_bar_identity_is_three_line_stack(self):
         identity = '<a class="wordmark top-right" href="#practices"><strong class="mono">F3L0H</strong><small>@donfelohke</small><small>#HisGenjeness</small></a>'
         self.assertIn(identity, HTML)
+        self.assertIn('<a class="wordmark top-brand" href="#home"', HTML)
         self.assertNotIn('@donfelohke · #HisGenjeness', HTML)
         self.assertIn('GRACE · GRIT · GLORY', HTML)
         self.assertIn('The Black Pearl', HTML)
-        self.assertIn('class="call call-icon" id="call-nakebusen"', HTML)
+        self.assertIn('<a class="call call-icon" href="tel:+254719635415"', HTML)
+        self.assertIn('<small class="power-badge">Powered by WARENA</small>', HTML)
 
     def test_stylesheet_is_one_coherent_system(self):
         self.assertEqual(1, HTML.count('<style>'))
         self.assertEqual(1, HTML.count(':root{'))
-        self.assertIn('grid-template-columns:minmax(0,1fr) auto auto auto', HTML)
+        self.assertIn('display:flex;align-items:center;justify-content:space-between', HTML)
+        self.assertIn('grid-template-columns:44px 44px', HTML)
+        self.assertIn('@media(min-width:48rem)', HTML)
+        self.assertIn('@media(max-width:36rem)', HTML)
+        self.assertIn('@media(max-width:24rem)', HTML)
         self.assertIn('@media(prefers-reduced-motion:reduce)', HTML)
         self.assertIn('@media(forced-colors:active)', HTML)
+        self.assertNotIn('primary-nav', HTML)
+        self.assertNotIn('mobile-enquiry', HTML)
 
     def test_dual_purpose_positioning_and_metadata(self):
         for phrase in ("F3L0H", "NAKEBUSEN", "GRACE · GRIT · GLORY", "#HisGenjeness",
@@ -157,7 +165,7 @@ class SiteTests(unittest.TestCase):
 
     def test_loc_care_conversion_routes_and_human_confirmation(self):
         self.assertIn('href="tel:+254719635415"', HTML)
-        self.assertIn('<a class="call call-icon" id="call-nakebusen" href="tel:+254719635415"', HTML)
+        self.assertIn('<a class="call call-icon" href="tel:+254719635415"', HTML)
         self.assertIn('aria-label="Call NAKEBUSEN"', HTML)
         self.assertIn('<svg viewBox="0 0 24 24" aria-hidden="true"', HTML)
         self.assertIn('<small class="power-badge">Powered by WARENA</small>', HTML)
@@ -223,14 +231,20 @@ class SiteTests(unittest.TestCase):
                        "does not purchase a NAKEBUSEN service"):
             self.assertIn(phrase, HTML)
         self.assertIn('id="support"', HTML)
-        self.assertIn('href="#support"', HTML)
+        self.assertLess(HTML.index('id="support"'), HTML.index('id="contact"'))
+        self.assertNotIn('href="#support"', HTML[HTML.index('<header class="top"'):HTML.index('</header>')])
 
     def test_support_is_reachable_without_competing_with_primary_navigation(self):
-        footer_start = HTML.index('<nav class="foot-links"')
-        footer_end = HTML.index("</nav>", footer_start)
-        self.assertIn('href="#support"', HTML[footer_start:footer_end])
-        self.assertNotIn('href="#support"', HTML[HTML.index('<nav class="top-nav"'):HTML.index("</nav>", HTML.index('<nav class="top-nav"'))])
-        self.assertLess(HTML.index('id="support"'), HTML.index('id="contact"'))
+        support_start = HTML.index('<section class="section" id="support"')
+        contact_start = HTML.index('<section class="section" id="contact"')
+        self.assertLess(support_start, contact_start)
+        self.assertIn('id="support"', HTML)
+        self.assertIn('Payments &amp; Support · M-PESA details', HTML)
+        header = HTML[HTML.index('<header class="top"'):HTML.index('</header>')]
+        dock = HTML[HTML.index('<nav class="action-dock"'):HTML.index('</nav>', HTML.index('<nav class="action-dock"'))]
+        self.assertNotIn('href="#support"', header)
+        self.assertNotIn('href="#support"', dock)
+        self.assertIn('href="#work"', dock)
 
     def test_home_visits_are_not_advertised_as_a_public_service(self):
         self.assertNotIn("home visit", HTML.lower())
@@ -257,13 +271,13 @@ class SiteTests(unittest.TestCase):
                        "prefers-reduced-transparency:reduce", "forced-colors:active",
                        "scroll-padding-top", "scroll-padding-bottom", "min-height:44px", "Skip to content",
                        'aria-label="Site identity and primary actions"',
-                       'aria-label="Footer navigation"'):
+                       'aria-label="Section navigation and WhatsApp"'):
             self.assertIn(phrase, HTML)
         self.assertIn('name="viewport"', HTML)
         self.assertIn("@media(min-width:48rem)", HTML)
-        self.assertIn("@media(max-width:22rem)", HTML)
-        self.assertIn("scroll-margin-bottom:7rem", HTML)
-        self.assertIn(".language-toggle{min-height:44px", HTML)
+        self.assertIn("@media(max-width:26rem)", HTML)
+        self.assertIn("scroll-margin-bottom:5rem", HTML)
+        self.assertIn("min-width:44px;min-height:44px", HTML)
 
     def test_no_remote_runtime_dependencies_or_unapproved_media(self):
         lowered = HTML.lower()
@@ -275,12 +289,19 @@ class SiteTests(unittest.TestCase):
         self.assertEqual(1, len(re.findall(r"<script(?! type=\"application/ld\+json\")", lowered)))
         self.assertNotRegex(HTML, r'\sstyle="')
 
-    def test_single_mobile_enquiry_action_replaces_persistent_section_dock(self):
-        self.assertNotIn('class="dock"', HTML)
-        self.assertIn('class="mobile-enquiry"', HTML)
-        self.assertIn('href="https://wa.me/254719635415?text=Hello%20NAKEBUSEN.%20I%20would%20like%20to%20enquire%20about%20loc%20care."', HTML)
-        self.assertIn("@media(max-width:60rem)", HTML)
-        self.assertIn("position:fixed", HTML[HTML.index(".mobile-enquiry{\n    position:fixed"):HTML.index(".mobile-enquiry .button{")])
+    def test_shared_five_action_dock_is_consistent_across_viewports(self):
+        self.assertNotIn('class="mobile-enquiry"', HTML)
+        self.assertIn('<nav class="action-dock" aria-label="Section navigation and WhatsApp"', HTML)
+        dock_start = HTML.index('<nav class="action-dock"')
+        dock_end = HTML.index('</nav>', dock_start)
+        dock = HTML[dock_start:dock_end]
+        for target in ('#home', '#nakebusen', '#visit', '#work'):
+            self.assertIn(f'href="{target}"', dock)
+        self.assertEqual(4, dock.count('<a href='))
+        self.assertIn('class="dock-wa"', dock)
+        self.assertIn('href="https://wa.me/254719635415', dock)
+        self.assertIn("flex-direction:column", HTML)
+        self.assertIn("flex-direction:row", HTML)
         self.assertNotIn("booking engine", HTML.lower())
         self.assertNotIn("<form", HTML.lower())
         self.assertNotIn("calendar widget", HTML.lower())
@@ -368,12 +389,12 @@ class SiteTests(unittest.TestCase):
         self.assertNotIn("background:#080a08;color:#fff", HTML)
 
     def test_mobile_focus_clearance_and_language_control_are_visible(self):
-        self.assertIn("scroll-padding-bottom:7rem", HTML)
-        self.assertIn("scroll-margin-bottom:7rem", HTML)
+        self.assertIn("scroll-padding-bottom:5rem", HTML)
+        self.assertIn("scroll-margin-bottom:5rem", HTML)
         self.assertIn(".language-toggle{", HTML)
         self.assertIn("min-height:44px", HTML)
         self.assertIn("prefers-reduced-motion:reduce", HTML)
-
+        self.assertIn("bottom:max(.65rem,env(safe-area-inset-bottom))", HTML)
 
     def test_pages_build_creates_staging_directory_without_legacy_stylesheet(self):
         workflow = (ROOT / ".github" / "workflows" / "pages.yml").read_text(encoding="utf-8")
@@ -384,63 +405,58 @@ class SiteTests(unittest.TestCase):
         self.assertFalse((ROOT / "assets" / "css" / "site.css").exists())
 
 
-    def test_tablet_uses_same_single_enquiry_action_and_navigation_as_mobile(self):
-        self.assertIn("@media(min-width:48rem) and (max-width:60rem)", HTML)
-        tablet = HTML.split("@media(min-width:48rem) and (max-width:60rem)", 1)[1].split("@media(max-width:22rem)", 1)[0]
-        self.assertIn("@media(max-width:60rem)", HTML)
-        self.assertIn(".primary-nav>summary{display:flex}", HTML)
-        self.assertIn(".primary-nav:not([open])>.top-nav{display:none}", HTML)
-        self.assertIn(".top{grid-template-columns:minmax(0,1fr) auto auto auto", tablet)
-        self.assertNotIn('class="dock"', HTML)
-        self.assertIn(".mobile-enquiry", HTML)
-        self.assertIn("width:100%;min-height:52px", HTML)
+    def test_tablet_uses_same_header_and_dock_system_as_mobile(self):
+        self.assertIn("@media(min-width:48rem)", HTML)
+        self.assertIn("@media(max-width:36rem)", HTML)
+        self.assertIn(".action-dock", HTML)
+        self.assertIn("flex-direction:row", HTML)
+        self.assertIn("flex-direction:column", HTML)
+        self.assertNotIn(".mobile-enquiry", HTML)
+        self.assertNotIn(".primary-nav", HTML)
+        self.assertIn('class="action-dock"', HTML)
 
-    def test_mobile_navigation_is_native_and_preserves_desktop_destinations(self):
-        self.assertIn('<details class="primary-nav"><summary data-sw="Menyu">Menu</summary>', HTML)
-        self.assertIn(".primary-nav[open]>.top-nav", HTML)
-        self.assertIn("position:absolute;top:calc(100% + .55rem)", HTML)
-        self.assertIn("min-height:44px;padding:.65rem .75rem", HTML)
-        start = HTML.index('<nav class="top-nav"')
+    def test_mobile_navigation_uses_the_shared_direct_link_dock(self):
+        self.assertNotIn('<details class="primary-nav">', HTML)
+        self.assertNotIn(".primary-nav[open]>.top-nav", HTML)
+        start = HTML.index('<nav class="action-dock"')
         end = HTML.index("</nav>", start)
-        nav = HTML[start:end]
-        footer_start = HTML.index('<nav class="foot-links"')
-        footer_end = HTML.index("</nav>", footer_start)
-        footer = HTML[footer_start:footer_end]
-        for target in ("#locs", "#nakebusen", "#visit", "#work"):
-            self.assertIn(f'href="{target}"', nav)
-            self.assertIn(f'href="{target}"', footer)
-        self.assertEqual(1, HTML.count('<nav class="top-nav"'))
-        self.assertNotIn('class="dock"', HTML)
+        dock = HTML[start:end]
+        for target in ("#home", "#nakebusen", "#visit", "#work"):
+            self.assertIn(f'href="{target}"', dock)
+        self.assertIn('href="https://wa.me/254719635415', dock)
+        self.assertEqual(1, HTML.count('<nav class="action-dock"'))
         self.assertIn("summary:focus-visible", HTML)
-        self.assertIn("@media(max-width:28rem)", HTML)
-        self.assertIn(".top-right-group .top-right{display:flex;flex-direction:row;align-items:center;gap:.4rem;padding:.25rem .5rem}", HTML)
-        self.assertNotIn(".top-right-group .top-right{display:none}", HTML)
+        self.assertIn("@media(max-width:24rem)", HTML)
+        self.assertIn("@media(max-width:26rem)", HTML)
+        self.assertIn("clip-path:inset(50%)", HTML)
 
-    def test_mobile_enquiry_action_has_safe_area_and_reserved_clearance(self):
+    def test_shared_dock_has_safe_area_clearance_and_short_landscape_fallback(self):
         self.assertIn("bottom:max(.65rem,env(safe-area-inset-bottom))", HTML)
-        self.assertIn("width:min(calc(100% - 2rem),24rem)", HTML)
-        self.assertIn("width:100%;min-height:52px", HTML)
-        self.assertIn("body{padding-bottom:7rem}", HTML)
-        self.assertIn("scroll-padding-bottom:7rem", HTML)
-        self.assertIn("footer{padding-bottom:7rem}", HTML)
-        self.assertIn("@media(max-width:60rem) and (max-height:34rem)", HTML)
-        short = HTML.split("@media(max-width:60rem) and (max-height:34rem)", 1)[1].split("@media(max-width:47.99rem)", 1)[0]
-        self.assertIn(".mobile-enquiry{position:static;transform:none", short)
+        self.assertIn("body{padding-bottom:5rem}", HTML)
+        self.assertIn("scroll-padding-bottom:5rem", HTML)
+        self.assertIn("@media(max-height:34rem)", HTML)
+        short = HTML.split("@media(max-height:34rem)", 1)[1].split("@media(prefers-reduced-transparency", 1)[0]
+        self.assertIn(".action-dock{position:static;left:auto;transform:none;margin:1rem auto}", short)
         self.assertIn("body{padding-bottom:0}", short)
-        self.assertIn("footer{padding-bottom:calc(2rem + env(safe-area-inset-bottom))}", short)
 
-
-    def test_navigation_and_footer_are_complementary(self):
-        top_start = HTML.index('<nav class="top-nav"')
-        top_end = HTML.index("</nav>", top_start)
-        primary = HTML[top_start:top_end]
-        for target in ('#locs', '#nakebusen', '#visit', '#work'):
-            self.assertIn(f'href="{target}"', primary)
-        self.assertEqual(4, primary.count("<a "))
-        self.assertIn('class="foot-group"', HTML)
-        self.assertIn("Work &amp; practices", HTML)
-        self.assertIn("Support &amp; contact", HTML)
-        self.assertIn("Approach", HTML)
+    def test_header_dock_and_footer_are_complementary(self):
+        header_start = HTML.index('<header class="top"')
+        header_end = HTML.index("</header>", header_start)
+        header = HTML[header_start:header_end]
+        dock_start = HTML.index('<nav class="action-dock"')
+        dock_end = HTML.index("</nav>", dock_start)
+        dock = HTML[dock_start:dock_end]
+        self.assertIn('class="wordmark top-brand"', header)
+        self.assertIn('class="top-mid"', header)
+        self.assertIn('class="top-right-group"', header)
+        self.assertIn('class="call call-icon"', header)
+        self.assertIn('class="language-toggle"', header)
+        self.assertIn("Powered by WARENA", header)
+        for target in ('#home', '#nakebusen', '#visit', '#work'):
+            self.assertIn(f'href="{target}"', dock)
+        self.assertIn('class="dock-wa"', dock)
+        self.assertIn('class="foot-top"', HTML)
+        self.assertIn("LOCS · LINUX · LIVE", HTML)
 
     def test_document_has_unique_ids_valid_internal_targets_and_one_primary_heading(self):
         ids = re.findall(r'\bid="([^"]+)"', HTML)
