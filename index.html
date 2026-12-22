@@ -571,6 +571,26 @@ body{color:var(--ink)}
 :focus-visible{outline:2px solid #d5b878;outline-offset:3px}
 @media (prefers-reduced-transparency:reduce){.top,.action-dock{background:#080d0a;backdrop-filter:none}}
 @media (forced-colors:active){.top,.action-dock{backdrop-filter:none;border:1px solid CanvasText}}
+
+/* Editorial refinement: a legible service menu, not a decorative hero panel. */
+.hero .type-panel{display:flex;flex-direction:column;justify-content:center;gap:0;padding:clamp(1.4rem,3.4vw,3rem);border-radius:1.1rem;background:linear-gradient(150deg,#1c3528,#0b1810 72%);box-shadow:inset 0 1px 0 rgba(244,237,218,.17),0 20px 50px rgba(0,0,0,.38);border:1px solid #526b55}
+.hero .type-kicker{margin:0 0 .8rem;letter-spacing:.14em}
+.menu-line{display:flex;align-items:baseline;justify-content:space-between;gap:.75rem;padding:1rem 0;border-top:1px solid #526b55;font-size:clamp(.95rem,1.5vw,1.15rem);line-height:1.35}
+.menu-line strong{white-space:nowrap;color:var(--gold);font:600 .9rem/1.4 var(--mono);font-variant-numeric:tabular-nums}
+.hero .type-foot{margin:.35rem 0 0;padding-top:.8rem;letter-spacing:.09em;font-size:.65rem}
+.hero h1{max-width:12ch;text-wrap:balance}
+.hero .lead{line-height:1.55}
+.hero .hero-foot{display:flex;flex-wrap:wrap;gap:.65rem 1.3rem}
+#nakebusen .commercial{max-width:64rem;margin-inline:auto}
+#nakebusen .service{transition:background-color .15s ease}
+#nakebusen .service:hover{background-color:#101e15}
+#nakebusen .service h3{font-family:var(--serif);font-weight:400;font-size:clamp(1.45rem,2.8vw,2.15rem);letter-spacing:-.025em}
+@media(max-width:47.99rem){
+ .hero .type-panel{display:flex;align-items:stretch;margin-top:1.5rem;padding:1.15rem 1.3rem}
+ .menu-line{padding:.7rem 0}
+ .hero h1{max-width:100%;text-wrap:initial}
+}
+@media(max-width:22rem){.menu-line{flex-wrap:wrap;gap:.25rem}.menu-line strong{font-size:.8rem}}
 </style>
 <script type="application/ld+json">
 {
@@ -630,7 +650,13 @@ body{color:var(--ink)}
 <main id="main">
 <section class="hero" id="home"><div class="wrap">
 <p class="eyebrow hero-signature"><span>NAKEBUSEN · LOCS · ELDORET, KENYA</span><span>F3L0H 🇰🇪 · GENJE ZA WARENA</span></p>
-<div class="type-panel" aria-hidden="true"><span class="type-kicker">NAKEBUSEN / 01</span><span class="type-word">Grace.</span><span class="type-word">Grit.</span><span class="type-word">Glory.</span><span class="type-foot">LOCS · ELDORET · KENYA</span></div>
+<div class="type-panel" aria-label="Loc care price guide" data-sw-aria-label="Bei za huduma za loc">
+<span class="type-kicker" data-sw="NAKEBUSEN / HUDUMA">NAKEBUSEN / SERVICE MENU</span>
+<div class="menu-line"><span data-sw="Matengenezo na Mitindo">Retouch &amp; Styling</span><strong>KES 700</strong></div>
+<div class="menu-line"><span data-sw="Kukaza Sisterlocks">Sisterlocs Retie</span><strong>KES 1,500</strong></div>
+<div class="menu-line"><span data-sw="Kufunga Loc Bandia">Artificial Locs Installation</span><strong>KES 3,500</strong></div>
+<span class="type-foot" data-sw="MIADI HUTHIBITISHWA NA MTU">APPOINTMENTS CONFIRMED DIRECTLY</span>
+</div>
 <h1><span class="hero-line-one" data-sw="Mizizi Mizuri.">Beautiful Roots.</span><br><span data-sw="Huduma ya Loc kwa Uangalifu.">Considered Loc Care.</span></h1>
 <p class="lead" data-sw="Utunzaji na ufungaji wa loc mjini Eldoret. Angalia huduma na bei, kisha uliza moja kwa moja.">Specialist loc maintenance and installation in Eldoret. See the services and prices, then enquire directly.</p>
 
