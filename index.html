@@ -687,6 +687,25 @@ html{scroll-padding-bottom:6rem}
  .top .top-brand>small:first-child{font-size:.5rem}
  .action-dock .dock-links a{padding:.5rem .25rem;font-size:.68rem}
 }
+/* Header: three equal-axis groups; the centre is independent of label length. */
+.top{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;justify-content:normal;gap:clamp(.25rem,1vw,.8rem);padding:0;width:min(calc(100% - 1.5rem),82rem)}
+.top .top-brand{justify-self:start}
+.top .top-right-group{justify-self:end}
+.top .wordmark{width:max-content;max-width:100%;box-sizing:border-box}
+.top .top-mid{justify-self:center;align-self:center}
+.top .top-brand,.top .top-right{align-self:center}
+@media(max-width:36rem){
+ .top{width:calc(100% - .65rem);gap:.2rem}
+ .top .wordmark{padding:.4rem .35rem}
+ .top .top-brand>small:first-child{font-size:clamp(.43rem,1.65vw,.56rem);letter-spacing:.08em}
+ .top .top-brand strong,.top .top-right strong{font-size:clamp(.85rem,3.7vw,1.05rem);letter-spacing:.04em}
+ .top .top-brand .top-brand-signature{display:block;font-size:.72rem}
+ .top .top-right small{display:block;font-size:clamp(.52rem,2vw,.65rem);letter-spacing:0}
+ .top .top-mid .power-badge{font-size:.45rem;letter-spacing:.035em}
+ .top .top-actions{gap:.15rem}
+ .top .call{width:44px;height:44px;min-height:44px}
+ .top .language-toggle{min-width:36px;min-height:44px}
+}
 </style>
 <script type="application/ld+json">
 {
