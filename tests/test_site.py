@@ -277,7 +277,7 @@ class SiteTests(unittest.TestCase):
         self.assertIn("@media(min-width:48rem)", HTML)
         self.assertIn("@media(max-width:26rem)", HTML)
         self.assertIn("scroll-margin-bottom:5rem", HTML)
-        self.assertIn("min-height:44px;min-width:44px", HTML)
+        self.assertIn("min-width:44px;min-height:44px", HTML)
 
     def test_no_remote_runtime_dependencies_or_unapproved_media(self):
         lowered = HTML.lower()
@@ -446,7 +446,7 @@ class SiteTests(unittest.TestCase):
         dock_start = HTML.index('<nav class="action-dock"')
         dock_end = HTML.index("</nav>", dock_start)
         dock = HTML[dock_start:dock_end]
-        self.assertIn('class="top-brand"', header)
+        self.assertIn('class="wordmark top-brand"', header)
         self.assertIn('class="top-mid"', header)
         self.assertIn('class="top-right-group"', header)
         self.assertIn('class="call call-icon"', header)
