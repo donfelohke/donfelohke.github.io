@@ -262,7 +262,8 @@ footer{padding:2rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px so
   .grid{grid-template-columns:1fr 1fr;gap:1rem}
   .service{grid-template-columns:minmax(0,1fr) auto auto;align-items:center}
   .service a{grid-column:auto}
-}/* Short landscape viewports: keep the enquiry action in document flow. */@media(max-width:47.99rem){
+}
+@media(max-width:47.99rem){
   .hero{min-height:unset;padding:10rem 0 4.5rem}
   .hero .wrap{grid-template-columns:1fr;gap:0}
   .hero-signature,.hero h1,.hero .lead,.hero-actions,.hero-proof,.hero-foot{grid-column:1}
@@ -354,6 +355,14 @@ footer{padding:2rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px so
 .action-dock a:focus-visible{outline:2px solid var(--jade);outline-offset:-2px}
 body{padding-bottom:5rem}
 html{scroll-padding-bottom:5rem}
+.action-dock .dock-links a{position:relative}
+html:not(:has(main section:target)) .dock-links a[href="#home"],
+html:has(#home:target) .dock-links a[href="#home"],
+html:has(#nakebusen:target) .dock-links a[href="#nakebusen"],
+html:has(#visit:target) .dock-links a[href="#visit"],
+html:has(#work:target) .dock-links a[href="#work"]{
+  background:var(--surface-raised);box-shadow:inset 0 -2px 0 var(--jade)
+}
 
 /* The same dock becomes a horizontal icon-and-label rail when space allows. */
 @media(min-width:48rem){
@@ -383,6 +392,8 @@ html{scroll-padding-bottom:5rem}
   .top .top-right strong{font-size:.82rem}
   .top .top-right small{font-size:.49rem;letter-spacing:0}
   .top .top-mid .power-badge{font-size:.45rem}
+}
+@media(max-width:26rem){
   .action-dock .dock-links a span,.action-dock>a.dock-wa span{
     position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;
     clip:rect(0,0,0,0);clip-path:inset(50%);white-space:nowrap;border:0
