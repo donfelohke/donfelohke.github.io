@@ -719,6 +719,13 @@ html{scroll-padding-bottom:6rem}
  .top .top-identity strong{font-size:clamp(.85rem,3.7vw,1.05rem);letter-spacing:.04em}
  .top .top-identity small{display:block;font-size:clamp(.52rem,2vw,.65rem);letter-spacing:0}
 }
+/* Right-side founder identity: restrained terminal typography, not a faux terminal UI. */
+.top .top-identity{align-items:flex-end;text-align:right;gap:.08rem}
+.top .top-identity strong{font-family:var(--mono);font-size:clamp(1.1rem,2.7vw,1.5rem);font-weight:800;letter-spacing:.08em;color:var(--pearl)}
+.top .top-identity .identity-prompt{color:var(--jade);font-size:.78em;letter-spacing:0}
+.top .top-identity small{font-family:var(--mono);font-size:.68rem;letter-spacing:.015em}
+@media(max-width:47.99rem){.top .top-identity strong{font-size:1.05rem}.top .top-identity small{font-size:.62rem}}
+@media(max-width:36rem){.top .top-identity strong{font-size:clamp(.85rem,3.7vw,1.05rem);letter-spacing:.04em}.top .top-identity small{font-size:clamp(.48rem,1.85vw,.61rem);letter-spacing:0}}
 </style>
 <script type="application/ld+json">
 {
@@ -770,11 +777,9 @@ html{scroll-padding-bottom:6rem}
 <body>
 <a class="skip" href="#main" data-sw="Ruka hadi kwenye maudhui">Skip to content</a>
 <header class="top" aria-label="Site identity and primary actions" data-sw-aria-label="Utambulisho wa tovuti na vitendo vikuu">
-<div class="top-left-group"><a class="wordmark top-identity" href="#work"><strong class="mono">F3L0H <span aria-label="Kenya">🇰🇪</span></strong><small>@donfelohke</small><small>#HisGenjeness</small></a></div>
+<div class="top-left-group"><a class="wordmark top-brand" href="#home" aria-label="NAKEBUSEN — The Black Pearl — Grace, Grit, Glory" data-sw-aria-label="NAKEBUSEN — The Black Pearl — Grace, Grit, Glory"><small>GRACE · GRIT · GLORY</small><strong>NAKEBUSEN</strong><small class="top-brand-signature">The Black Pearl</small></a></div>
 <div class="top-mid"><div class="top-actions"><a class="call call-icon" href="tel:+254719635415" aria-label="Call NAKEBUSEN" data-sw-aria-label="Piga simu NAKEBUSEN" title="Call NAKEBUSEN"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.2 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.35 1.9.69 2.8a2 2 0 0 1-.45 2.11L8.08 9.92a16 16 0 0 0 6 6l1.29-1.27a2 2 0 0 1 2.11-.45c.9.34 1.84.57 2.8.69A2 2 0 0 1 22 16.92Z"/></svg></a><button class="language-toggle" type="button" aria-label="Change page language" aria-pressed="false">SW</button></div><small class="power-badge">Powered by WARENA</small></div>
-<div class="top-right-group"><a class="wordmark top-brand" href="#home" aria-label="NAKEBUSEN — The Black Pearl — Grace, Grit, Glory" data-sw-aria-label="NAKEBUSEN — The Black Pearl — Grace, Grit, Glory"><small>GRACE · GRIT · GLORY</small><strong>NAKEBUSEN</strong><small class="top-brand-signature">The Black Pearl</small></a>
-
-</div>
+<div class="top-right-group"><a class="wordmark top-identity" href="#work" aria-label="F3L0H — Founder portfolio"><strong class="mono"><span class="identity-prompt" aria-hidden="true">&gt;_</span> F3L0H</strong><small>@donfelohke</small><small>#HisGenjeness</small></a></div>
 </header>
 <main id="main">
 <section class="hero" id="home"><div class="wrap">
