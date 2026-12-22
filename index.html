@@ -393,6 +393,119 @@ html{scroll-padding-bottom:5rem}
 @media(max-width:25rem){.action-dock{gap:.2rem}.action-dock>a{padding:.45rem .4rem;font-size:.68rem}.action-dock>a.call{width:44px}}
 @media(max-height:34rem){.action-dock{position:static;transform:none;margin:1rem auto}.action-dock>a{min-height:44px}}
 @media print{.action-dock{display:none}}
+/* Unified top panel: one surface, not separate floating cards */
+.top{
+  width:min(calc(100% - 1.5rem),82rem);
+  grid-template-columns:minmax(0,1fr) auto auto;
+  grid-template-rows:auto;
+  gap:clamp(.4rem,1.5vw,1.2rem);
+  padding:.55rem .85rem;
+  border:1px solid var(--glass-border);
+  border-radius:1.1rem;
+  background:var(--glass);
+  box-shadow:var(--shadow);
+  backdrop-filter:blur(18px);
+  -webkit-backdrop-filter:blur(18px);
+  pointer-events:auto
+}
+.top .wordmark,.top .wordmark:hover{
+  padding:0;border:0;border-radius:0;background:transparent;
+  box-shadow:none;backdrop-filter:none;transform:none
+}
+.top .top-right-group{grid-column:auto;justify-self:end}
+.top .top-right-group .top-right{display:flex;flex-direction:column;align-items:flex-end;gap:.08rem}
+.top .top-mid{gap:.1rem}
+.top .top-mid .power-badge{display:inline-flex}
+.top .language-toggle{border-radius:.5rem}
+@media(max-width:36rem){
+  .top{width:calc(100% - .65rem);padding:.4rem .55rem;gap:.3rem;grid-template-columns:minmax(0,1fr) auto auto;grid-template-rows:auto}
+  .top .top-brand>small:first-child{font-size:.48rem}
+  .top .top-brand strong{font-size:clamp(.8rem,3.4vw,1rem)}
+  .top .top-brand .top-brand-signature{font-size:.65rem}
+  .top .top-right strong{font-size:.85rem}
+  .top .top-right small{font-size:.5rem}
+  .top .top-mid .power-badge{font-size:.42rem;letter-spacing:.04em}
+  .top .language-toggle{min-width:44px;min-height:44px}
+}
+@media(prefers-reduced-transparency:reduce){.top{background:var(--surface)}}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.top{background:var(--surface)}}
+@media print{.top{display:none}}
+/* Centre the call and language controls above the WARENA endorsement */
+.top .top-mid{align-items:center;justify-content:center;gap:.2rem}
+.top .top-actions{display:flex;align-items:center;justify-content:center;gap:.4rem}
+.top .top-actions .call{width:44px;height:44px;min-height:44px;border-radius:.7rem}
+.top .top-actions .language-toggle{min-width:44px;min-height:44px}
+@media(max-width:36rem){.top .top-actions{gap:.2rem}.top .top-actions .call{width:40px;height:44px}}
+
+/* Symmetric controls centred over the endorsement */
+.top .top-mid{justify-self:center;align-items:center}
+.top .top-actions{display:grid;grid-template-columns:44px 44px;gap:.4rem;justify-content:center;align-items:center}
+.top .top-actions .call,.top .top-actions .language-toggle{width:44px;height:44px;min-width:44px;min-height:44px;justify-self:center;align-self:center;margin:0}
+.top .top-mid .power-badge{align-self:center;text-align:center}
+
+/* Equal internal gaps between intrinsic-width identity and utility groups.
+   The utility stack is centred in the available space, not on the viewport. */
+.top{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:clamp(.5rem,1.5vw,1.2rem)
+}
+.top .top-brand,.top .top-mid,.top .top-right-group{flex:0 0 auto}
+.top .top-mid{align-items:center;justify-content:center}
+.top .top-actions{display:grid;grid-template-columns:repeat(2,44px);gap:.5rem;justify-content:center;align-items:center}
+.top .top-mid .power-badge{align-self:center;text-align:center}
+/* Preserve equal internal gaps while all three groups fit. */
+@media(max-width:24rem){
+  .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto auto;gap:.3rem .5rem}
+  .top .top-brand{grid-column:1;grid-row:1}
+  .top .top-right-group{grid-column:2;grid-row:1;justify-self:end}
+  .top .top-mid{grid-column:1/-1;grid-row:2;justify-self:center}
+}
+
+/* Unified dock: direct section links; enquiry stays visible while links scroll. */
+.action-dock{box-sizing:border-box;display:flex;flex-wrap:nowrap;align-items:center;justify-content:flex-start;gap:.35rem;width:max-content;max-width:calc(100% - 1rem);padding:.35rem;border:1px solid var(--glass-border);border-radius:1.15rem;background:#202421;box-shadow:var(--shadow)}
+.action-dock .dock-links{display:flex;align-items:center;gap:.15rem;min-width:0;overflow-x:auto;scrollbar-width:thin;overscroll-behavior-x:contain}
+.action-dock .dock-links a,.action-dock>a.dock-wa{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;min-height:44px;padding:.4rem .65rem;border:0;border-radius:.7rem;white-space:nowrap;text-decoration:none;font-size:.75rem;font-weight:700;box-shadow:none}
+.action-dock .dock-links a{color:var(--pearl);background:transparent}
+.action-dock .dock-links a:hover,.action-dock .dock-links a:focus-visible{background:var(--surface-raised);text-decoration:underline}
+.action-dock>a.dock-wa{background:var(--pearl);color:var(--bg)}
+.action-dock a:focus-visible{outline:2px solid var(--jade);outline-offset:-2px}
+@media(max-height:34rem){.action-dock{position:static;transform:none;margin:1rem auto}}
+@media print{.action-dock{display:none}}
+
+/* Icon navigation: all destinations remain direct; WhatsApp stays pinned. */
+.action-dock .dock-links a,.action-dock>a.dock-wa{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:.2rem;min-width:48px;min-height:56px;padding:.35rem .55rem;line-height:1.15}
+.action-dock svg{width:22px;height:22px;flex:none}
+.action-dock .dock-links{scroll-padding-inline:.35rem}
+.action-dock .dock-links a:focus-visible{outline-offset:-2px}
+@media(min-width:70rem){.action-dock .dock-links a,.action-dock>a.dock-wa{flex-direction:row;gap:.4rem;min-height:48px}}
+@media(max-width:24rem){.action-dock .dock-links a,.action-dock>a.dock-wa{min-width:44px;min-height:44px;padding:.35rem}.action-dock a span{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}}
+@media(max-height:34rem){.action-dock{left:auto}}
+
+/* Four section links and one distinct enquiry action. No overflow menu. */
+.action-dock{gap:.25rem;justify-content:center;max-width:calc(100% - 1rem);overflow:visible}
+.action-dock .dock-links{overflow:visible;gap:.15rem}
+.action-dock .dock-links a,.action-dock>a.dock-wa{min-width:44px;min-height:56px;padding:.35rem .5rem}
+.action-dock .dock-links a:hover,.action-dock .dock-links a:focus-visible{background:var(--surface-raised);text-decoration:underline}
+.action-dock>a.dock-wa{background:var(--pearl);color:var(--bg)}
+@media(max-width:24rem){.action-dock .dock-links a,.action-dock>a.dock-wa{min-height:44px;padding:.35rem}.action-dock a span{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}}
+@media(max-height:34rem){.action-dock{position:static;transform:none;margin:1rem auto}}
+@media print{.action-dock{display:none}}
+
+/* Direct-link current location: no additional runtime script. */
+.action-dock .dock-links a{position:relative}
+.action-dock .dock-links a:focus-visible{outline:2px solid var(--jade);outline-offset:-2px}
+html:not(:has(main section:target)) .dock-links a[href="#home"],
+html:has(#home:target) .dock-links a[href="#home"],
+html:has(#nakebusen:target) .dock-links a[href="#nakebusen"],
+html:has(#visit:target) .dock-links a[href="#visit"],
+html:has(#work:target) .dock-links a[href="#work"]{
+  background:var(--surface-raised);
+  box-shadow:inset 0 -2px 0 var(--jade)
+}
+.action-dock{padding-bottom:max(.35rem,env(safe-area-inset-bottom));}
+@media(max-width:24rem){
+  .action-dock .dock-links a,.action-dock>a.dock-wa{min-width:44px;min-height:44px}
+}
 </style>
 <script type="application/ld+json">
 {
@@ -438,6 +551,7 @@ html{scroll-padding-bottom:5rem}
     ]
   }
 }
+
 </script>
 </head>
 <body>
@@ -445,7 +559,7 @@ html{scroll-padding-bottom:5rem}
 <header class="top" aria-label="Site identity and primary actions" data-sw-aria-label="Utambulisho wa tovuti na vitendo vikuu">
 <a class="wordmark top-brand" href="#home" aria-label="NAKEBUSEN — The Black Pearl — Grace, Grit, Glory" data-sw-aria-label="NAKEBUSEN — The Black Pearl — Grace, Grit, Glory"><small>GRACE · GRIT · GLORY</small><strong>NAKEBUSEN</strong><small class="top-brand-signature">The Black Pearl</small></a>
 
-<div class="top-mid"><div class="top-actions"><button class="language-toggle" type="button" aria-label="Change page language" aria-pressed="false">SW</button></div><small class="power-badge">Powered by WARENA</small></div>
+<div class="top-mid"><div class="top-actions"><a class="call call-icon" href="tel:+254719635415" aria-label="Call NAKEBUSEN" data-sw-aria-label="Piga simu NAKEBUSEN" title="Call NAKEBUSEN"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.2 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.35 1.9.69 2.8a2 2 0 0 1-.45 2.11L8.08 9.92a16 16 0 0 0 6 6l1.29-1.27a2 2 0 0 1 2.11-.45c.9.34 1.84.57 2.8.69A2 2 0 0 1 22 16.92Z"/></svg></a><button class="language-toggle" type="button" aria-label="Change page language" aria-pressed="false">SW</button></div><small class="power-badge">Powered by WARENA</small></div>
 <div class="top-right-group"><a class="wordmark top-right" href="#practices"><strong class="mono">F3L0H</strong><small>@donfelohke</small><small>#HisGenjeness</small></a></div>
 </header>
 <main id="main">
@@ -526,15 +640,12 @@ html{scroll-padding-bottom:5rem}
 </div></div></section>
 <section class="section" id="support"><div class="wrap"><div class="support-panel"><p class="eyebrow" data-sw="KAZI HURU · MSAADA WA HIARI">INDEPENDENT WORKS · VOLUNTARY SUPPORT</p><h2><span data-sw="Saidia kazi">Support the work</span><br><span data-sw="inayowezesha kazi nyingine.">behind the work.</span></h2><p data-sw="Msaada wa hiari huchangia kuendeleza uhandisi wa WARENA, ubunifu wa GENJE na utafiti unaoendelea. Ni tofauti na huduma za utunzaji wa loc za NAKEBUSEN; si ununuzi wa huduma, nafasi ya miadi, uwekezaji au ahadi ya matokeo maalumu.">Independent support helps sustain work across WARENA engineering, GENJE creative practice and ongoing research. It is separate from NAKEBUSEN loc-care services and is not a service purchase, booking, investment or promise of a specific deliverable.</p><p class="support-boundary"><strong data-sw="Msaada wa kazi huru ni wa hiari.">Independent works support is voluntary.</strong> <span data-sw="Maswali na malipo ya huduma za NAKEBUSEN ni mchakato tofauti.">NAKEBUSEN service enquiries and payments remain a separate customer journey.</span></p><div class="support-actions"><a class="button primary" href="mailto:mela9ine@proton.me?subject=Independent%20Works%20Support" data-sw="Uliza kuhusu kazi huru ↗">Ask about independent works ↗</a><a class="button secondary" href="https://github.com/donfelohke" data-sw="Chunguza kazi ↗">Explore the work ↗</a></div><div class="support-payment"><details class="faq-disclosure"><summary><span data-sw="Malipo na msaada · Maelezo ya M-PESA">Payments &amp; Support · M-PESA details</span> · <span data-sw="Gusa ili kufungua">Tap to reveal</span></summary><div class="faq-list"><p class="note" data-sw="Tumia maelezo haya kwa hiari tu unapotoa msaada kwa kazi huru:">Use these details only when voluntarily supporting independent works:</p><div class="payment-facts"><div><span data-sw="Njia ya malipo">Payment method</span><strong>M-PESA · Buy Goods</strong></div><div><span data-sw="Nambari ya Till">Till number</span><strong>3511456</strong></div><div><span data-sw="Jina la mfanyabiashara">Merchant name</span><strong>FELIX LWOVA</strong></div><div><span data-sw="Madhumuni">Purpose</span><strong data-sw="Kazi huru">Independent works</strong></div></div><p class="note"><span data-sw="Kwenye M-PESA, chagua">In M-PESA, choose</span> <strong>Lipa na M-PESA → Buy Goods and Services</strong><span data-sw=", weka Till">, enter Till</span> <strong>3511456</strong><span data-sw=", kisha hakikisha jina la mfanyabiashara linaloonyeshwa ni">, then check that the displayed merchant is exactly</span> <strong>FELIX LWOVA</strong><span data-sw=" kabla ya kuidhinisha. Weka kiasi unachokusudia kuchangia pekee. Ikiwa nambari ya Till au jina la mfanyabiashara ni tofauti, simama na uthibitishe kwa barua pepe kabla ya kuendelea."> before authorising. Enter only the amount you intend to contribute. If the Till or merchant display differs, stop and verify directly by email before proceeding.</span></p><p class="note" data-sw="Usishiriki kamwe PIN ya M-PESA au nenosiri la matumizi ya mara moja. Hifadhi uthibitisho wa muamala kwa kumbukumbu zako. Mchango haununui huduma ya NAKEBUSEN, hauhifadhi miadi wala kutoa haki ya moja kwa moja ya kupata kazi fulani ya mradi.">Never share your M-PESA PIN or one-time password. Keep your transaction confirmation for your own records. A contribution does not purchase a NAKEBUSEN service, reserve an appointment or create an automatic entitlement to a project deliverable.</p></div></details></div></div></div></section>
 <section class="section" id="contact"><div class="wrap"><div class="contact-panel"><p class="eyebrow" data-sw="MAWASILIANO · USHIRIKIANO">CONTACT · COLLABORATION</p><h2 data-sw="Anzisha mazungumzo.">Start a conversation.</h2><p data-sw="Kwa huduma za loc, wasiliana moja kwa moja na NAKEBUSEN. Kwa uhandisi, ubunifu, utafiti au ushirikiano wa Free Software, tumia barua pepe ya kikazi.">For loc services, contact NAKEBUSEN directly. For engineering, creative practice, research or Free Software collaboration, use the professional email route.</p><div class="actions"><a class="button primary" href="https://wa.me/254719635415?text=Hello%20NAKEBUSEN.%20I%20would%20like%20to%20enquire%20about%20loc%20care." data-sw="NAKEBUSEN · WhatsApp ↗">NAKEBUSEN · WhatsApp ↗</a><a class="button secondary" href="mailto:mela9ine@proton.me?subject=F3L0H%20%E2%80%94%20Collaboration%20enquiry" data-sw="Ombi la kikazi ↗">Professional enquiry ↗</a></div></div></div></section>
-<nav class="action-dock" aria-label="Quick actions" data-sw-aria-label="Vitendo vya haraka">
-<a href="#nakebusen" data-sw="Huduma">Services</a>
-<a href="#visit" data-sw="Mahali">Visit</a>
-<a class="call call-icon" href="tel:+254719635415" aria-label="Call NAKEBUSEN" data-sw-aria-label="Piga simu NAKEBUSEN" title="Call NAKEBUSEN"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.2 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.35 1.9.69 2.8a2 2 0 0 1-.45 2.11L8.08 9.92a16 16 0 0 0 6 6l1.29-1.27a2 2 0 0 1 2.11-.45c.9.34 1.84.57 2.8.69A2 2 0 0 1 22 16.92Z"/></svg></a> 
-<a class="dock-wa" href="https://wa.me/254719635415?text=Hello%20NAKEBUSEN.%20I%20would%20like%20to%20enquire%20about%20loc%20care.">WhatsApp</a>
-<a href="#work" data-sw="Kazi">Work</a>
+<nav class="action-dock" aria-label="Section navigation and WhatsApp" data-sw-aria-label="Urambazaji na WhatsApp">
+<div class="dock-links"><a href="#home"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-7 9 7v10H3z"/><path d="M9 20v-7h6v7"/></svg><span data-sw="Mwanzo">Home</span></a><a href="#nakebusen"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="m8 8 12 12M8 16 20 4"/></svg><span data-sw="Huduma">Services</span></a><a href="#visit"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.5"/></svg><span data-sw="Mahali">Visit</span></a><a href="#work"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V4h8v3M3 13h18"/></svg><span data-sw="Kazi">Work</span></a></div>
+<a class="dock-wa" href="https://wa.me/254719635415?text=Hello%20NAKEBUSEN.%20I%20would%20like%20to%20enquire%20about%20loc%20care."><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a9 9 0 0 1-13 8L3 21l1.5-5A9 9 0 1 1 21 11.5z"/><path d="M9 8c0 4 3 7 7 7"/></svg><span>WhatsApp</span></a>
 </nav>
 <footer><div class="wrap"><div class="foot-top"><a class="wordmark" href="#home"><strong>F3L0H 🇰🇪</strong><small>#HisGenjeness</small></a><a class="wordmark align-right" href="#nakebusen"><strong>NAKEBUSEN</strong><small>Powered by WARENA</small></a></div>
-<nav class="foot-links" aria-label="Footer navigation" data-sw-aria-label="Urambazaji wa sehemu ya chini"><div class="foot-group"><strong data-sw="NAKEBUSEN">NAKEBUSEN</strong><a href="#locs" data-sw="Mbinu">Approach</a><a href="#nakebusen" data-sw="Huduma">Services</a><a href="#visit" data-sw="Mahali">Visit</a></div><div class="foot-group"><strong data-sw="Kazi na taaluma">Work &amp; practices</strong><a href="#practices" data-sw="Taaluma">Practices</a><a href="#digital-creative" data-sw="Uwezo">Capabilities</a><a href="#work" data-sw="Kazi">Work</a><a href="#github">GitHub</a></div><div class="foot-group"><strong data-sw="Msaada na mawasiliano">Support &amp; contact</strong><a href="#support" data-sw="Msaada">Support</a><a href="#contact" data-sw="Mawasiliano">Contact</a></div></nav>
+
 <p class="footnote">GRACE · GRIT · GLORY</p><p class="footnote">NAKEBUSEN · WARENA POWERED</p><p class="footnote">LOCS · LINUX · LIVE · <a href="https://github.com/donfelohke/donfelohke.github.io/blob/main/LICENSE" data-sw="Chanzo GPL-3.0">GPL-3.0 source</a></p></div></footer>
 <script>
 (() => {
