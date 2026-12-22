@@ -428,7 +428,9 @@ class SiteTests(unittest.TestCase):
         self.assertIn("summary:focus-visible", HTML)
         self.assertIn("@media(max-width:24rem)", HTML)
         self.assertIn("@media(max-width:26rem)", HTML)
-        self.assertIn("clip-path:inset(50%)", HTML)
+        self.assertIn(".action-dock svg{display:none}", HTML)
+        self.assertIn("flex-direction:row;align-items:center;justify-content:center", HTML)
+        self.assertNotIn("clip-path:inset(50%)", HTML)
 
     def test_shared_dock_has_safe_area_clearance_and_short_landscape_fallback(self):
         self.assertIn("bottom:max(.65rem,env(safe-area-inset-bottom))", HTML)
