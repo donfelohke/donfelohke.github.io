@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#080a08">
+<meta name="theme-color" content="#000000">
 <meta name="description" content="Loc care in Eldoret, Kenya. Huduma za loc Eldoret. Published prices, direct enquiries and human-confirmed appointments.">
 <meta property="og:title" content="NAKEBUSEN | Loc Care, Eldoret Kenya">
 <meta property="og:description" content="Specialist loc care in Eldoret, Kenya. Huduma za loc, bei wazi na miadi inayothibitishwa na mtu. Explore the FELOH portfolio.">
@@ -552,6 +552,25 @@ body{background:#111a15}
  .hero h1{font-size:clamp(2.7rem,10vw,5rem)}
 }
 @media(forced-colors:active){.type-panel{display:none!important}}
+
+/* AMOLED editorial glass: true-black canvas, local light, opaque reading surfaces. */
+:root{color-scheme:dark;--bg:#000;--surface:#080d0a;--surface-raised:#10271d;--ink:#f4edda;--muted:#b9cbb8;--jade:#a9b99d;--gold:#d5b878;--line:#365340;--glass:#080d0a;--glass-border:#365340}
+html,body{background:#000}
+body{color:var(--ink)}
+.hero{background:radial-gradient(ellipse at 78% 18%,#173c29 0%,#080d0a 35%,#000 72%);color:var(--ink)}
+.hero .type-panel{background:linear-gradient(145deg,#203a2e,#10271d 58%,#080d0a);border:1px solid #526b55;box-shadow:inset 0 1px 0 rgba(244,237,218,.16),inset 0 0 0 8px #10271d,inset 0 0 0 9px #365340,0 16px 36px rgba(0,0,0,.35)}
+#nakebusen,#locs{background:#080d0a;color:var(--ink);--ink:#f4edda;--muted:#b9cbb8;--line:#365340;--gold:#d5b878;--jade:#a9b99d}
+#nakebusen .service a,#nakebusen .price{color:#d5b878}
+#work .work-item{background:linear-gradient(145deg,#10271d,#080d0a);border-color:#365340;border-top-color:#a9b99d}
+#work .work-item:nth-child(2n){border-top-color:#d5b878}
+.top,.action-dock{background:#080d0a;border-color:#365340;box-shadow:inset 0 1px 0 rgba(244,237,218,.12),0 8px 24px rgba(0,0,0,.4)}
+@supports (backdrop-filter:blur(12px)){
+ .top,.action-dock{background:rgba(8,13,10,.94);backdrop-filter:blur(12px) saturate(115%)}
+}
+.action-dock .dock-links a:hover,.action-dock .dock-links a:focus-visible{background:#203a2e}
+:focus-visible{outline:2px solid #d5b878;outline-offset:3px}
+@media (prefers-reduced-transparency:reduce){.top,.action-dock{background:#080d0a;backdrop-filter:none}}
+@media (forced-colors:active){.top,.action-dock{backdrop-filter:none;border:1px solid CanvasText}}
 </style>
 <script type="application/ld+json">
 {
