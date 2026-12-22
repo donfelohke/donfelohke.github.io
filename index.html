@@ -725,6 +725,40 @@ html{scroll-padding-bottom:6rem}
 .top .top-identity small{font-family:var(--mono);font-size:.68rem;letter-spacing:.015em}
 @media(max-width:47.99rem){.top .top-identity strong{font-size:1.05rem}.top .top-identity small{font-size:.62rem}}
 @media(max-width:36rem){.top .top-identity strong{font-size:clamp(.85rem,3.7vw,1.05rem);letter-spacing:.04em}.top .top-identity small{font-size:clamp(.48rem,1.85vw,.61rem);letter-spacing:0}}
+
+/* Small scale increase for header and dock; retain the three-column header and mobile fit. */
+.top .wordmark{padding:.82rem 1.12rem}
+.top .wordmark strong{font-size:clamp(1.14rem,2.8vw,1.55rem)}
+.top .wordmark small{font-size:.74rem}
+.action-dock{padding:.5rem .65rem}
+.action-dock .dock-links a{padding:.7rem .9rem;font-size:.88rem}
+.action-dock>a.dock-wa{width:52px;min-width:52px;min-height:52px}
+@media(max-width:47.99rem){
+ .top .wordmark{padding:.53rem .58rem}
+ .top .wordmark strong{font-size:1.1rem}
+ .top .wordmark small{font-size:.68rem}
+ .top .top-brand>small:first-child{font-size:.53rem}
+ .top .top-brand .top-brand-signature{font-size:.78rem}
+ .top .top-identity strong{font-size:1.1rem}
+ .top .top-identity small{font-size:.65rem}
+ .top .call,.top .language-toggle{min-width:42px;min-height:42px;width:42px;height:42px}
+ .action-dock{padding:.38rem .45rem}
+ .action-dock .dock-links a{padding:.58rem .43rem;font-size:.75rem}
+ .action-dock>a.dock-wa{width:48px;min-width:48px;min-height:48px}
+}
+@media(max-width:23rem){
+ .top .wordmark{padding:.43rem .38rem}
+ .top .wordmark strong{font-size:.98rem}
+ .top .wordmark small{font-size:.61rem}
+ .top .top-brand>small:first-child{font-size:.52rem}
+ .top .top-identity strong{font-size:.98rem}
+ .top .top-identity small{font-size:.58rem}
+ .top .call,.top .language-toggle{min-width:40px;min-height:40px;width:40px;height:40px}
+ .action-dock{padding:.34rem .36rem}
+ .action-dock .dock-links a{padding:.53rem .28rem;font-size:.7rem}
+ .action-dock>a.dock-wa{width:46px;min-width:46px;min-height:46px}
+}
+
 </style>
 <script type="application/ld+json">
 {
