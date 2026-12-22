@@ -481,22 +481,15 @@ html{scroll-padding-bottom:5rem}
 @media(max-width:24rem){.action-dock .dock-links a,.action-dock>a.dock-wa{min-width:44px;min-height:44px;padding:.35rem}.action-dock a span{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}}
 @media(max-height:34rem){.action-dock{left:auto}}
 
-/* Primary navigation fits without horizontal scrolling. Secondary destinations
-   are grouped in a native, keyboard-operable disclosure. */
-.action-dock{overflow:visible;gap:.25rem}
+/* Four section links and one distinct enquiry action. No overflow menu. */
+.action-dock{gap:.25rem;justify-content:center;max-width:calc(100% - 1rem);overflow:visible}
 .action-dock .dock-links{overflow:visible;gap:.15rem}
-.action-dock .dock-explore{position:relative;flex:none;margin:0;padding:0;border:0}
-.dock-explore summary{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.2rem;min-width:48px;min-height:56px;padding:.35rem .55rem;border-radius:.7rem;cursor:pointer;list-style:none;color:var(--pearl);font-size:.75rem;font-weight:700;line-height:1.15}
-.dock-explore summary::-webkit-details-marker{display:none}
-.dock-explore summary:hover,.dock-explore[open] summary{background:var(--surface-raised)}
-.dock-explore summary:focus-visible,.dock-explore-panel a:focus-visible{outline:2px solid var(--jade);outline-offset:-2px}
-.dock-explore-panel{position:absolute;bottom:calc(100% + .6rem);right:0;display:grid;gap:.15rem;width:13rem;max-width:calc(100vw - 2rem);max-height:55vh;overflow:auto;padding:.45rem;border:1px solid var(--glass-border);border-radius:.9rem;background:#202421;box-shadow:var(--shadow)}
-.dock-explore-panel a{display:flex;align-items:center;min-height:44px;padding:.4rem .65rem;border-radius:.5rem;color:var(--pearl);text-decoration:none}
-.dock-explore-panel a:hover{background:var(--surface-raised);text-decoration:underline}
-@media(min-width:70rem){.dock-explore summary{flex-direction:row;gap:.4rem;min-height:48px}}
-@media(max-width:24rem){.dock-explore summary{min-width:44px;min-height:44px;padding:.35rem}.dock-explore summary span{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}}
-@media(max-height:34rem){.dock-explore-panel{bottom:auto;top:calc(100% + .4rem)}}
-
+.action-dock .dock-links a,.action-dock>a.dock-wa{min-width:44px;min-height:56px;padding:.35rem .5rem}
+.action-dock .dock-links a:hover,.action-dock .dock-links a:focus-visible{background:var(--surface-raised);text-decoration:underline}
+.action-dock>a.dock-wa{background:var(--pearl);color:var(--bg)}
+@media(max-width:24rem){.action-dock .dock-links a,.action-dock>a.dock-wa{min-height:44px;padding:.35rem}.action-dock a span{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}}
+@media(max-height:34rem){.action-dock{position:static;transform:none;margin:1rem auto}}
+@media print{.action-dock{display:none}}
 </style>
 <script type="application/ld+json">
 {
@@ -633,7 +626,6 @@ html{scroll-padding-bottom:5rem}
 <section class="section" id="contact"><div class="wrap"><div class="contact-panel"><p class="eyebrow" data-sw="MAWASILIANO · USHIRIKIANO">CONTACT · COLLABORATION</p><h2 data-sw="Anzisha mazungumzo.">Start a conversation.</h2><p data-sw="Kwa huduma za loc, wasiliana moja kwa moja na NAKEBUSEN. Kwa uhandisi, ubunifu, utafiti au ushirikiano wa Free Software, tumia barua pepe ya kikazi.">For loc services, contact NAKEBUSEN directly. For engineering, creative practice, research or Free Software collaboration, use the professional email route.</p><div class="actions"><a class="button primary" href="https://wa.me/254719635415?text=Hello%20NAKEBUSEN.%20I%20would%20like%20to%20enquire%20about%20loc%20care." data-sw="NAKEBUSEN · WhatsApp ↗">NAKEBUSEN · WhatsApp ↗</a><a class="button secondary" href="mailto:mela9ine@proton.me?subject=F3L0H%20%E2%80%94%20Collaboration%20enquiry" data-sw="Ombi la kikazi ↗">Professional enquiry ↗</a></div></div></div></section>
 <nav class="action-dock" aria-label="Section navigation and WhatsApp" data-sw-aria-label="Urambazaji na WhatsApp">
 <div class="dock-links"><a href="#home"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-7 9 7v10H3z"/><path d="M9 20v-7h6v7"/></svg><span data-sw="Mwanzo">Home</span></a><a href="#nakebusen"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="m8 8 12 12M8 16 20 4"/></svg><span data-sw="Huduma">Services</span></a><a href="#visit"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.5"/></svg><span data-sw="Mahali">Visit</span></a><a href="#work"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V4h8v3M3 13h18"/></svg><span data-sw="Kazi">Work</span></a></div>
-<details class="dock-explore"><summary><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/></svg><span data-sw="Zaidi">Explore</span></summary><div class="dock-explore-panel"><a href="#locs"><span data-sw="Mbinu">Approach</span></a><a href="#practices"><span data-sw="Taaluma">Practices</span></a><a href="#digital-creative"><span data-sw="Uwezo">Capabilities</span></a><a href="#github"><span data-sw="GitHub">GitHub</span></a><a href="#support"><span data-sw="Msaada">Support</span></a><a href="#contact"><span data-sw="Mawasiliano">Contact</span></a></div></details>
 <a class="dock-wa" href="https://wa.me/254719635415?text=Hello%20NAKEBUSEN.%20I%20would%20like%20to%20enquire%20about%20loc%20care."><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a9 9 0 0 1-13 8L3 21l1.5-5A9 9 0 1 1 21 11.5z"/><path d="M9 8c0 4 3 7 7 7"/></svg><span>WhatsApp</span></a>
 </nav>
 <footer><div class="wrap"><div class="foot-top"><a class="wordmark" href="#home"><strong>F3L0H 🇰🇪</strong><small>#HisGenjeness</small></a><a class="wordmark align-right" href="#nakebusen"><strong>NAKEBUSEN</strong><small>Powered by WARENA</small></a></div>
@@ -642,12 +634,6 @@ html{scroll-padding-bottom:5rem}
 <script>
 (() => {
   const page = document.documentElement;
-  const explore = document.querySelector(".dock-explore");
-  if (explore) {
-    explore.querySelectorAll("a").forEach(link => link.addEventListener("click", () => { explore.open = false; }));
-    document.addEventListener("keydown", event => { if (event.key === "Escape" && explore.open) { explore.open = false; explore.querySelector("summary").focus(); } });
-    document.addEventListener("click", event => { if (explore.open && !explore.contains(event.target)) explore.open = false; });
-  }
   const toggle = document.querySelector(".language-toggle");
   if (!toggle) return;
   const translated = document.querySelectorAll("[data-sw]");
