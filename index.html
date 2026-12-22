@@ -591,6 +591,33 @@ body{color:var(--ink)}
  .hero h1{max-width:100%;text-wrap:initial}
 }
 @media(max-width:22rem){.menu-line{flex-wrap:wrap;gap:.25rem}.menu-line strong{font-size:.8rem}}
+
+/* Final polish: reserve header space; align identity and actions on one axis. */
+.top{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center}
+.top-brand{justify-self:start}
+.top-mid{justify-self:center}
+.top-right-group{justify-self:end}
+.hero{padding-top:clamp(9rem,16vw,12rem);padding-bottom:clamp(3rem,7vw,6rem)}
+.hero-signature{margin-bottom:clamp(1.25rem,3vw,2.5rem)}
+.hero h1{margin-top:0}
+.hero .type-panel{grid-row:2/5;align-self:center}
+.hero .hero-foot{margin-top:clamp(1.5rem,3vw,2.5rem)}
+.action-dock>a.dock-wa{width:48px;min-width:48px;min-height:48px;padding:0}
+.action-dock>a.dock-wa svg{display:block}
+.action-dock .dock-links a{white-space:nowrap}
+@media(max-width:47.99rem){
+ .hero{padding-top:8rem;padding-bottom:3rem}
+ .hero .type-panel{align-self:stretch;order:3}
+ .hero .hero-foot{margin-top:1.5rem}
+ .top{display:flex;justify-content:space-between;gap:.2rem}
+}
+@media(max-width:24rem){
+ .top .wordmark{padding:.4rem .45rem}
+ .top .top-brand>small:first-child{font-size:.48rem}
+ .top .top-brand-signature,.top .top-right small:last-child{display:none}
+ .top .top-mid .power-badge{font-size:.45rem;letter-spacing:0}
+ .action-dock .dock-links a{padding-inline:.25rem}
+}
 </style>
 <script type="application/ld+json">
 {
