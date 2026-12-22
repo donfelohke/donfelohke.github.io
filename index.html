@@ -452,6 +452,34 @@ body{background:radial-gradient(ellipse at 80% 12%,#28382a 0,transparent 38rem),
 .hero-proof{overflow:hidden}
 @media(max-width:47.99rem){.loc-art{height:90px}}
 @media(forced-colors:active){.loc-art{display:none}}
+
+/* Editorial cover: artwork is the visual anchor, not a menu decoration. */
+.hero{min-height:0;padding:clamp(2rem,6vw,6rem) 0}
+.hero>.wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);column-gap:clamp(2rem,5vw,5rem);align-content:center;align-items:start}
+.hero .hero-signature{grid-column:1/-1;margin-bottom:2rem}
+.hero .loc-art{grid-column:2;grid-row:2/5;align-self:stretch;height:auto;min-height:300px;margin:0;border-radius:0;background:radial-gradient(ellipse at 70% 25%,#52674a,#19271e 75%)}
+.hero .loc-art svg{width:100%;height:100%;min-height:300px}
+.hero h1{grid-column:1;grid-row:2;margin:0;font-size:clamp(3rem,6.5vw,7rem);line-height:.96}
+.hero .lead{grid-column:1;grid-row:3;max-width:38rem;margin:1.4rem 0}
+.hero .hero-actions{grid-column:1;grid-row:4}
+.hero .hero-foot{grid-column:1/-1;margin-top:2rem;border-top:1px solid var(--line);padding-top:1rem}
+#locs,#nakebusen{background:#f1e9d8;color:#20291f;--ink:#20291f;--muted:#485247;--line:#b9b8a6;--gold:#805523;--jade:#52654b}
+#locs .section-head h2,#nakebusen .commercial h2{color:var(--ink)}
+#nakebusen .commercial{background:transparent;border:0;box-shadow:none}
+#nakebusen .service{border-color:var(--line)}
+#nakebusen .service a{color:#344d35}
+#locs .proof-point{background:transparent;border-color:var(--line);box-shadow:none}
+@media(max-width:47.99rem){
+ .hero>.wrap{display:flex;flex-direction:column;gap:0}
+ .hero .hero-signature{margin-bottom:1.25rem}
+ .hero h1{font-size:clamp(2.7rem,10vw,5rem)}
+ .hero .loc-art{order:2;width:100%;min-height:0;height:clamp(110px,35vw,200px);margin:1.25rem 0 0}
+ .hero .loc-art svg{min-height:0}
+ .hero .lead{order:1;margin:.9rem 0 0}
+ .hero .hero-actions{order:3;margin-top:1.2rem}
+ .hero .hero-foot{order:4}
+}
+@media(forced-colors:active){.hero .loc-art{display:none}}
 </style>
 <script type="application/ld+json">
 {
@@ -511,15 +539,10 @@ body{background:radial-gradient(ellipse at 80% 12%,#28382a 0,transparent 38rem),
 <main id="main">
 <section class="hero" id="home"><div class="wrap">
 <p class="eyebrow hero-signature"><span>NAKEBUSEN · LOCS · ELDORET, KENYA</span><span>F3L0H 🇰🇪 · GENJE ZA WARENA</span></p>
+<div class="loc-art" aria-hidden="true"><svg viewBox="0 0 360 150" preserveAspectRatio="xMidYMid slice" fill="none"><g stroke="currentColor" stroke-width="1.2"><path d="M -35 155 C 30 112, -10 35, 92 -12 S 220 112, 390 25"/><path d="M -23 155 C 40 112, 4 35, 104 -12 S 229 112, 395 25"/><path d="M -11 155 C 50 112, 18 35, 116 -12 S 238 112, 400 25"/><path d="M 1 155 C 60 112, 32 35, 128 -12 S 247 112, 405 25"/><path d="M 13 155 C 70 112, 46 35, 140 -12 S 256 112, 410 25"/><path d="M 25 155 C 80 112, 60 35, 152 -12 S 265 112, 415 25"/><path d="M 37 155 C 90 112, 74 35, 164 -12 S 274 112, 420 25"/><path d="M 49 155 C 100 112, 88 35, 176 -12 S 283 112, 425 25"/><path d="M 61 155 C 110 112, 102 35, 188 -12 S 292 112, 430 25"/><path d="M 73 155 C 120 112, 116 35, 200 -12 S 301 112, 435 25"/><path d="M 85 155 C 130 112, 130 35, 212 -12 S 310 112, 440 25"/><path d="M 97 155 C 140 112, 144 35, 224 -12 S 319 112, 445 25"/><path d="M 109 155 C 150 112, 158 35, 236 -12 S 328 112, 450 25"/><path d="M 121 155 C 160 112, 172 35, 248 -12 S 337 112, 455 25"/><path d="M 133 155 C 170 112, 186 35, 260 -12 S 346 112, 460 25"/></g><circle cx="263" cy="48" r="27" stroke="currentColor" stroke-width=".7"/><circle cx="263" cy="48" r="33" stroke="currentColor" stroke-width=".5"/></svg></div>
 <h1><span class="hero-line-one" data-sw="Mizizi Mizuri.">Beautiful Roots.</span><br><span data-sw="Huduma ya Loc kwa Uangalifu.">Considered Loc Care.</span></h1>
 <p class="lead" data-sw="Huduma maalumu za utunzaji wa loc zilizopo, kukaza Sisterlocks na kufunga loc bandia mjini Eldoret. Kagua maelezo ya huduma na bei zilizowekwa, kisha tuma swali moja kwa moja.">Specialist loc maintenance, Sisterlocks retightening and artificial loc installation in Eldoret. Review the service scope and published prices, then enquire directly.</p>
-<aside class="hero-proof" aria-label="NAKEBUSEN’s three loc-care services" data-sw-aria-label="Huduma tatu za utunzaji wa loc za NAKEBUSEN">
-<div class="loc-art" aria-hidden="true"><svg viewBox="0 0 360 150" preserveAspectRatio="xMidYMid slice" fill="none"><g stroke="currentColor" stroke-width="1.2"><path d="M -35 155 C 30 112, -10 35, 92 -12 S 220 112, 390 25"/><path d="M -23 155 C 40 112, 4 35, 104 -12 S 229 112, 395 25"/><path d="M -11 155 C 50 112, 18 35, 116 -12 S 238 112, 400 25"/><path d="M 1 155 C 60 112, 32 35, 128 -12 S 247 112, 405 25"/><path d="M 13 155 C 70 112, 46 35, 140 -12 S 256 112, 410 25"/><path d="M 25 155 C 80 112, 60 35, 152 -12 S 265 112, 415 25"/><path d="M 37 155 C 90 112, 74 35, 164 -12 S 274 112, 420 25"/><path d="M 49 155 C 100 112, 88 35, 176 -12 S 283 112, 425 25"/><path d="M 61 155 C 110 112, 102 35, 188 -12 S 292 112, 430 25"/><path d="M 73 155 C 120 112, 116 35, 200 -12 S 301 112, 435 25"/><path d="M 85 155 C 130 112, 130 35, 212 -12 S 310 112, 440 25"/><path d="M 97 155 C 140 112, 144 35, 224 -12 S 319 112, 445 25"/><path d="M 109 155 C 150 112, 158 35, 236 -12 S 328 112, 450 25"/><path d="M 121 155 C 160 112, 172 35, 248 -12 S 337 112, 455 25"/><path d="M 133 155 C 170 112, 186 35, 260 -12 S 346 112, 460 25"/></g><circle cx="263" cy="48" r="27" stroke="currentColor" stroke-width=".7"/><circle cx="263" cy="48" r="33" stroke="currentColor" stroke-width=".5"/></svg></div>
-<div class="hero-proof-head"><strong data-sw="HUDUMA ZA LOC">THE LOC MENU</strong><span data-sw="Huduma tatu zenye maelezo wazi">Three clearly scoped services</span></div>
-<a class="proof-row" href="#service-retouch"><strong data-sw="Matengenezo na Mitindo">Retouch &amp; Styling</strong><small data-sw="Matengenezo na mitindo ya loc zilizopo">Maintenance &amp; styling for established locs</small></a>
-<a class="proof-row" href="#service-sisterlocs"><strong data-sw="Kukaza Sisterlocks">Sisterlocs Retie</strong><small data-sw="Matengenezo ya kukaza">Retightening maintenance</small></a>
-<a class="proof-row" href="#service-artificial"><strong data-sw="Kufunga Loc Bandia">Artificial Locs Installation</strong><small data-sw="Ufungaji mpya · urefu wa mgongo wa kati">New installation · mid-back</small></a>
-</aside>
+
 <div class="hero-actions"><a class="button primary" href="https://wa.me/254719635415?text=Hello%20NAKEBUSEN.%20I%20would%20like%20to%20enquire%20about%20loc%20care." data-sw="Uliza kupitia WhatsApp ↗">Enquire on WhatsApp ↗</a><a class="button secondary" href="#nakebusen" data-sw="Angalia huduma na bei ↓">View services &amp; prices ↓</a></div>
 <div class="hero-foot"><span data-sw="ELDORET · KENYA">ELDORET · KENYA</span><span data-sw="WIGO WA HUDUMA WAZI">PUBLISHED SERVICE SCOPE</span><span data-sw="UTHIBITISHO WA MTU">HUMAN CONFIRMATION</span><span data-sw="GRACE · GRIT · GLORY">GRACE · GRIT · GLORY</span></div>
 </div></section>
