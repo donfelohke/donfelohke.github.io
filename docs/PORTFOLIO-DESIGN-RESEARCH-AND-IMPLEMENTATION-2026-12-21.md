@@ -43,3 +43,18 @@ Current portfolio and website guidance converges on a small set of durable princ
 All coordinated repository changes were merged on 2026-12-21. The homepage PR #307 passed static site validation and publication regression tests; the main-branch GitHub Pages workflow completed validation, build and deploy successfully for commit `6b158e59e083a6998438017451855be23df48533`. The public page reader first returned stale cached content on its HTTPS request, then returned the updated homepage after an HTTP-to-HTTPS redirect. Text-level live verification confirms the current three-step appointment flow, updated practice architecture, Mirror M1 research label, and direct Gallery / profile links.
 
 A screenshot-based review of actual desktop and mobile rendering has not been completed. No claim of measured conversion improvement is made.
+
+
+## 2026-12-23 — Eye-candy copy system
+
+The active public presentation now follows **BEAUTY × TECH × CREATIVE — SHOW, DON'T TELL**. This is a copy system, not a claim to a new visual asset set. It applies concise display language and evidence-led microcopy to the live homepage while preserving the existing text-first, static HTML/CSS constraints.
+
+- NAKEBUSEN leads with its canonical “Beautiful Roots. Considered Loc Care.” promise; service descriptions identify the actual work and retain fixed prices and scope boundaries.
+- WARENA language names engineering capabilities and user-control principles rather than relying on generic innovation claims.
+- GENJE language foregrounds sound, movement, livecoding and creative technology.
+- Portfolio captions direct readers to source records and actual maturity; research is not presented as a shipped product.
+- GitHub discovery, voluntary support, contact and visit language remain explicit about their real destinations and safeguards.
+- No testimonials, metrics, credentials, outcomes, release claims, imagery or conversion uplift are invented.
+- Historical research and dated before-state documents remain unchanged for provenance.
+
+This is a source-level editorial update. Browser rendering, manual accessibility/device QA, tests, Pages deployment and post-deployment verification remain separate gates.

@@ -95,9 +95,37 @@ class SiteTests(unittest.TestCase):
         self.assertIn('prefers-reduced-motion', HTML)
         self.assertIn('safe-area-inset-bottom', HTML)
 
+
+    def test_eye_candy_copy_system(self):
+        for phrase in ("Retouch. Retie. Install.", "Three distinct services.",
+                       "Work. Evidence. Records.", "Systems with purpose.",
+                       "Sound. Movement. Live code.", "Open the source.",
+                       "Keep independent work moving.",
+                       "BEAUTY × TECH × CREATIVE"):
+            source = HTML + (ROOT / "docs" / "FELOH-EYE-CANDY-COPY-DOCTRINE-2026-12-23.md").read_text(encoding="utf-8")
+            self.assertIn(phrase, source)
+        self.assertIn("NAKEBUSEN | Loc Care in Eldoret", HTML)
+        self.assertNotIn("99.4%", HTML)
+        self.assertNotIn("4,200+", HTML)
+
     def test_pages_build(self):
         workflow = (ROOT / ".github" / "workflows" / "pages.yml").read_text(encoding="utf-8")
         self.assertIn("cp index.html _site/index.html", workflow)
+
+    def test_page_by_page_editorial_blueprint(self):
+        blueprint = ROOT / "docs" / "FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md"
+        self.assertTrue(blueprint.is_file())
+        blueprint_text = blueprint.read_text(encoding="utf-8")
+        self.assertIn("Conversion hierarchy", blueprint_text)
+        self.assertIn("Portfolio integrity", blueprint_text)
+        self.assertIn("Independent Works", blueprint_text)
+        self.assertIn("NAKEBUSEN | Loc Care in Eldoret", HTML)
+        self.assertIn("RESEARCH · SYNTHESIS IN PROGRESS", HTML)
+        self.assertIn("RESEARCH · ARCHITECTURE STUDY", HTML)
+        self.assertIn("PROPOSED · VALIDATION PROTOCOL", HTML)
+        self.assertIn("IKAI · RESEARCH PLAN · NOT RELEASED", HTML)
+        self.assertIn("Discuss WARENA", HTML)
+        self.assertIn("Discuss GENJE", HTML)
 
 if __name__ == "__main__":
     unittest.main()

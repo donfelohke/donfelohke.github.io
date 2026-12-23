@@ -1,7 +1,7 @@
 # NAKEBUSEN — Visual & Editorial Brand Manual
 
 **Version:** 1.1 · 12 December 2026  
-**Status:** Current design system  
+**Status:** Current NAKEBUSEN identity and design reference; read with the repository-wide editorial blueprint  
 **Scope:** NAKEBUSEN public loc-care identity and static website.
 
 ## 1. Brand lockup
@@ -12,7 +12,7 @@
 
 The first two lines define the commercial identity. The third is a restrained infrastructure attribution. WARENA is a distinct engineering and infrastructure practice, not a second NAKEBUSEN service category or checkout.
 
-The wider expression **GRACE · GRIT · GLORY** may appear in founder/portfolio context after the customer journey. **Beautiful Roots. Sovereign Systems.** is a wider ecosystem expression, not the NAKEBUSEN loc-care headline.
+The wider expression **GRACE · GRIT · GLORY** anchors the public top-bar identity and the distinct practices. The NAKEBUSEN customer journey remains the first conversion path; the founder portfolio and wider FELOH discovery follow it. **Beautiful Roots. Sovereign Systems.** is a wider ecosystem expression, not the NAKEBUSEN loc-care headline.
 
 ## 2. Colour tokens
 
@@ -63,6 +63,9 @@ Cultural and linguistic claims must be attributed to the current source register
 - No analytics, trackers, remote fonts or unnecessary external assets.
 
 ## 7. Copy and service presentation
+
+Apply the repository-wide **BEAUTY × TECH × CREATIVE — SHOW, DON'T TELL** doctrine without diluting NAKEBUSEN’s commercial clarity. Use short editorial headlines, tactile but truthful service language and action-specific microcopy. Replace generic “luxury”, “best” or “high quality” claims with actual service scope, price, materials and process. Do not invent outcomes, testimonials, credentials or urgency. See [FELOH Eye-Candy Copy & Editorial System](FELOH-EYE-CANDY-COPY-DOCTRINE-2026-12-23.md).
+
 
 Use exact service names and fixed prices:
 - Retouch & Styling — KES 700.

@@ -36,6 +36,15 @@
 - Do not publish private research as a public offer or imply IKAI diagnosis, face identification, scoring, covert surveillance or hidden profiling.
 - Separate service consent, photography consent, publication consent, research consent and follow-up consent.
 
+## Eye-candy copy and public presentation
+- Apply docs/FELOH-EYE-CANDY-COPY-DOCTRINE-2026-12-23.md and docs/FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md to every active public-facing page, README, metadata field, navigation label, CTA, project summary and documentation index.
+- Governing idea: **BEAUTY × TECH × CREATIVE — SHOW, DON'T TELL.** Compose copy as part of the interface: concise, distinctive, concrete and evidence-led.
+- Keep GRACE / NAKEBUSEN tactile and service-specific; GRIT / WARENA technically precise and capability-led; GLORY / GENJE rhythmic, culturally grounded and creatively specific.
+- Replace unsupported adjectives with verifiable details. Never invent testimonials, metrics, credentials, performance, availability, releases, outcomes or cultural claims.
+- CTAs must describe real actions and working destinations. Do not use false urgency, scarcity, booking or checkout language.
+- Preserve service scope, fixed prices, payment safeguards, consent and enquiry/booking boundaries even when shortening copy.
+- Preserve historical research and dated before-state records for provenance; do not silently rewrite archives. Mark superseded guidance clearly.
+
 ## Technical constraints
 - Prefer static HTML/CSS/Markdown. No framework, application runtime, analytics, trackers, remote fonts/CDNs or unnecessary JavaScript.
 - No decorative graphics, photos, illustrations or embedded media on the public page.
@@ -51,3 +60,8 @@
 - Source tests are not live-browser QA; a merge is not proof of deployment.
 - Use a feature branch and pull request for substantive changes; do not force-push main or bypass branch protection.
 - Do not merge or deploy without relevant review and explicit authorisation.
+
+
+## Cross-repository editorial authority
+- Apply the [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) together with the page-by-page blueprint in this repository.
+- Specialist repositories remain authoritative for service, engineering, research, creative and asset facts. Do not substitute presentation copy for source evidence.

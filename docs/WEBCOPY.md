@@ -1,6 +1,6 @@
 # NAKEBUSEN — Approved Commercial Module Copy
 
-**Updated:** 19 December 2026  
+**Updated:** 23 December 2026  
 **Publication model:** NAKEBUSEN customer module within the FELOH public platform · English-led; selected bilingual source copy retained  
 **Global public identity:** FELOH · Ideas. Systems. Expression.  
 **NAKEBUSEN commercial identity:** NAKEBUSEN · LOCS · ELDORET, KENYA  
@@ -9,14 +9,14 @@
 **Module lead:** Considered loc care, rooted in skill, individuality and respect.  
 **Technical attribution:** NAKEBUSEN · WARENA POWERED
 
-> This file governs NAKEBUSEN customer-facing wording inside the wider FELOH public platform. It no longer defines the global website identity, hero, navigation or publication model. FELOH is the primary public front door; NAKEBUSEN retains its distinct commercial identity and customer journey.
+> This file governs NAKEBUSEN customer-facing wording inside the wider FELOH public platform. It defines the commercial offer, not the full site identity or portfolio architecture. The page-by-page editorial blueprint governs section order and the relationship between the NAKEBUSEN customer journey and FELOH discovery.
 
 ## 1. NAKEBUSEN commercial brand hierarchy
 
 FELOH is the global public identity of the website. The following hierarchy applies inside the NAKEBUSEN customer module. The full NAKEBUSEN promise remains canonical. The shorter hero headline and supporting lead are a channel-specific expression; they do not supersede the promise.
 
 - **H1 / commercial headline:** Beautiful Roots.  
-- **Hero lead:** Considered loc care, rooted in skill, individuality and respect.
+- **Hero lead:** Retouch. Retie. Install. Three clearly priced loc-care services in Eldoret.
 - **Descriptor:** Specialist loc care · Eldoret, Kenya.
 - **Values:** Dignity · Craft · Clarity · Consistency · Integrity.
 - **Editorial signature:** THE BLACK PEARL · #TheBlackPearl. A NAKEBUSEN signature expressing Black excellence through considered care, skilled hands and self-definition; not a separate service line.
@@ -34,7 +34,7 @@ NAKEBUSEN is a specialist loc-care enterprise, not a universal umbrella or a pub
 **H1:** Beautiful Roots.  
 **Hero lead:** Considered loc care, rooted in skill, individuality and respect.  
 **Proposition:** Specialist loc care in Eldoret: Retouch & Styling, Sisterlocs Retie and Artificial Locs Installation.  
-**Support:** Three fixed-price services. Clear scope. Respectful care. Enquire directly; we confirm suitability, availability and appointment details with you.  
+**Support:** Published prices. Clear scope. No unapproved extras. Enquire directly; we confirm suitability, availability and appointment details with you.  
 **Primary CTA:** ENQUIRE ON WHATSAPP  
 **Secondary CTA:** View services & prices  
 **Location:** Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu County, Kenya. The exact entrance is not verified; confirm the final arrival cue directly.
@@ -47,6 +47,12 @@ NAKEBUSEN is a specialist loc-care enterprise, not a universal umbrella or a pub
 **Kiswahili secondary:** Tazama huduma na bei.
 
 ## 3. Services — LINE
+
+### Eye-candy application
+
+Use sensory language only when it describes the actual craft or customer experience. The approved NAKEBUSEN signature is **The Black Pearl**; do not turn it into unsupported claims about results or status. Prefer tangible service copy—established locs, retightening, agreed finish, mid-back length, included materials and explicit approval for extras. Keep prices and enquiry safeguards more prominent than decorative adjectives. Global headline and CTA rules are maintained in the [FELOH Eye-Candy Copy & Editorial System](FELOH-EYE-CANDY-COPY-DOCTRINE-2026-12-23.md).
+
+
 
 | Service | Fixed public price | Approved public description |
 |---|---:|---|
