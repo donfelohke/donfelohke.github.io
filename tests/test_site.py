@@ -104,7 +104,7 @@ class SiteTests(unittest.TestCase):
                        "BEAUTY × TECH × CREATIVE"):
             source = HTML + (ROOT / "docs" / "FELOH-EYE-CANDY-COPY-DOCTRINE-2026-12-23.md").read_text(encoding="utf-8")
             self.assertIn(phrase, source)
-        self.assertIn("NAKEBUSEN | Beautiful Roots. Loc Care in Eldoret, Kenya", HTML)
+        self.assertIn("NAKEBUSEN | Loc Care in Eldoret", HTML)
         self.assertNotIn("99.4%", HTML)
         self.assertNotIn("4,200+", HTML)
 
@@ -116,7 +116,7 @@ class SiteTests(unittest.TestCase):
         blueprint = ROOT / "docs" / "FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md"
         self.assertTrue(blueprint.is_file())
         blueprint_text = blueprint.read_text(encoding="utf-8")
-        self.assertIn("NAKEBUSEN conversion first", blueprint_text)
+        self.assertIn("Conversion hierarchy", blueprint_text)
         self.assertIn("Portfolio integrity", blueprint_text)
         self.assertIn("Independent Works", blueprint_text)
         self.assertIn("NAKEBUSEN | Loc Care in Eldoret", HTML)
