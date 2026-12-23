@@ -5,7 +5,7 @@
 
 ## Navigation principle
 
-Navigation is an action hierarchy, not a collection of equal links. It protects the highest-value customer action while keeping deeper discovery one clear step away. All labels follow the FELOH Eye-Candy Copy & Editorial System: concise, descriptive and honest about the destination.
+Navigation is an action hierarchy, not a collection of equal links. It protects the highest-value NAKEBUSEN customer action while keeping deeper FELOH discovery one clear step away. The page moves from loc-care conversion to the founder portfolio, practice detail, source directory and independent-work support. All labels follow the FELOH Eye-Candy Copy & Editorial System and its page-by-page editorial blueprint: concise, descriptive and honest about the destination.
 
 ## Persistent top bar
 
