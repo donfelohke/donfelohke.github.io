@@ -24,7 +24,7 @@ The public website is the primary public front door for the FELOH ecosystem. It 
 ## Page architecture
 
 1. FELOH masthead and navigation: About, Practices, Ideas & Work, Ecosystem, Connect and NAKEBUSEN; persistent direct-call action.
-2. Editorial hero: Beautiful Roots. Sovereign Systems. / Ideas. Systems. Expression.; direct NAKEBUSEN loc-care conversion action; explicit WARENA-powered digital bridge.
+2. Editorial hero: **Beautiful Roots. Considered Loc Care.**; concise loc-care proposition, direct WhatsApp/call/visit actions and proof points. The wider FELOH portfolio follows as a distinct discovery journey.
 3. Founder and worldview: ROOTED · SOVEREIGN · OPEN.
 4. Three practices with distinct roles and authoritative destinations.
 5. Ideas, perspectives, research and projects as a connected editorial model.
@@ -54,6 +54,10 @@ The public website is the primary public front door for the FELOH ecosystem. It 
 - Independent Works voluntary support: M-PESA Lipa na M-PESA → Buy Goods and Services → Till 3511456; displayed merchant FELIX LWOVA. Verify both before authorising; stop if they differ; never share PIN/OTP.
 - Independent-works support is not a service sale, NAKEBUSEN booking or promise of a specific deliverable.
 - An enquiry is not a booking. Service payment does not confirm an appointment.
+
+## Editorial and copy system
+
+The active public copy follows **BEAUTY × TECH × CREATIVE — SHOW, DON'T TELL.** NAKEBUSEN uses tactile, service-specific language; WARENA uses concrete engineering vocabulary and documented capability; GENJE uses rhythmic, culturally grounded creative language. Project cards link to evidence and label maturity honestly. Eye-candy is typographic and compositional, not a substitute for facts. See [FELOH Eye-Candy Copy & Editorial System](FELOH-EYE-CANDY-COPY-DOCTRINE-2026-12-23.md).
 
 ## Runtime and privacy boundaries
 
