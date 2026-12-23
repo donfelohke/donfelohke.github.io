@@ -831,6 +831,75 @@ html{scroll-padding-bottom:6rem}
  .service p:not(.service-index){font-size:.87rem}
  .price{font-size:.92rem}
 }
+
+/* Final convergence pass: one hero column, three-part identity alignment, compact proof. */
+.top{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center}
+.top-left-group{justify-self:start;min-width:0}
+.top-mid{grid-column:2;justify-self:center;align-self:center}
+.top-right-group{grid-column:3;justify-self:end;min-width:0}
+.top .wordmark{min-height:4.15rem;justify-content:center;padding:.7rem 1rem}
+.top-brand>small:first-child{font-size:.62rem}
+.top-brand strong,.top-right strong{font-size:clamp(1.05rem,2.7vw,1.42rem)}
+.top-right small{font-size:.68rem}
+.hero .wrap{display:block;max-width:var(--content)}
+.hero .hero-quick{margin-bottom:0}
+.hero .proof-points{max-width:58rem;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem 1.5rem;margin-top:1.75rem;padding-top:1rem}
+.hero .proof-point span{font-size:.61rem;letter-spacing:.1em}
+.hero .proof-point p{font-size:.8rem;line-height:1.5}
+.commercial h2{max-width:13ch;line-height:.98}
+.commercial>.intro{max-width:43rem;margin:0 0 1.25rem;color:var(--muted);font-size:1rem;line-height:1.7}
+#nakebusen .service{align-items:start;grid-template-columns:minmax(0,1fr) auto;gap:.5rem 1.25rem;padding-block:1.5rem}
+#nakebusen .service>div{min-width:0}
+#nakebusen .service .price{align-self:start;margin-top:.15rem;font-size:1.08rem}
+#nakebusen .service>a{grid-column:1/-1;width:fit-content;min-height:40px}
+#nakebusen .fine{max-width:48rem;padding-top:.35rem}
+#locs .steps article{padding-top:.85rem}
+#locs .booking-boundary{padding-left:.8rem;border-left:2px solid var(--gold)}
+#work .portfolio-disclosure>summary{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:52px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);list-style:none}
+#work .portfolio-disclosure>summary::-webkit-details-marker{display:none}
+#work .portfolio-disclosure>summary:after{content:"+";color:var(--gold);font:1.25rem/1 var(--mono)}
+#work .portfolio-disclosure[open]>summary:after{content:"−"}
+@media(max-width:47.99rem){
+ .top{width:calc(100% - 1rem);gap:.3rem}
+ .top .wordmark{min-height:3.65rem;padding:.48rem .55rem;border-radius:.8rem}
+ .top-brand>small:first-child{font-size:.48rem;letter-spacing:.1em}
+ .top-brand strong,.top-right strong{font-size:.94rem}
+ .top-brand .top-brand-signature,.top-right small{font-size:.56rem}
+ .top-mid{gap:.12rem}
+ .top-actions{gap:.12rem}
+ .call{width:42px;height:42px;min-height:42px;border-radius:.8rem}
+ .language-toggle{min-width:34px;min-height:42px;font-size:.62rem}
+ .top-mid .power-badge{font-size:.43rem;letter-spacing:.07em}
+ .hero{padding-block:8.2rem 3.2rem}
+ .hero .wrap{width:min(calc(100% - 2 * var(--pad)),var(--content))}
+ .hero h1{font-size:clamp(3.25rem,12.7vw,5.2rem);line-height:.98}
+ .hero .proof-points{gap:.65rem;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:1.35rem}
+ .hero .proof-point span{font-size:.53rem;letter-spacing:.06em}
+ .hero .proof-point p{font-size:.7rem;line-height:1.45}
+ .commercial{padding:1.25rem}
+ .commercial h2{font-size:clamp(2.65rem,10.2vw,4.2rem)}
+ #nakebusen .service{grid-template-columns:minmax(0,1fr) auto;gap:.5rem .65rem}
+ #nakebusen .service h3{font-size:1.05rem}
+ #nakebusen .service p:not(.service-index){font-size:.87rem}
+ #nakebusen .service>a{font-size:.83rem}
+ .steps{grid-template-columns:1fr}
+ .steps article{padding:.7rem 0}
+ .faq-list{grid-template-columns:1fr}
+}
+@media(max-width:22rem){
+ .top{gap:.18rem}
+ .top .wordmark{padding-inline:.4rem}
+ .top-brand>small:first-child{font-size:.43rem}
+ .top-brand strong,.top-right strong{font-size:.84rem}
+ .top-right small{font-size:.5rem}
+ .top-mid .power-badge{font-size:.38rem}
+ .call{width:38px;height:38px;min-height:38px}
+ .hero .proof-points{gap:.45rem}
+ .hero .proof-point p{font-size:.64rem}
+}
+@media(prefers-reduced-motion:reduce){
+ .wordmark,.call,.hero-quick a{transition:none}
+}
 </style>
 <script type="application/ld+json">
 {
@@ -890,17 +959,17 @@ html{scroll-padding-bottom:6rem}
 <section class="hero" id="home"><div class="wrap">
 <p class="eyebrow hero-signature"><span>NAKEBUSEN · LOCS · ELDORET, KENYA</span></p>
 <h1><span class="hero-line-one" data-sw="Mizizi Mizuri.">Beautiful Roots.</span><br><span data-sw="Huduma ya Loc kwa Uangalifu.">Considered Loc Care.</span></h1>
-<p class="lead" data-sw="Matengenezo, kukaza na ufungaji wa loc Eldoret. Angalia huduma na bei, kisha piga simu au tuma WhatsApp kabla ya safari.">Loc maintenance, reties and installations in Eldoret. See the service scope and prices, then call or WhatsApp before making the trip.</p>
+<p class="lead" data-sw="Matengenezo, kukaza na ufungaji wa loc Eldoret. Angalia huduma na bei, kisha piga simu au tuma WhatsApp kabla ya safari.">Loc maintenance, reties and installations in Eldoret. See the service scope and prices, then call or WhatsApp before you travel.</p>
 
 <div class="hero-actions"><a class="button primary" href="https://wa.me/254719635415?text=Hello%20NAKEBUSEN.%20I%20would%20like%20to%20enquire%20about%20loc%20care." data-sw="Wasiliana WhatsApp ↗">WhatsApp NAKEBUSEN ↗</a><a class="button secondary" href="tel:+254719635415" data-sw="Piga simu">Call NAKEBUSEN</a><a class="button secondary" href="#visit" data-sw="Panga ziara">Plan your visit</a></div>
-<nav class="hero-quick" aria-label="Explore this page" data-sw-aria-label="Chunguza ukurasa"><a href="#nakebusen" data-sw="Huduma na bei">Services &amp; prices</a><a href="#work" data-sw="Jalada la miradi">Project portfolio</a><a href="#support" data-sw="Msaada wa kazi huru">Independent works support</a></nav>
+<nav class="hero-quick" aria-label="Explore this page" data-sw-aria-label="Chunguza ukurasa"><a href="#nakebusen" data-sw="Huduma na bei">Services &amp; prices</a><a href="#work" data-sw="Jalada la miradi">Project portfolio</a><a href="#support" data-sw="Msaada wa kazi huru">Independent works support</a></nav><div class="proof-points" aria-label="Service commitments" data-sw-aria-label="Ahadi za huduma"><div class="proof-point"><span data-sw="ELDORET">ELDORET</span><p data-sw="Huduma za loc, mawasiliano ya moja kwa moja.">Loc care, direct contact.</p></div><div class="proof-point"><span data-sw="WIGO KWANZA">SCOPE FIRST</span><p data-sw="Kubalianeni kabla ya kazi kuanza.">Agree before work begins.</p></div><div class="proof-point"><span data-sw="HAKUNA NYONGEZA BILA IDHINI">NO UNAPPROVED EXTRAS</span><p data-sw="Kazi ya ziada kwa idhini yako pekee.">Extra work only with your approval.</p></div></div>
 
 </div></section>
 <section class="section" id="nakebusen"><div class="wrap"><div class="commercial">
-<p class="eyebrow" data-sw="HUDUMA · WIGO NA BEI">SERVICES · SCOPE &amp; PRICING</p><h2><span data-sw="Huduma yenye wigo ulio wazi">Care, with the scope</span><br><span data-sw="ulioelezwa wazi.">made clear.</span></h2>
-<div class="service" id="service-retouch"><div><p class="service-index" data-sw="01 / LOC ZILIZOKOMAA">01 / ESTABLISHED LOCS</p><h3 data-sw="Matengenezo na Mitindo">Retouch &amp; Styling</h3><p data-sw="Matengenezo na upangaji wa loc zilizokomaa; mwonekano wa mwisho hujadiliwa kabla ya huduma.">A maintenance and finish session for established locs. Agree on the look and scope before work begins.</p></div><span class="price">KES 700</span><a href="https://wa.me/254719635415?text=Hello%20NAKEBUSEN.%20I%20would%20like%20to%20enquire%20about%20Retouch%20%26%20Styling." data-sw="Ulizia Matengenezo na Mitindo ↗">Enquire about Retouch &amp; Styling ↗</a></div>
-<div class="service" id="service-sisterlocs"><div><p class="service-index" data-sw="02 / SISTERLOCKS">02 / SISTERLOCKS</p><h3 data-sw="Kukaza Sisterlocks">Sisterlocs Retie</h3><p data-sw="Matengenezo ya kukaza Sisterlocks zilizokomaa. Ufaafu na wigo wa kazi hujadiliwa kabla ya huduma.">A retightening session for established Sisterlocks. Suitability, technique and scope are agreed before work begins.</p></div><span class="price">KES 1,500</span><a href="https://wa.me/254719635415?text=Hello%20NAKEBUSEN.%20I%20would%20like%20to%20enquire%20about%20Sisterlocs%20Retie." data-sw="Ulizia Kukaza Sisterlocks ↗">Enquire about Sisterlocs Retie ↗</a></div>
-<div class="service" id="service-artificial"><div><p class="service-index" data-sw="03 / UFUNGAJI MPYA">03 / NEW INSTALLATION</p><h3 data-sw="Kufunga Loc Bandia">Artificial Locs Installation</h3><p data-sw="Ufungaji wa loc hadi urefu wa katikati ya mgongo; vifaa vinavyohitajika vimejumuishwa kwenye bei iliyotangazwa.">Artificial loc installation to mid-back length. Required materials are included in the listed price.</p></div><span class="price">KES 3,500</span><a href="https://wa.me/254719635415?text=Hello%20NAKEBUSEN.%20I%20would%20like%20to%20enquire%20about%20Artificial%20Locs%20Installation." data-sw="Ulizia Kufunga Loc Bandia ↗">Enquire about Artificial Locs Installation ↗</a></div>
+<p class="eyebrow" data-sw="HUDUMA · WIGO NA BEI">SERVICES · SCOPE &amp; PRICING</p><h2><span data-sw="Huduma tatu. Bei zilizo wazi.">Three services.</span><br><span data-sw="Bei zilizo wazi.">Clear prices.</span></h2><p class="intro" data-sw="Chagua huduma inayolingana na hali ya loc zako. Wigo, muda na gharama ya mwisho hukubaliwa kabla ya kazi kuanza.">Choose the service that fits your locs. Scope, timing and the final total are agreed before work begins.</p>
+<div class="service" id="service-retouch"><div><p class="service-index" data-sw="01 / LOC ZILIZOKOMAA">01 / ESTABLISHED LOCS</p><h3 data-sw="Matengenezo na Mitindo">Retouch &amp; Styling</h3><p data-sw="Matengenezo na upangaji wa loc zilizokomaa; mwonekano wa mwisho hujadiliwa kabla ya huduma.">Maintenance and styling for established locs. Agree on the finish and scope before work begins.</p></div><span class="price">KES 700</span><a href="https://wa.me/254719635415?text=Hello%20NAKEBUSEN.%20I%20would%20like%20to%20enquire%20about%20Retouch%20%26%20Styling." data-sw="Ulizia Matengenezo na Mitindo ↗">Enquire about Retouch &amp; Styling ↗</a></div>
+<div class="service" id="service-sisterlocs"><div><p class="service-index" data-sw="02 / SISTERLOCKS">02 / SISTERLOCKS</p><h3 data-sw="Kukaza Sisterlocks">Sisterlocs Retie</h3><p data-sw="Matengenezo ya kukaza Sisterlocks zilizokomaa. Ufaafu na wigo wa kazi hujadiliwa kabla ya huduma.">Retightening for established Sisterlocks. Suitability, technique and scope are agreed before work begins.</p></div><span class="price">KES 1,500</span><a href="https://wa.me/254719635415?text=Hello%20NAKEBUSEN.%20I%20would%20like%20to%20enquire%20about%20Sisterlocs%20Retie." data-sw="Ulizia Kukaza Sisterlocks ↗">Enquire about Sisterlocs Retie ↗</a></div>
+<div class="service" id="service-artificial"><div><p class="service-index" data-sw="03 / UFUNGAJI MPYA">03 / NEW INSTALLATION</p><h3 data-sw="Kufunga Loc Bandia">Artificial Locs Installation</h3><p data-sw="Ufungaji wa loc hadi urefu wa katikati ya mgongo; vifaa vinavyohitajika vimejumuishwa kwenye bei iliyotangazwa.">Artificial loc installation to mid-back length, with required materials included. Any extra work needs your approval first.</p></div><span class="price">KES 3,500</span><a href="https://wa.me/254719635415?text=Hello%20NAKEBUSEN.%20I%20would%20like%20to%20enquire%20about%20Artificial%20Locs%20Installation." data-sw="Ulizia Kufunga Loc Bandia ↗">Enquire about Artificial Locs Installation ↗</a></div>
 <p class="fine"><strong data-sw="Nje ya wigo uliotangazwa?">Outside the listed scope?</strong> <span data-sw="Kazi ya ziada na urefu usio wa kawaida hufafanuliwa kando na hufanyika tu kwa idhini yako. Kusuka huombwa kwa mawasiliano binafsi; si sehemu ya orodha ya huduma za umma.">Additional work and non-standard lengths are explained separately and proceed only with your approval. Braiding is available by private enquiry only; it is not part of the public service menu.</span></p>
 <div class="service-process" id="locs">
 <p class="eyebrow" data-sw="PANGA ZIARA">ARRANGE A VISIT</p>
