@@ -57,6 +57,19 @@ Lifecycle and evidence are separate dimensions. A research project may cite veri
 - **Independent Works — voluntary support:** M-PESA Lipa na M-PESA → Buy Goods and Services → Till **3511456**; displayed merchant **FELIX LWOVA**. The owner explicitly reconfirmed merchant, Till and instructions on 21 December 2026 for independent-works support. The supporter enters the amount they intend to contribute and verifies the Till and merchant before authorising. Stop if the displayed merchant differs; never share PIN or one-time password. Support does not buy a NAKEBUSEN service, reserve an appointment or promise a specific deliverable.
 - The public page must keep the support section distinct from NAKEBUSEN service enquiries, prices and appointment confirmation. See [Independent Works — Payments & Support](INDEPENDENT-WORKS-PAYMENTS-AND-SUPPORT-2026-12-21.md).
 
+## Eye-candy copy and editorial control
+
+The active public presentation follows **BEAUTY × TECH × CREATIVE — SHOW, DON'T TELL.** This is a copy-composition standard, not permission to exaggerate.
+
+- NAKEBUSEN copy is tactile, dignified and service-specific; preserve exact service names, prices, scope and booking safeguards.
+- WARENA copy names concrete systems, engineering domains and user-control outcomes; distinguish documented capability from an available engagement.
+- GENJE copy uses rhythm and cultural specificity; distinguish released work, experiments, proposals and research.
+- Replace generic praise with inspectable details, source links, deliverables, process, price or maturity labels.
+- Use concise headlines, one idea per section and CTAs that describe real actions.
+- Never invent metrics, testimonials, credentials, customer outcomes, availability, performance claims, releases or cultural attestations.
+- Keep payment, consent, privacy, safety and commercial boundaries in plain language even when the surrounding copy is expressive.
+- Apply the [FELOH Eye-Candy Copy & Editorial System](FELOH-EYE-CANDY-COPY-DOCTRINE-2026-12-23.md) to all active pages and repository-facing presentation. Preserve dated archives and before-state records unchanged for provenance.
+
 ## Design, privacy and asset publication
 
 - Static, text-first, accessible and mobile-first.
