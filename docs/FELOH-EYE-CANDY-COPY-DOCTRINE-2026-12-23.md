@@ -105,7 +105,11 @@ Use explicit maturity terms: **PROPOSED · RESEARCH · DESIGNED · PROTOTYPED ·
 - Do not let eye-candy conceal important details or create false affordances.
 - The current site remains static HTML/CSS, text-first and without decorative imagery, remote fonts, tracking or unnecessary runtime dependencies.
 
-## 7. Repository-wide application
+## 7. Page-by-page application
+
+The companion [Page-by-Page Editorial & Conversion Blueprint](FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md) specifies the page hierarchy, approved section roles, metadata, service conversion, project case-study format, repository directory, support boundary, contact routes and release acceptance gates. Apply the two documents together: this doctrine defines the editorial rules; the blueprint defines how they map to the actual site.
+
+## 8. Repository-wide application
 
 This standard governs active public surfaces: index.html, title/description/social metadata, navigation, section headings, service and capability copy, project summaries, contact and support language, footer, root README, documentation index, contributor instructions, current architecture/copy/design documents, repository descriptions and future changelog entries.
 
@@ -113,7 +117,7 @@ Historical research, archived drafts, dated before-state records and superseded 
 
 Specialist repositories remain authoritative for their own facts. Synchronise only approved summaries and links; do not overwrite operational source records from this presentation repository.
 
-## 8. Acceptance test
+## 9. Acceptance test
 
 A public-facing text block passes when:
 1. It has one clear job.
