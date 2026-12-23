@@ -1,7 +1,7 @@
 # NAKEBUSEN — Visual & Editorial Brand Manual
 
 **Version:** 1.1 · 12 December 2026  
-**Status:** Current design system  
+**Status:** Current NAKEBUSEN identity and design reference; read with the repository-wide editorial blueprint  
 **Scope:** NAKEBUSEN public loc-care identity and static website.
 
 ## 1. Brand lockup
@@ -12,7 +12,7 @@
 
 The first two lines define the commercial identity. The third is a restrained infrastructure attribution. WARENA is a distinct engineering and infrastructure practice, not a second NAKEBUSEN service category or checkout.
 
-The wider expression **GRACE · GRIT · GLORY** may appear in founder/portfolio context after the customer journey. **Beautiful Roots. Sovereign Systems.** is a wider ecosystem expression, not the NAKEBUSEN loc-care headline.
+The wider expression **GRACE · GRIT · GLORY** anchors the public top-bar identity and the distinct practices. The NAKEBUSEN customer journey remains the first conversion path; the founder portfolio and wider FELOH discovery follow it. **Beautiful Roots. Sovereign Systems.** is a wider ecosystem expression, not the NAKEBUSEN loc-care headline.
 
 ## 2. Colour tokens
 
