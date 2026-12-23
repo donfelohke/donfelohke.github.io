@@ -764,6 +764,40 @@ html{scroll-padding-bottom:6rem}
  .action-dock>a.dock-wa{width:46px;min-width:46px;min-height:46px}
 }
 
+
+/* Final responsive polish: the hero has no side panel, so give its content the full measure. */
+.hero .wrap{
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  width:min(calc(100% - 2 * var(--pad)),64rem);
+  margin-inline:auto;
+  row-gap:0;
+}
+.hero-signature,.hero h1,.hero .lead,.hero-actions,.hero-quick{grid-column:1;min-width:0}
+.hero h1{max-width:12ch}
+.hero .lead{max-width:47rem}
+.hero-actions{align-items:center}
+.hero-quick{margin-top:.65rem}
+@media(min-width:48rem){
+  .hero{padding-top:clamp(9rem,15vw,12rem)}
+  .hero-actions .button{min-width:10.5rem}
+}
+@media(max-width:47.99rem){
+  .hero .wrap{width:min(calc(100% - 2 * var(--pad)),64rem)}
+  .hero h1{font-size:clamp(3.1rem,11.5vw,5.8rem)}
+  .hero-actions{display:grid;grid-template-columns:1fr 1fr;gap:.55rem}
+  .hero-actions .button{width:100%;min-width:0;padding-inline:.7rem}
+  .hero-actions .button.primary{grid-column:1/-1}
+  .hero-quick{gap:.1rem .8rem}
+}
+@media(max-width:23rem){
+  .hero-actions{grid-template-columns:1fr}
+  .hero-actions .button.primary{grid-column:auto}
+  .top .top-brand .top-brand-signature{display:none}
+  .top .top-identity small{font-size:.54rem}
+  .action-dock .dock-links a{padding-inline:.28rem;font-size:.67rem}
+}
+
 </style>
 <script type="application/ld+json">
 {
