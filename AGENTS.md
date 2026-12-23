@@ -60,3 +60,8 @@
 - Source tests are not live-browser QA; a merge is not proof of deployment.
 - Use a feature branch and pull request for substantive changes; do not force-push main or bypass branch protection.
 - Do not merge or deploy without relevant review and explicit authorisation.
+
+
+## Cross-repository editorial authority
+- Apply the [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) together with the page-by-page blueprint in this repository.
+- Specialist repositories remain authoritative for service, engineering, research, creative and asset facts. Do not substitute presentation copy for source evidence.
