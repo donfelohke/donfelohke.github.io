@@ -1,3 +1,11 @@
+## 2026-12-23 — Page-by-page editorial blueprint and coordinated copy pass
+
+- Add a page-by-page specification for the homepage, metadata, navigation, NAKEBUSEN customer journey, portfolio, WARENA, GENJE, GitHub directory, support, contact and footer.
+- Define the hierarchy as NAKEBUSEN conversion first, FELOH portfolio discovery second, with explicit proof and maturity requirements.
+- Align project captions to research, proposed and not-released maturity labels; split WARENA and GENJE contact routes.
+- Align metadata and current repository guidance to the section-level blueprint.
+- Keep manual QA, CI, merge and live deployment as separate release gates.
+
 ## 2026-12-23 — FELOH Eye-Candy Copy & Editorial System
 
 - Establish **BEAUTY × TECH × CREATIVE — SHOW, DON'T TELL** as the repository-wide editorial standard.
