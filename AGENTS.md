@@ -37,7 +37,7 @@
 - Separate service consent, photography consent, publication consent, research consent and follow-up consent.
 
 ## Eye-candy copy and public presentation
-- Apply docs/FELOH-EYE-CANDY-COPY-DOCTRINE-2026-12-23.md to every active public-facing page, README, metadata field, navigation label, CTA, project summary and documentation index.
+- Apply docs/FELOH-EYE-CANDY-COPY-DOCTRINE-2026-12-23.md and docs/FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md to every active public-facing page, README, metadata field, navigation label, CTA, project summary and documentation index.
 - Governing idea: **BEAUTY × TECH × CREATIVE — SHOW, DON'T TELL.** Compose copy as part of the interface: concise, distinctive, concrete and evidence-led.
 - Keep GRACE / NAKEBUSEN tactile and service-specific; GRIT / WARENA technically precise and capability-led; GLORY / GENJE rhythmic, culturally grounded and creatively specific.
 - Replace unsupported adjectives with verifiable details. Never invent testimonials, metrics, credentials, performance, availability, releases, outcomes or cultural claims.
