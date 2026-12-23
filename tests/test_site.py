@@ -112,5 +112,20 @@ class SiteTests(unittest.TestCase):
         workflow = (ROOT / ".github" / "workflows" / "pages.yml").read_text(encoding="utf-8")
         self.assertIn("cp index.html _site/index.html", workflow)
 
+    def test_page_by_page_editorial_blueprint(self):
+        blueprint = ROOT / "docs" / "FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md"
+        self.assertTrue(blueprint.is_file())
+        blueprint_text = blueprint.read_text(encoding="utf-8")
+        self.assertIn("NAKEBUSEN conversion first", blueprint_text)
+        self.assertIn("Portfolio integrity", blueprint_text)
+        self.assertIn("Independent Works", blueprint_text)
+        self.assertIn("NAKEBUSEN | Loc Care in Eldoret", HTML)
+        self.assertIn("RESEARCH · SYNTHESIS IN PROGRESS", HTML)
+        self.assertIn("RESEARCH · ARCHITECTURE STUDY", HTML)
+        self.assertIn("PROPOSED · VALIDATION PROTOCOL", HTML)
+        self.assertIn("IKAI · RESEARCH PLAN · NOT RELEASED", HTML)
+        self.assertIn("Discuss WARENA", HTML)
+        self.assertIn("Discuss GENJE", HTML)
+
 if __name__ == "__main__":
     unittest.main()
