@@ -42,7 +42,7 @@ The homepage serves two parallel journeys:
 
 The NAKEBUSEN customer route remains immediately discoverable. The editorial path must not become a barrier to loc-care conversion.
 
-Editorial standard: **BEAUTY × TECH × CREATIVE — SHOW, DON'T TELL.** Copy is composed as part of the interface: concise, sensory where truthful, technically precise and evidence-led. Read the [FELOH Eye-Candy Copy & Editorial System](docs/FELOH-EYE-CANDY-COPY-DOCTRINE-2026-12-23.md).
+Editorial standard: **BEAUTY × TECH × CREATIVE — SHOW, DON'T TELL.** Copy is composed as part of the interface: concise, sensory where truthful, technically precise and evidence-led. Read the [FELOH Eye-Candy Copy & Editorial System](docs/FELOH-EYE-CANDY-COPY-DOCTRINE-2026-12-23.md) and its [page-by-page editorial and conversion blueprint](docs/FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md).
 
 Distinguish personal opinion, research findings, established practice positions, proposals, implementation evidence and unknowns. Do not present research as a released product or a repository as proof of deployment. Specialist repositories remain authoritative for their own work.
 
