@@ -64,6 +64,9 @@ Cultural and linguistic claims must be attributed to the current source register
 
 ## 7. Copy and service presentation
 
+Apply the repository-wide **BEAUTY × TECH × CREATIVE — SHOW, DON'T TELL** doctrine without diluting NAKEBUSEN’s commercial clarity. Use short editorial headlines, tactile but truthful service language and action-specific microcopy. Replace generic “luxury”, “best” or “high quality” claims with actual service scope, price, materials and process. Do not invent outcomes, testimonials, credentials or urgency. See [FELOH Eye-Candy Copy & Editorial System](FELOH-EYE-CANDY-COPY-DOCTRINE-2026-12-23.md).
+
+
 Use exact service names and fixed prices:
 - Retouch & Styling — KES 700.
 - Sisterlocs Retie — KES 1,500.
