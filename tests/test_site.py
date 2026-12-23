@@ -49,7 +49,8 @@ class SiteTests(unittest.TestCase):
         positions = [HTML.index('id="' + anchor + '"') for anchor in order]
         self.assertEqual(positions, sorted(positions))
         for phrase in ("Beautiful Roots.", "Considered Loc Care.",
-                       "Enquire on WhatsApp", "View services &amp; prices",
+                       "Enquire on WhatsApp", "Call NAKEBUSEN", "Plan your visit", "Services &amp; prices",
+                       "Project portfolio", "Independent works support",
                        "An enquiry does not confirm an appointment.",
                        "Your appointment is confirmed directly by NAKEBUSEN.",
                        "proceed only with your approval"):
@@ -74,7 +75,10 @@ class SiteTests(unittest.TestCase):
             self.assertIn("#" + anchor, self.page.hrefs)
         self.assertIn('class="action-dock"', HTML)
         self.assertIn('class="dock-wa"', HTML)
-        self.assertIn('class="portfolio-disclosure"', HTML)
+        self.assertIn('class="portfolio-disclosure" open', HTML)
+        self.assertIn('<details class="support-panel">', HTML)
+        self.assertIn("3511456", HTML)
+        self.assertIn("FELIX LWOVA", HTML)
         self.assertIn("not loc-care client examples", HTML)
         self.assertIn("No device qualification or deployment is claimed", HTML)
         self.assertIn("Not a released product", HTML)
