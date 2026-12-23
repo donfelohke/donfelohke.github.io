@@ -42,7 +42,7 @@ The homepage serves two parallel journeys:
 
 The NAKEBUSEN customer route remains immediately discoverable. The editorial path must not become a barrier to loc-care conversion.
 
-Editorial principle: **Speak with conviction. Demonstrate with evidence. Build with purpose.**
+Editorial standard: **BEAUTY × TECH × CREATIVE — SHOW, DON'T TELL.** Copy is composed as part of the interface: concise, sensory where truthful, technically precise and evidence-led. Read the [FELOH Eye-Candy Copy & Editorial System](docs/FELOH-EYE-CANDY-COPY-DOCTRINE-2026-12-23.md).
 
 Distinguish personal opinion, research findings, established practice positions, proposals, implementation evidence and unknowns. Do not present research as a released product or a repository as proof of deployment. Specialist repositories remain authoritative for their own work.
 
@@ -128,4 +128,4 @@ Substantive changes use a feature branch and pull request. Do not bypass protect
 
 ## Public presentation alignment
 
-The [public page](https://donfelohke.github.io/) leads with NAKEBUSEN loc-care conversion in Eldoret and provides a secondary, source-linked F3L0H portfolio. The editorial direction is beauty editorial × technical minimalism: expressive serif headings, readable interface sans and monospace project metadata. Show work rather than unsupported claims; use authentic imagery only with channel-specific approval. The website is a presentation surface, not the authority for specialist records. Grace = NAKEBUSEN; Grit = WARENA; Glory = GENJE. Only NAKEBUSEN transacts. WARENA enables; GENJE expresses; IKAI researches; Gallery governs assets; the corpus governs shared records. Distinguish live work, prototypes and research; verify source links and status before publication. See the [public page source](https://github.com/donfelohke/donfelohke.github.io) and [corpus](https://github.com/donfelohke/feloh-corpus).
+The [public page](https://donfelohke.github.io/) leads with NAKEBUSEN loc-care conversion in Eldoret and provides a source-linked F3L0H portfolio. The editorial direction is **Beauty × Tech × Creative**: concise display typography, tactile but truthful language, precise technical vocabulary and evidence-led project captions. Show the service scope, source record and actual maturity rather than unsupported claims. The website is a presentation surface, not the authority for specialist records. The [Eye-Candy Copy & Editorial System](docs/FELOH-EYE-CANDY-COPY-DOCTRINE-2026-12-23.md) governs all active public-facing copy. Grace = NAKEBUSEN; Grit = WARENA; Glory = GENJE. Only NAKEBUSEN transacts. WARENA enables; GENJE expresses; IKAI researches; Gallery governs assets; the corpus governs shared records. Distinguish live work, prototypes and research; verify source links and status before publication. See the [public page source](https://github.com/donfelohke/donfelohke.github.io) and [corpus](https://github.com/donfelohke/feloh-corpus).
