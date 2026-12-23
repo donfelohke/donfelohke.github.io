@@ -95,6 +95,19 @@ class SiteTests(unittest.TestCase):
         self.assertIn('prefers-reduced-motion', HTML)
         self.assertIn('safe-area-inset-bottom', HTML)
 
+
+    def test_eye_candy_copy_system(self):
+        for phrase in ("Retouch. Retie. Install.", "Three distinct services.",
+                       "Work. Evidence. Records.", "Systems with purpose.",
+                       "Sound. Movement. Live code.", "Open the source.",
+                       "Keep independent work moving.",
+                       "BEAUTY × TECH × CREATIVE"):
+            source = HTML + (ROOT / "docs" / "FELOH-EYE-CANDY-COPY-DOCTRINE-2026-12-23.md").read_text(encoding="utf-8")
+            self.assertIn(phrase, source)
+        self.assertIn("NAKEBUSEN | Beautiful Roots. Loc Care in Eldoret, Kenya", HTML)
+        self.assertNotIn("99.4%", HTML)
+        self.assertNotIn("4,200+", HTML)
+
     def test_pages_build(self):
         workflow = (ROOT / ".github" / "workflows" / "pages.yml").read_text(encoding="utf-8")
         self.assertIn("cp index.html _site/index.html", workflow)
