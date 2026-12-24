@@ -7,7 +7,7 @@
 
 ## 1. Strategic decision
 
-**Cross-repository authority:** apply the [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) alongside this site-specific implementation blueprint.
+**Cross-repository authority:** apply the [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) alongside this site-specific implementation blueprint. The proposed [Designcopy, Techcopy, Webcopy & Adcopy Playbook](https://github.com/donfelohke/feloh-corpus/pull/221) adds shared production guidance; review pending.
 
 The site has two connected jobs, in priority order:
 
