@@ -93,4 +93,4 @@ The verified @donfelohke portfolio contains **eight owned repositories**. The tw
 
 ## Portfolio research reconciliation · 24 December 2026
 
-- [FELOH Portfolio — Research and Documentation Reconciliation](https://github.com/donfelohke/feloh-corpus/pull/216) — shared evidence update, eight-repository authority map, current PR inventory and dependency-ordered integration gates. Use this register as the shared source for cross-project research status and evidence maturity. Public copy must continue to rely on approved specialist records; do not turn research proposals into public service or product claims.
+- [FELOH Portfolio — Research and Documentation Reconciliation](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PORTFOLIO-RESEARCH-AND-DOCUMENTATION-RECONCILIATION-2026-12-24.md) — shared evidence update, eight-repository authority map, current PR inventory and dependency-ordered integration gates. Use this register as the shared source for cross-project research status and evidence maturity. Public copy must continue to rely on approved specialist records; do not turn research proposals into public service or product claims.
