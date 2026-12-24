@@ -167,7 +167,7 @@ Each project entry must contain:
 
 **WARENA headline:** Systems that stay yours.
 
-Describe actual domains: Linux systems administration, networks, servers and infrastructure, websites and applications, business automation, backup and recovery. Libre-first and local-first are operating principles, not blanket performance guarantees. Engagement scope and feasibility are agreed directly. Distinguish capability from current availability or a priced engagement.
+Describe actual domains: Linux systems administration, networks, servers and infrastructure, websites and applications, business automation, backup and recovery. Libre-first and local-first are operating principles, not blanket performance guarantees. Engagement scope and feasibility are agreed directly. Distinguish capability from current availability or a priced engagement.\n\n**Current source-linked evidence routes:** [Movement + Compute research atlas](https://github.com/donfelohke/WARENA/blob/main/docs/research/MOVEMENT-AND-COMPUTE-FOUNDATIONS-RESEARCH-ATLAS-2026-12-24.md) is a consolidated research baseline / proposed programme, not an implemented product. [KineKit workbench architecture](https://github.com/donfelohke/WARENA/blob/main/docs/research/WARENA-KINEKIT-TOOLKIT-AND-WORKBENCH-ARCHITECTURE-2026-12-24.md) is a working-title proposal; no implementation or name clearance is claimed.\n\nFor GENJE, link the [Free Culture, Live Coding & Performance Practice record](https://github.com/donfelohke/Genje/blob/main/docs/GENJE-FREE-CULTURE-AND-LIVE-CODING-PRACTICE-2026-12-24.md) as a practice/provenance record, not proof of a released performance or product.
 
 **GENJE headline:** Sound. Movement. Live code.
 
