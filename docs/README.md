@@ -2,6 +2,18 @@
 
 This index routes contributors to the current public-platform architecture, approved commercial facts, editorial controls, implementation and release checks. It is a navigation layer, not a second source of truth.
 
+## Selected research and systems programmes · 24 December 2026
+
+- [FELOH Master Systems & Research Synthesis](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-MASTER-SYSTEMS-AND-RESEARCH-SYNTHESIS-2026-12-24.md) — cross-project research architecture and maturity boundaries.
+- [Movement + Compute Research Atlas](https://github.com/donfelohke/WARENA/blob/main/docs/research/MOVEMENT-AND-COMPUTE-FOUNDATIONS-RESEARCH-ATLAS-2026-12-24.md) — movement notation, data, computational movement and African Movement Computing.
+- [KineKit Workbench Architecture](https://github.com/donfelohke/WARENA/blob/main/docs/research/WARENA-KINEKIT-TOOLKIT-AND-WORKBENCH-ARCHITECTURE-2026-12-24.md) — proposed local-first workbench; no implementation claimed.
+- [Kinetography Lab Research Programme](https://github.com/donfelohke/Genje/blob/main/docs/KINETOGRAPHY-LAB-RESEARCH-PROGRAMME-2026-12-24.md) — notation, practitioner research, annotation tools, Movement IR and market-validation methodology.
+- [WARENA African Digital Sovereignty Programme](https://github.com/donfelohke/WARENA/pull/106) — GNUnet/GNS, GNU Taler, African payment infrastructure and Kenya regulatory research; research only.
+- [WARENA XR and OpenXR evidence](https://github.com/donfelohke/WARENA/pull/107) — OpenXR 1.1.65, Monado and NVIDIA OVXR distinctions; no device qualification claimed.
+- [FELOH Free Software, Free Culture and Libre Infrastructure Programme](https://github.com/donfelohke/feloh-corpus/pull/207) — software freedom, cultural rights, GNU engineering and collaborative infrastructure; proposed charter, not adopted policy.
+
+These are research and proposal records, not public service offers or claims of released products. Specialist repositories remain authoritative.
+
 ## Cross-repository editorial authority · 23 December 2026
 
 - [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) — shared FELOH voice, evidence, maturity, accessibility and publication rules.
