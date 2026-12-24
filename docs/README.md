@@ -89,3 +89,8 @@ The verified @donfelohke portfolio contains **eight owned repositories**. The tw
 
 - [Public Website Design Research & Implementation Record](PORTFOLIO-DESIGN-RESEARCH-AND-IMPLEMENTATION-2026-12-21.md) — design research, art direction, applied decisions and evidence boundaries.
 - [FELOH Portfolio System & Public Presentation](https://github.com/donfelohke/donfelohke/blob/main/docs/PORTFOLIO-SYSTEM-AND-PUBLIC-PRESENTATION-2026-12-21.md) — canonical practice architecture, repository ownership map, maturity vocabulary and cross-project presentation rules.
+
+
+## Portfolio research reconciliation · 24 December 2026
+
+- [FELOH Portfolio — Research and Documentation Reconciliation](https://github.com/donfelohke/feloh-corpus/pull/216) — shared evidence update, eight-repository authority map, current PR inventory and dependency-ordered integration gates. Use this register as the shared source for cross-project research status and evidence maturity. Public copy must continue to rely on approved specialist records; do not turn research proposals into public service or product claims.
