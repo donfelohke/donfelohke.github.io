@@ -120,7 +120,7 @@ The public location line may remain **Beside King's Square · Kisumu Road · Eld
 - Owner reconfirmed that M-PESA Buy Goods Till **3511456** is active and displays merchant name **FELIX LWOVA**.
 - Approved the details for publication as a manual NAKEBUSEN service-payment method only, after service and total amount are agreed.
 - Historical PF-033 remains superseded and must not be reused; PF-045 records the current owner-confirmed details.
-- Voluntary support remains separate. No payment API, STK push, checkout, booking automation or payment-success verification is introduced.
+- Independent-work correspondence is non-financial; no separate donation or payment route is authorised or published. No payment API, STK push, checkout, booking automation or payment-success verification is introduced.
 
 
 ### 19 December 2026 — redesign reconciliation
