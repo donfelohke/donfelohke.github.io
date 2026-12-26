@@ -15,7 +15,7 @@ The page is a NAKEBUSEN-first commercial entry, not a generic FELOH portal. A fi
 - Keep the three fixed prices aligned with the NAKEBUSEN source catalogue: Retouch & Styling KES 700; Sisterlocs Retie KES 1,500; Artificial Locs Installation KES 3,500.
 - Describe Artificial Locs Installation as mid-back length with required materials included.
 - Do not imply wash, detox, repair, extra length/count, product, method or duration unless confirmed in the controlling catalogue.
-- Braiding and nail care are private/on-demand enquiries, not public headline offers.
+- NAKEBUSEN does not offer braiding. Nail care is not a public headline offer or published price.
 - State clearly that an enquiry is not a confirmed booking.
 - Do not publish an unverified M-PESA identifier or imply automated booking/payment verification.
 - Maintain English/Kiswahili parity; do not publish unreviewed machine translations.

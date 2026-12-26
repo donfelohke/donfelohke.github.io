@@ -26,7 +26,7 @@ Header → Hero → Choose path → Locs → Digital → About → Connect → F
 - No “best / guaranteed / number one” without evidence  
 - Enquiry ≠ booking  
 - IKAI = WIP  
-- Braiding is on-demand only; do not advertise it as a standard front-page service.  
+- NAKEBUSEN does not offer braiding; do not include it in service descriptions, enquiries or public copy.  
 
 ## Visual tokens
 

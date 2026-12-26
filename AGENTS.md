@@ -17,7 +17,7 @@
 - Public NAKEBUSEN offer: Retouch & Styling — KES 700 fixed; Sisterlocs Retie — KES 1,500 fixed; Artificial Locs Installation — KES 3,500 fixed.
 - Artificial Locs Installation is mid-back length with required materials included.
 - Do not claim wash, detox, repair, extra length/count, method or duration unless the controlling service catalogue confirms it.
-- Braiding and nail care are private/on-demand enquiries, not public headline offers or public prices.
+- NAKEBUSEN does not offer braiding. Nail care remains a private/on-demand enquiry, not a public headline offer or published price.
 - An enquiry is not a booking. A person confirms suitability, scope, availability and appointment details.
 - Owner-confirmed NAKEBUSEN service payment: M-PESA Buy Goods Till 3511456, merchant name FELIX LWOVA. Publish only these details; re-verify future changes. Payment is manual after service/amount agreement. No booking automation, checkout, STK push or payment-success claim.
 - Lodwar/Kanamkemer is cultural and business provenance; Eldoret is the sole current operating base.

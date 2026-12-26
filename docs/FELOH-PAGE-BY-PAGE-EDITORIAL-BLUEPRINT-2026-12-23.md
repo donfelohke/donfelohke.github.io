@@ -115,7 +115,7 @@ The current three proof points (Eldoret, scope first, no unapproved extras) are 
 | Sisterlocs Retie | KES 1,500 | Retie maintenance for an established Sisterlocs installation; suitability and scope are agreed first. |
 | Artificial Locs Installation | KES 3,500 | Mid-back installation; required materials included. Any extra work requires prior explanation and approval. |
 
-**Rules:** Prices remain fixed for the listed scope. Do not write “from”, “starting at”, “+”, or “kuanzia”. Do not invent duration, wash, detox, repair, product, method, loc count or other inclusions. Braiding remains private/on-demand enquiry only; nails and unrelated extras do not become headline services.
+**Rules:** Prices remain fixed for the listed scope. Do not write “from”, “starting at”, “+”, or “kuanzia”. Do not invent duration, wash, detox, repair, product, method, loc count or other inclusions. NAKEBUSEN does not offer braiding. Nail care and unrelated extras do not become headline services or published prices.
 
 **Journey:** Tell us → Discuss suitability, scope, timing and total → NAKEBUSEN confirms directly. State plainly: an enquiry is not a booking. Payment instructions for NAKEBUSEN services are provided only after the service, scope and total are agreed; payment alone does not reserve an appointment.
 

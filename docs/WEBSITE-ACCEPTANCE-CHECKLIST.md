@@ -21,7 +21,7 @@
 - [ ] Artificial Locs is described as mid-back length with materials included.
 - [ ] No plus signs, “from”, “starting at” or “kuanzia”.
 - [ ] No unconfirmed wash, detox, repair, extra length/count, method or duration.
-- [ ] Braiding and nail care are private/on-demand, not public headline offers.
+- [ ] NAKEBUSEN is not described as offering braiding; nail care remains outside public headline offers and published prices.
 - [ ] No DIGITAL service family or second checkout.
 
 ## 3. Customer journey and trust

@@ -54,7 +54,7 @@ All prices are published prices in Kenyan shillings.
 | Sisterlocs Retie | KES 1,500 fixed |
 | Artificial Locs Installation | KES 3,500 fixed |
 
-Final cost depends on service scope, loc condition and materials. Braiding is available on demand only and is not a standard front-page service. No shaving. Do not promise unverified home visits or appointment availability. An enquiry is not a confirmed booking.
+Final cost depends on service scope, loc condition and materials. NAKEBUSEN does not offer braiding. No shaving. Do not promise unverified home visits or appointment availability. An enquiry is not a confirmed booking.
 
 Primary enquiry: WhatsApp. Secondary: telephone.
 

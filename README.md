@@ -69,7 +69,7 @@ Repository presence does not imply release maturity. See the [current repository
 - Retouch & Styling — **KES 700 fixed**.
 - Sisterlocs Retie — **KES 1,500 fixed**.
 - Artificial Locs Installation — **KES 3,500 fixed**; finished mid-back length with required materials included.
-- Braiding is available on demand; it is not a headline public offer. Nails and other extras are not public headline offers or public prices.
+- NAKEBUSEN does not offer braiding. Nail care and other extras are not public headline offers or published prices.
 - Eldoret Town, Uasin Gishu County, Kenya is the sole current operating base. Lodwar/Kanamkemer is provenance, not a second branch.
 - Directional reference: Beside King's Square · Kisumu Road. The exact shop entrance is not independently verified.
 - Call / WhatsApp: **+254 719 635 415**.
