@@ -26,7 +26,7 @@ The verified @donfelohke portfolio contains **eight owned repositories**. The tw
 ## Editorial system
 
 - [FELOH Eye-Candy Copy & Editorial System](FELOH-EYE-CANDY-COPY-DOCTRINE-2026-12-23.md) — active repository-wide standard for Beauty × Tech × Creative, Show Don't Tell, microcopy, proof discipline and historical-document boundaries.
-- [Proposed Designcopy, Techcopy, Webcopy & Adcopy Playbook](https://github.com/donfelohke/feloh-corpus/pull/221) — shared rules for functional eyecandy, evidence-led technical communication, web journeys and campaign copy; review pending.
+- [Proposed Designcopy, Techcopy, Webcopy & Adcopy Playbook](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-DESIGNCOPY-TECHCOPY-WEBCOPY-ADCOPY-PLAYBOOK-2026-12-24.md) — shared rules for functional eyecandy, evidence-led technical communication, web journeys and campaign copy; proposed; non-binding until separately ratified.
 - [FELOH Page-by-Page Editorial & Conversion Blueprint](FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md) — section-level copy architecture, conversion hierarchy, project proof requirements and acceptance gates.
 
 ## Current public-platform authority
