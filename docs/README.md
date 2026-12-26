@@ -8,7 +8,8 @@ This index routes contributors to the current public-platform architecture, appr
 - [Movement + Compute Research Atlas](https://github.com/donfelohke/WARENA/blob/main/docs/research/MOVEMENT-AND-COMPUTE-FOUNDATIONS-RESEARCH-ATLAS-2026-12-24.md) — movement notation, data, computational movement and African Movement Computing.
 - [KineKit Workbench Architecture](https://github.com/donfelohke/WARENA/blob/main/docs/research/WARENA-KINEKIT-TOOLKIT-AND-WORKBENCH-ARCHITECTURE-2026-12-24.md) — proposed local-first workbench; no implementation claimed.
 - [Kinetography Lab Research Programme](https://github.com/donfelohke/Genje/blob/main/docs/KINETOGRAPHY-LAB-RESEARCH-PROGRAMME-2026-12-24.md) — notation, practitioner research, annotation tools, Movement IR and market-validation methodology.
-- [WARENA African Digital Sovereignty Programme](https://github.com/donfelohke/WARENA/pull/106) — GNUnet/GNS, GNU Taler, African payment infrastructure and Kenya regulatory research; research only.
+- [WARENA African Digital Sovereignty Research](https://github.com/donfelohke/WARENA/blob/main/docs/research/WARENA-AFRICAN-DIGITAL-SOVEREIGNTY-GNUNET-TALER-AND-ALTERNATIVES-2026-12-24.md) — GNUnet/GNS, GNU Taler, African payment infrastructure and Kenya regulatory research; research only.
+- [IKAI Compute Mirror — Master Research Dossier](https://github.com/donfelohke/Ikai/blob/main/docs/IKAI-COMPUTE-MIRROR-MASTER-RESEARCH-2026-12-26.md) — passive-first CLASSIC / ± DIGITAL / LIGHT OUT doctrine and three optical-output architectures; research only, no prototype claimed.
 - [WARENA XR and OpenXR evidence](https://github.com/donfelohke/WARENA/blob/main/docs/research/WARENA-OPENXR-OVXR-EVIDENCE-UPDATE-2026-12-24.md) — OpenXR 1.1.65, Monado and NVIDIA OVXR distinctions; no device qualification claimed.
 - [FELOH Free Software, Free Culture and Libre Infrastructure Programme](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-FREE-SOFTWARE-FREE-CULTURE-AND-LIBRE-INFRASTRUCTURE-RESEARCH-PROGRAMME-2026-12-24.md) — software freedom, cultural rights, GNU engineering and collaborative infrastructure; proposed charter, not adopted policy.
 
@@ -47,6 +48,7 @@ The verified @donfelohke portfolio contains **eight owned repositories**. The tw
 
 - [Public Facts Register](PUBLIC-FACTS-REGISTER.md) — approved public claims and evidence classes.
 - [Service Catalogue](SERVICE-CATALOG.md) — three current loc-care services, fixed prices, scope and enquiry/booking boundaries.
+- [Canonical Payments & Support](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/payments-and-support.md) — owner-approved Buy Goods destination, verification, voluntary-support separation and privacy safeguards.
 - [Website Copy](WEBCOPY.md) — NAKEBUSEN commercial copy and bilingual source text; not the global FELOH site identity.
 - [Brand Canon](BRAND-CANON.md) — NAKEBUSEN identity and commercial boundaries.
 - [Brand Manual](BRAND-MANUAL.md) — NAKEBUSEN visual standards.
