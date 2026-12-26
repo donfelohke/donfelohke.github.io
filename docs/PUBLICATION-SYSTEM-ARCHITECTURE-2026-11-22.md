@@ -39,7 +39,7 @@ Location: **Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu C
 
 Braiding is available on demand only and is not a standard front-page service. No shaving; the founder does not cut clients' natural hair. Booking boundary: “An enquiry does not confirm a booking. Availability and final terms are agreed directly.”
 
-**Superseding payment clarification — 21 December 2026:** M-PESA Buy Goods Till **3511456**, with merchant display name **FELIX LWOVA**, is the owner-confirmed route for **voluntary support for independent works only**. It must not be described as a NAKEBUSEN service-payment route. Independent support is separate from service purchases and appointments. NAKEBUSEN service payments are agreed directly with the business after service scope and total are confirmed; do not publish or infer a service Till from the independent-works support record. No API, STK push, automated verification, checkout or payment-success state. See [Independent Works — Payments & Support](INDEPENDENT-WORKS-PAYMENTS-AND-SUPPORT-2026-12-21.md).
+**Current correction — 27 December 2026:** The independent-works payment route described in the earlier 21 December note is withdrawn. **ONLY NAKEBUSEN TRANSACTS commercially.** The public portfolio permits non-financial correspondence and source inspection only; commercial service enquiries and payments remain within NAKEBUSEN's official customer journey. No independent-work donation or payment instruction is published. See the [redacted supersession record](INDEPENDENT-WORKS-PAYMENTS-AND-SUPPORT-2026-12-21.md).
 
 ## 2. DIGITAL — WARENA capability
 

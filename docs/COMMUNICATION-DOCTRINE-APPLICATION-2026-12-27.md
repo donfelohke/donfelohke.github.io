@@ -12,7 +12,7 @@ The public platform serves two journeys: direct NAKEBUSEN loc-care enquiries in 
 
 ## Local application
 
-Designcopy: hierarchy, typography and concise text are the interface. Preserve the static, text-first site: no images, fabricated gallery, remote fonts, CDN, tracking, analytics, frameworks or autoplay. Techcopy links capability claims to specialist evidence. Webcopy and Adcopy describe actual offers; NAKEBUSEN alone transacts, while independent-work support remains separate. Microcopy distinguishes enquiry, agreed scope, appointment confirmation and payment receipt. Research communication labels research, proposal, prototype, tested implementation and deployment accurately.
+Designcopy: hierarchy, typography and concise text are the interface. Preserve the static, text-first site: no images, fabricated gallery, remote fonts, CDN, tracking, analytics, frameworks or autoplay. Techcopy links capability claims to specialist evidence. Webcopy and Adcopy describe actual offers; NAKEBUSEN alone transacts; independent-work correspondence is non-financial. Microcopy distinguishes enquiry, agreed scope, appointment confirmation and payment receipt. Research communication labels research, proposal, prototype, tested implementation and deployment accurately.
 
 ## Evidence, review and acceptance
 

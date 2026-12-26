@@ -17,9 +17,9 @@ The public website is the primary public front door for the FELOH ecosystem. It 
 - **FELOH Corpus:** shared identity, governance, evidence and provenance.
 - **IKAI:** reflective-computing research / work in progress; not a released product.
 - **Gallery:** asset rights, consent, provenance and publication governance.
-- **ONLY NAKEBUSEN TRANSACTS commercially.** Voluntary support for independent works is a separate contribution route, not a service sale or booking.
+- **ONLY NAKEBUSEN TRANSACTS commercially.** Independent-work correspondence is non-financial; no separate payment or contribution route exists.
 - WARENA powers digital foundations across FELOH, improving NAKEBUSEN experiences and enabling FELOH research and creative expression.
-- Independent Works support uses the owner-confirmed M-PESA Buy Goods Till 3511456, displayed merchant FELIX LWOVA. It is not a NAKEBUSEN service-payment instruction.
+- Independent-work collaboration uses email and source links only; it does not accept or solicit money.
 
 ## Page architecture
 
@@ -32,7 +32,7 @@ The public website is the primary public front door for the FELOH ecosystem. It 
 7. FELOH Corpus, IKAI and Gallery supporting ecosystem.
 8. Audience/contextual participation routes.
 9. NAKEBUSEN commercial module: service catalogue, customer journey, FAQ, service-payment boundary, Eldoret location and contact.
-10. Independent Works support module: voluntary M-PESA support details, separated from NAKEBUSEN services and bookings.
+10. Non-financial independent-work collaboration module: correspondence and source inspection only.
 11. Closing invitation and footer.
 
 ## Public services
@@ -50,9 +50,9 @@ The public website is the primary public front door for the FELOH ecosystem. It 
 - Lodwar/Kanamkemer is provenance, not an operating branch.
 - Call / WhatsApp: +254 719 635 415.
 - Email: mela9ine@proton.me.
-- NAKEBUSEN service-payment instructions are confirmed directly after scope and exact total are agreed; the support Till is not presented as a service-payment route.
-- Independent Works voluntary support: M-PESA Lipa na M-PESA → Buy Goods and Services → Till 3511456; displayed merchant FELIX LWOVA. Verify both before authorising; stop if they differ; never share PIN/OTP.
-- Independent-works support is not a service sale, NAKEBUSEN booking or promise of a specific deliverable.
+- NAKEBUSEN service-payment instructions are provided only after service scope and exact total are agreed; customers verify the displayed recipient and amount before authorising.
+- No independent-work donation, contribution or payment route is published. Collaboration is non-financial.
+- **ONLY NAKEBUSEN TRANSACTS commercially.**
 - An enquiry is not a booking. Service payment does not confirm an appointment.
 
 ## Editorial and copy system

@@ -73,6 +73,8 @@ A live fetch of [https://donfelohke.github.io/](https://donfelohke.github.io/) a
 **Operational note:** the currently served page and the updated source now agree on the owner-confirmed Till and merchant values. The rest of the page remains behind the merged source until deployment catches up.
 
 
-## Superseding correction — 21 December 2026
+## Current correction — 27 December 2026
 
-The payment separation described in this historical release record has since been clarified by the owner. The merchant, Till and instructions are confirmed for **Independent Works — Payments & Support**, not as the NAKEBUSEN service-payment route. The confirmed details are M-PESA → Lipa na M-PESA → Buy Goods and Services → Till **3511456**, merchant display name **FELIX LWOVA**. The public homepage and current governance now publish this as voluntary independent-works support, separate from NAKEBUSEN service transactions. See [the current support policy](INDEPENDENT-WORKS-PAYMENTS-AND-SUPPORT-2026-12-21.md). Historical statements above describe the earlier release state and are superseded where they conflict with this correction.
+The 21 December independent-works payment route recorded in this historical release note is withdrawn. **ONLY NAKEBUSEN TRANSACTS commercially.** The public portfolio now offers non-financial collaboration only. NAKEBUSEN service payment details and instructions belong exclusively to the NAKEBUSEN customer journey.
+
+This historical release record is retained for provenance. Do not use its superseded independent-works payment statements as current instructions. See the [redacted supersession record](INDEPENDENT-WORKS-PAYMENTS-AND-SUPPORT-2026-12-21.md).

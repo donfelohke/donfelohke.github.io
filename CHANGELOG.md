@@ -1,3 +1,11 @@
+## 2026-12-27 — NAKEBUSEN-only transaction boundary
+
+- Withdraw the separate independent-works payment route; preserve its document as a redacted historical supersession record.
+- Replace the homepage payment disclosure with a non-financial independent-work collaboration section.
+- Reconcile active architecture, navigation, content governance, README and regression assertions.
+- State the rule unambiguously: **ONLY NAKEBUSEN TRANSACTS commercially.**
+- Retain NAKEBUSEN service-payment instructions only within the NAKEBUSEN customer journey.
+
 ## 2026-12-23 — Page-by-page editorial blueprint and coordinated copy pass
 
 - Add a page-by-page specification for the homepage, metadata, navigation, NAKEBUSEN customer journey, portfolio, WARENA, GENJE, GitHub directory, support, contact and footer.

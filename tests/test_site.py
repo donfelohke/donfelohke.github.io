@@ -50,7 +50,7 @@ class SiteTests(unittest.TestCase):
         self.assertEqual(positions, sorted(positions))
         for phrase in ("Beautiful Roots.", "Considered Loc Care.",
                        "Enquire on WhatsApp", "Call NAKEBUSEN", "Plan your visit", "Services &amp; prices",
-                       "Project portfolio", "Independent works support",
+                       "Project portfolio", "Independent work &amp; collaboration",
                        "An enquiry does not confirm an appointment.",
                        "Your appointment is confirmed directly by NAKEBUSEN.",
                        "proceed only with your approval"):
@@ -78,8 +78,10 @@ class SiteTests(unittest.TestCase):
         self.assertIn('class="dock-wa"', HTML)
         self.assertIn('class="portfolio-disclosure" open', HTML)
         self.assertIn('<details class="support-panel">', HTML)
-        self.assertIn("3511456", HTML)
-        self.assertIn("FELIX LWOVA", HTML)
+        self.assertIn('id="collaboration"', HTML)
+        self.assertIn("ONLY NAKEBUSEN TRANSACTS commercially.", HTML)
+        self.assertNotIn("3511456", HTML)
+        self.assertNotIn("M-PESA · Buy Goods", HTML)
         self.assertIn("not loc-care client examples", HTML)
         self.assertIn("No device qualification or deployment is claimed", HTML)
         self.assertIn("Not a released product", HTML)
@@ -101,7 +103,7 @@ class SiteTests(unittest.TestCase):
         for phrase in ("Retouch. Retie. Install.", "Three distinct services.",
                        "Work. Evidence. Records.", "Systems with purpose.",
                        "Sound. Movement. Live code.", "Open the source.",
-                       "Keep independent work moving.",
+                       "Explore or discuss the work.",
                        "BEAUTY × TECH × CREATIVE"):
             source = HTML + (ROOT / "docs" / "FELOH-EYE-CANDY-COPY-DOCTRINE-2026-12-23.md").read_text(encoding="utf-8")
             self.assertIn(phrase, source)
@@ -119,7 +121,7 @@ class SiteTests(unittest.TestCase):
         blueprint_text = blueprint.read_text(encoding="utf-8")
         self.assertIn("Conversion hierarchy", blueprint_text)
         self.assertIn("Portfolio integrity", blueprint_text)
-        self.assertIn("Independent Works", blueprint_text)
+        self.assertIn("Independent work & collaboration", blueprint_text)
         self.assertIn("NAKEBUSEN | Loc Care in Eldoret", HTML)
         self.assertIn("RESEARCH · SYNTHESIS IN PROGRESS", HTML)
         self.assertIn("RESEARCH · ARCHITECTURE STUDY", HTML)
