@@ -114,6 +114,15 @@ class SiteTests(unittest.TestCase):
     def test_pages_build(self):
         workflow = (ROOT / ".github" / "workflows" / "pages.yml").read_text(encoding="utf-8")
         self.assertIn("cp index.html _site/index.html", workflow)
+        self.assertIn("cp research.html _site/research.html", workflow)
+        self.assertTrue((ROOT / "research.html").is_file())
+        research = (ROOT / "research.html").read_text(encoding="utf-8")
+        self.assertIn("Research Atlas · FELOH", research)
+        self.assertIn("Before Africa", research)
+        self.assertIn("Africa Today", research)
+        self.assertIn("Becoming Africa", research)
+        sitemap = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
+        self.assertIn("https://donfelohke.github.io/research.html", sitemap)
 
     def test_page_by_page_editorial_blueprint(self):
         blueprint = ROOT / "docs" / "FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md"
