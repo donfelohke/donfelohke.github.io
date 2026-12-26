@@ -1,3 +1,5 @@
+> **Current correction — 27 December 2026:** This 19 December audit is a dated baseline, not current authority. NAKEBUSEN does not offer braiding; independent-work correspondence is non-financial; **ONLY NAKEBUSEN TRANSACTS commercially.**
+
 # FELOH Public Platform — Current-State Audit
 
 **Audit date:** 19 December 2026  
