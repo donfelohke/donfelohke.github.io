@@ -26,7 +26,7 @@ Status meanings: APPROVED = decision approved; IMPLEMENTED = code changed; TESTE
 - [x] Sisterlocs Retie — **KES 1,500**, fixed for the listed scope.
 - [x] Artificial Locs Installation — **KES 3,500**, fixed for the listed scope.
 - [x] All three published prices are fixed for their listed scopes.
-- [x] Braiding is not a standard front-page service; it is available on demand only.
+- [x] NAKEBUSEN does not offer braiding.
 - [x] No shaving.
 - [x] The founder does not cut clients' natural hair.
 - [x] An enquiry does not confirm a booking; availability and final terms are agreed directly.
