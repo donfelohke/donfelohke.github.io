@@ -17,7 +17,7 @@ A specification or passing source test is not proof of deployment. This checklis
 - [ ] Exactly three public service cards with fixed prices: KES 700, KES 1,500 and KES 3,500.
 - [ ] Artificial Locs Installation is described as mid-back length with required materials included.
 - [ ] No unconfirmed wash, detox, repair, extra length/count, method or completion-time claim.
-- [ ] Braiding/nail care are private/on-demand enquiries, not public service cards.
+- [ ] NAKEBUSEN is not described as offering braiding; nail care is not a public service card or published price.
 - [ ] No public DIGITAL service section or IKAI mention.
 - [ ] THE BLACK PEARL is presented only as a NAKEBUSEN editorial signature, not a separate offer or unsupported luxury claim.
 - [ ] Lodwar is stated as provenance; Eldoret remains the sole current operating base.
