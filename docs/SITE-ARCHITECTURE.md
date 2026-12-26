@@ -32,7 +32,7 @@ The public website is the primary public front door for the FELOH ecosystem. It 
 7. FELOH Corpus, IKAI and Gallery supporting ecosystem.
 8. Audience/contextual participation routes.
 9. NAKEBUSEN commercial module: service catalogue, customer journey, FAQ, service-payment boundary, Eldoret location and contact.
-10. Independent Works support module: voluntary M-PESA support details, separated from NAKEBUSEN services and bookings.
+10. Non-financial independent-work collaboration module: correspondence and source inspection only.
 11. Closing invitation and footer.
 
 ## Public services
