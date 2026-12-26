@@ -135,7 +135,7 @@ Home visits are not a published standard service. Do not imply availability; any
 - **WARENA — GRIT:** distinct engineering and infrastructure practice; attribution only, not a NAKEBUSEN service menu.
 - **DON FELOH:** founder, author and creative/technical direction.
 - **GENJE ZA WARENA — GLORY:** creative and embodied practice; not a separate NAKEBUSEN checkout.
-- **Voluntary support:** separate from service payments; contact Don Feloh directly to confirm the appropriate method.
+- **Independent work:** correspondence and collaboration only. No donation or payment route is offered. **ONLY NAKEBUSEN TRANSACTS commercially.**
 
 IKAI remains research / work in progress and is intentionally absent from the public page.
 

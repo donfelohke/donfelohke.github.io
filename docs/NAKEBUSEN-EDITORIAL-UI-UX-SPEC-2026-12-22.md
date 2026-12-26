@@ -25,12 +25,12 @@ The page remains text-first and text-only. No stock, generated, unapproved or em
 ## Page and conversion hierarchy
 
 1. **Top / identity:** NAKEBUSEN is the primary commercial identity. Keep the call and language controls together, with the unboxed WARENA attribution directly beneath; F3L0H remains the founder identity.
-2. **Primary navigation:** four destinations only — Approach (`#locs`), Services (`#nakebusen`), Visit (`#visit`) and Work (`#work`). Each label must describe its actual destination. Do not duplicate destinations or place independent-works support in the primary salon navigation.
+2. **Primary navigation:** four destinations only — Approach (`#locs`), Services (`#nakebusen`), Visit (`#visit`) and Work (`#work`). Each label must describe its actual destination. Do not duplicate destinations or place independent-work collaboration in the primary salon navigation; it is non-financial and belongs in the FELOH portfolio, not the NAKEBUSEN service journey.
 3. **Hero:** one clear loc-care promise, a concise service index and a direct WhatsApp enquiry. The hero demonstrates the offer and human confirmation rather than relying on abstract values slogans.
 4. **Loc-care position and services:** explain standards, then provide one authoritative source for published prices and service scope.
 5. **Visit:** Eldoret location and directions after the visitor understands the offer.
 6. **Founder practices and selected work:** WARENA, GENJE and IKAI remain distinct from NAKEBUSEN services; work records are source-linked and accurately labelled.
-7. **Support and contact:** independent-works support remains separate from service payment and appointment enquiries.
+7. **Support and contact:** independent-work correspondence is non-financial and separate from service payment and appointment enquiries.
 8. **Footer:** three grouped destinations — NAKEBUSEN, Work & practices, and Support & contact. It complements the primary navigation with a grouped secondary route structure.
 
 An enquiry is not a booking. Availability and appointments require human confirmation. Do not invent opening hours, exact entrance details, service scope, testimonials or customer outcomes.
@@ -70,7 +70,7 @@ Provide an English / Kiswahili toggle. The current implementation changes the do
 
 ## Non-goals and constraints
 
-Do not introduce a framework, tracking, analytics, remote dependencies, booking engine, payment automation, fake availability or fake interactive controls. Do not imply walk-in availability or an exact entrance location. Service payment instructions remain separate from voluntary independent-works support.
+Do not introduce a framework, tracking, analytics, remote dependencies, booking engine, payment automation, fake availability or fake interactive controls. Do not imply walk-in availability or an exact entrance location. Service payment instructions are for agreed NAKEBUSEN services only. Independent-work correspondence is non-financial; no separate payment route exists.
 
 ## Implementation record
 

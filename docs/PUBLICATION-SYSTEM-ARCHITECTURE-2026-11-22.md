@@ -37,9 +37,9 @@ All three prices are fixed for their listed service scopes. Any work outside an 
 
 Location: **Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu County · Kenya.** The owner-supplied [shared Google Maps link](https://maps.app.goo.gl/wAYL1wGaq2jzgAtz7?g_st=ac) is an orientation reference only; the exact destination and shop entrance remain unverified. Do not use the former F743+R35 Plus Code or QE9 map link as the business destination.
 
-Braiding is available on demand only and is not a standard front-page service. No shaving; the founder does not cut clients' natural hair. Booking boundary: “An enquiry does not confirm a booking. Availability and final terms are agreed directly.”
+The 19 December 2026 statement that braiding was available on demand is superseded. **NAKEBUSEN does not offer braiding.** No shaving; the founder does not cut clients' natural hair. Booking boundary: “An enquiry does not confirm a booking. Availability and final terms are agreed directly.”
 
-**Current correction — 27 December 2026:** The independent-works payment route described in the earlier 21 December note is withdrawn. **ONLY NAKEBUSEN TRANSACTS commercially.** The public portfolio permits non-financial correspondence and source inspection only; commercial service enquiries and payments remain within NAKEBUSEN's official customer journey. No independent-work donation or payment instruction is published. See the [redacted supersession record](INDEPENDENT-WORKS-PAYMENTS-AND-SUPPORT-2026-12-21.md).
+**Current correction — 27 December 2026:** The independent-works payment route described in the earlier 21 December note is withdrawn. **ONLY NAKEBUSEN TRANSACTS commercially. NAKEBUSEN does not offer braiding.** The public portfolio permits non-financial correspondence and source inspection only; commercial service enquiries and payments remain within NAKEBUSEN's official customer journey. No independent-work donation or payment instruction is published. See the [redacted supersession record](INDEPENDENT-WORKS-PAYMENTS-AND-SUPPORT-2026-12-21.md).
 
 ## 2. DIGITAL — WARENA capability
 

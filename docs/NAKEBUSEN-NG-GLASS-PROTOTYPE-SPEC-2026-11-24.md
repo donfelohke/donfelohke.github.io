@@ -22,7 +22,7 @@ Improve the existing single-page website through evidence-led copy, hierarchy an
 
 - Preserve the existing one-page information architecture, existing IDs, service catalogue, contact links and service enquiry paths while refining the hero copy in both languages.
 - Retain the balanced forest-green hero with editorial typography and restrained glass framing.
-- Keep service cards, prices, booking terms, payment details and voluntary support on opaque, readable surfaces.
+- Keep service cards, prices, booking terms and NAKEBUSEN service-payment details on opaque, readable surfaces. Independent-work correspondence is non-financial; no separate support payment route exists.
 - Retain the three-item mobile dock: LOCS, DIGITAL, CONNECT.
 - Retain the native CSS-only language selector and operating-system light/dark preference.
 - Provide opaque fallbacks before backdrop-filter; reduced-transparency preferences receive opaque surfaces.
@@ -34,9 +34,9 @@ Improve the existing single-page website through evidence-led copy, hierarchy an
 - NAKEBUSEN leads the commercial relationship; WARENA supplies distinct technical capability.
 - **ONLY NAKEBUSEN TRANSACTS.**
 - Published loc-care prices: Retouch & Styling — KES 700; Sisterlocs Retie — KES 1,500; Artificial Locs Installation — KES 3,500. Each amount is fixed for its listed scope.
-- Braiding is on-demand only and is not a standard front-page service; no shaving.
+- Braiding is not offered; no shaving.
 - An enquiry does not confirm a booking.
-- Manual M-PESA service-payment information and separate Support Us language remain unchanged.
+- NAKEBUSEN service-payment information is service-only. Independent-work correspondence is non-financial; no separate Support Us payment route exists. **ONLY NAKEBUSEN TRANSACTS.**
 - IKAI remains research / work in progress; GENJE remains creative practice.
 
 ## Accessibility and performance acceptance

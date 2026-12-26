@@ -1,3 +1,5 @@
+> **Current correction — 27 December 2026:** This dated research audit is retained as historical design evidence. NAKEBUSEN does not offer braiding; independent-work correspondence is non-financial; **ONLY NAKEBUSEN TRANSACTS commercially.**
+
 # Copy & Content Research Audit — 24 November 2026
 
 **Status:** Research baseline for coordinated copy revision  
@@ -87,7 +89,7 @@ Apply these principles:
 | Sisterlocs Retie | KES 1,500 |
 | Artificial Locs Installation | KES 3,500 |
 
-Braiding is available on demand only and is not a standard front-page service. No shaving. Do not invent hours, availability, home visits, credentials, testimonials, warranties, guarantees, service inclusions or compliance status. Additional work, materials and scope changes are discussed and agreed before work begins.
+NAKEBUSEN does not offer braiding. No shaving. Do not invent hours, availability, home visits, credentials, testimonials, warranties, guarantees, service inclusions or compliance status. Additional work, materials and scope changes are discussed and agreed before work begins.
 
 ## 8. Editorial recommendations
 

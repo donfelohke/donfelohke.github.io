@@ -1,3 +1,5 @@
+> **Current correction — 27 December 2026:** This dated portfolio design record is retained for provenance. Independent-work correspondence is non-financial; the former voluntary-support payment route is withdrawn. **ONLY NAKEBUSEN TRANSACTS commercially.** NAKEBUSEN does not offer braiding.
+
 # Public Website Design Research & Implementation Record
 **Date:** 2026-12-21  
 **Scope:** NAKEBUSEN-first public homepage and linked FELOH GitHub portfolio.
@@ -21,7 +23,7 @@ Current portfolio and website guidance converges on a small set of durable princ
 4. Add a bespoke CSS-rendered black-pearl / orbital visual accent to the hero rather than embedding unapproved photography.
 5. Add direct Gallery and F3L0H profile repository destinations to the GitHub directory.
 6. Keep the selected-work cards tied to extant specialist research records; do not relabel research as a shipped product.
-7. Retain tap-to-reveal disclosures for FAQs and support payment details.
+7. Retain tap-to-reveal disclosures for FAQs and NAKEBUSEN service-payment safeguards only.
 8. Preserve static HTML/CSS, accessible focus states, reduced-motion support and the no-tracking/no-CDN approach.
 
 ## Evidence boundaries
@@ -53,7 +55,7 @@ The active public presentation now follows **BEAUTY × TECH × CREATIVE — SHOW
 - WARENA language names engineering capabilities and user-control principles rather than relying on generic innovation claims.
 - GENJE language foregrounds sound, movement, livecoding and creative technology.
 - Portfolio captions direct readers to source records and actual maturity; research is not presented as a shipped product.
-- GitHub discovery, voluntary support, contact and visit language remain explicit about their real destinations and safeguards.
+- GitHub discovery, non-financial independent-work collaboration, contact and visit language remain explicit about their real destinations and safeguards.
 - No testimonials, metrics, credentials, outcomes, release claims, imagery or conversion uplift are invented.
 - Historical research and dated before-state documents remain unchanged for provenance.
 

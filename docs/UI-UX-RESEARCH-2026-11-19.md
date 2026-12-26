@@ -1,3 +1,5 @@
+> **Current correction — 27 December 2026:** This dated UX research record is historical evidence, not current publication authority. NAKEBUSEN does not offer braiding. The independent-work payment route is withdrawn; correspondence is non-financial. **ONLY NAKEBUSEN TRANSACTS commercially.**
+
 > **Decision supersession — updated 6 December 2026:** This dated research record remains useful for its evidence review and mobile/accessibility test criteria. The current public page is a **NAKEBUSEN-first loc-care entry**; WARENA and GENJE are secondary destinations, while IKAI is intentionally absent from the public page. The former balanced-ecosystem homepage proposal is not the current direction. See [current website copy](WEBCOPY.md), the [public facts register](PUBLIC-FACTS-REGISTER.md) and the [current identity clarification](https://github.com/donfelohke/feloh-corpus/blob/main/docs/IDENTITY-CANONICAL-CLARIFICATION-2026-11-26.md). Current approved fixed prices for listed scopes: Retouch & Styling **KES 700**; Sisterlocs Retie **KES 1,500**; Artificial Locs Installation **KES 3,500**. Current locality: **Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu County · Kenya**. The owner-supplied shared Maps link is orientation only; exact destination and shop entrance remain unverified. The former F743+R35 Plus Code and QE9 map link are superseded.
 
 # NAKEBUSEN — UI/UX Research and Design Decision Record
@@ -84,9 +86,9 @@ Do not add a separate booking form, calendar, checkout, testimonials, customer c
 | Sisterlocs Retie | KES 1,500 |
 | Artificial Locs Installation | KES 3,500 |
 
-The final quote and suitability are agreed directly. Braiding is available on demand only and is not a standard front-page service. Service location: **Loc care · Eldoret Town / Karibu Mdosi · Kenya**.
+The final quote and suitability are agreed directly. NAKEBUSEN does not offer braiding. Service location: **Loc care · Eldoret Town / Karibu Mdosi · Kenya**.
 
-Preserve the published Support Us section and payment information. Do not add API/STK Push, automatic verification, payment success states or new payment flows. Only NAKEBUSEN transacts.
+The independent-work section is non-financial correspondence only. NAKEBUSEN service-payment safeguards remain in its service journey; do not add API/STK Push, automatic verification, payment-success states or new payment flows. Only NAKEBUSEN transacts.
 
 ## 5. Mobile-first layout and interaction
 

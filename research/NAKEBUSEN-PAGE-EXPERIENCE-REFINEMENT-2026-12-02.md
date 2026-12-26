@@ -49,9 +49,9 @@ Retain the established forest/near-black/ivory/clay/ochre system, editorial seri
 
 - Preserve only the three approved public loc-care services.
 - All three listed prices are fixed for their service scopes: Retouch & Styling KES 700; Sisterlocs Retie KES 1,500; Artificial Locs Installation KES 3,500.
-- Nails and braiding are private on-demand capabilities, not homepage marketing.
+- Nail care remains a private enquiry, not a public offer. NAKEBUSEN does not offer braiding.
 - An enquiry is not a booking.
-- Manual M-PESA service payments remain separate from voluntary support.
+- Manual payment instructions are for agreed NAKEBUSEN services only. Independent-work correspondence is non-financial; no separate support payment route exists.
 - No checkout, STK push, automatic payment verification, analytics, tracking, remote fonts, JavaScript runtime or framework.
 - Do not publish unapproved client imagery, testimonials, opening hours, certifications or map claims.
 

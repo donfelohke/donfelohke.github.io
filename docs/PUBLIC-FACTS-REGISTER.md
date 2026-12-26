@@ -65,7 +65,7 @@ This register controls factual claims used on the website and public profiles. I
 | PF-042 | Values: Dignity · Craft · Clarity · Consistency · Integrity | F2 | Current brand values |
 | PF-043 | Contemporary Ng'aturkana text contains `apese nakebusen` | DOCUMENTED | African Storybook (2014), *Ekapolon Kayanja Ka Nakookeng*; exact sentence-level gloss still requires translator/speaker confirmation |
 | PF-044 | No public home-visit service or coverage radius is approved for publication | F2 | Do not advertise or imply availability. Treat off-site requests as enquiries only; any specific arrangement requires separate explicit operator approval and confirmation of location, suitability, practitioner readiness, availability and travel terms |
-| PF-045 | NAKEBUSEN service-payment method: M-PESA Buy Goods Till 3511456; merchant display name FELIX LWOVA | F1 | Owner explicitly reconfirmed active Till and exact M-PESA merchant display name on 18 December 2026. Manual payment only after service and total amount are agreed. Customer must verify displayed merchant and amount before authorising. This does not verify account settlement ownership independently or authorise use for voluntary support |
+| PF-045 | NAKEBUSEN service-payment method: M-PESA Buy Goods Till 3511456; merchant display name FELIX LWOVA | F1 | Owner explicitly reconfirmed active Till and exact M-PESA merchant display name on 18 December 2026. Manual payment only after service and total amount are agreed. Customer must verify displayed merchant and amount before authorising. This does not independently verify account settlement ownership. The destination is for agreed NAKEBUSEN services only; it is not authorised for independent-work contributions |
 
 ## 3. Location status
 

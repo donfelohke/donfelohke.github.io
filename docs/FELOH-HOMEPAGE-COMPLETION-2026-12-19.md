@@ -1,4 +1,4 @@
-> **Current correction — 27 December 2026:** This dated completion record is retained for implementation provenance. Its 21 December independent-works payment route is superseded and withdrawn. The current public site offers non-financial collaboration only; **ONLY NAKEBUSEN TRANSACTS commercially.** The historical payment identifiers are not reproduced in the current record. See the redacted [supersession record](INDEPENDENT-WORKS-PAYMENTS-AND-SUPPORT-2026-12-21.md).
+> **Current correction — 27 December 2026:** This dated completion record is retained for implementation provenance. Its 21 December independent-works payment route is superseded and withdrawn. The earlier braiding-on-demand wording is also superseded: NAKEBUSEN does not offer braiding. The current public site offers non-financial collaboration only; **ONLY NAKEBUSEN TRANSACTS commercially.** The historical payment identifiers are not reproduced in the current record. See the redacted [supersession record](INDEPENDENT-WORKS-PAYMENTS-AND-SUPPORT-2026-12-21.md).
 
 # FELOH Homepage — Completion Record
 

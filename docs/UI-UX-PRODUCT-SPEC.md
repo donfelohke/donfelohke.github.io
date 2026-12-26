@@ -49,7 +49,7 @@ Retain the existing lightweight single-page architecture and section anchors:
 2. **NAKEBUSEN · LOCS** — service scope, exact published prices and direct enquiry actions.
 3. **WARENA / DIGITAL** — practical technical capability, assessment-to-quote workflow and source links.
 4. **About / IKAI / GENJE / FELOH Corpus** — human authorship, reflective-computing research, creative practice and shared knowledge governance.
-5. **Connect / Footer** — direct contact, location, manual payment safeguards and separate voluntary support.
+5. **Connect / Footer** — direct contact, location and NAKEBUSEN service-payment safeguards. Independent-work correspondence is non-financial; no separate payment or donation route exists.
 
 The existing floating dock remains the primary section navigation: **Locs · Digital · Connect**. Contextual links lead to IKAI, GENJE, FELOH Corpus and supporting repositories. Do not create separate checkout paths for any practice other than NAKEBUSEN.
 
