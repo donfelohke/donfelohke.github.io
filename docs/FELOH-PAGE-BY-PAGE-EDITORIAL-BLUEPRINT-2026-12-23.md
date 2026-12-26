@@ -7,7 +7,7 @@
 
 ## 1. Strategic decision
 
-**Cross-repository authority:** apply the [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) alongside this site-specific implementation blueprint.
+**Cross-repository authority:** apply the [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) alongside this site-specific implementation blueprint. The proposed [Designcopy, Techcopy, Webcopy & Adcopy Playbook](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-DESIGNCOPY-TECHCOPY-WEBCOPY-ADCOPY-PLAYBOOK-2026-12-24.md) adds shared production guidance; proposed; non-binding until separately ratified.
 
 The site has two connected jobs, in priority order:
 
@@ -168,6 +168,10 @@ Each project entry must contain:
 **WARENA headline:** Systems that stay yours.
 
 Describe actual domains: Linux systems administration, networks, servers and infrastructure, websites and applications, business automation, backup and recovery. Libre-first and local-first are operating principles, not blanket performance guarantees. Engagement scope and feasibility are agreed directly. Distinguish capability from current availability or a priced engagement.
+
+**Current source-linked evidence routes:** [Movement + Compute research atlas](https://github.com/donfelohke/WARENA/blob/main/docs/research/MOVEMENT-AND-COMPUTE-FOUNDATIONS-RESEARCH-ATLAS-2026-12-24.md) is a consolidated research baseline / proposed programme, not an implemented product. [KineKit workbench architecture](https://github.com/donfelohke/WARENA/blob/main/docs/research/WARENA-KINEKIT-TOOLKIT-AND-WORKBENCH-ARCHITECTURE-2026-12-24.md) is a working-title proposal; no implementation or name clearance is claimed.
+
+For GENJE, link the [Free Culture, Live Coding & Performance Practice record](https://github.com/donfelohke/Genje/blob/main/docs/GENJE-FREE-CULTURE-AND-LIVE-CODING-PRACTICE-2026-12-24.md) as a practice/provenance record, not proof of a released performance or product.
 
 **GENJE headline:** Sound. Movement. Live code.
 
