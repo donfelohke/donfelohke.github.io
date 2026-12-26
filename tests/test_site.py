@@ -77,7 +77,7 @@ class SiteTests(unittest.TestCase):
         self.assertIn('class="action-dock"', HTML)
         self.assertIn('class="dock-wa"', HTML)
         self.assertIn('class="portfolio-disclosure" open', HTML)
-        self.assertIn('<details class="support-panel">', HTML)
+        self.assertIn('<details class="collaboration-panel">', HTML)
         self.assertIn('id="collaboration"', HTML)
         self.assertIn("ONLY NAKEBUSEN TRANSACTS commercially.", HTML)
         self.assertNotIn("3511456", HTML)
