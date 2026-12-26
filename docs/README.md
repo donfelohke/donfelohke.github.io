@@ -8,16 +8,18 @@ This index routes contributors to the current public-platform architecture, appr
 - [Movement + Compute Research Atlas](https://github.com/donfelohke/WARENA/blob/main/docs/research/MOVEMENT-AND-COMPUTE-FOUNDATIONS-RESEARCH-ATLAS-2026-12-24.md) — movement notation, data, computational movement and African Movement Computing.
 - [KineKit Workbench Architecture](https://github.com/donfelohke/WARENA/blob/main/docs/research/WARENA-KINEKIT-TOOLKIT-AND-WORKBENCH-ARCHITECTURE-2026-12-24.md) — proposed local-first workbench; no implementation claimed.
 - [Kinetography Lab Research Programme](https://github.com/donfelohke/Genje/blob/main/docs/KINETOGRAPHY-LAB-RESEARCH-PROGRAMME-2026-12-24.md) — notation, practitioner research, annotation tools, Movement IR and market-validation methodology.
-- [WARENA African Digital Sovereignty Programme](https://github.com/donfelohke/WARENA/pull/106) — GNUnet/GNS, GNU Taler, African payment infrastructure and Kenya regulatory research; research only.
+- [WARENA African Digital Sovereignty Research](https://github.com/donfelohke/WARENA/blob/main/docs/research/WARENA-AFRICAN-DIGITAL-SOVEREIGNTY-GNUNET-TALER-AND-ALTERNATIVES-2026-12-24.md) — GNUnet/GNS, GNU Taler, African payment infrastructure and Kenya regulatory research; research only.
+- [IKAI Compute Mirror — Master Research Dossier](https://github.com/donfelohke/Ikai/blob/main/docs/IKAI-COMPUTE-MIRROR-MASTER-RESEARCH-2026-12-26.md) — passive-first CLASSIC / ± DIGITAL / LIGHT OUT doctrine and three optical-output architectures; research only, no prototype claimed.
 - [WARENA XR and OpenXR evidence](https://github.com/donfelohke/WARENA/blob/main/docs/research/WARENA-OPENXR-OVXR-EVIDENCE-UPDATE-2026-12-24.md) — OpenXR 1.1.65, Monado and NVIDIA OVXR distinctions; no device qualification claimed.
 - [FELOH Free Software, Free Culture and Libre Infrastructure Programme](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-FREE-SOFTWARE-FREE-CULTURE-AND-LIBRE-INFRASTRUCTURE-RESEARCH-PROGRAMME-2026-12-24.md) — software freedom, cultural rights, GNU engineering and collaborative infrastructure; proposed charter, not adopted policy.
 
 These are research and proposal records, not public service offers or claims of released products. Specialist repositories remain authoritative.
 
-## Cross-repository editorial authority · 23 December 2026
+## Communication doctrine and local application · 27 December 2026
 
-- [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) — shared FELOH voice, evidence, maturity, accessibility and publication rules.
-
+- [FELOH Communication & Design Doctrine](https://github.com/donfelohke/feloh-corpus/blob/docs/communication-design-doctrine-2026-12-27/docs/FELOH-COMMUNICATION-AND-DESIGN-DOCTRINE-2026-12-27.md) — shared framework for Designcopy, Techcopy, technical communication, Adcopy, UX microcopy and research communication; content/audience/voice, outcome → mechanism → evidence, maturity, accessibility and quality gates. Owner-directed working standard; formal Corpus ratification pending.
+- [Public Website Communication Doctrine Application](COMMUNICATION-DOCTRINE-APPLICATION-2026-12-27.md) — applies the shared standard to the text-first website, dual audience journeys, accessibility, language coverage, commercial boundaries and release verification.
+- [FELOH Eye-Candy Copy & Editorial System](FELOH-EYE-CANDY-COPY-DOCTRINE-2026-12-23.md) and [Page-by-Page Editorial & Conversion Blueprint](FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md) remain website-specific implementation references. The doctrine does not replace page-level acceptance or live deployment evidence.
 ## Portfolio ownership and authority · 21 December 2026
 
 The verified @donfelohke portfolio contains **eight owned repositories**. The two Guile projects under `engstrand-config` are external technical references, not owned repositories. The ten-source research scope means eight owned repositories plus two external references. Shared identity and cross-project governance belong to the FELOH Corpus; each specialist repository remains authoritative for its own work. **ONLY NAKEBUSEN TRANSACTS commercially.** See the [repository ownership and dependency audit](https://github.com/donfelohke/feloh-corpus/blob/main/docs/REPOSITORY-OWNERSHIP-AND-DEPENDENCY-AUDIT-2026-12-21.md).
@@ -47,6 +49,7 @@ The verified @donfelohke portfolio contains **eight owned repositories**. The tw
 
 - [Public Facts Register](PUBLIC-FACTS-REGISTER.md) — approved public claims and evidence classes.
 - [Service Catalogue](SERVICE-CATALOG.md) — three current loc-care services, fixed prices, scope and enquiry/booking boundaries.
+- [Canonical Payments & Support](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/payments-and-support.md) — owner-approved Buy Goods destination, verification, voluntary-support separation and privacy safeguards.
 - [Website Copy](WEBCOPY.md) — NAKEBUSEN commercial copy and bilingual source text; not the global FELOH site identity.
 - [Brand Canon](BRAND-CANON.md) — NAKEBUSEN identity and commercial boundaries.
 - [Brand Manual](BRAND-MANUAL.md) — NAKEBUSEN visual standards.
