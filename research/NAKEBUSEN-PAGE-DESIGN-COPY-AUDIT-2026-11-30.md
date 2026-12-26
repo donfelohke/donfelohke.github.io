@@ -1,3 +1,5 @@
+> **Current correction — 27 December 2026:** This dated document is retained for provenance, not current publication authority. NAKEBUSEN does not offer braiding. Independent-work correspondence is non-financial; the former Support Us payment route is withdrawn. **ONLY NAKEBUSEN TRANSACTS commercially.**
+
 # NAKEBUSEN Page Design & Copy Audit Addendum — 30 November 2026
 
 **Status:** Source audit and approved corrective implementation  
