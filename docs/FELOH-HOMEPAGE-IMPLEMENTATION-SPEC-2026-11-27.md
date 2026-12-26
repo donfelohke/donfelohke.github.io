@@ -1,3 +1,5 @@
+> **Current correction — 27 December 2026:** This dated implementation specification is retained for provenance. The former independent-work Support Us payment route is withdrawn. Independent-work correspondence is non-financial; **ONLY NAKEBUSEN TRANSACTS commercially.** NAKEBUSEN does not offer braiding.
+
 # FELOH Public Home — Consolidated Implementation Specification
 
 **Document ID:** DF-WEB-IS-01  
@@ -60,7 +62,7 @@ The current source already implements the central architecture. The implementati
 | Mobile navigation | Three destinations: LOCS, DIGITAL, CONNECT | Retain exactly three destinations |
 | Page index | Four links: LOCS, DIGITAL, CONNECT, founder/work | Retain; do not add a second menu |
 | Languages | English default and Kiswahili state | Retain both; review parity and editorial quality |
-| Payment/support | Manual M-PESA service payment and separate voluntary support in footer | Preserve exactly; no payment redesign |
+| Payment/support | NAKEBUSEN service payment only; independent-work correspondence is non-financial | Preserve service-payment safeguards; no separate payment route |
 | Delivery | Native HTML/CSS, no JavaScript runtime | Retain |
 
 ### Current source files inspected
@@ -93,7 +95,7 @@ Preserve the existing single-page structure and anchor model. Refine the content
 6. **ABOUT / DON FELOH** — concise human biography and authorship.
 7. **GRACE · GRIT · GLORY** — clear pillar mapping, explained once.
 8. **EXPLORE / RESEARCH & CREATIVE PRACTICE** — IKAI, GENJE and FELOH Corpus with explicit status and authoritative destinations.
-9. **FOOTER** — canonical signature, manual service payment instructions, separate voluntary support, repository link and copyright.
+9. **FOOTER** — canonical signature, NAKEBUSEN service-payment guidance, non-financial independent-work collaboration, repository link and copyright.
 
 The exact DOM order may retain the current source's anchor and section placement where moving sections would break links or change the experience unexpectedly. Any reorder must update every affected anchor and regression test in the same reviewed change.
 
@@ -233,7 +235,7 @@ Preserve:
 - Instruction to verify displayed merchant name and amount before entering a PIN.
 - Never share a PIN or one-time code.
 - Clear statement that the page does not confirm a booking or payment.
-- Voluntary **Support Us** remains in the footer and separate from service payments.
+- Independent-work collaboration remains non-financial; no Support Us payment route is published.
 - Contact Don Feloh first to confirm the correct support reference.
 
 Do not add API, STK push, automated verification, checkout, payment links, automated receipts, booking integrations or payment-success UI. Do not remove or relocate the approved payment or support details without separate explicit approval.
@@ -442,7 +444,7 @@ The work is complete when the existing website communicates the full FELOH pract
 
 ### Protected invariants
 
-No change to published service names or prices, location, contact details, booking boundaries, M-PESA Till/account details, payment safety language, Support Us placement or separation, the English-default/Kiswahili toggle, the three-destination mobile dock, static HTML/CSS architecture or repository structure. No new dependencies, repositories, scripts, analytics, images or payment/booking integrations were added.
+No change to published service names or prices, location, contact details, booking boundaries, M-PESA Till/account details, payment safety language, non-financial collaboration placement, the English-default/Kiswahili toggle, the three-destination mobile dock, static HTML/CSS architecture or repository structure. No new dependencies, repositories, scripts, analytics, images or payment/booking integrations were added.
 
 ### Automated and deployment evidence
 
