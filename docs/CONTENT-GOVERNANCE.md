@@ -51,7 +51,7 @@ Lifecycle and evidence are separate dimensions. A research project may cite veri
 - Retouch & Styling — KES 700 fixed.
 - Sisterlocs Retie — KES 1,500 fixed.
 - Artificial Locs Installation — KES 3,500 fixed; mid-back length, required materials included.
-- Braiding and nail care are private/on-demand enquiries, not public headline services or public prices.
+- NAKEBUSEN does not offer braiding. Nail care remains a private/on-demand enquiry, not a public headline service or published price.
 - An enquiry is not a booking; human confirmation is required.
 - NAKEBUSEN service payment instructions are supplied directly after the service scope and exact total are agreed. Do not silently reuse or relabel an independent-works support route as a NAKEBUSEN service-payment instruction.
 - **Independent Works — voluntary support:** M-PESA Lipa na M-PESA → Buy Goods and Services → Till **3511456**; displayed merchant **FELIX LWOVA**. The owner explicitly reconfirmed merchant, Till and instructions on 21 December 2026 for independent-works support. The supporter enters the amount they intend to contribute and verifies the Till and merchant before authorising. Stop if the displayed merchant differs; never share PIN or one-time password. Support does not buy a NAKEBUSEN service, reserve an appointment or promise a specific deliverable.
