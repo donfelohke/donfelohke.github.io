@@ -39,7 +39,6 @@
 - [ ] No payment PIN or one-time code is requested.
 - [ ] No checkout, payment API, STK push or automated payment-success claim.
 - [ ] No customer PII, private messages, payment references or credentials in source control.
-- [ ] Voluntary support is clearly separate from service payments.
 
 ## 5. Technical and accessibility
 
