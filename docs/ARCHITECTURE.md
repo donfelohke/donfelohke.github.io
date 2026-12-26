@@ -66,7 +66,7 @@ Public entries distinguish authored opinion, research findings, established prac
 - Retouch & Styling — KES 700 fixed.
 - Sisterlocs Retie — KES 1,500 fixed.
 - Artificial Locs Installation — KES 3,500 fixed; mid-back length and required materials included.
-- Braiding and nail care remain private/on-demand enquiries, not public headline offers.
+- NAKEBUSEN does not offer braiding. Nail care remains a private/on-demand enquiry, not a public headline offer or published price.
 - Eldoret Town, Uasin Gishu County is the sole current operating base; Lodwar/Kanamkemer is provenance.
 - Directional reference: Beside King's Square · Kisumu Road; exact entrance unverified.
 - Call / WhatsApp: +254 719 635 415; email: mela9ine@proton.me.
