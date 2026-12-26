@@ -49,7 +49,7 @@ The verified @donfelohke portfolio contains **eight owned repositories**. The tw
 
 - [Public Facts Register](PUBLIC-FACTS-REGISTER.md) — approved public claims and evidence classes.
 - [Service Catalogue](SERVICE-CATALOG.md) — three current loc-care services, fixed prices, scope and enquiry/booking boundaries.
-- [Canonical Payments & Support](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/payments-and-support.md) — owner-approved Buy Goods destination, verification, voluntary-support separation and privacy safeguards.
+- [NAKEBUSEN service-payment policy](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/payments-and-support.md) — owner-approved service-payment destination, verification and privacy safeguards; no independent-work payment route.
 - [Website Copy](WEBCOPY.md) — NAKEBUSEN commercial copy and bilingual source text; not the global FELOH site identity.
 - [Brand Canon](BRAND-CANON.md) — NAKEBUSEN identity and commercial boundaries.
 - [Brand Manual](BRAND-MANUAL.md) — NAKEBUSEN visual standards.
