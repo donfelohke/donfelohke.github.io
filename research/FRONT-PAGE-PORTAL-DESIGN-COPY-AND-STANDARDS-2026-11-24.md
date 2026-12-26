@@ -1,3 +1,5 @@
+> **Current correction — 27 December 2026:** This dated design record is retained for provenance. The earlier voluntary Support Us payment treatment is superseded; the current independent-work section is non-financial correspondence only. **ONLY NAKEBUSEN TRANSACTS commercially.** NAKEBUSEN does not offer braiding.
+
 # Front-Page Portal — Consolidated Design, Copy and Standards Research
 
 **Date:** 24 November 2026  
@@ -47,7 +49,7 @@ Inspected current `main`:
 - WARENA capability is separate from NAKEBUSEN loc-care services.
 - IKAI is labelled research / work in progress; GENJE is creative practice.
 - Founder authorship, FELOH Corpus and current specialist research are discoverable.
-- Manual payment-safety guidance and separate voluntary Support Us treatment remain in the footer; no unverified static payment identifier is published.
+- NAKEBUSEN service-payment guidance remains within the customer journey. Independent-work correspondence is non-financial; no separate donation or payment route is published.
 - Floating LOCS / DIGITAL / CONNECT navigation, skip link, semantic landmarks, language attributes, reduced-motion and reduced-transparency support are present.
 
 ### 2.3 Main issues
