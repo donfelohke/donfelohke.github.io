@@ -358,7 +358,7 @@ A change is not accepted until the following are checked against the exact candi
 - [ ] GENJE is creative / embodied practice.
 - [ ] FELOH Corpus is governance / provenance, not a fifth practice.
 - [ ] Location, map, phone, WhatsApp and email match the facts register.
-- [ ] Payment details, PIN safety, booking/payment disclaimer and Support Us separation are unchanged.
+- [ ] NAKEBUSEN service-payment safeguards, PIN safety and booking/payment disclaimer are accurate; no independent-work payment instructions or Support Us route are published.
 - [ ] Kiswahili content preserves the same material facts and safeguards.
 
 ### Structure and behavior
