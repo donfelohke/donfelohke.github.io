@@ -40,7 +40,7 @@ Do not publish unverified inclusions such as wash, detox, repair, extra length, 
 
 ## 3. Private/on-demand enquiries
 
-Braiding and nail care may be requested by private enquiry, subject to actual readiness, suitability and availability. They are not public headline offers and have no public prices. Do not add them to the homepage service menu or public price cards. Shaving is not offered.
+NAKEBUSEN does not offer braiding. Nail care may be requested by private enquiry, subject to actual readiness, suitability and availability. It is not a public headline offer and has no public price. Do not add braiding or nail care to the homepage service menu or public price cards. Shaving is not offered.
 
 ## 4. Enquiry and booking boundary
 
