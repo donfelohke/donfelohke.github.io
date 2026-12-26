@@ -45,6 +45,8 @@ The verified @donfelohke portfolio contains **eight owned repositories**. The tw
 
 ## NAKEBUSEN commercial authority
 
+**Owner-confirmed service boundary — 26 December 2026:** NAKEBUSEN does not offer braiding. Earlier “on-demand braiding” statements in historical research and design records are superseded. Nail care remains a private enquiry and is not a public headline offer or published price. The current [Service Catalogue](SERVICE-CATALOG.md) and [Public Facts Register](PUBLIC-FACTS-REGISTER.md) govern.
+
 - [Public Facts Register](PUBLIC-FACTS-REGISTER.md) — approved public claims and evidence classes.
 - [Service Catalogue](SERVICE-CATALOG.md) — three current loc-care services, fixed prices, scope and enquiry/booking boundaries.
 - [Website Copy](WEBCOPY.md) — NAKEBUSEN commercial copy and bilingual source text; not the global FELOH site identity.
