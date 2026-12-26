@@ -1,3 +1,5 @@
+> **Current correction — 27 December 2026:** This dated website research record is historical. NAKEBUSEN does not offer braiding; independent-work correspondence is non-financial; **ONLY NAKEBUSEN TRANSACTS commercially.**
+
 # Website Revamp Research — NAKEBUSEN · WARENA POWERED
 
 **Research date:** 24 November 2026  
@@ -29,7 +31,7 @@ Two local websites provide useful public-facing comparators:
 - Show the three approved services and exact published prices clearly.
 - Make the Eldoret location and map/directions easy to find.
 - Keep a direct WhatsApp enquiry path, but do not imply instant confirmation or an automated booking.
-- State the service boundary plainly: braiding is available on demand only and is not a standard front-page service; no shaving; the founder does not cut clients' natural hair.
+- State the service boundary plainly: NAKEBUSEN does not offer braiding; no shaving; the founder does not cut clients' natural hair.
 - Do not compete through unsupported “best”, “expert”, “certified”, review or outcome claims.
 - Do not copy a competitor's service list or pricing. The service catalogue remains the authority.
 
