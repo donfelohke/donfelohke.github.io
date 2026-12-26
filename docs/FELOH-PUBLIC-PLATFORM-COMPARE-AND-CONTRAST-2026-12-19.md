@@ -1,3 +1,5 @@
+> **Current correction — 27 December 2026:** This dated comparison is retained for provenance. The earlier “braiding on demand” statement is superseded: NAKEBUSEN does not offer braiding. The independent-works payment route is withdrawn; correspondence is non-financial. **ONLY NAKEBUSEN TRANSACTS commercially.**
+
 # FELOH Public Platform — Before / After Comparison (Merged Release)
 
 **Review date:** 19 December 2026  
@@ -62,7 +64,7 @@ The page does not need a floating dock to feel complete. It is an editorial serv
 - NAKEBUSEN promise: **“Beautiful Roots. Considered Loc Care.”**
 - Published prices: Retouch & Styling KES 700; Sisterlocs Retie KES 1,500; Artificial Locs Installation KES 3,500 (mid-back, materials included).
 - Correct customer journey: **Discover → Enquire → Agree → Confirm**. Payment does not confirm an appointment.
-- Braiding remains on demand only; nails and other extras are not headline public offers.
+- Braiding is not offered. Nail care remains a private enquiry, not a public headline offer or published price.
 - Eldoret is the sole current operating base; Lodwar/Kanamkemer is provenance, not another branch.
 - Do not add unverified hours, exact entrance, reviews, testimonials, credentials, availability or outcome metrics.
 - Owner-confirmed payment details: Buy Goods Till **3511456**; M-PESA merchant name **FELIX LWOVA**. Instructions require prior agreement on service scope and total, verification of displayed merchant and amount, and a stop-and-contact rule if either differs.
