@@ -148,7 +148,7 @@ Use this manual service-payment method only after NAKEBUSEN has confirmed the se
 
 Payment does not create or confirm an appointment. Never share a PIN or one-time code. If the displayed merchant name or amount differs from the agreement, stop and contact NAKEBUSEN.
 
-Voluntary support is separate from service payments. The service Till is not a voluntary-support route.
+Independent-work correspondence is non-financial. No donation or payment route is published. **ONLY NAKEBUSEN TRANSACTS commercially.**
 
 ## 11. Editorial and technical constraints
 
