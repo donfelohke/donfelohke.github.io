@@ -196,19 +196,17 @@ Describe Genge-rooted sound, Benga and electronic music research, choreography, 
 
 **Acceptance:** Every listed repository exists, matches the named project and is the appropriate authoritative source. Remove stale or unnecessary repository references rather than preserving them for volume.
 
-### 4.9 Independent Works — voluntary support
+### 4.9 Independent work & collaboration
 
-**Job:** Explain how people may support independent work while preventing confusion with commercial services.
+**Job:** Provide a non-financial route for correspondence about WARENA, GENJE and FELOH research without creating a second commercial or payment channel.
 
-**Headline direction:** Keep independent work moving.
+**Headline direction:** Explore or discuss the work.
 
-**Required boundary:** Voluntary support is not a NAKEBUSEN service purchase, booking, investment or promise of a specific deliverable.
+**Required boundary:** The portfolio does not solicit or accept payments or financial contributions for independent work. **ONLY NAKEBUSEN TRANSACTS commercially.** Commercial services and payments are handled only through NAKEBUSEN's official customer-facing service journey.
 
-**Payment block:** Keep Payments & Support · Independent Works explicit. M-PESA Buy Goods; Till 3511456; displayed merchant FELIX LWOVA. Instruct supporters to verify the displayed merchant and Till before authorising, stop if they differ, and never share a PIN or one-time password.
+**Interaction:** Use email for non-financial correspondence and GitHub for source inspection. Do not publish payment rails, merchant identifiers, donation prompts, contribution amounts or payment instructions in this section.
 
-**Interaction:** Keep the detailed payment instructions disclosed but accessible. The support section must not visually or semantically resemble the NAKEBUSEN service-payment flow.
-
-**Acceptance:** No donation is represented as a booking or purchase. Merchant and Till are exact. The section remains present and usable.
+**Acceptance:** The collaboration route remains usable; no independent-work payment path is present in the page, its navigation or its active documentation. Preserve the superseded 21 December payment record only as a redacted historical governance note.
 
 ### 4.10 Contact and collaboration
 
