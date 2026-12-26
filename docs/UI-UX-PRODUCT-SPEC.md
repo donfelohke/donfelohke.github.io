@@ -130,7 +130,7 @@ Communicate the founder's role and accountability in natural language. Make What
 
 ### Footer
 
-Use a compact, contact-first information hierarchy. Do not duplicate the floating dock as a second full navigation. Keep service payment information distinct from voluntary support.
+Use a compact, contact-first information hierarchy. Do not duplicate the floating dock as a second full navigation. Keep independent-work collaboration non-financial and outside the NAKEBUSEN service-payment journey.
 
 ## 7. Navigation and interaction model
 
@@ -208,7 +208,7 @@ Target WCAG 2.2 AA.
 - Do not imply a web interaction completes a booking or payment.
 - Do not collect personal data without a defined purpose and appropriate notice.
 - Prefer minimal, privacy-respecting measurement over intrusive tracking.
-- Keep voluntary support clearly separate from NAKEBUSEN service payments.
+- Independent-work correspondence is non-financial; do not publish a separate donation or payment route.
 
 ### Frozen payment scope
 
@@ -306,5 +306,5 @@ Release review must verify:
 - NAKEBUSEN service cards, exact prices and direct enquiry destinations;
 - English/Kiswahili parity and human editorial review of newly introduced Kiswahili wording;
 - keyboard navigation, focus visibility, zoom/reflow, reduced motion and reduced transparency;
-- preservation of the manual M-PESA instructions and separate voluntary Support Us section;
+- preservation of NAKEBUSEN service-payment safeguards and the non-financial independent-work collaboration section;
 - the merged commit and actual GitHub Pages deployment, checked independently of PR CI.
