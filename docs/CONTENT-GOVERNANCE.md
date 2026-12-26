@@ -21,7 +21,7 @@ The public website is a presentation and discovery layer. It must not silently b
 - FELOH Corpus connects and governs shared context.
 - IKAI is reflective-computing research / work in progress, not a released product.
 - Gallery governs creative-asset publication; it is not an automatic public image repository.
-- **ONLY NAKEBUSEN TRANSACTS commercially.** Voluntary independent-works support is a separate contribution route, not a sale, service checkout or booking.
+- **ONLY NAKEBUSEN TRANSACTS commercially.** Independent-work correspondence is non-financial; no separate donation, contribution or payment route may be published.
 
 The website is the primary public front door for the FELOH ecosystem. GitHub is the source-code and developer-discovery environment. The website's summaries must link to authoritative sources.
 
@@ -53,9 +53,9 @@ Lifecycle and evidence are separate dimensions. A research project may cite veri
 - Artificial Locs Installation — KES 3,500 fixed; mid-back length, required materials included.
 - NAKEBUSEN does not offer braiding. Nail care is a private/on-demand enquiry, not a public headline service or published price.
 - An enquiry is not a booking; human confirmation is required.
-- NAKEBUSEN service payment instructions are supplied directly after the service scope and exact total are agreed. Do not silently reuse or relabel an independent-works support route as a NAKEBUSEN service-payment instruction.
-- **Independent Works — voluntary support:** M-PESA Lipa na M-PESA → Buy Goods and Services → Till **3511456**; displayed merchant **FELIX LWOVA**. The owner explicitly reconfirmed merchant, Till and instructions on 21 December 2026 for independent-works support. The supporter enters the amount they intend to contribute and verifies the Till and merchant before authorising. Stop if the displayed merchant differs; never share PIN or one-time password. Support does not buy a NAKEBUSEN service, reserve an appointment or promise a specific deliverable.
-- The public page must keep the support section distinct from NAKEBUSEN service enquiries, prices and appointment confirmation. See [Independent Works — Payments & Support](INDEPENDENT-WORKS-PAYMENTS-AND-SUPPORT-2026-12-21.md).
+- NAKEBUSEN service payment instructions are supplied directly after the service scope and exact total are agreed. Customers must verify the displayed recipient and amount before authorising.
+- Independent-work correspondence is non-financial. Do not publish a donation, contribution, merchant identifier or payment instruction for WARENA, GENJE or research.
+- The public collaboration section must remain distinct from NAKEBUSEN service enquiries and prices. See [Independent Works — Superseded Payment Route](INDEPENDENT-WORKS-PAYMENTS-AND-SUPPORT-2026-12-21.md).
 
 ## Eye-candy copy and editorial control
 
