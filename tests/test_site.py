@@ -68,7 +68,9 @@ class SiteTests(unittest.TestCase):
         self.assertIn("Kisumu Road", HTML)
         self.assertIn("Eldoret", HTML)
         self.assertIn("materials included", HTML)
-        self.assertIn("Braiding is available by private enquiry only", HTML)
+        self.assertIn("NAKEBUSEN does not offer braiding", HTML)
+        self.assertIn('data-sw="NAKEBUSEN haitoi huduma ya kusuka."', HTML)
+        self.assertNotIn("Braiding is available by private enquiry only", HTML)
 
     def test_navigation_and_portfolio(self):
         for anchor in ("home", "nakebusen", "visit", "work"):
