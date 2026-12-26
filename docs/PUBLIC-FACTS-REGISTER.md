@@ -41,7 +41,7 @@ This register controls factual claims used on the website and public profiles. I
 | PF-018 | Sisterlocs Retie — KES 1,500 fixed | F1 | Fixed for the listed service scope; canonical label |
 | PF-019 | Artificial Locs Installation — KES 3,500 fixed | F1 | Fixed for the listed service scope; do not append “+” |
 | PF-020 | Work outside a listed service scope is explained and agreed separately | F1 | All three listed prices are fixed for their published scopes; obtain approval before additional work |
-| PF-021 | Braiding and nail care may be requested privately/on demand | F1 | Not public headline offers or public prices; confirm readiness, scope and availability directly |
+| PF-021 | NAKEBUSEN does not offer braiding; nail care may be requested privately/on demand | F1 | Braiding is not a service. Nail care is not a public headline offer or published price; confirm readiness, scope and availability directly |
 | PF-022 | Shaving is not offered | F1 | Do not advertise shaving |
 | PF-023 | Loc-care home visits may be arranged in the wider Eldoret Town service area | F5 | Superseded / not approved for publication; do not advertise or imply availability |
 | PF-024 | Artificial Locs Installation package covers finished mid-back length and includes required installation materials | F1 | Confirmed package; longer lengths, non-standard specifications or additional work separately scoped and approved |
