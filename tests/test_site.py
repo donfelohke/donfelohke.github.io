@@ -121,7 +121,7 @@ class SiteTests(unittest.TestCase):
         blueprint_text = blueprint.read_text(encoding="utf-8")
         self.assertIn("Conversion hierarchy", blueprint_text)
         self.assertIn("Portfolio integrity", blueprint_text)
-        self.assertIn("Independent Works", blueprint_text)
+        self.assertIn("Independent work & collaboration", blueprint_text)
         self.assertIn("NAKEBUSEN | Loc Care in Eldoret", HTML)
         self.assertIn("RESEARCH · SYNTHESIS IN PROGRESS", HTML)
         self.assertIn("RESEARCH · ARCHITECTURE STUDY", HTML)
