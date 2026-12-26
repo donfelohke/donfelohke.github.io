@@ -85,7 +85,7 @@ Prefer:
 - “Read the research record” over “Explore the future”.
 - “Inspect the source” over “See the magic”.
 - “Discuss a project” over “Launch your vision”.
-- “Payments & Support · Independent Works” over a vague “Donate” label.
+- “Discuss a project” or “Explore the work” over any donation or payment CTA for independent work.
 
 A CTA must perform the action it names. Never use urgency, scarcity, booking, checkout or payment-success language unless the underlying process exists.
 
@@ -107,7 +107,7 @@ Use explicit maturity terms: **PROPOSED · RESEARCH · DESIGNED · PROTOTYPED ·
 
 ## 7. Page-by-page application
 
-The companion [Page-by-Page Editorial & Conversion Blueprint](FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md) specifies the page hierarchy, approved section roles, metadata, service conversion, project case-study format, repository directory, support boundary, contact routes and release acceptance gates. Apply the two documents together: this doctrine defines the editorial rules; the blueprint defines how they map to the actual site.
+The companion [Page-by-Page Editorial & Conversion Blueprint](FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md) specifies the page hierarchy, approved section roles, metadata, service conversion, project case-study format, repository directory, non-financial collaboration boundary, contact routes and release acceptance gates. Apply the two documents together: this doctrine defines the editorial rules; the blueprint defines how they map to the actual site.
 
 ## 8. Repository-wide application
 

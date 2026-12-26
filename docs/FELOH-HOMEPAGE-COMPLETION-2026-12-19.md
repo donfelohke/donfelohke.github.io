@@ -1,3 +1,5 @@
+> **Current correction — 27 December 2026:** This dated completion record is retained for implementation provenance. Its 21 December independent-works payment route is superseded and withdrawn. The current public site offers non-financial collaboration only; **ONLY NAKEBUSEN TRANSACTS commercially.** The historical payment identifiers are not reproduced in the current record. See the redacted [supersession record](INDEPENDENT-WORKS-PAYMENTS-AND-SUPPORT-2026-12-21.md).
+
 # FELOH Homepage — Completion Record
 
 **Date:** 19 December 2026  
@@ -17,8 +19,8 @@ Complete the agreed homepage programme around two primary outcomes:
 
 - **Commercial discovery:** the hero's primary action now opens the full NAKEBUSEN loc-care module. The existing primary-navigation NAKEBUSEN link and footer also expose a direct route. The masthead retains its direct call action.
 - **Digital positioning:** the hero and WARENA practice explain that WARENA powers FELOH's digital foundations—strengthening NAKEBUSEN experiences and enabling FELOH research and creative expression.
-- **Audience participation:** the Connect section now includes a voluntary-support route for sharing, contributing, introductions or asking about support.
-- **Payment integrity (superseded 21 December 2026):** the earlier email-only support design was replaced by an owner-confirmed, separately labelled M-PESA Buy Goods route for voluntary independent-works support. It is not the NAKEBUSEN service-payment or appointment channel.
+- **Audience participation (historical):** the earlier Connect section included a voluntary-support route; this is superseded by the non-financial collaboration route.
+- **Payment integrity (superseded 27 December 2026):** the independent-works payment route was withdrawn. No separate contribution or payment channel is part of the current public architecture.
 - **Metadata:** page title, description and Open Graph copy align with the FELOH identity and public pathways.
 - **Visual system:** retain the true-black AMOLED treatment, functional glass navigation, responsive dock and reduced-transparency / forced-colour fallbacks.
 
@@ -59,11 +61,4 @@ No claim of measured conversion lift or complete WCAG conformance is made by sou
 
 ## Superseding owner correction — 21 December 2026
 
-The earlier email-only support route is superseded. The owner explicitly reconfirmed that the merchant, Till and payment instructions are true for **Payments & Support · Independent Works**:
-
-- M-PESA: Lipa na M-PESA → Buy Goods and Services.
-- Till: **3511456**.
-- Merchant display name: **FELIX LWOVA**.
-- Purpose: voluntary support for independent works, not a NAKEBUSEN service payment, appointment booking or guaranteed deliverable.
-
-The public homepage now presents this as a separate, tap-to-reveal payment section. NAKEBUSEN service payment instructions remain a separate direct-confirmation process. See [the governing support record](INDEPENDENT-WORKS-PAYMENTS-AND-SUPPORT-2026-12-21.md).
+The 21 December payment route described in this historical record is superseded. No independent-work payment instructions or identifiers are current or published. The homepage now provides a non-financial collaboration route. Commercial services and payments are handled only through NAKEBUSEN. See the [redacted supersession record](INDEPENDENT-WORKS-PAYMENTS-AND-SUPPORT-2026-12-21.md).

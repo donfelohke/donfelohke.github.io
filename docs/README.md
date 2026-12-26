@@ -34,7 +34,7 @@ The verified @donfelohke portfolio contains **eight owned repositories**. The tw
 ## Current public-platform authority
 
 - [Homepage Completion Record](FELOH-HOMEPAGE-COMPLETION-2026-12-19.md) — conversion, WARENA-powered digital positioning and validation record.
-- [Independent Works — Payments & Support](INDEPENDENT-WORKS-PAYMENTS-AND-SUPPORT-2026-12-21.md) — owner-confirmed M-PESA support route and separation from NAKEBUSEN service transactions.
+- [Independent Works — Superseded Payment Route](INDEPENDENT-WORKS-PAYMENTS-AND-SUPPORT-2026-12-21.md) — redacted historical record; not payment instructions. Current rule: ONLY NAKEBUSEN TRANSACTS commercially.
 
 - [FELOH Public Platform — Current-State Audit](FELOH-PUBLIC-PLATFORM-CURRENT-STATE-AUDIT-2026-12-19.md) — preserved before-state against main commit `ebde43e`.
 - [FELOH Public Platform — Final-State Record](FELOH-PUBLIC-PLATFORM-FINAL-STATE-2026-12-19.md) — implemented architecture and release boundaries.
@@ -49,7 +49,7 @@ The verified @donfelohke portfolio contains **eight owned repositories**. The tw
 
 - [Public Facts Register](PUBLIC-FACTS-REGISTER.md) — approved public claims and evidence classes.
 - [Service Catalogue](SERVICE-CATALOG.md) — three current loc-care services, fixed prices, scope and enquiry/booking boundaries.
-- [Canonical Payments & Support](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/payments-and-support.md) — owner-approved Buy Goods destination, verification, voluntary-support separation and privacy safeguards.
+- [Proposed NAKEBUSEN service-payment policy (PR #87)](https://github.com/donfelohke/NAKEBUSEN/pull/87) — service-only payment destination, verification and privacy safeguards; pending integration.
 - [Website Copy](WEBCOPY.md) — NAKEBUSEN commercial copy and bilingual source text; not the global FELOH site identity.
 - [Brand Canon](BRAND-CANON.md) — NAKEBUSEN identity and commercial boundaries.
 - [Brand Manual](BRAND-MANUAL.md) — NAKEBUSEN visual standards.

@@ -22,7 +22,7 @@
 - Owner-confirmed NAKEBUSEN service payment: M-PESA Buy Goods Till 3511456, merchant name FELIX LWOVA. Publish only these details; re-verify future changes. Payment is manual after service/amount agreement. No booking automation, checkout, STK push or payment-success claim.
 - Lodwar/Kanamkemer is cultural and business provenance; Eldoret is the sole current operating base.
 - Exact shop entrance, opening hours and availability are not independently verified; do not invent them.
-- Voluntary support is separate from NAKEBUSEN service payments. The service Till is never a support route.
+- Independent-work correspondence is non-financial. Do not publish or implement a separate donation, contribution or payment route. **ONLY NAKEBUSEN TRANSACTS commercially.**
 
 ## Editorial and publication controls
 - Identify personal opinion, research findings, established project positions, proposals, hypotheses, implementation evidence and unknowns.

@@ -34,7 +34,6 @@ Status meanings: APPROVED = decision approved; IMPLEMENTED = code changed; TESTE
 - [x] Exclude the former F743+R35 Plus Code and QE9 map pin from public directions; retain the current owner-supplied Maps link as orientation only, with exact destination and entrance unverified.
 - [x] Loc-care home calls are subject to exact-location, suitability, availability and travel-cost confirmation.
 - [x] Digital service capability is scoped per engagement; no unsupported fixed prices, warranties, certifications, uptime or security guarantees.
-- [x] Payment safeguards and the voluntary Support Us distinction are preserved; no unverified static payment identifier is published.
 - [x] IKAI's “home” meaning is a founder-approved identity statement, not independent linguistic certification.
 
 ## 3. Architecture and visual system

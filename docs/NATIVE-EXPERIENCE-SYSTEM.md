@@ -79,7 +79,7 @@ Do not use palette membership as proof of contrast. Verify every actual foregrou
 - Keep the founder as the human author and public point of contact.
 - Preserve the current role line and factual controls.
 - Present the creative and technical work as authorship, not as a second checkout channel.
-- Independent support remains distinct from NAKEBUSEN service payments.
+- Independent-work correspondence is non-financial. Only NAKEBUSEN handles commercial transactions.
 
 ## 6. Typography and implementation
 
