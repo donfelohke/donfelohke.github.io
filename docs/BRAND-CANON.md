@@ -28,7 +28,7 @@ Kanamkemer · Lodwar · Turkana County is cultural/business provenance. Eldoret 
 | Sisterlocs Retie | KES 1,500 | Maintenance for established installation; not a new installation |
 | Artificial Locs Installation | KES 3,500 | Finished mid-back length; required materials included |
 
-Additional work, longer lengths and non-standard specifications are separately scoped and approved. Do not imply washing, detox or repair is included. Braiding and nail care are private/on-demand enquiries, not public headline services or prices.
+Additional work, longer lengths and non-standard specifications are separately scoped and approved. Do not imply washing, detox or repair is included. NAKEBUSEN does not offer braiding. Nail care remains a private/on-demand enquiry, not a public headline service or published price.
 
 ## Enquiry and payment
 An enquiry is not a booking. A human confirms suitability, scope, availability, timing and price. Payment is manual only after service and exact total are agreed. Current M-PESA Buy Goods Till **3511456**, merchant display name **FELIX LWOVA**. Customers verify merchant and amount before authorising; never share PIN or OTP. Payment does not book or confirm an appointment.
