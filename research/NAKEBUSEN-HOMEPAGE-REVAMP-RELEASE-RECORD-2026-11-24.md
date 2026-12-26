@@ -1,3 +1,5 @@
+> **Current correction — 27 December 2026:** This dated release record is retained for provenance. The earlier braiding-on-demand statement is superseded: NAKEBUSEN does not offer braiding. The independent-work Support Us payment route is withdrawn; correspondence is non-financial. **ONLY NAKEBUSEN TRANSACTS commercially.**
+
 # NAKEBUSEN homepage revamp — release record
 
 **Date:** 24 November 2026  
@@ -26,10 +28,10 @@ The owner approved the Rooted Editorial Service Portal design and copy direction
 - Retouch & Styling — **KES 700**
 - Sisterlocs Retie — **KES 1,500**
 - Artificial Locs Installation — **KES 3,500**
-- Braiding is available on demand only and is not a standard front-page service; no shaving; the founder does not cut clients' natural hair.
+- NAKEBUSEN does not offer braiding; no shaving; the founder does not cut clients' natural hair.
 - An enquiry does not confirm a booking. Availability and final terms are agreed directly.
 - Existing location, map references, phone, WhatsApp and email remain unchanged.
-- The footer's manual M-PESA payment instructions, Till, account / merchant name, safety wording and separate voluntary Support Us content are unchanged.
+- NAKEBUSEN service-payment instructions and safety wording remain within the service journey. The separate voluntary Support Us payment route is withdrawn; independent-work correspondence is non-financial.
 - NAKEBUSEN remains the customer-facing transaction point. WARENA remains the technical capability domain.
 
 ## Technical scope
