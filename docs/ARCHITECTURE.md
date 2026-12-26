@@ -32,7 +32,7 @@ It is an editorial–ecosystem hybrid: intellectual depth with clear project dis
 5. Visit: Eldoret location and map/directions links, with the entrance caveat preserved.
 6. Practices: NAKEBUSEN, WARENA and GENJE remain distinct; only NAKEBUSEN transacts commercially.
 7. Digital and creative capabilities, then selected work and GitHub source/contribution routes.
-8. Independent works support, explicitly separate from NAKEBUSEN service enquiries and payments.
+8. Non-financial independent-work collaboration and source inspection.
 9. Contact and footer navigation.
 
 ## Editorial model
@@ -54,7 +54,7 @@ Public entries distinguish authored opinion, research findings, established prac
 - One hand-authored public HTML document: `index.html`, containing the page's single inline stylesheet, structured-data script and one small runtime language-toggle script.
 - No external stylesheet is loaded. The obsolete, unused `assets/css/site.css` is removed; Pages stages the canonical HTML document and approved public metadata files.
 - No framework, package manager, generator, CMS, remote fonts, CDN, analytics, tracking pixels, remote embeds or third-party UI runtime.
-- English is the default. A local English/Kiswahili toggle translates the customer-facing loc-care journey, updates the document language and control state, and makes no network request or persistent storage write. Founder portfolio/research content and detailed independent-support payment instructions remain explicitly English pending human translation and review.
+- English is the default. A local English/Kiswahili toggle translates the customer-facing loc-care journey, updates the document language and control state, and makes no network request or persistent storage write. Founder portfolio/research and collaboration copy remains English unless a human-reviewed Kiswahili translation is approved.
 - Native anchors, `details/summary`, telephone, email and WhatsApp links provide interaction; the language toggle is the only runtime JavaScript.
 - Floating navigation and a compact mobile dock provide anchor-based discovery; the footer remains the expanded navigation surface.
 - No accounts, tracking, visitor profiling, CRM or collection of visitor data.
@@ -87,11 +87,11 @@ A passing test is not proof of deployment. Pages artifact creation, manual deplo
 The navigation uses separate, independently legible controls rather than one oversized universal bar:
 
 - **Floating identity:** FELOH / @donfelohke / #HisGenjeness.
-- **Primary section navigation:** LOCS, Services, Visit, Work and Support.
+- **Primary section navigation:** LOCS, Services, Visit, Work and Collaboration.
 - **Direct-call action:** opens the native dialler for the published NAKEBUSEN number.
 - **Commercial signature:** Powered by WARENA; it endorses the NAKEBUSEN route but is not a separate checkout.
 - **Language control:** switches the customer-facing loc-care journey between English and Kiswahili.
-- **Mobile dock:** Home, Services, Visit, Support and Contact.
+- **Mobile dock:** Home, Services, Visit, Collaboration and Contact.
 - **Footer:** expanded links to services, practices, capabilities, work, GitHub and contact.
 
 All navigation destinations are native anchors. The language control is local-only; fixed surfaces retain visible focus, reduced-transparency fallbacks, safe-area spacing and scroll clearance.
@@ -102,6 +102,6 @@ All navigation destinations are native anchors. The language control is local-on
 A compact circular telephone action sits beside the NAKEBUSEN / Powered by WARENA route in the floating header. It opens the device's native dialler using the verified public NAKEBUSEN contact number. The icon is labelled for assistive technology, retains a 44px+ touch target, has visible focus, and includes reduced-transparency and forced-colors fallbacks. It does not create a booking or bypass the human-confirmation process. WhatsApp remains the alternative enquiry route within the NAKEBUSEN service section.
 
 
-## Participation and support routes — 19 December 2026
+## Non-financial collaboration route — 27 December 2026
 
-The FELOH support card separates no-cost participation from voluntary financial support. Visitors can share the public homepage through WhatsApp, explore contribution routes on GitHub, or email to ask about voluntary support. These are independent routes; none is a NAKEBUSEN service payment or appointment mechanism.
+The collaboration section supports correspondence about WARENA, GENJE and FELOH research. It is non-financial: the public portfolio does not solicit or accept payments or contributions for independent work. **ONLY NAKEBUSEN TRANSACTS commercially.**
