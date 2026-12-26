@@ -100,7 +100,7 @@ The NAKEBUSEN service catalogue in the enterprise repository is the controlling 
 - [Current site architecture](docs/SITE-ARCHITECTURE.md).
 - [Navigation and content hierarchy](docs/NAV-STRUCTURE.md).
 - [Content governance](docs/CONTENT-GOVERNANCE.md).
-- [Independent Works — Payments & Support](docs/INDEPENDENT-WORKS-PAYMENTS-AND-SUPPORT-2026-12-21.md).
+- [Independent Works — Superseded Payment Route](docs/INDEPENDENT-WORKS-PAYMENTS-AND-SUPPORT-2026-12-21.md) — redacted historical record; not payment instructions.
 - [Current-state audit](docs/FELOH-PUBLIC-PLATFORM-CURRENT-STATE-AUDIT-2026-12-19.md).
 - [Final-state record](docs/FELOH-PUBLIC-PLATFORM-FINAL-STATE-2026-12-19.md).
 - [Current quality review](docs/FELOH-PUBLIC-PLATFORM-QUALITY-REVIEW-AND-REDESIGN-2026-12-19.md).
