@@ -25,7 +25,7 @@ The page remains text-first and text-only. No stock, generated, unapproved or em
 ## Page and conversion hierarchy
 
 1. **Top / identity:** NAKEBUSEN is the primary commercial identity. Keep the call and language controls together, with the unboxed WARENA attribution directly beneath; F3L0H remains the founder identity.
-2. **Primary navigation:** four destinations only — Approach (`#locs`), Services (`#nakebusen`), Visit (`#visit`) and Work (`#work`). Each label must describe its actual destination. Do not duplicate destinations or place independent-works support in the primary salon navigation.
+2. **Primary navigation:** four destinations only — Approach (`#locs`), Services (`#nakebusen`), Visit (`#visit`) and Work (`#work`). Each label must describe its actual destination. Do not duplicate destinations or place independent-work collaboration in the primary salon navigation; it is non-financial and belongs in the FELOH portfolio, not the NAKEBUSEN service journey.
 3. **Hero:** one clear loc-care promise, a concise service index and a direct WhatsApp enquiry. The hero demonstrates the offer and human confirmation rather than relying on abstract values slogans.
 4. **Loc-care position and services:** explain standards, then provide one authoritative source for published prices and service scope.
 5. **Visit:** Eldoret location and directions after the visitor understands the offer.
