@@ -1,3 +1,5 @@
+> **Current correction — 27 December 2026:** This dated editorial plan is retained for provenance. Independent-work correspondence is non-financial; the former voluntary-support payment route is withdrawn. **ONLY NAKEBUSEN TRANSACTS commercially.** NAKEBUSEN does not offer braiding.
+
 # Website Editorial, Design Copy and Page Plan
 
 **Date:** 24 November 2026  
@@ -32,7 +34,7 @@ Use the existing About section as the human and philosophical centre. Link from 
 7. **FELOH CORPUS — KNOWLEDGE**  
    Canon, sources, decisions and evidence; link to the foundational case.
 8. **CONNECT / FOOTER**  
-   One business contact path, location, manual payment safeguards and distinct voluntary support.
+   One business contact path, location and NAKEBUSEN service-payment safeguards; independent-work collaboration is non-financial.
 
 ## 2. Copy hierarchy
 
@@ -122,7 +124,7 @@ The newer forest/canopy, sage and clay tokens may be used where already defined 
 - **IKAI / GENJE / Corpus:** source and research links, not booking buttons.
 - **Enquiry disclosure:** an enquiry does not confirm a booking.
 - **Payments:** manual information only unless a separately approved and verified payment integration is implemented.
-- **Support:** voluntary support remains separate from service payments.
+- **Collaboration:** independent-work correspondence is non-financial; no donation or payment route exists.
 
 ## 5. Search and social metadata
 
