@@ -100,7 +100,7 @@ Do not assume an inclusion that is not stated in the agreed service scope. Ask N
 No. An enquiry starts the conversation. Suitability, scope, availability, timing and total price are agreed directly before an appointment is confirmed.
 
 **Can I enquire about braiding or nail care?**  
-These are private/on-demand enquiries, not public headline services or public prices. Availability and suitability must be confirmed directly.
+NAKEBUSEN does not offer braiding. Nail care is a private/on-demand enquiry, not a public headline service or published price. Availability and suitability must be confirmed directly.
 
 **Are home visits a published service?**  
 No. Home visits are not an approved public service or standard offer. Treat any off-site request as an enquiry only; a specific arrangement requires explicit operator approval and confirmation of location, suitability, practitioner readiness, availability and any travel terms.
