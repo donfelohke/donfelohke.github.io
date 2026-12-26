@@ -25,11 +25,11 @@ Supporting ecosystem:
 
 **ONLY NAKEBUSEN TRANSACTS COMMERCIALLY.**
 
-Digital capability across FELOH is powered by WARENA: it strengthens NAKEBUSEN experiences and enables the systems behind FELOH research and creative expression. Voluntary support for independent works has its own published M-PESA Buy Goods route and is explicitly separate from NAKEBUSEN service transactions. **ONLY NAKEBUSEN TRANSACTS commercially; independent-work support is voluntary, not a service sale or booking.**
+Digital capability across FELOH is powered by WARENA: it strengthens NAKEBUSEN experiences and enables the systems behind FELOH research and creative expression. Independent-work correspondence is non-financial; the public portfolio does not solicit or accept payments for WARENA, GENJE or research. **ONLY NAKEBUSEN TRANSACTS commercially.**
 
 ## Current release state
 
-The homepage and its documentation are maintained on `main` through reviewed pull requests. The current source includes the FELOH editorial architecture, NAKEBUSEN service journey, compact tap-to-reveal FAQ and a distinct independent-works support section. The latest payment correction is documented in [Independent Works — Payments & Support](docs/INDEPENDENT-WORKS-PAYMENTS-AND-SUPPORT-2026-12-21.md).
+The homepage and its documentation are maintained on `main` through reviewed pull requests. The current source includes the FELOH editorial architecture, NAKEBUSEN service journey, compact tap-to-reveal FAQ and a non-financial independent-work collaboration section. The superseded payment route is retained only as a redacted historical record in [Independent Works — Superseded Payment Route](docs/INDEPENDENT-WORKS-PAYMENTS-AND-SUPPORT-2026-12-21.md).
 
 **Deployment status must be checked against the latest successful GitHub Pages run and a fresh public-site fetch.** A source merge alone is not proof that the live URL has updated.
 
@@ -75,8 +75,8 @@ Repository presence does not imply release maturity. See the [current repository
 - Call / WhatsApp: **+254 719 635 415**.
 - Email: **mela9ine@proton.me**.
 - An enquiry is not a booking. A person confirms suitability, scope, availability, timing and price.
-- NAKEBUSEN service payment instructions are provided directly after service scope and total are agreed. Do not conflate these with the separate independent-works support route.
-- **Independent Works — voluntary support:** M-PESA Lipa na M-PESA → Buy Goods and Services → Till **3511456**; verify merchant display name **FELIX LWOVA**. Enter only the contribution amount you intend to make. Stop if the displayed Till or merchant differs; verify directly by email. Never share PIN or one-time password. This support does not purchase a NAKEBUSEN service or confirm an appointment.
+- NAKEBUSEN service payment instructions are provided directly after service scope and total are agreed. No independent-work payment route exists on the public portfolio.
+- **Independent work & collaboration:** correspondence only. No independent-work payment route, donation request, merchant identifier or payment instruction is published. **ONLY NAKEBUSEN TRANSACTS commercially.**
 
 The NAKEBUSEN service catalogue in the enterprise repository is the controlling source for service names, prices and scope.
 
