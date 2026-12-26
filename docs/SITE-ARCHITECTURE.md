@@ -40,7 +40,7 @@ The public website is the primary public front door for the FELOH ecosystem. It 
 - Retouch & Styling — KES 700 fixed.
 - Sisterlocs Retie — KES 1,500 fixed; maintenance for an established installation.
 - Artificial Locs Installation — KES 3,500 fixed; finished mid-back length and required installation materials included.
-- Braiding and nail care are private/on-demand enquiries, not public headline offers or public prices.
+- NAKEBUSEN does not offer braiding. Nail care is a private/on-demand enquiry, not a public headline offer or published price.
 - Additional work and non-standard specifications are explained and approved separately.
 
 ## Contact, location and payment
