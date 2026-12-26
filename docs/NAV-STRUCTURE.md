@@ -5,7 +5,7 @@
 
 ## Navigation principle
 
-Navigation is an action hierarchy, not a collection of equal links. It protects the highest-value NAKEBUSEN customer action while keeping deeper FELOH discovery one clear step away. The page moves from loc-care conversion to the founder portfolio, practice detail, source directory and independent-work support. All labels follow the FELOH Eye-Candy Copy & Editorial System and its page-by-page editorial blueprint: concise, descriptive and honest about the destination.
+Navigation is an action hierarchy, not a collection of equal links. It protects the highest-value NAKEBUSEN customer action while keeping deeper FELOH discovery one clear step away. The page moves from loc-care conversion to the founder portfolio, practice detail, source directory and non-financial collaboration. All labels follow the FELOH Eye-Candy Copy & Editorial System and its page-by-page editorial blueprint: concise, descriptive and honest about the destination.
 
 ## Persistent top bar
 
@@ -29,7 +29,7 @@ The live source is a single static page with these anchored destinations:
 4. #work — founder-led portfolio records with direct specialist-source links and explicit maturity caveats.
 5. #digital-creative — WARENA engineering capability and GENJE creative practice, clearly separate from NAKEBUSEN’s commercial service journey.
 6. #github — public repositories, source records and project-role directory.
-7. #support — voluntary independent-works support and separately disclosed M-PESA details.
+7. #collaboration — non-financial correspondence and collaboration about independent work.
 8. #contact — distinct NAKEBUSEN and FELOH contact routes.
 
 ## Primary journeys
@@ -40,7 +40,7 @@ The live source is a single static page with these anchored destinations:
 - **Creative practitioner:** GENJE practice → creative source → discuss collaboration.
 - **Researcher:** selected work → specialist research record → inspect evidence and maturity.
 - **Contributor:** repository directory → authoritative project README and contribution instructions.
-- **Supporter:** independent-works explanation → voluntary M-PESA details → verify merchant and Till before authorising.
+- **Collaborator:** independent-work summary → inspect the source on GitHub or make a non-financial email enquiry.
 
 Visitors do not need to understand the whole ecosystem before taking the next useful action.
 
