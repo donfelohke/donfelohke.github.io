@@ -1,3 +1,5 @@
+> **Current correction — 27 December 2026:** This dated alignment record is retained for provenance. Its earlier “braiding available on demand” statement is superseded: **NAKEBUSEN does not offer braiding.** Independent-work correspondence is non-financial; **ONLY NAKEBUSEN TRANSACTS commercially.**
+
 # Public Website — Canonical Identity and Content Alignment · 27 November 2026
 
 This note governs public-copy alignment. It does not by itself change the deployed page or claim a new release.
@@ -35,7 +37,7 @@ FELOH / Don Feloh is the human author and decision-maker.
 - WARENA's current expansion is **Warena Architecture Re Network/ed Artefact**. Preserve the slash. “Power-full” is an attributed interpretive Sheng resonance, not a universal lexical definition.
 - GENJENESS is an authored -ness construction. SHENGE as “great(-ness)” remains founder-supplied interpretation pending speaker validation. “The Fire of the Formidable” is creative brand language, not literal etymology.
 - IKAI's “home” meaning is the founder-provided Turkana naming context, not independently validated dictionary etymology.
-- Approved loc-care pricing: Retouch & Styling — KES 700; Sisterlocs Retie — KES 1,500; Artificial Locs Installation — KES 3,500, each fixed for its listed scope. Braiding is available on demand only; do not present it as a standard front-page service. No shaving. (This 27 November record is superseded on braiding scope by the 21 December owner correction.)
+- Approved loc-care pricing: Retouch & Styling — KES 700; Sisterlocs Retie — KES 1,500; Artificial Locs Installation — KES 3,500, each fixed for its listed scope. Braiding is not offered. No shaving. The earlier on-demand statement in this dated record is superseded by the current owner-approved service boundary.
 - An enquiry does not confirm a booking. Do not invent availability, guarantees, discounts, testimonials or deployment claims.
 
 ## Design and implementation boundary
