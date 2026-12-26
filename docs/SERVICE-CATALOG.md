@@ -66,7 +66,7 @@ Customer checks:
 
 Payment does not create or confirm an appointment. No checkout, STK push, API integration or automated payment-success verification is implemented or promised.
 
-Voluntary support is separate from NAKEBUSEN service payments. The service Till is not a voluntary-support route.
+Independent-work correspondence is non-financial. Do not solicit or accept independent-work contributions through this service catalogue. **ONLY NAKEBUSEN TRANSACTS commercially.** The NAKEBUSEN payment destination is for agreed NAKEBUSEN services only.
 
 ## 7. Service-source precedence
 
