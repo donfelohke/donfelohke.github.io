@@ -26,7 +26,7 @@
 - Attribution: **NAKEBUSEN · WARENA POWERED**.
 - Services: Retouch & Styling KES 700; Sisterlocs Retie KES 1,500; Artificial Locs Installation KES 3,500.
 - Artificial Locs Installation: finished mid-back length; required installation materials included.
-- Private/on-demand: braiding and nail care; not public service cards or public prices.
+- Service boundary: NAKEBUSEN does not offer braiding; nail care is private/on-demand and not a public service card or published price.
 - Enquiry is not a booking; human confirmation required.
 - No public IKAI feature or DIGITAL service path.
 - No unverified M-PESA identifier.
