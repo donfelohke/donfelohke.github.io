@@ -54,7 +54,7 @@ WARENA is a distinct capability domain, not a separate checkout. GENJE ZA WARENA
 | Sisterlocs Retie | KES 1,500 fixed for the listed scope |
 | Artificial Locs Installation | KES 3,500 fixed price |
 
-Braiding and nail care are private on-demand enquiries, not public offers or public price cards. Facials and general hair care are private enquiry categories subject to readiness confirmation. Do not advertise these. Do not advertise shaving. Do not append “+” to Artificial Locs Installation.
+NAKEBUSEN does not offer braiding. Nail care remains a private enquiry, not a public offer or public price card. Facials and general hair care are private enquiry categories subject to readiness confirmation. Do not advertise these. Do not advertise shaving. Do not append “+” to Artificial Locs Installation.
 
 **English copy:**  
 **NAKEBUSEN · LOCS · ELDORET, KENYA**  
