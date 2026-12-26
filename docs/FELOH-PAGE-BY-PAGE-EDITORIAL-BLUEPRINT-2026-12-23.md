@@ -3,7 +3,7 @@
 **Issued:** 23 December 2026  
 **Status:** Implementation specification for the active public platform  
 **Governing standard:** FELOH Eye-Candy Copy & Editorial System  
-**Scope:** Public homepage, every section, metadata, navigation, project records, contact, support, repository discovery and future public copy.
+**Scope:** Public homepage, every section, metadata, navigation, project records, contact, non-financial collaboration, repository discovery and future public copy.
 
 ## 1. Strategic decision
 
