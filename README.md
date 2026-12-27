@@ -29,7 +29,7 @@ Digital capability across FELOH is powered by WARENA: it strengthens NAKEBUSEN e
 
 ## Current release state
 
-The homepage and its documentation are maintained on `main` through reviewed pull requests. The current source includes the FELOH editorial architecture, NAKEBUSEN service journey, compact tap-to-reveal FAQ and a non-financial independent-work collaboration section. The superseded payment route is retained only as a redacted historical record in [Independent Works — Superseded Payment Route](docs/INDEPENDENT-WORKS-PAYMENTS-AND-SUPPORT-2026-12-21.md).
+The homepage and its documentation are maintained on `main` through reviewed pull requests. The current source includes the FELOH editorial architecture, NAKEBUSEN service journey, visible M-PESA merchant/Till details, payment safeguards, compact tap-to-reveal FAQ and a non-financial independent-work collaboration section. The superseded payment route is retained only as a redacted historical record in [Independent Works — Superseded Payment Route](docs/INDEPENDENT-WORKS-PAYMENTS-AND-SUPPORT-2026-12-21.md).
 
 **Deployment status must be checked against the latest successful GitHub Pages run and a fresh public-site fetch.** A source merge alone is not proof that the live URL has updated.
 
@@ -75,7 +75,7 @@ Repository presence does not imply release maturity. See the [current repository
 - Call / WhatsApp: **+254 719 635 415**.
 - Email: **mela9ine@proton.me**.
 - An enquiry is not a booking. A person confirms suitability, scope, availability, timing and price.
-- NAKEBUSEN service payment instructions are provided directly after service scope and total are agreed. No independent-work payment route exists on the public portfolio.
+- NAKEBUSEN publishes merchant name FELIX LWOVA and Till number 3511456; payment is manual after service scope and total are agreed. Customer-facing copy does not use “Buy Goods”. No independent-work payment route exists on the public portfolio.
 - **Independent work & collaboration:** correspondence only. No independent-work payment route, donation request, merchant identifier or payment instruction is published. **ONLY NAKEBUSEN TRANSACTS commercially.**
 
 The NAKEBUSEN service catalogue in the enterprise repository is the controlling source for service names, prices and scope.
