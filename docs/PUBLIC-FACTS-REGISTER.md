@@ -33,7 +33,7 @@ This register controls factual claims used on the website and public profiles. I
 | PF-010 | GENJE is creative and embodied practice, not a separate commercial division | F2 | Canonical |
 | PF-011 | WARENA is the distinct engineering and infrastructure practice | F2 | Technical capability may power infrastructure; not a NAKEBUSEN salon category or second checkout |
 | PF-012 | IKAI is reflective-computing R&D / WIP integrating the NAKEBUSEN embodied-care context and WARENA systems capability | F2 | Internal research only; no public product, feature, booking or transaction claim |
-| PF-013 | Loc-care locality: Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu County · Kenya | F1 | Directional reference only; exact destination and shop entrance not independently verified |
+| PF-013 | Loc-care locality: F743+R35 · Eldoret · Uasin Gishu County · Kenya | F1 | Owner-supplied Plus Code on 27 December 2026; orientation only; exact shop entrance not independently verified |
 | PF-014 | Phone: +254 719 635 415 | F1 | Verify before campaigns |
 | PF-015 | WhatsApp: https://wa.me/254719635415 | F1 | Primary human enquiry channel |
 | PF-016 | Email: mela9ine@proton.me | F1 | Verify before campaigns |
@@ -80,7 +80,7 @@ This register controls factual claims used on the website and public profiles. I
 | Exact entrance, gate, unit or building | Unverified | Do not publish specific instructions |
 | Business coordinates or Plus Code | Unverified | Do not infer from a nearby property |
 
-The public location line may remain **Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu County · Kenya**, with a clear note that the exact entrance is confirmed directly.
+The public location line is **F743+R35 · Eldoret · Kenya**, linked to the owner-supplied Google Maps pin. State that the exact entrance is not independently verified.
 
 ## 4. Publication controls
 
