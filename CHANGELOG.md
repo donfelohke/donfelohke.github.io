@@ -1,3 +1,10 @@
+## 2026-12-27 — Merchant-first payment copy and owner-supplied map pin
+
+- Publish M-PESA merchant name **FELIX LWOVA** and Till number **3511456** in the NAKEBUSEN service journey.
+- Remove “Buy Goods” from customer-facing copy; retain manual payment, agreed-amount, recipient-verification and PIN/OTP safeguards.
+- Replace the generic directions destination with the owner-supplied Google Maps link and F743+R35 orientation reference; exact entrance remains unverified.
+- Update source governance, public facts, copy, release checks and regression tests. No payment deep link, checkout, QR image, STK push or automated verification is introduced.
+
 ## 2026-12-27 — NAKEBUSEN-only transaction boundary
 
 - Withdraw the separate independent-works payment route; preserve its document as a redacted historical supersession record.
