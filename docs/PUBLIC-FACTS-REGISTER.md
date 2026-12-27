@@ -56,7 +56,7 @@ This register controls factual claims used on the website and public profiles. I
 | PF-033 | Historical M-PESA merchant/till details appeared in older drafts | F5 | Superseded by PF-045. Do not reuse historical values; PF-045 is the sole current publication authority |
 | PF-034 | Payment is due only after the service and total amount are agreed directly with NAKEBUSEN | F1 | Manual payment only; verify the displayed recipient and amount before authorising; never request/share a PIN or one-time code |
 | PF-035 | NAKEBUSEN began in Kanamkemer, Lodwar, Turkana County; current operations are in Eldoret Town | F1 | Founder-supplied business-history fact; Lodwar is provenance, not a current branch |
-| PF-036 | Owner-supplied shared Google Maps reference: https://maps.app.goo.gl/wAYL1wGaq2jzgAtz7?g_st=ac | F1 | Orientation only; destination and exact shop entrance not independently verified |
+| PF-036 | Owner-supplied Google Maps reference: https://maps.app.goo.gl/iPBc4XQnNwXvuC2w8?g_st=ac; Plus Code F743+R35, Eldoret, Kenya | F1 | Owner-supplied 27 December 2026; use as orientation pin only. Exact shop entrance is not independently verified |
 | PF-037 | Home visits may be arranged across the wider Eldoret Town service area | F5 | Superseded / not approved for publication; do not advertise or imply availability |
 | PF-038 | Master identity: DON FELOH / @donfelohke · GRACE · GRIT · GLORY · GENJE ZA WARENA | F2 | Canonical wider identity system; see FELOH Corpus |
 | PF-039 | GRACE → NAKEBUSEN; GRIT → WARENA; GLORY → GENJE / GENJENESS | F2 | Current founder-directed pillar mapping; FELOH remains human author and decision-maker |
@@ -65,7 +65,7 @@ This register controls factual claims used on the website and public profiles. I
 | PF-042 | Values: Dignity · Craft · Clarity · Consistency · Integrity | F2 | Current brand values |
 | PF-043 | Contemporary Ng'aturkana text contains `apese nakebusen` | DOCUMENTED | African Storybook (2014), *Ekapolon Kayanja Ka Nakookeng*; exact sentence-level gloss still requires translator/speaker confirmation |
 | PF-044 | No public home-visit service or coverage radius is approved for publication | F2 | Do not advertise or imply availability. Treat off-site requests as enquiries only; any specific arrangement requires separate explicit operator approval and confirmation of location, suitability, practitioner readiness, availability and travel terms |
-| PF-045 | NAKEBUSEN service-payment method: M-PESA Buy Goods Till 3511456; merchant display name FELIX LWOVA | F1 | Owner explicitly reconfirmed active Till and exact M-PESA merchant display name on 18 December 2026. Manual payment only after service and total amount are agreed. Customer must verify displayed merchant and amount before authorising. This does not independently verify account settlement ownership. The destination is for agreed NAKEBUSEN services only; it is not authorised for independent-work contributions |
+| PF-045 | NAKEBUSEN service-payment details: M-PESA merchant name FELIX LWOVA; Till number 3511456 | F1 | Supplied payment sticker (27 December 2026) displays the merchant name and Till. Manual payment only after service and total amount are agreed. Customer must verify displayed merchant and amount before authorising. This does not independently verify account settlement ownership. The destination is for agreed NAKEBUSEN services only; it is not authorised for independent-work contributions. Do not use “Buy Goods” in customer-facing copy |
 
 ## 3. Location status
 
@@ -85,7 +85,7 @@ The public location line may remain **Beside King's Square · Kisumu Road · Eld
 ## 4. Publication controls
 
 1. Service names, prices and public scope must match the [NAKEBUSEN service catalogue](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/service-catalogue.md).
-2. The owner-confirmed service-payment details are Buy Goods Till 3511456 and M-PESA merchant display name FELIX LWOVA. Publish only these approved details; do not revive historical identifiers. Reconfirm any future change directly with the owner.
+2. The approved service-payment details are merchant name FELIX LWOVA and Till number 3511456. Customer-facing copy must not use “Buy Goods”. Publish only these approved details; do not revive historical identifiers. Reconfirm any future change directly with the owner.
 3. Digital/engineering capability belongs to WARENA's technical context; do not publish it as a NAKEBUSEN public service.
 4. Linguistic claims preserve original forms, source attribution and open questions. Do not present related forms as identical or morphology as settled.
 5. No testimonials, customer names, portfolio claims, certifications or qualifications without evidence and permission.
@@ -117,7 +117,7 @@ The public location line may remain **Beside King's Square · Kisumu Road · Eld
 
 ### 18 December 2026 — owner reconfirmation and payment publication
 
-- Owner reconfirmed that M-PESA Buy Goods Till **3511456** is active and displays merchant name **FELIX LWOVA**.
+- The supplied M-PESA payment sticker displays merchant name **FELIX LWOVA** and Till number **3511456**. Public wording uses the merchant name and Till number only; do not use “Buy Goods”.
 - Approved the details for publication as a manual NAKEBUSEN service-payment method only, after service and total amount are agreed.
 - Historical PF-033 remains superseded and must not be reused; PF-045 records the current owner-confirmed details.
 - Independent-work correspondence is non-financial; no separate donation or payment route is authorised or published. No payment API, STK push, checkout, booking automation or payment-success verification is introduced.
@@ -126,5 +126,5 @@ The public location line may remain **Beside King's Square · Kisumu Road · Eld
 ### 19 December 2026 — redesign reconciliation
 
 - PF-033 is explicitly superseded by PF-045; historical till and merchant values must not be reused.
-- Reaffirm current Till 3511456 / FELIX LWOVA, manual payment only after agreement, recipient and amount verification, and PIN/OTP safety.
+- Reaffirm current Till 3511456 / FELIX LWOVA, manual payment only after agreement, recipient and amount verification, and PIN/OTP safety. Customer-facing copy omits the phrase “Buy Goods”.
 - New homepage direction does not add claims about photography, credentials, operating hours or a verified shop entrance.
