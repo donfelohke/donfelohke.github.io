@@ -31,7 +31,7 @@ Kanamkemer · Lodwar · Turkana County is cultural/business provenance. Eldoret 
 Additional work, longer lengths and non-standard specifications are separately scoped and approved. Do not imply washing, detox or repair is included. NAKEBUSEN does not offer braiding. Nail care is a private/on-demand enquiry, not a public headline service or published price.
 
 ## Enquiry and payment
-An enquiry is not a booking. A human confirms suitability, scope, availability, timing and price. Payment is manual only after service and exact total are agreed. Current M-PESA Buy Goods Till **3511456**, merchant display name **FELIX LWOVA**. Customers verify merchant and amount before authorising; never share PIN or OTP. Payment does not book or confirm an appointment.
+An enquiry is not a booking. A human confirms suitability, scope, availability, timing and price. Payment is manual only after service and exact total are agreed. Current M-PESA merchant name **FELIX LWOVA**; Till number **3511456**. Do not use “Buy Goods” in customer-facing copy. Customers verify merchant and amount before authorising; never share PIN or OTP. Payment does not book or confirm an appointment.
 
 ## Visual direction
 Contemporary Atelier × Modern Institution × Living Archive: tactile editorial storytelling, architectural hierarchy and material richness. Carbon #202421 · Porcelain #F0EBDD · Oxide #8F4D37 · Sage #849181 · Raw Linen #C9B99C. Editorial serif, system sans and system monospace; no remote fonts/CDNs.
