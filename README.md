@@ -71,7 +71,9 @@ Repository presence does not imply release maturity. See the [current repository
 - Artificial Locs Installation — **KES 3,500 fixed**; finished mid-back length with required materials included.
 - NAKEBUSEN does not offer braiding. Nail care and other extras are not public headline offers or published prices.
 - Eldoret Town, Uasin Gishu County, Kenya is the sole current operating base. Lodwar/Kanamkemer is provenance, not a second branch.
-- Directional reference: Beside King's Square · Kisumu Road. The exact shop entrance is not independently verified.
+- Destination reference: F743+R35 · Malel · Eldoret–Kapsabet / Kisumu Road (C39). King's Square Apartments, OLVHT House and Rift Valley Feed & Care are local orientation names; the exact shop entrance is not independently verified.
+- Visitor access: walk in, call or WhatsApp for final directions. Home-visit requests are enquiries only and require case-by-case confirmation of location, availability and terms.
+- Local access research and walk-in directory: [Malel local-area access dossier](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/MALEL-LOCAL-AREA-ACCESS-AND-WALK-IN-DIRECTORY-2026-12-27.md).
 - Call / WhatsApp: **+254 719 635 415**.
 - Email: **mela9ine@proton.me**.
 - An enquiry is not a booking. A person confirms suitability, scope, availability, timing and price.

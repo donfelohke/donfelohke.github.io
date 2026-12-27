@@ -64,7 +64,7 @@ This register controls factual claims used on the website and public profiles. I
 | PF-041 | Brand promise: Beautiful Roots. Considered Loc Care.; website H1: Beautiful Roots.; supporting hero lead: Specialist loc care, delivered with skill, clarity and respect. | F2 | Canonical promise retained; website headline/lead are a channel-specific expression; THE BLACK PEARL remains the editorial signature |
 | PF-042 | Values: Dignity · Craft · Clarity · Consistency · Integrity | F2 | Current brand values |
 | PF-043 | Contemporary Ng'aturkana text contains `apese nakebusen` | DOCUMENTED | African Storybook (2014), *Ekapolon Kayanja Ka Nakookeng*; exact sentence-level gloss still requires translator/speaker confirmation |
-| PF-044 | No public home-visit service or coverage radius is approved for publication | F2 | Do not advertise or imply availability. Treat off-site requests as enquiries only; any specific arrangement requires separate explicit operator approval and confirmation of location, suitability, practitioner readiness, availability and travel terms |
+| PF-044 | Home visits are not a guaranteed or standard public service; a customer may enquire about a specific off-site arrangement | F2 | Enquiry only. Do not imply routine coverage or availability. Confirm location, suitability, practitioner readiness, availability, travel terms and price directly before agreeing. |
 | PF-045 | NAKEBUSEN service-payment details: M-PESA merchant name FELIX LWOVA; Till number 3511456 | F1 | Supplied payment sticker (27 December 2026) displays the merchant name and Till. Manual payment only after service and total amount are agreed. Customer must verify displayed merchant and amount before authorising. This does not independently verify account settlement ownership. The destination is for agreed NAKEBUSEN services only; it is not authorised for independent-work contributions. Do not use “Buy Goods” in customer-facing copy |
 
 ## 3. Location status
@@ -128,3 +128,16 @@ The public location line is **F743+R35 · Eldoret · Kenya**, linked to the owne
 - PF-033 is explicitly superseded by PF-045; historical till and merchant values must not be reused.
 - Reaffirm current Till 3511456 / FELIX LWOVA, manual payment only after agreement, recipient and amount verification, and PIN/OTP safety. Customer-facing copy omits the phrase “Buy Goods”.
 - New homepage direction does not add claims about photography, credentials, operating hours or a verified shop entrance.
+
+
+## 4. Malel local-area and access facts — 27 December 2026
+
+| ID | Claim | Class | Publication rule |
+|---|---|---|---|
+| PF-046 | Owner-supplied destination pin F743+R35 is identified for NAKEBUSEN in the Malel / Kapseret-side Eldoret–Kapsabet / Kisumu Road (C39) corridor | F1 | Use the owner-supplied Google Maps pin as the destination anchor; exact entrance remains unverified. |
+| PF-047 | King's Square Apartments, OLVHT House, Rift Valley Feed and Care, Stendi Kisa and Kapseret Centre are local orientation names associated with the wider Malel/C39 approach | F1 + external directory evidence | Use as nearby corridor references, not as an assertion that any one building is the exact entrance. |
+| PF-048 | BECALYNE Hardware is listed at F743+R35; Rift Valley Feed and Care is listed opposite King's Square Apartments; Chanzu Victor & Company Advocates lists OLVHT House, 1st Floor, Room F1, Eldoret–Kapsabet Road; Unity Homes is listed on Kisumu Road | External directory evidence | Independent walk-in listings only. Verify business operation, entrance and current opening hours before publication as an exact-distance directory. |
+| PF-049 | Walking radii and times supplied by the owner: 0–500 m, Kapseret Centre 1.4 km, Corner Mbaya Stage 2.5 km, Eldoret CBD 7.8 km | F1 / UNVERIFIED ROUTE ESTIMATES | Retain in research dossier as provisional route estimates. Do not state as surveyed distance or guaranteed walking time without routing and field verification. |
+| PF-050 | Eldoret Main Stage, Trocadero / Trukadero, Langas Stage and Corner Mbaya are transport reference names; third-party route guides describe Eldoret Langas SACCO and Eldoret Airport SACCO corridors | External directory / secondary route-guide evidence | Route, SACCO, stage, fare, frequency and operating-hour information changes. Ask the conductor and verify locally; do not publish fixed fare promises. |
+| PF-051 | County sources describe designated boda boda stages and SACCO organisation in Eldoret/Uasin Gishu | External official evidence | General context only. Do not infer a particular operator, exact stage or fare at F743+R35. |
+| PF-052 | A business/map directory result gives King's Square Apartments a separate plus code, F753+3CJ, while the owner-supplied NAKEBUSEN pin is F743+R35 | External map-directory evidence | Do not state that King's Square is at or immediately beside the NAKEBUSEN pin until the relationship is field-verified. Use as a corridor orientation name only. |
