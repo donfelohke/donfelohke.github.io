@@ -19,9 +19,9 @@
 - Do not claim wash, detox, repair, extra length/count, method or duration unless the controlling service catalogue confirms it.
 - NAKEBUSEN does not offer braiding. Nail care remains a private/on-demand enquiry, not a public headline offer or published price.
 - An enquiry is not a booking. A person confirms suitability, scope, availability and appointment details.
-- Owner-confirmed NAKEBUSEN service payment: M-PESA Buy Goods Till 3511456, merchant name FELIX LWOVA. Publish only these details; re-verify future changes. Payment is manual after service/amount agreement. No booking automation, checkout, STK push or payment-success claim.
+- Owner-confirmed NAKEBUSEN service payment: display merchant name FELIX LWOVA and Till number 3511456. Do not use the words “Buy Goods” in customer-facing copy. Payment is manual only after service and total amount agreement; customers verify merchant and amount before authorising. Never request/share a PIN or OTP. No booking automation, checkout, STK push or payment-success claim.
 - Lodwar/Kanamkemer is cultural and business provenance; Eldoret is the sole current operating base.
-- Exact shop entrance, opening hours and availability are not independently verified; do not invent them.
+- Use the latest owner-supplied Google Maps reference https://maps.app.goo.gl/iPBc4XQnNwXvuC2w8?g_st=ac and Plus Code F743+R35, Eldoret, Kenya as the current orientation pin. Exact entrance, opening hours and availability are not independently verified; do not invent them.
 - Independent-work correspondence is non-financial. Do not publish or implement a separate donation, contribution or payment route. **ONLY NAKEBUSEN TRANSACTS commercially.**
 
 ## Editorial and publication controls
