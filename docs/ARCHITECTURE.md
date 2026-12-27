@@ -68,9 +68,9 @@ Public entries distinguish authored opinion, research findings, established prac
 - Artificial Locs Installation — KES 3,500 fixed; mid-back length and required materials included.
 - NAKEBUSEN does not offer braiding. Nail care remains a private/on-demand enquiry, not a public headline offer or published price.
 - Eldoret Town, Uasin Gishu County is the sole current operating base; Lodwar/Kanamkemer is provenance.
-- Directional reference: Beside King's Square · Kisumu Road; exact entrance unverified.
+- Owner-supplied map pin: F743+R35 · Eldoret, Kenya · https://maps.app.goo.gl/iPBc4XQnNwXvuC2w8?g_st=ac. Exact entrance remains unverified.
 - Call / WhatsApp: +254 719 635 415; email: mela9ine@proton.me.
-- Manual M-PESA Buy Goods Till 3511456; merchant display name FELIX LWOVA.
+- Manual M-PESA payment: merchant name FELIX LWOVA; Till number 3511456. Customer-facing copy must not say “Buy Goods”.
 - An enquiry is not a booking. Payment does not confirm an appointment.
 
 The NAKEBUSEN enterprise service catalogue controls service names, prices and scope.
