@@ -52,13 +52,13 @@ No home-visit service or coverage radius is currently approved for public offer.
 
 ## 6. Manual M-PESA service payment
 
-**Approved Buy Goods Till:** 3511456  
-**Merchant display name shown by M-PESA:** FELIX LWOVA
+**Merchant name:** FELIX LWOVA  
+**Till number:** 3511456
 
-The owner reconfirmed on 18 December 2026 that the Till is active and displays the merchant name above. Use this method only for an agreed NAKEBUSEN service, after the service and total amount have been confirmed directly.
+The supplied payment sticker displays merchant name FELIX LWOVA and Till 3511456. Reconfirm any future change directly with the owner. Use this method only for an agreed NAKEBUSEN service, after the service and total amount have been confirmed directly.
 
 Customer checks:
-- choose Lipa na M-PESA → Buy Goods and Services;
+- open the Till payment option in M-PESA;
 - enter Till 3511456 and the exact agreed amount;
 - verify that M-PESA displays **FELIX LWOVA** and the amount is correct; review any displayed fee;
 - authorise only if all details match the agreement, then retain the confirmation;
