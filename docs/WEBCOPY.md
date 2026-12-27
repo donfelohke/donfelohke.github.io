@@ -37,7 +37,7 @@ NAKEBUSEN is a specialist loc-care enterprise, not a universal umbrella or a pub
 **Support:** Published prices. Clear scope. No unapproved extras. Enquire directly; we confirm suitability, availability and appointment details with you.  
 **Primary CTA:** ENQUIRE ON WHATSAPP  
 **Secondary CTA:** View services & prices  
-**Location:** Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu County, Kenya. The exact entrance is not verified; confirm the final arrival cue directly.
+**Location:** F743+R35 · Eldoret, Kenya. The owner-supplied [Google Maps pin](https://maps.app.goo.gl/iPBc4XQnNwXvuC2w8?g_st=ac) is for orientation; the exact entrance is not verified.
 
 **Kiswahili H1:** Mizizi mizuri.  
 **Kiswahili hero lead:** Utunzaji wa loc kwa umakini, unaozingatia ufundi, upekee na heshima.  
@@ -110,8 +110,8 @@ Yes, when useful for an enquiry. A photo shared for an enquiry is not permission
 
 ## 7. Visit and contact
 
-**Location:** Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu County · Kenya.  
-**Directions:** Use the owner-supplied Google Maps link for orientation. The exact shop entrance is not confirmed on the map; contact NAKEBUSEN for the final arrival cue.  
+**Location:** F743+R35 · Eldoret · Kenya.  
+**Directions:** [Open the owner-supplied Google Maps pin](https://maps.app.goo.gl/iPBc4XQnNwXvuC2w8?g_st=ac). The exact shop entrance is not confirmed; contact NAKEBUSEN for the final arrival cue.  
 **WhatsApp / phone:** +254 719 635 415 · https://wa.me/254719635415  
 **Email:** mela9ine@proton.me
 
