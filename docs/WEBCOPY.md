@@ -141,10 +141,10 @@ IKAI remains research / work in progress and is intentionally absent from the pu
 
 ## 10. M-PESA payment section
 
-**Buy Goods Till:** 3511456  
-**Merchant name shown by M-PESA:** FELIX LWOVA
+**Merchant name:** FELIX LWOVA  
+**Till number:** 3511456
 
-Use this manual service-payment method only after NAKEBUSEN has confirmed the service and total amount directly. In M-PESA, choose Lipa na M-PESA → Buy Goods and Services, enter Till 3511456 and the exact agreed amount, then verify the displayed merchant name FELIX LWOVA and amount before authorising. Review any displayed fee and retain the confirmation.
+Use this manual service-payment method only after NAKEBUSEN has confirmed the service and total amount directly. In M-PESA, use the Till payment option, enter Till 3511456 and the exact agreed amount, then verify the displayed merchant name FELIX LWOVA and amount before authorising. Review any displayed fee and retain the confirmation.
 
 Payment does not create or confirm an appointment. Never share a PIN or one-time code. If the displayed merchant name or amount differs from the agreement, stop and contact NAKEBUSEN.
 
