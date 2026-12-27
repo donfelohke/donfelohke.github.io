@@ -14,11 +14,11 @@
 
 - **Current and sole commercial operating base:** Eldoret Town · Uasin Gishu County · Kenya.
 - **Cultural and business provenance:** Kanamkemer · Lodwar · Turkana County · Kenya. Lodwar is not a current branch.
-- **Directional reference:** Beside King's Square · Kisumu Road · Eldoret Town. The exact building entrance and map pin remain unverified; confirm the final arrival cue directly.
+- **Owner-supplied map reference:** F743+R35 · Eldoret, Kenya · https://maps.app.goo.gl/iPBc4XQnNwXvuC2w8?g_st=ac. Use as an orientation pin only; exact shop entrance remains unverified.
 - **Phone / WhatsApp:** +254 719 635 415 · https://wa.me/254719635415.
 - **Email:** mela9ine@proton.me.
 
-The owner-supplied Google Maps link is an orientation reference only. Do not publish inferred coordinates, a property Plus Code, opening hours or an exact entrance instruction.
+The owner-supplied Google Maps link and Plus Code F743+R35 are orientation references only. Do not infer coordinates, opening hours or an exact entrance instruction.
 
 ## 2. Approved public loc-care services
 
