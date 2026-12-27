@@ -1,6 +1,6 @@
 # Website Release Checklist
 
-**Updated:** 18 December 2026  
+**Updated:** 27 December 2026  
 A specification or passing source test is not proof of deployment. This checklist follows the repository's GitHub Pages workflow.
 
 ## Source validation
@@ -22,6 +22,7 @@ A specification or passing source test is not proof of deployment. This checklis
 - [ ] THE BLACK PEARL is presented only as a NAKEBUSEN editorial signature, not a separate offer or unsupported luxury claim.
 - [ ] Lodwar is stated as provenance; Eldoret remains the sole current operating base.
 - [ ] Public prices, location and contacts match the facts register and enterprise source catalogue.
+- [ ] Location link uses the owner-supplied Google Maps pin https://maps.app.goo.gl/iPBc4XQnNwXvuC2w8?g_st=ac and displays F743+R35 · Eldoret · Kenya; exact entrance remains unverified.
 - [ ] Published M-PESA merchant name FELIX LWOVA and Till number 3511456; no customer-facing “Buy Goods” wording; matches PF-045.
 - [ ] Payment instructions require service/amount agreement, merchant/amount verification, PIN privacy and retained confirmation.
 - [ ] Payment does not create or confirm an appointment; no automated checkout, STK push or payment-success claim.
