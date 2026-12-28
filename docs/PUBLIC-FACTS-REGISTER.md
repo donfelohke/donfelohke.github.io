@@ -84,7 +84,7 @@ The public location line is **F743+R35 · Eldoret · Kenya**, linked to the owne
 
 ## 4. Publication controls
 
-1. Service names, prices and public scope must match the [NAKEBUSEN service catalogue](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/service-catalogue.md).
+1. Service names, prices and public scope must match the [NAKEBUSEN service catalogue](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl/blob/main/docs/service-catalogue.md).
 2. The approved service-payment details are merchant name FELIX LWOVA and Till number 3511456. Customer-facing copy must not use “Buy Goods”. Publish only these approved details; do not revive historical identifiers. Reconfirm any future change directly with the owner.
 3. Digital/engineering capability belongs to WARENA's technical context; do not publish it as a NAKEBUSEN public service.
 4. Linguistic claims preserve original forms, source attribution and open questions. Do not present related forms as identical or morphology as settled.
@@ -100,7 +100,7 @@ The public location line is **F743+R35 · Eldoret · Kenya**, linked to the owne
 - African Storybook (2014), *Ekapolon Kayanja Ka Nakookeng*, Amana Yunus (author), Simon Ipoo (translator), Natalie Propa (illustrator), Ng'aturkana. [Story](https://www.africanstorybook.org/newviewer/index.php?bt=3&dual=false&id=12922).
 - Kinyua, Susan Wanjiku (2020), *A Morpho-semantic Study of Anthroponymy: Turkana Personal Names*, University of Nairobi. [PDF](https://erepository.uonbi.ac.ke/bitstream/handle/11295/154361/Kinyua%20S_A%20Morpho-semantic%20Study%20of%20Anthroponymy-%20Turkana%20Personal%20Names.pdf?sequence=1).
 - Dimmendaal, Gerrit Jan (1983), *The Turkana Language*, Foris Publications.
-- [FELOH Corpus canonical NAKEBUSEN name record](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research-briefs/nakebusen-name-exploration-2026-11.md).
+- [FELOH Corpus canonical NAKEBUSEN name record](https://github.com/donfelohke/Black-Afrika/blob/main/docs/research-briefs/nakebusen-name-exploration-2026-11.md).
 
 ## 6. Change log
 
