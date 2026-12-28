@@ -122,6 +122,17 @@ class SiteTests(unittest.TestCase):
         self.assertNotIn("99.4%", HTML)
         self.assertNotIn("4,200+", HTML)
 
+    def test_stylesheet_is_local_and_staged(self):
+        stylesheet = ROOT / "assets" / "css" / "site.css"
+        self.assertTrue(stylesheet.is_file())
+        self.assertIn('<link rel="stylesheet" href="assets/css/site.css">', HTML)
+        self.assertNotIn("<style>", HTML)
+        css = stylesheet.read_text(encoding="utf-8")
+        self.assertNotIn("@import", css)
+        self.assertNotIn("fonts.googleapis.com", css)
+        workflow = (ROOT / ".github" / "workflows" / "pages.yml").read_text(encoding="utf-8")
+        self.assertIn("cp assets/css/site.css _site/assets/css/site.css", workflow)
+
     def test_pages_build(self):
         workflow = (ROOT / ".github" / "workflows" / "pages.yml").read_text(encoding="utf-8")
         self.assertIn("cp index.html _site/index.html", workflow)
