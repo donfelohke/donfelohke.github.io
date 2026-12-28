@@ -1,8 +1,8 @@
 # FELOH Public Ecosystem Map
 
-**Updated:** 19 December 2026  
+**Updated:** 29 December 2026  
 **Public front door:** https://donfelohke.github.io/  
-**Shared source of record:** https://github.com/donfelohke/feloh-corpus
+**Shared source of record:** https://github.com/donfelohke/Black-Afrika
 
 ## Identity and practices
 
@@ -25,11 +25,11 @@ The three practices are distinct. FELOH connects them without becoming a fourth 
 |---|---|---|
 | [donfelohke.github.io](https://github.com/donfelohke/donfelohke.github.io) | Primary public front door | FELOH platform |
 | [donfelohke](https://github.com/donfelohke) | Founder profile / secondary discovery | FELOH |
-| [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) | Loc-care enterprise and commercial authority | GRACE |
-| [WARENA](https://github.com/donfelohke/WARENA) | Systems engineering and infrastructure | GRIT |
-| [Genje](https://github.com/donfelohke/Genje) | Creative and embodied expression | GLORY |
-| [feloh-corpus](https://github.com/donfelohke/feloh-corpus) | Shared identity and governance | Corpus |
-| [Ikai](https://github.com/donfelohke/Ikai) | Reflective-computing research | Research |
+| [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) | Loc-care enterprise and commercial authority | GRACE |
+| [WARENA](https://github.com/donfelohke/WARENA-Digital) | Systems engineering and infrastructure | GRIT |
+| [Genje](https://github.com/donfelohke/GENJE-Digital-Natives) | Creative and embodied expression | GLORY |
+| [feloh-corpus](https://github.com/donfelohke/Black-Afrika) | Shared identity and governance | Corpus |
+| [Ikai](https://github.com/donfelohke/IKAI-Reflective-Computing) | Reflective-computing research | Research |
 | [Gallery](https://github.com/donfelohke/Gallery) | Asset governance and publication approval | Governance |
 
 This is the authenticated eight-repository @donfelohke portfolio inventory as checked on 21 December 2026. Repository presence does not imply release maturity. Each specialist repository remains authoritative for its own details.
