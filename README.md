@@ -136,3 +136,6 @@ The [public page](https://donfelohke.github.io/) leads with NAKEBUSEN loc-care c
 ## SHOW, DON'T TELL
 
 This repository applies the FELOH six-discipline system: **DESIGNCOPY · TECHCOPY · WEBCOPY · ADCOPY · BRANDCOPY · CREATIVE COPY**. The shared standard is [FELOH — SHOW, DON'T TELL](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SHOW-DONT-TELL-COMMUNICATION-SYSTEM-2026-12-29.md); this repository's [local application](docs/SHOW-DONT-TELL-APPLICATION-2026-12-29.md) defines its channel-specific requirements. Use **OUTCOME → MECHANISM → EVIDENCE → BOUNDARY → ACTION** and keep specialist facts authoritative.
+
+
+Design integration: [FELOH Website Design System & Integration — 29 December 2026](docs/FELOH-WEBSITE-DESIGN-SYSTEM-AND-INTEGRATION-2026-12-29.md). This is the design target and source-level audit; browser QA and CSS consolidation remain outstanding.
