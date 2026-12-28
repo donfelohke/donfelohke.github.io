@@ -105,9 +105,10 @@ class SiteTests(unittest.TestCase):
         self.assertIn('aria-pressed="false"', HTML)
         self.assertIn('data-sw-aria-label=', HTML)
         self.assertIn('page.lang = language', HTML)
-        self.assertIn('focus-visible', HTML)
-        self.assertIn('prefers-reduced-motion', HTML)
-        self.assertIn('safe-area-inset-bottom', HTML)
+        css = (ROOT / "assets" / "css" / "site.css").read_text(encoding="utf-8")
+        self.assertIn('focus-visible', css)
+        self.assertIn('prefers-reduced-motion', css)
+        self.assertIn('safe-area-inset-bottom', css)
 
 
     def test_eye_candy_copy_system(self):
