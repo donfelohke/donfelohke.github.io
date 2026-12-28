@@ -100,6 +100,7 @@ The NAKEBUSEN service catalogue in the enterprise repository is the controlling 
 
 - [Public website source](index.html) · [Documentation index](docs/README.md).
 - [Current site architecture](docs/SITE-ARCHITECTURE.md).
+- [SHOW, DON'T TELL implementation record](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SHOW-DONT-TELL-IMPLEMENTATION-RECORD-2026-12-29.md) — cross-repository change record and release gates.
 - [Navigation and content hierarchy](docs/NAV-STRUCTURE.md).
 - [Content governance](docs/CONTENT-GOVERNANCE.md).
 - [Independent Works — Superseded Payment Route](docs/INDEPENDENT-WORKS-PAYMENTS-AND-SUPPORT-2026-12-21.md) — redacted historical record; not payment instructions.
