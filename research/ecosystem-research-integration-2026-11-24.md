@@ -12,11 +12,11 @@ The website is an audience-facing index, not a replacement for specialist resear
 
 | Domain | Canonical research record | Maturity |
 |---|---|---|
-| NAKEBUSEN | [Eldoret Loc-Care Operations and Regulatory Verification](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/ELDORET-LOC-CARE-OPERATIONS-AND-REGULATORY-VERIFICATION-2026-11-24.md) | Research / verification checklist; not legal advice or a compliance certificate |
-| WARENA | [Reproducible Systems and Real-Time I/O Validation](https://github.com/donfelohke/WARENA/blob/main/docs/REPRODUCIBLE-SYSTEMS-AND-REALTIME-IO-VALIDATION-2026-11-24.md) | Research / proposed validation protocol |
-| IKAI | [M1 Optical and Display Bench Addendum](https://github.com/donfelohke/Ikai/blob/main/docs/IKAI-M1-OPTICAL-AND-DISPLAY-BENCH-ADDENDUM-2026-11-24.md) | Research / proposed test protocol |
-| GENJE | [Movement Notation and Interoperability Validation](https://github.com/donfelohke/Genje/blob/main/docs/GENJE-MOVEMENT-NOTATION-AND-INTEROPERABILITY-VALIDATION-2026-11-24.md) | Research / proposed validation protocol |
-| FELOH Corpus | [Research Programme: Standards, Evidence, Benchmarks and Local Solutions](https://github.com/donfelohke/feloh-corpus/blob/main/docs/RESEARCH-PROGRAMME-STANDARDS-EVIDENCE-BENCHMARKS-LOCAL-SOLUTIONS-2026-11-24.md) | Cross-repository research programme |
+| NAKEBUSEN | [Eldoret Loc-Care Operations and Regulatory Verification](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl/blob/main/docs/ELDORET-LOC-CARE-OPERATIONS-AND-REGULATORY-VERIFICATION-2026-11-24.md) | Research / verification checklist; not legal advice or a compliance certificate |
+| WARENA | [Reproducible Systems and Real-Time I/O Validation](https://github.com/donfelohke/WARENA-Digital/blob/main/docs/REPRODUCIBLE-SYSTEMS-AND-REALTIME-IO-VALIDATION-2026-11-24.md) | Research / proposed validation protocol |
+| IKAI | [M1 Optical and Display Bench Addendum](https://github.com/donfelohke/IKAI-Reflective-Computing/blob/main/docs/IKAI-M1-OPTICAL-AND-DISPLAY-BENCH-ADDENDUM-2026-11-24.md) | Research / proposed test protocol |
+| GENJE | [Movement Notation and Interoperability Validation](https://github.com/donfelohke/GENJE-Digital-Natives/blob/main/docs/GENJE-MOVEMENT-NOTATION-AND-INTEROPERABILITY-VALIDATION-2026-11-24.md) | Research / proposed validation protocol |
+| FELOH Corpus | [Research Programme: Standards, Evidence, Benchmarks and Local Solutions](https://github.com/donfelohke/Black-Afrika/blob/main/docs/RESEARCH-PROGRAMME-STANDARDS-EVIDENCE-BENCHMARKS-LOCAL-SOLUTIONS-2026-11-24.md) | Cross-repository research programme |
 
 ## Website changes in this integration
 
@@ -58,4 +58,4 @@ Source tests and CI do not replace these manual checks.
 
 ## Repository ownership correction — 21 December 2026
 
-A current authenticated GitHub inventory for @donfelohke returns **eight repositories**, not ten. The earlier ten-entry directory incorrectly attributed two external repositories to this account. Both names resolve under [engstrand-config](https://github.com/engstrand-config): [dwl-guile](https://github.com/engstrand-config/dwl-guile), a fork of djpohly/dwl, and [home-service-dwl-guile](https://github.com/engstrand-config/home-service-dwl-guile), an independently maintained repository. Neither is owned by @donfelohke. Treat the old ten-entry list as a historical research-scope inventory, not an authenticated ownership list. See the [repository ownership and dependency audit](https://github.com/donfelohke/feloh-corpus/blob/main/docs/REPOSITORY-OWNERSHIP-AND-DEPENDENCY-AUDIT-2026-12-21.md).
+A current authenticated GitHub inventory for @donfelohke returns **eight repositories**, not ten. The earlier ten-entry directory incorrectly attributed two external repositories to this account. Both names resolve under [engstrand-config](https://github.com/engstrand-config): [dwl-guile](https://github.com/engstrand-config/dwl-guile), a fork of djpohly/dwl, and [home-service-dwl-guile](https://github.com/engstrand-config/home-service-dwl-guile), an independently maintained repository. Neither is owned by @donfelohke. Treat the old ten-entry list as a historical research-scope inventory, not an authenticated ownership list. See the [repository ownership and dependency audit](https://github.com/donfelohke/Black-Afrika/blob/main/docs/REPOSITORY-OWNERSHIP-AND-DEPENDENCY-AUDIT-2026-12-21.md).
