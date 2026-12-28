@@ -86,6 +86,8 @@ class SiteTests(unittest.TestCase):
         self.assertIn('<details class="support-panel">', HTML)
         self.assertIn('id="collaboration"', HTML)
         self.assertIn("ONLY NAKEBUSEN TRANSACTS commercially.", HTML)
+        for legacy in ("https://github.com/donfelohke/WARENA\"", "https://github.com/donfelohke/NAKEBUSEN\"", "https://github.com/donfelohke/Genje\"", "https://github.com/donfelohke/Ikai\"", "https://github.com/donfelohke/feloh-corpus\""):
+            self.assertNotIn(legacy, HTML)
         self.assertIn("FELIX LWOVA", HTML)
         self.assertIn("3511456", HTML)
         self.assertNotIn("Buy Goods", HTML)
@@ -94,7 +96,7 @@ class SiteTests(unittest.TestCase):
         self.assertIn("not loc-care client examples", HTML)
         self.assertIn("No device qualification or deployment is claimed", HTML)
         self.assertIn("Not a released product", HTML)
-        for repo in ("WARENA", "Genje", "feloh-corpus"):
+        for repo in ("WARENA-Digital", "GENJE-Digital-Natives", "Black-Afrika", "NAKEBUSEN-The-Black-Pearl", "IKAI-Reflective-Computing"):
             self.assertTrue(any("github.com/donfelohke/" + repo in h for h in self.page.hrefs))
 
     def test_language_and_accessibility(self):
