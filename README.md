@@ -42,7 +42,7 @@ The homepage serves two parallel journeys:
 
 The NAKEBUSEN customer route remains immediately discoverable. The editorial path must not become a barrier to loc-care conversion.
 
-Editorial standard: **BEAUTY × TECH × CREATIVE — SHOW, DON'T TELL.** Copy is composed as part of the interface: concise, sensory where truthful, technically precise and evidence-led. The shared [FELOH Communication & Design Doctrine](https://github.com/donfelohke/feloh-corpus/blob/main/standards/communication/COMMUNICATION-AND-DESIGN-DOCTRINE.md) governs cross-practice principles; this repository's [website application](docs/COMMUNICATION-DOCTRINE-APPLICATION-2026-12-27.md) and page blueprint govern local execution. Read the [FELOH Eye-Candy Copy & Editorial System](docs/FELOH-EYE-CANDY-COPY-DOCTRINE-2026-12-23.md) and its [page-by-page editorial and conversion blueprint](docs/FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md). The proposed [Designcopy, Techcopy, Webcopy & Adcopy Playbook](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-DESIGNCOPY-TECHCOPY-WEBCOPY-ADCOPY-PLAYBOOK-2026-12-24.md) extends the shared production guidance; proposed; non-binding until separately ratified.
+Editorial standard: **BEAUTY × TECH × CREATIVE — SHOW, DON'T TELL.** Copy is composed as part of the interface: concise, sensory where truthful, technically precise and evidence-led. The shared [FELOH Communication & Design Doctrine](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/COMMUNICATION-AND-DESIGN-DOCTRINE.md) governs cross-practice principles; this repository's [website application](docs/COMMUNICATION-DOCTRINE-APPLICATION-2026-12-27.md) and page blueprint govern local execution. Read the [FELOH Eye-Candy Copy & Editorial System](docs/FELOH-EYE-CANDY-COPY-DOCTRINE-2026-12-23.md) and its [page-by-page editorial and conversion blueprint](docs/FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md). The proposed [Designcopy, Techcopy, Webcopy & Adcopy Playbook](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-DESIGNCOPY-TECHCOPY-WEBCOPY-ADCOPY-PLAYBOOK-2026-12-24.md) extends the shared production guidance; proposed; non-binding until separately ratified.
 
 Distinguish personal opinion, research findings, established practice positions, proposals, implementation evidence and unknowns. Do not present research as a released product or a repository as proof of deployment. Specialist repositories remain authoritative for their own work.
 
@@ -51,15 +51,15 @@ Distinguish personal opinion, research findings, established practice positions,
 The verified @donfelohke portfolio contains eight repositories:
 
 1. [`donfelohke.github.io`](https://github.com/donfelohke/donfelohke.github.io) — public platform.
-2. [`NAKEBUSEN`](https://github.com/donfelohke/NAKEBUSEN) — loc-care enterprise.
-3. [`WARENA`](https://github.com/donfelohke/WARENA) — engineering and infrastructure.
-4. [`Genje`](https://github.com/donfelohke/Genje) — creative practice.
-5. [`feloh-corpus`](https://github.com/donfelohke/feloh-corpus) — shared governance and evidence.
-6. [`Ikai`](https://github.com/donfelohke/Ikai) — reflective-computing research.
+2. [`NAKEBUSEN`](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) — loc-care enterprise.
+3. [`WARENA`](https://github.com/donfelohke/WARENA-Digital) — engineering and infrastructure.
+4. [`Genje`](https://github.com/donfelohke/GENJE-Digital-Natives) — creative practice.
+5. [`feloh-corpus`](https://github.com/donfelohke/Black-Afrika) — shared governance and evidence.
+6. [`Ikai`](https://github.com/donfelohke/IKAI-Reflective-Computing) — reflective-computing research.
 7. [`Gallery`](https://github.com/donfelohke/Gallery) — asset governance.
 8. [`donfelohke`](https://github.com/donfelohke/donfelohke) — founder profile.
 
-Repository presence does not imply release maturity. See the [current repository ownership audit](https://github.com/donfelohke/feloh-corpus/blob/main/docs/REPOSITORY-OWNERSHIP-AND-DEPENDENCY-AUDIT-2026-12-21.md) for the verification basis.
+Repository presence does not imply release maturity. See the [current repository ownership audit](https://github.com/donfelohke/Black-Afrika/blob/main/docs/REPOSITORY-OWNERSHIP-AND-DEPENDENCY-AUDIT-2026-12-21.md) for the verification basis.
 
 ## NAKEBUSEN customer information
 
@@ -73,7 +73,7 @@ Repository presence does not imply release maturity. See the [current repository
 - Eldoret Town, Uasin Gishu County, Kenya is the sole current operating base. Lodwar/Kanamkemer is provenance, not a second branch.
 - Destination reference: F743+R35 · Malel · Eldoret–Kapsabet / Kisumu Road (C39). King's Square Apartments, OLVHT House and Rift Valley Feed & Care are local orientation names; the exact shop entrance is not independently verified.
 - Visitor access: walk in, call or WhatsApp for final directions. Home-visit requests are enquiries only and require case-by-case confirmation of location, availability and terms.
-- Local access research and walk-in directory: [Malel local-area access dossier](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/MALEL-LOCAL-AREA-ACCESS-AND-WALK-IN-DIRECTORY-2026-12-27.md).
+- Local access research and walk-in directory: [Malel local-area access dossier](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl/blob/main/docs/MALEL-LOCAL-AREA-ACCESS-AND-WALK-IN-DIRECTORY-2026-12-27.md).
 - Call / WhatsApp: **+254 719 635 415**.
 - Email: **mela9ine@proton.me**.
 - An enquiry is not a booking. A person confirms suitability, scope, availability, timing and price.
@@ -106,10 +106,10 @@ The NAKEBUSEN service catalogue in the enterprise repository is the controlling 
 - [Current-state audit](docs/FELOH-PUBLIC-PLATFORM-CURRENT-STATE-AUDIT-2026-12-19.md).
 - [Final-state record](docs/FELOH-PUBLIC-PLATFORM-FINAL-STATE-2026-12-19.md).
 - [Current quality review](docs/FELOH-PUBLIC-PLATFORM-QUALITY-REVIEW-AND-REDESIGN-2026-12-19.md).
-- [NAKEBUSEN enterprise](https://github.com/donfelohke/NAKEBUSEN).
-- [WARENA](https://github.com/donfelohke/WARENA).
-- [GENJE](https://github.com/donfelohke/Genje).
-- [FELOH Corpus](https://github.com/donfelohke/feloh-corpus).
+- [NAKEBUSEN enterprise](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl).
+- [WARENA](https://github.com/donfelohke/WARENA-Digital).
+- [GENJE](https://github.com/donfelohke/GENJE-Digital-Natives).
+- [FELOH Corpus](https://github.com/donfelohke/Black-Afrika).
 - [GitHub profile](https://github.com/donfelohke).
 
 The website is the primary public front door. GitHub remains the source-code and developer-discovery environment. FELOH Corpus governs shared identity and cross-project relationships; specialist repositories retain authority over their own subject matter.
@@ -130,4 +130,9 @@ Substantive changes use a feature branch and pull request. Do not bypass protect
 
 ## Public presentation alignment
 
-The [public page](https://donfelohke.github.io/) leads with NAKEBUSEN loc-care conversion in Eldoret and provides a source-linked F3L0H portfolio. The editorial direction is **Beauty × Tech × Creative**: concise display typography, tactile but truthful language, precise technical vocabulary and evidence-led project captions. Show the service scope, source record and actual maturity rather than unsupported claims. The website is a presentation surface, not the authority for specialist records. The [Eye-Candy Copy & Editorial System](docs/FELOH-EYE-CANDY-COPY-DOCTRINE-2026-12-23.md) governs all active public-facing copy. Grace = NAKEBUSEN; Grit = WARENA; Glory = GENJE. Only NAKEBUSEN transacts. WARENA enables; GENJE expresses; IKAI researches; Gallery governs assets; the corpus governs shared records. Distinguish live work, prototypes and research; verify source links and status before publication. See the [public page source](https://github.com/donfelohke/donfelohke.github.io) and [corpus](https://github.com/donfelohke/feloh-corpus).
+The [public page](https://donfelohke.github.io/) leads with NAKEBUSEN loc-care conversion in Eldoret and provides a source-linked F3L0H portfolio. The editorial direction is **Beauty × Tech × Creative**: concise display typography, tactile but truthful language, precise technical vocabulary and evidence-led project captions. Show the service scope, source record and actual maturity rather than unsupported claims. The website is a presentation surface, not the authority for specialist records. The [Eye-Candy Copy & Editorial System](docs/FELOH-EYE-CANDY-COPY-DOCTRINE-2026-12-23.md) governs all active public-facing copy. Grace = NAKEBUSEN; Grit = WARENA; Glory = GENJE. Only NAKEBUSEN transacts. WARENA enables; GENJE expresses; IKAI researches; Gallery governs assets; the corpus governs shared records. Distinguish live work, prototypes and research; verify source links and status before publication. See the [public page source](https://github.com/donfelohke/donfelohke.github.io) and [corpus](https://github.com/donfelohke/Black-Afrika).
+
+
+## SHOW, DON'T TELL
+
+This repository applies the FELOH six-discipline system: **DESIGNCOPY · TECHCOPY · WEBCOPY · ADCOPY · BRANDCOPY · CREATIVE COPY**. The shared standard is [FELOH — SHOW, DON'T TELL](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SHOW-DONT-TELL-COMMUNICATION-SYSTEM-2026-12-29.md); this repository's [local application](docs/SHOW-DONT-TELL-APPLICATION-2026-12-29.md) defines its channel-specific requirements. Use **OUTCOME → MECHANISM → EVIDENCE → BOUNDARY → ACTION** and keep specialist facts authoritative.
