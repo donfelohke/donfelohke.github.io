@@ -114,7 +114,7 @@ Yes, when useful for an enquiry. A photo shared for an enquiry is not permission
 **Map:** [Open the owner-supplied destination pin](https://maps.app.goo.gl/iPBc4XQnNwXvuC2w8?g_st=ac). The exact shop entrance remains unverified.  
 **Local orientation names:** King's Square Apartments; OLVHT House; Rift Valley Feed and Care; Stendi Kisa; Kapseret Centre. Treat these as area references, not an assertion that any one building is the exact entrance.  
 **Town transport references:** Eldoret Main Stage / Muliro Street; Trocadero / Trukadero; Langas Stage; Corner Mbaya; Kisumu Ndogo. Ask the conductor to confirm Malel / Kapseret before boarding.  
-**Walk-in directory:** See the [Malel local-area access dossier](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/MALEL-LOCAL-AREA-ACCESS-AND-WALK-IN-DIRECTORY-2026-12-27.md). Business listings and walking distances require on-the-ground confirmation; do not publish estimated radius claims as surveyed distances.  
+**Walk-in directory:** See the [Malel local-area access dossier](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl/blob/main/docs/MALEL-LOCAL-AREA-ACCESS-AND-WALK-IN-DIRECTORY-2026-12-27.md). Business listings and walking distances require on-the-ground confirmation; do not publish estimated radius claims as surveyed distances.  
 **WhatsApp / phone:** +254 719 635 415 · https://wa.me/254719635415  
 **Email:** mela9ine@proton.me
 
