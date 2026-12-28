@@ -69,6 +69,8 @@ The current `index.html` contains a substantial inline stylesheet with successiv
 
 Also verify EN/SW completeness and meaning; all anchor destinations; call/WhatsApp actions; prices and payment safeguards; keyboard traversal; focus visibility; contrast; 200% zoom; reduced motion; print behaviour; and current Pages build/deploy plus fresh public-site response.
 
-## Current status
+## Current implementation status
 
-This record defines the design and integration target. It does not claim a completed visual redesign, browser screenshot review, CSS cleanup, accessibility audit, deployment or measured conversion improvement. Those must be evidenced before merge.
+The homepage's inline stylesheet has been extracted without changing its rule order into `assets/css/site.css`. The Pages workflow now stages that local stylesheet, and the source regression suite checks the local reference and staging step. This is a structural extraction, not a visual redesign or CSS cascade consolidation: the stylesheet still contains historical successive overrides and requires a separately reviewed selector/cascade refactor.
+
+This record does not claim a completed browser screenshot review, accessibility audit, production deployment or measured conversion improvement. Those must be evidenced before merge.
