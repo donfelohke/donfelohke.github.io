@@ -15,11 +15,14 @@ This index routes contributors to the current public-platform architecture, appr
 
 These are research and proposal records, not public service offers or claims of released products. Specialist repositories remain authoritative.
 
-## Communication doctrine and local application · 27 December 2026
+## Communication, design and production · 29 December 2026
 
-- [FELOH Communication & Design Doctrine](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-COMMUNICATION-AND-DESIGN-DOCTRINE-2026-12-27.md) — shared framework for Designcopy, Techcopy, Webcopy, Adcopy, Brandcopy and Creative copy; Technical Communication, UX Microcopy and Research Communication remain cross-cutting modes; content/audience/voice, outcome → mechanism → evidence, maturity, accessibility and quality gates. Owner-directed working standard; formal Corpus ratification pending.
-- [Public Website Communication Doctrine Application](COMMUNICATION-DOCTRINE-APPLICATION-2026-12-27.md) — applies the shared standard to the text-first website, dual audience journeys, accessibility, language coverage, commercial boundaries and release verification.
-- [FELOH Eye-Candy Copy & Editorial System](FELOH-EYE-CANDY-COPY-DOCTRINE-2026-12-23.md) and [Page-by-Page Editorial & Conversion Blueprint](FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md) remain website-specific implementation references. The doctrine does not replace page-level acceptance or live deployment evidence.
+- [FELOH — SHOW, DON'T TELL Communication, Brand & Creative Production System](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SHOW-DONT-TELL-COMMUNICATION-SYSTEM-2026-12-29.md) — current six-discipline production standard.
+- [Website-specific SHOW, DON'T TELL application](SHOW-DONT-TELL-APPLICATION-2026-12-29.md) — audience journeys, service conversion, portfolio discovery and channel boundaries.
+- [Website Design System & Integration Record](FELOH-WEBSITE-DESIGN-SYSTEM-AND-INTEGRATION-2026-12-29.md) — design intent, interface hierarchy, image-free constraints and validation matrix.
+- [Portfolio Integration Architecture](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-PORTFOLIO-INTEGRATION-ARCHITECTURE-2026-12-29.md) — ownership, audience routing and source-of-truth boundaries.
+- [Historical 27 December Communication & Design Doctrine](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-COMMUNICATION-AND-DESIGN-DOCTRINE-2026-12-27.md) — preserved historical source; the 29 December system is the current production extension.
+
 ## Portfolio ownership and authority · 21 December 2026
 
 The verified @donfelohke portfolio contains **eight owned repositories**. The two Guile projects under `engstrand-config` are external technical references, not owned repositories. The ten-source research scope means eight owned repositories plus two external references. Shared identity and cross-project governance belong to the FELOH Corpus; each specialist repository remains authoritative for its own work. **ONLY NAKEBUSEN TRANSACTS commercially.** See the [repository ownership and dependency audit](https://github.com/donfelohke/Black-Afrika/blob/main/docs/REPOSITORY-OWNERSHIP-AND-DEPENDENCY-AUDIT-2026-12-21.md).
