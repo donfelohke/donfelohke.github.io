@@ -1,0 +1,74 @@
+# FELOH Public Website — Design System and Integration Record
+**Date:** 29 December 2026  
+**Status:** Design and implementation specification; visual QA and code consolidation remain outstanding.  
+**Scope:** `donfelohke.github.io` static public platform.
+
+## Design intent
+
+The site has two jobs: convert relevant Eldoret loc-care intent into a clear NAKEBUSEN enquiry, and provide a credible source-linked route into the FELOH portfolio. It must do both without making the customer journey wait behind the founder narrative.
+
+**Designcopy principle:** the interface is evidence. Show the actual service, price, scope, location, source record and next action.
+
+## Visual language
+
+- AMOLED / near-black canvas; warm ivory content; muted secondary text.
+- Jade, gold and restrained clay accents used semantically, not as decoration everywhere.
+- Editorial serif for major display moments; system sans for reading; monospace for technical metadata.
+- Strong typographic hierarchy, asymmetric composition, generous spacing and clear section rhythm.
+- Restrained glass-terminal surfaces only where they improve grouping or navigation.
+- No photos, raster images, SVG illustrations, decorative image assets, fabricated gallery, QR code or embedded media on the public website.
+- CSS-generated colour, gradients and layout are not a substitute for evidence; reduce or remove any effect that competes with content.
+- No remote fonts, CDN, framework, analytics, tracking, autoplay, scroll hijack or heavy 3D.
+
+## Information architecture
+
+1. **Header:** Grace · Grit · Glory / NAKEBUSEN at left; Call and EN/SW controls in the centre with Powered By WARENA; F3L0H, @donfelohke and #HisGenjeness at right.
+2. **Hero:** immediate service proposition, Eldoret context and primary enquiry route; secondary portfolio discovery.
+3. **NAKEBUSEN services:** exact service names, fixed prices, inclusions and customer safeguards.
+4. **Visit:** Eldoret operating base, arrival uncertainty and call/WhatsApp directions.
+5. **Practices:** NAKEBUSEN, WARENA and GENJE, each with a distinct role and authoritative destination.
+6. **Selected work / research:** source-linked artefacts with explicit maturity.
+7. **IKAI and research:** clearly labelled research, not product marketing.
+8. **Contact / independent work:** non-financial correspondence only; no payment path outside NAKEBUSEN.
+9. **Footer:** complete navigation and institutional boundaries.
+
+## Navigation contract
+
+Five independent floating actions: **Home · Services · Visit · Work · WhatsApp**. Text labels remain visible for the first four; WhatsApp is icon-only with an accessible name. The dock must not obscure content, keyboard focus, anchor destinations or mobile browser controls.
+
+## Customer copy contract
+
+- Retouch & Styling — KES 700.
+- Sisterlocs Retie — KES 1,500.
+- Artificial Locs Installation — KES 3,500; mid-back length, required materials included.
+- Eldoret Town, Uasin Gishu County is the current operating base.
+- Lodwar/Kanamkemer is origin and heritage, not a current branch.
+- Exact shop entrance is not independently verified.
+- An enquiry is not a booking. Human confirmation is required.
+- Additional work and cost require prior discussion and customer approval.
+- Payment is manual after agreement; verify recipient and amount.
+- **ONLY NAKEBUSEN TRANSACTS.**
+
+## Technical and accessibility contract
+
+Static HTML/CSS with only necessary local JavaScript. Semantic landmarks, descriptive links, keyboard access, visible focus, adequate contrast, reflow, 200% zoom, reduced-motion support, safe-area handling and touch targets. Do not claim WCAG conformance without a documented audit.
+
+## Source-level audit findings
+
+The current `index.html` contains a substantial inline stylesheet with successive overrides, including more than one definition of the header layout. The repository also contains several CSS files from earlier design iterations. Their active import/use relationships must be mapped before any deletion or consolidation. The source-level finding is not a claim that the rendered site is broken; it is a maintainability and regression risk requiring browser inspection.
+
+## Validation matrix
+
+| Viewport | Required review |
+|---|---|
+| 320 px | Header fit, dock fit, no horizontal overflow, legible service rows |
+| 375 px | Common mobile layout, touch targets, safe-area clearance |
+| 768 px | Tablet transition, readable columns and navigation |
+| 1024 px | Desktop composition, header balance, service hierarchy |
+| 1440 px | Maximum width, whitespace, hero and proof balance |
+
+Also verify EN/SW completeness and meaning; all anchor destinations; call/WhatsApp actions; prices and payment safeguards; keyboard traversal; focus visibility; contrast; 200% zoom; reduced motion; print behaviour; and current Pages build/deploy plus fresh public-site response.
+
+## Current status
+
+This record defines the design and integration target. It does not claim a completed visual redesign, browser screenshot review, CSS cleanup, accessibility audit, deployment or measured conversion improvement. Those must be evidenced before merge.
