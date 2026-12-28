@@ -142,3 +142,8 @@ The interface demonstrates its purpose through the actual customer path, readabl
 ## SHOW, DON'T TELL — owner-approved communication system
 
 [FELOH SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md) governs Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy, Creativecopy and Researchcopy across the portfolio. Apply outcome → mechanism → evidence → boundary → next action. Demonstrate real work, interfaces, service terms, source records and validation; label research and proposals honestly. This repository remains authoritative for its specialist facts, evidence and release status.
+
+
+## SHOW, DON'T TELL
+
+This public platform applies **DESIGNCOPY · TECHCOPY · WEBCOPY · ADCOPY · BRANDCOPY · CREATIVE COPY** under the shared [FELOH production system](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SHOW-DONT-TELL-COMMUNICATION-SYSTEM-2026-12-29.md). The [website application](docs/SHOW-DONT-TELL-APPLICATION-2026-12-29.md) defines audience journeys, conversion and channel boundaries. The [website design and integration record](docs/FELOH-WEBSITE-DESIGN-SYSTEM-AND-INTEGRATION-2026-12-29.md) defines visual intent and release gates. The interface must show real service scope, evidence and actions; **OUTCOME → MECHANISM → EVIDENCE → BOUNDARY → ACTION**.
