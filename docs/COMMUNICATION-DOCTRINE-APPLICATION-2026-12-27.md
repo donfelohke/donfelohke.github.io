@@ -27,3 +27,8 @@ This is an owner-approved working application of the 29 December 2026 SHOW, DON'
 No source HTML or live website changed in this documentation-only tranche.
 
 The shared doctrine governs communication principles; specialist records govern the underlying truth. Update this application when the local source of truth or approved operating boundary changes.
+
+
+## Six-discipline application
+
+This repository applies all six copy disciplines through the live public experience: Designcopy governs hierarchy and interaction; Techcopy explains system capability only where relevant; Webcopy owns page journeys, navigation and search-facing language; Adcopy is limited to truthful, approved offers; Brandcopy preserves FELOH identity and practice boundaries; Creative copy frames actual authored work and research without inventing releases. Technical communication, UX microcopy and research communication remain cross-cutting modes. The website remains static, text-first and image-free.
