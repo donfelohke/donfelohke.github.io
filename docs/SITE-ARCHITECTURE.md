@@ -1,7 +1,7 @@
 # FELOH — Site Architecture
 
-**Version:** 4.0 · 29 December 2026  
-**Status:** Seven HTML routes implemented on `main`; static validation is passing; real-browser, accessibility and deployment acceptance remain release gates.  
+**Version:** 5.0 · 29 December 2026  
+**Status:** Seven HTML routes remain the production baseline; the page and identity refinement is proposed in draft PR #399. Automated checks pass on the reviewed PR head; browser, accessibility and deployed-artifact acceptance remain release gates.  
 **Runtime:** Static HTML/CSS with minimal progressive JavaScript for the homepage EN/SW toggle.
 
 ## Purpose
@@ -10,30 +10,34 @@ The public website is the primary public front door for the FELOH ecosystem. It 
 
 ## Canonical identity and boundaries
 
-- **FELOH:** author and connecting identity, not a fourth practice.
-- **GRACE — NAKEBUSEN:** specialist loc-care enterprise.
-- **GRIT — WARENA:** separate systems-engineering and infrastructure practice.
-- **GLORY — GENJE:** separate creative and embodied practice.
-- **FELOH Corpus:** shared identity, governance, evidence and provenance.
-- **IKAI:** reflective-computing research / work in progress; not a released product.
-- **Gallery:** asset rights, consent, provenance and publication governance.
+- **FELOH:** overarching authorship, research direction, intellectual synthesis and shared governance—not a sixth specialist practice.
+- **Black-Afrika:** Research & Knowledge Preservation.
+- **WARENA-Digital:** Engineering & Technology.
+- **GENJE-Digital-Natives:** Creative Expression.
+- **IKAI-Reflective-Computing:** Research & Experimentation; exploratory work, not automatically a released product.
+- **NAKEBUSEN-The-Black-Pearl:** Commercial & Cultural Expression; sole commercial transaction authority.
+- **GRACE = NAKEBUSEN · GRIT = WARENA · GLORY = GENJE.** This triad describes three central expressions; it does not replace the five-repository map.
+- **FELOH Corpus:** shared identity, doctrine, terminology, research governance and evidence standards—not a sixth specialist practice.
+- **Gallery:** asset rights, consent, provenance, attribution and publication governance.
 - **ONLY NAKEBUSEN TRANSACTS commercially.** Independent-work correspondence is non-financial; no separate payment or contribution route exists.
-- WARENA powers digital foundations across FELOH, improving NAKEBUSEN experiences and enabling FELOH research and creative expression.
+- WARENA powers digital foundations across FELOH, enabling reproducible systems and local control.
 - Independent-work collaboration uses email and source links only; it does not accept or solicit money.
+
 
 ## Page architecture
 
-1. FELOH masthead and navigation: About, Practices, Ideas & Work, Ecosystem, Connect and NAKEBUSEN; persistent direct-call action.
-2. Editorial hero: **Beautiful Roots. Considered Loc Care.**; concise loc-care proposition, direct WhatsApp/call/visit actions and proof points. The wider FELOH portfolio follows as a distinct discovery journey.
-3. Founder and worldview: ROOTED · SOVEREIGN · OPEN.
-4. Three practices with distinct roles and authoritative destinations.
-5. Ideas, perspectives, research and projects as a connected editorial model.
-6. Eight-repository directory grouped by public platform, practices and supporting ecosystem.
-7. FELOH Corpus, IKAI and Gallery supporting ecosystem.
-8. Audience/contextual participation routes.
-9. NAKEBUSEN commercial module: service catalogue, customer journey, FAQ, service-payment boundary, Eldoret location and contact.
-10. Non-financial independent-work collaboration module: correspondence and source inspection only.
-11. Closing invitation and footer.
+The existing seven-page architecture is retained:
+
+1. **Home:** NAKEBUSEN-first editorial hero, direct WhatsApp/call/visit actions, service catalogue, customer safeguards, location and a separate FELOH discovery path.
+2. **About:** FELOH authorship, ROOTED · SOVEREIGN · OPEN, Black Excellence, five canonical repository identities, the Grace · Grit · Glory triad and shared governance.
+3. **NAKEBUSEN:** The Black Pearl, specialist loc-care service catalogue, exact scope and prices, customer process, payment safeguards and contact.
+4. **Practices:** five distinct repository domains, specialist authority and commercial/research/creative boundaries.
+5. **Work:** source-led portfolio with maturity labels and direct repository records.
+6. **Research:** Research Atlas, programmes, methods, evidence classes, limitations and source-linked records.
+7. **Visit & Contact:** Eldoret location, call, WhatsApp, appointment safeguards and non-financial collaboration.
+
+The homepage keeps its established floating identity, seven-item page navigation and five-action mobile dock. The homepage EN/SW control is retained; the subpages remain English-only until reviewed translations are approved.
+
 
 ## Public services
 
@@ -46,7 +50,7 @@ The public website is the primary public front door for the FELOH ecosystem. It 
 ## Contact, location and payment
 
 - Operating base: Eldoret Town, Uasin Gishu County, Kenya.
-- Directional reference: Beside King's Square · Kisumu Road. Exact shop entrance is not verified.
+- Directional reference: F743+R35 · Malel · Eldoret, Kenya. King's Square Apartments, OLVHT House and nearby businesses are local reference points only; the exact shop entrance is not verified.
 - Lodwar/Kanamkemer is provenance, not an operating branch.
 - Call / WhatsApp: +254 719 635 415.
 - Email: mela9ine@proton.me.
@@ -83,3 +87,7 @@ Semantic landmarks; one H1; skip link; keyboard-operable links and disclosures; 
 6. Specialist repositories — detailed authority for their own work.
 
 This architecture supersedes the previous NAKEBUSEN-first site hierarchy. Dated baseline and comparison records are retained for provenance.
+
+## Page-refinement addendum · 29 December 2026
+
+PR #399 retains the current public routes and the NAKEBUSEN-first conversion path while adding canonical repository identity copy, an additive page-refinement stylesheet, the Research Atlas stylesheet to the Pages artifact, a custom 404 page and cross-page tests. Existing designcopy files remain intact. Automated checks have passed on the reviewed PR head. Real-browser inspection, 320 CSS-pixel reflow, enlarged-text behaviour, keyboard and TalkBack operation, contrast, fixed-dock obstruction and post-deployment verification remain explicit release gates. This document preserves the earlier navigation, direct-call, collaboration, privacy and commercial-boundary decisions rather than replacing them.

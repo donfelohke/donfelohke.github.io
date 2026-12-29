@@ -24,7 +24,6 @@ jobs:
       - name: Validate static site
         run: python -m unittest discover -s tests -v
   build:
-    if: github.event_name != 'pull_request'
     needs: validate
     permissions:
       contents: read
@@ -44,6 +43,10 @@ jobs:
           cp assets/css/site.css _site/assets/css/site.css
           cp assets/css/designcopy-2026-12-29.css _site/assets/css/designcopy-2026-12-29.css
           cp assets/css/multipage-2026-12-29.css _site/assets/css/multipage-2026-12-29.css
+          cp assets/css/research-atlas-2026-12-29.css _site/assets/css/research-atlas-2026-12-29.css
+          cp assets/css/page-refinement-2026-12-29.css _site/assets/css/page-refinement-2026-12-29.css
+          test -s _site/assets/css/research-atlas-2026-12-29.css
+          test -s _site/assets/css/page-refinement-2026-12-29.css
           for file in robots.txt sitemap.xml CNAME .nojekyll; do
             if [ -f "$file" ]; then cp "$file" _site/; fi
           done

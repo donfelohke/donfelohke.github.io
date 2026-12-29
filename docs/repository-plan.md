@@ -12,7 +12,7 @@ The eight existing repositories below are the complete current first-party portf
 |---|---|---|
 | [donfelohke](https://github.com/donfelohke/donfelohke) | F3L0H | Founder profile, authorship and portfolio orientation |
 | [donfelohke.github.io](https://github.com/donfelohke/donfelohke.github.io) | FELOH public platform | Public experience, navigation, copy and publication surface |
-| [Black-Afrika](https://github.com/donfelohke/Black-Afrika) | FELOH Corpus | Shared identity, canon, governance, evidence and cross-project standards |
+| [Black-Afrika](https://github.com/donfelohke/Black-Afrika) | Black-Afrika | Afrika research, recovery, preservation and documentation; hosts the canonical FELOH Corpus governance records |
 | [NAKEBUSEN-The-Black-Pearl](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) | NAKEBUSEN — The Black Pearl | Loc-care operations, services, prices and the sole commercial transaction authority |
 | [WARENA-Digital](https://github.com/donfelohke/WARENA-Digital) | WARENA | Engineering, GNU/Linux, libre-first systems and reproducible infrastructure |
 | [GENJE-Digital-Natives](https://github.com/donfelohke/GENJE-Digital-Natives) | GENJE | Creative expression, Genge-rooted sound, livecoding and movement |
@@ -25,7 +25,7 @@ The eight existing repositories below are the complete current first-party portf
 - GRIT = WARENA.
 - GLORY = GENJE / GENJENESS.
 - IKAI researches.
-- FELOH Corpus governs shared identity and evidence.
+- FELOH Corpus governs shared identity, terminology, evidence, provenance and cross-project coordination; its canonical documentation is housed in Black-Afrika, which remains the Afrika research and knowledge-preservation practice.
 - Gallery preserves provenance.
 - **ONLY NAKEBUSEN TRANSACTS.**
 

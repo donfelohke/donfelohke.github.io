@@ -15,7 +15,8 @@ The three practices are distinct. FELOH connects them without becoming a fourth 
 
 ## Supporting ecosystem
 
-- **Black-Afrika / FELOH Corpus:** Afrika-focused research and documentation alongside shared identity, terminology, governance, evidence, provenance and cross-project navigation. The research programme and Corpus governance are related but distinct responsibilities.
+- **Black-Afrika:** Afrika-focused research, recovery, preservation and documentation; canonical category **Research & Knowledge Preservation**.
+- **FELOH Corpus:** shared cross-ecosystem identity, terminology, governance, evidence, provenance and project coordination. Its canonical documentation is housed in Black-Afrika; it is not a separate repository or practice.
 - **IKAI:** reflective-computing research / work in progress; not a released product.
 - **Gallery:** asset provenance, rights, consent, attribution, integrity and publication approval; not a public image CDN.
 
@@ -25,7 +26,7 @@ The three practices are distinct. FELOH connects them without becoming a fourth 
 |---|---|---|
 | [`donfelohke`](https://github.com/donfelohke/donfelohke) | F3L0H | Founder profile, authorship and portfolio orientation |
 | [`donfelohke.github.io`](https://github.com/donfelohke/donfelohke.github.io) | FELOH Public Platform | Seven-page public website, discovery and audience routing |
-| [`Black-Afrika`](https://github.com/donfelohke/Black-Afrika) | Black-Afrika / FELOH Corpus | Afrika research, recovery and documentation; shared identity, evidence, terminology and governance |
+| [`Black-Afrika`](https://github.com/donfelohke/Black-Afrika) | Black-Afrika | Research & Knowledge Preservation; hosts the canonical FELOH Corpus governance documentation |
 | [`NAKEBUSEN-The-Black-Pearl`](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) | NAKEBUSEN — The Black Pearl | Loc-care enterprise, customer operations and sole commercial transaction interface |
 | [`WARENA-Digital`](https://github.com/donfelohke/WARENA-Digital) | WARENA | Libre-first systems engineering, infrastructure and reproducibility |
 | [`GENJE-Digital-Natives`](https://github.com/donfelohke/GENJE-Digital-Natives) | GENJE | Genge-rooted digital arts, sound, livecoding, movement and creative research |

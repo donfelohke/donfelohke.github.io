@@ -8,62 +8,32 @@
 **Identity boundary:** The public presentation layer; specialist repositories remain authoritative for their own facts.
 <!-- End canonical repository identity -->
 
-## Q347 canonical identity baseline · 26 December 2026
+## Canonical identity baseline · 29 December 2026
 
-FELOH is an independently authored, African-centred body of work, intellectual identity and evolving framework connecting disciplines, people, knowledge, technologies, institutions and productive capabilities. It is not reducible to a software portfolio, startup, commercial company, research institute or collection of unrelated repositories.
+FELOH is an independently authored, African-centred body of work connecting research, engineering, creative practice, reflective experimentation, cultural knowledge and productive enterprise. It is not reducible to a conventional software portfolio, startup, commercial company, research institute or unrelated collection of repositories.
 
-| Identity | Responsibility | Boundary |
-|---|---|---|
-| **FELOH** | Human authorship, research direction, intellectual synthesis and cross-project governance | Overarching authorship identity; not a separate practice or checkout |
-| **WARENA** | Systems engineering, computing, infrastructure, technical research and qualification | Technical foundation; not a parallel transaction point |
-| **GENJE ZA WARENA** | Creative, computational and embodied practice | Independent creative authorship; not a WARENA subsidiary |
-| **NAKEBUSEN** | Beauty and loc-care enterprise, customer relationships and service transactions | Sole commercial service transaction authority |
-| **IKAI** | Reflective computing, computational mirror, perception and spatial-interface research | Research / work in progress; not a released product, diagnostic authority or surveillance system |
-| **FELOH Corpus** | Shared identity, terminology, governance records, evidence, provenance and cross-project navigation | Shared source of record; does not replace specialist authorities |
-| **Gallery** | Asset provenance, rights, consent and publication approval | Asset governance; asset presence does not grant publication rights |
+| Canonical repository identity | Domain |
+|---|---|
+| **Black-Afrika** | Research & Knowledge Preservation |
+| **WARENA-Digital** | Engineering & Technology |
+| **GENJE-Digital-Natives** | Creative Expression |
+| **IKAI-Reflective-Computing** | Research & Experimentation |
+| **NAKEBUSEN-The-Black-Pearl** | Commercial & Cultural Expression |
 
-**Operating relationship:** WARENA enables. GENJE embodies. NAKEBUSEN grounds. FELOH generates. IKAI reflects.
+**FELOH** is the overarching authorship, research direction and shared governance identity—not a sixth specialist practice or transaction channel. **FELOH Corpus** carries shared doctrine, terminology, evidence and governance. **Gallery** governs creative-asset provenance, rights, consent, attribution and publication approval.
 
-**Commercial boundary:** ONLY NAKEBUSEN TRANSACTS commercially. Voluntary support for independent works, where owner-approved, is distinct from a service sale, booking or NAKEBUSEN transaction.
+**GRACE = NAKEBUSEN · GRIT = WARENA · GLORY = GENJE.** The triad describes three central expressions; it does not replace the five-repository architecture.
 
-**Human authority:** AI suggests. The human decides. Consent, privacy, dignity, community authority, attribution and evidence remain controlling requirements.
+**Operating relationship:** WARENA enables. GENJE embodies. NAKEBUSEN grounds. FELOH generates. IKAI reflects. Black-Afrika researches and preserves knowledge.
 
-**Status:** Consolidated discovery baseline / working architecture. It does not ratify the proposed FELOH Corpus Charter, create a legal institution, certify implementation or authorise deployment.
-
-**This repository's role:** The public website is the primary FELOH front door and audience-routing layer. It presents the ecosystem and keeps the NAKEBUSEN customer journey directly discoverable while routing technical, research and creative audiences to their authoritative repositories. It does not become a universal checkout or replace specialist records.
-
-**Project overview:** [Purpose, scope, workstreams, evidence and repository boundaries](docs/PROJECT-OVERVIEW-2026-12-29.md).
-
-**GitHub About (canonical):** Static, text-first public platform for FELOH, its distinct practices, research and the NAKEBUSEN customer journey.
-
-Cross-repository naming and link authority: [Canonical Repository Identity & Reference Policy](https://github.com/donfelohke/Black-Afrika/blob/main/docs/REPOSITORY-IDENTITY-AND-CANONICAL-REFERENCE-POLICY-2026-12-29.md).
-
-**Public address:** [donfelohke.github.io](https://donfelohke.github.io/)  
-**Identity:** F3L0H 🇰🇪 · [@donfelohke](https://github.com/donfelohke) · #HisGenjeness  
-**Public role:** Primary public front door for the FELOH ecosystem.
-
-This repository contains the source for the public, editorial and ecosystem platform. It introduces the person and worldview behind FELOH, presents the distinct practices, connects ideas with research and projects, and provides context-sensitive routes for clients, collaborators, contributors, researchers and partners.
-
-The site is a static, text-first, seven-page public experience. All seven routes now share the same identity header, primary route navigation and five-action floating dock. The EN/SW toggle is currently implemented on the homepage only; the six subpages remain English-only pending full translation and review. It is not a GitHub mirror, generic corporate brochure, marketplace, CRM, booking engine or universal checkout. The seven-page platform serves two journeys: a direct NAKEBUSEN loc-care path and a deeper FELOH discovery path.
+**Commercial boundary:** ONLY NAKEBUSEN TRANSACTS commercially. Research, engineering and creative correspondence is not a payment or booking route.
 
 ## Identity and public hierarchy
 
-**FELOH** is the overarching human authorship, research and governance identity—not a separate practice or transaction channel.
+FELOH is the connecting authorship and governance identity. The five canonical repositories retain distinct subject areas and specialist authority. Grace · Grit · Glory expresses NAKEBUSEN, WARENA and GENJE; it does not absorb Black-Afrika or IKAI.
 
-| Expression | Domain | Public role |
-|---|---|---|
-| **GRACE · NAKEBUSEN** | Enterprise | Specialist loc-care business and the only commercial transaction interface |
-| **GRIT · WARENA** | Engineering | Systems engineering, infrastructure and libre-first computing |
-| **GLORY · GENJE** | Creative expression | Genge-rooted sound, movement, livecoding, choreography and performance |
+**ONLY NAKEBUSEN TRANSACTS commercially.** WARENA enables technical capability; GENJE embodies creative expression; IKAI investigates reflective computing; Black-Afrika researches and preserves knowledge. The FELOH Corpus provides shared governance and Gallery governs asset rights and publication provenance. Independent-work correspondence remains non-financial.
 
-Supporting ecosystem:
-- **FELOH Corpus:** shared identity, terminology, governance, evidence, provenance and cross-project navigation.
-- **IKAI:** reflective-computing research / work in progress; not a released product or commercial service.
-- **Gallery:** asset rights, consent, provenance and publication governance; not an automatic public image library.
-
-**ONLY NAKEBUSEN TRANSACTS COMMERCIALLY.**
-
-Digital capability across FELOH is powered by WARENA: it strengthens NAKEBUSEN experiences and enables the systems behind FELOH research and creative expression. Independent-work correspondence is non-financial; the public portfolio does not solicit or accept payments for WARENA, GENJE or research. **ONLY NAKEBUSEN TRANSACTS commercially.**
 
 ## Current release state
 
@@ -86,18 +56,18 @@ Distinguish personal opinion, research findings, established practice positions,
 
 ## Public repository directory
 
-The verified @donfelohke portfolio contains eight repositories:
+The verified public ecosystem contains eight repositories:
 
-1. [`donfelohke.github.io`](https://github.com/donfelohke/donfelohke.github.io) — public platform.
-2. [`NAKEBUSEN`](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) — loc-care enterprise.
-3. [`WARENA`](https://github.com/donfelohke/WARENA-Digital) — engineering and infrastructure.
-4. [`GENJE`](https://github.com/donfelohke/GENJE-Digital-Natives) — creative practice.
-5. [FELOH Corpus (repository: `Black-Afrika`)](https://github.com/donfelohke/Black-Afrika) — shared governance and evidence.
-6. [`IKAI`](https://github.com/donfelohke/IKAI-Reflective-Computing) — reflective-computing research.
-7. [`Gallery`](https://github.com/donfelohke/Gallery) — asset governance.
+1. [`donfelohke.github.io`](https://github.com/donfelohke/donfelohke.github.io) — public website and ecosystem entry point.
+2. [`Black-Afrika`](https://github.com/donfelohke/Black-Afrika) — Research & Knowledge Preservation.
+3. [`WARENA-Digital`](https://github.com/donfelohke/WARENA-Digital) — Engineering & Technology.
+4. [`GENJE-Digital-Natives`](https://github.com/donfelohke/GENJE-Digital-Natives) — Creative Expression.
+5. [`IKAI-Reflective-Computing`](https://github.com/donfelohke/IKAI-Reflective-Computing) — Research & Experimentation.
+6. [`NAKEBUSEN-The-Black-Pearl`](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) — Commercial & Cultural Expression.
+7. [`Gallery`](https://github.com/donfelohke/Gallery) — asset governance and publication provenance.
 8. [`donfelohke`](https://github.com/donfelohke/donfelohke) — founder profile.
 
-Repository presence does not imply release maturity. See the [current repository ownership audit](https://github.com/donfelohke/Black-Afrika/blob/main/docs/REPOSITORY-OWNERSHIP-AND-DEPENDENCY-AUDIT-2026-12-21.md) for the verification basis.
+FELOH Corpus is the shared governance framework, not an additional specialist practice or separate repository identity. Repository presence does not imply release maturity.
 
 ## NAKEBUSEN customer information
 
