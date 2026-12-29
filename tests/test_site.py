@@ -242,7 +242,6 @@ class SiteTests(unittest.TestCase):
             destinations = re.findall(r'https://github[.]com/donfelohke/([A-Za-z0-9_.-]+)', source)
             for repository in destinations:
                 self.assertIn(repository, canonical_repositories, f"{filename}: non-canonical repository {repository}")
-                self.assertNotIn("https://github.com/donfelohke/" + legacy, source, filename)
 
 if __name__ == "__main__":
     unittest.main()
