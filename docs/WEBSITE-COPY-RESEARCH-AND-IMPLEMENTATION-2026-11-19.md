@@ -48,7 +48,7 @@ References:
 - https://github.com/donfelohke/IKAI-Reflective-Computing/blob/main/docs/IKAI-MIRROR-TECHNOLOGY-AND-SCHOLARLY-RESEARCH-2026-11-18.md
 - https://github.com/donfelohke/GENJE-Digital-Natives
 - https://github.com/donfelohke/Black-Afrika
-- https://github.com/donfelohke/WARENA-Digital
+- https://github.com/donfelohke/WARENA-Digital-Digital
 
 ## Implementation
 
