@@ -1,7 +1,7 @@
 # FELOH — Navigation & Information Structure
 
 **Version:** 5.0 · 23 December 2026  
-**Status:** Reconciled to the active index.html source; verify the rendered release before publication.
+**Status:** Updated 29 December 2026 to align with the owner-approved SHOW, DON'T TELL system; verify the rendered release before publication.
 
 ## Navigation principle
 
@@ -36,8 +36,8 @@ The live source is a single static page with these anchored destinations:
 
 - **Loc-care client:** hero → service scope and fixed price → WhatsApp / call → agree suitability, scope, timing and total → direct human appointment confirmation.
 - **Visitor:** hero → visit details → directions; call if entrance identification is needed.
-- **Technologist:** WARENA capability → source repository → discuss a scoped project.
-- **Creative practitioner:** GENJE practice → creative source → discuss collaboration.
+- **Technologist:** WARENA capability → inspect engineering source records → non-financial correspondence where useful.
+- **Creative practitioner:** GENJE practice → inspect creative source records → non-financial correspondence where useful.
 - **Researcher:** selected work → specialist research record → inspect evidence and maturity.
 - **Contributor:** repository directory → authoritative project README and contribution instructions.
 - **Collaborator:** independent-work summary → inspect the source on GitHub or make a non-financial email enquiry.
@@ -62,3 +62,12 @@ The footer retains the FELOH identity, #HisGenjeness, NAKEBUSEN / WARENA attribu
 - Verify every fragment target, telephone and WhatsApp destination.
 - Test 320 CSS px reflow, keyboard access, focus visibility, screen-reader landmarks, target size and reduced-motion behaviour.
 - **ONLY NAKEBUSEN TRANSACTS commercially.**
+
+
+## 29 December 2026 — SHOW, DON'T TELL alignment
+
+- WARENA is presented as systems engineering and research, not a service-sales menu.
+- GENJE is presented as creative practice and authorship, not a purchasable service.
+- Their email routes are explicitly **non-financial correspondence**; they do not imply public rates, availability or booking.
+- Canonical repository destinations are the current repository slugs: `WARENA-Digital`, `GENJE-Digital-Natives`, `NAKEBUSEN-The-Black-Pearl`, `IKAI-Reflective-Computing` and `Black-Afrika`.
+- The controlling specification is [Website Designcopy, Webcopy & Conversion Research](FELOH-DESIGNCOPY-WEBCOPY-AND-CONVERSION-RESEARCH-2026-12-29.md).
