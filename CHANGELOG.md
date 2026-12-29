@@ -3,7 +3,7 @@
 - Align active homepage practice descriptions with the FELOH architecture and canonical repository URLs.
 - Reframe WARENA as systems engineering and research rather than a second service-sales pathway.
 - Reframe WARENA and GENJE email actions as non-financial correspondence.
-- Add website designcopy, webcopy and conversion research, including Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy, Creativecopy and Researchcopy guidance.
+- Add website designcopy, webcopy and conversion research, including Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy, Creative Copy and Researchcopy guidance.
 - Add practice-specific communication applications across NAKEBUSEN, WARENA, GENJE, IKAI and FELOH Corpus.
 - Update regression tests for canonical repository links and the non-financial correspondence boundary.
 - Automated checks are required before merge; rendered mobile/desktop, keyboard, screen-reader and live deployment verification remain separate release gates.
