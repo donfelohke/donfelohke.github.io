@@ -67,7 +67,7 @@ Public entries distinguish authored opinion, research findings, established prac
 - Local stylesheets are layered: `site.css`, `designcopy-2026-12-29.css`, `multipage-2026-12-29.css`, page-specific Research Atlas CSS and the additive page-refinement layer.
 - No application framework, package manager, generator, CMS, remote fonts, CDN, analytics, tracking pixels, remote embeds or third-party UI runtime.
 - English is the default. The homepage has a local English/Kiswahili toggle for its translated customer-facing journey. Subpages remain English until translations are completed and reviewed; do not claim full-site bilingual parity.
-- Native anchors, `details/summary`, telephone, email and WhatsApp links provide interaction. The language toggle is local-only and makes no network request or persistent storage write.
+- Native anchors, `details/summary`, telephone, email and WhatsApp links provide interaction. The language toggle makes no network request. It reads and writes the selected language in browser-local `localStorage`; this preference is not transmitted to a server.
 - The website remains text-first and image-free: no photographs, stock imagery, fabricated gallery, decorative illustration or remote embeds. Functional interface icons are not portfolio imagery.
 - No accounts, tracking, visitor profiling, CRM or collection of visitor data.
 - No form, booking engine, calendar, checkout, STK push, payment API or automated payment confirmation.
@@ -114,9 +114,9 @@ Navigation destinations are native anchors. The language control is local-only; 
 A compact circular telephone action sits beside the NAKEBUSEN / Powered by WARENA route in the floating header. It opens the device's native dialler using the verified public NAKEBUSEN contact number. The icon is labelled for assistive technology, retains a 44px+ touch target, has visible focus, and includes reduced-transparency and forced-colors fallbacks. It does not create a booking or bypass the human-confirmation process. WhatsApp remains the alternative enquiry route within the NAKEBUSEN service section.
 
 
-## Non-financial collaboration route — 27 December 2026
+## Independent-work support and collaboration boundary — 29 December 2026
 
-The collaboration section supports correspondence about WARENA, GENJE and FELOH research. It is non-financial: the public portfolio does not solicit or accept payments or contributions for independent work. **ONLY NAKEBUSEN TRANSACTS commercially.**
+The public site must distinguish voluntary support for independent works from NAKEBUSEN service sales, bookings and payments. The current site does not yet expose a verified independent-work contribution destination. Do not route such contributions to the NAKEBUSEN merchant name or Till; do not publish a payment CTA until a separate recipient and payment destination have been explicitly confirmed. Until then, the route is correspondence and collaboration only. **ONLY NAKEBUSEN TRANSACTS commercially.**
 
 
 ## Page-refinement release note · 29 December 2026
