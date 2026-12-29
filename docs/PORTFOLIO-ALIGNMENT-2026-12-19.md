@@ -10,4 +10,4 @@ Keep loc-care service choices and scoped prices immediately after the concise he
 - Resolve contradictions with a linked decision and evidence; do not silently overwrite history.
 - Record checks actually run, their results, and remaining human gates.
 - Preserve licences, provenance and repository boundaries.
-- Link the cross-repository execution register in feloh-corpus.
+- Link the cross-repository execution register in Black-Afrika.
