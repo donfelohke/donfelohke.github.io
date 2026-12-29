@@ -94,6 +94,14 @@ class PublicPageContracts(unittest.TestCase):
         self.assertIn("GRIT = WARENA", about)
         self.assertIn("GLORY = GENJE", about)
 
+    def test_research_atlas_uses_shared_vertical_hero_layout(self):
+        research = (ROOT / "research.html").read_text(encoding="utf-8")
+        css = (ROOT / "assets/css/page-refinement-2026-12-29.css").read_text(encoding="utf-8")
+        self.assertIn('<body class="research-page">', research)
+        self.assertIn(".research-page .hero{", css)
+        self.assertIn("display:block", css)
+        self.assertIn(".research-page .triad", css)
+
     def test_pages_workflow_stages_every_referenced_stylesheet(self):
         workflow = (ROOT / ".github/workflows/pages.yml").read_text(encoding="utf-8")
         for route in sorted(ROUTES):
