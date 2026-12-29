@@ -171,7 +171,7 @@ class PublicPageContracts(unittest.TestCase):
         self.assertIn('<h2 data-sw="', github.group(1))
         self.assertIn('<p data-sw="', github.group(1))
         route_links = re.findall(r'<a\b[^>]*data-sw="[^"]+"[^>]*>', github.group(1))
-        self.assertEqual(len(route_links), 3)
+        self.assertEqual(len(route_links), 4)
         visit = re.search(r'<section class="section visit-section" id="visit"([\s\S]*?)</section>', source)
         self.assertIsNotNone(visit)
         self.assertIn('<h2 id="visit-title" data-sw="', visit.group(1))
