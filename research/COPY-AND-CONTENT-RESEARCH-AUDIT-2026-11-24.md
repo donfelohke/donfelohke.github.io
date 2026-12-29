@@ -18,8 +18,8 @@ Can a first-time visitor quickly understand what NAKEBUSEN offers, where it oper
 - `docs/PUBLIC-FACTS-REGISTER.md` — public facts authority.
 - `docs/SERVICE-CATALOG.md` — service catalogue authority.
 - `docs/WEB-DESIGN-STANDARDS.md` — page hierarchy and copy invariants.
-- FELOH Corpus: [Five-Identity Architecture & Copy Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-FIVE-IDENTITY-ARCHITECTURE-AND-COPY-STANDARD-2026-11-24.md).
-- FELOH Corpus: [FELOH Copy System](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-COPY-SYSTEM-2026-11-24.md).
+- FELOH Corpus: [Five-Identity Architecture & Copy Standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-FIVE-IDENTITY-ARCHITECTURE-AND-COPY-STANDARD-2026-11-24.md).
+- FELOH Corpus: [FELOH Copy System](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-COPY-SYSTEM-2026-11-24.md).
 
 ## 3. Content principles from external research
 
