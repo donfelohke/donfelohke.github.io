@@ -270,3 +270,7 @@ This sequence protects conversion while making the wider body of work discoverab
 ---
 
 **Decision summary:** Keep the seven-page architecture; make NAKEBUSEN the immediate customer path; make the FELOH ecosystem the secondary discovery path; use the new repository identities consistently; keep specialist repositories authoritative; preserve the image-free, static and local-first constraints; and treat translation, accessibility and deployment verification as explicit release gates.
+
+## Canonical dictionary
+
+The [FELOH Canonical Dictionary & Metadata Vocabulary](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md) is the controlling cross-repository source for exact identities, metadata text, shared definitions, evidence/maturity labels and naming rules. Specialist sources remain authoritative for their own facts and release status.
