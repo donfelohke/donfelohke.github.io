@@ -1,5 +1,9 @@
 # Website Documentation Index
 
+## Current reconciliation
+
+- [Seven-route and ecosystem reconciliation matrix](FELOH-WEBSITE-PAGE-AND-ECOSYSTEM-RECONCILIATION-2026-12-29.md) — page purpose, current status, cross-repository authority and release acceptance checklist.
+
 This index routes readers to the current website implementation, specialist authorities and release evidence. It is a navigation layer, not a competing source of truth.
 
 ## Current governing standards
