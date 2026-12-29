@@ -119,6 +119,8 @@ class SiteTests(unittest.TestCase):
         self.assertIn('focus-visible', css)
         self.assertIn('prefers-reduced-motion', css)
         self.assertIn('safe-area-inset-bottom', css)
+        self.assertIn('.top .top-actions{display:flex;', css)
+        self.assertIn('.action-dock>a.dock-wa .wa-mark', css)
 
 
     def test_eye_candy_copy_system(self):
@@ -197,6 +199,9 @@ class SiteTests(unittest.TestCase):
             self.assertEqual(page.count("<h1"), 1, filename)
             self.assertIn('assets/css/multipage-2026-12-29.css', page, filename)
             self.assertIn('class="site-nav"', page, filename)
+            self.assertIn('class="action-dock"', page, filename)
+            self.assertIn('class="wa-mark" aria-hidden="true">☎</span><span>WhatsApp</span>', page, filename)
+            self.assertNotIn('>WA<span>WhatsApp</span>', page, filename)
             for phrase in phrases:
                 self.assertIn(phrase, page, filename)
         css = ROOT / "assets" / "css" / "multipage-2026-12-29.css"
