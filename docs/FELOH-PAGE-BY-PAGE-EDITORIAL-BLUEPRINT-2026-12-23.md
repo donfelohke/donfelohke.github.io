@@ -2,7 +2,7 @@
 
 **Issued:** 23 December 2026  
 **Status:** Implementation specification for the active public platform  
-**Governing standard:** FELOH Eye-Candy Copy & Editorial System  
+**Historical design blueprint:** FELOH Eye-Candy Copy & Editorial System. Current production authority: [FELOH SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md)  
 **Scope:** Public homepage, every section, metadata, navigation, project records, contact, non-financial collaboration, repository discovery and future public copy.
 
 ## 1. Strategic decision
