@@ -150,7 +150,7 @@ class PublicPageContracts(unittest.TestCase):
         for href in parser.hrefs:
             if href.startswith(("https://", "http://", "mailto:", "tel:")) or href.startswith("#"):
                 continue
-            path = href.split("#", 1)[0].split("?", 1)[0]
+            path = href.split("#", 1)[0].split("?", 1)[0].lstrip("/")
             if path:
                 self.assertTrue((ROOT / path).exists(), f"Broken 404 link: {href}")
 
