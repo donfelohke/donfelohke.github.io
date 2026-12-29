@@ -69,18 +69,6 @@ main{isolation:isolate}
 
 /* Keep the fixed identity header and page navigation in separate visual bands. */
 .site-nav{margin-top:6.5rem}
-@media(max-width:47.99rem){
-  .site-nav{
-    margin-top:5.5rem;
-    flex-wrap:nowrap;
-    justify-content:flex-start;
-    overflow-x:auto;
-    overscroll-behavior-x:contain;
-    scrollbar-width:thin;
-    scroll-snap-type:x proximity;
-  }
-  .site-nav a{flex:0 0 auto;scroll-snap-align:start}
-}
 
 /* Reserve a keyboard-scroll clearance zone above the fixed mobile action dock. */
 html{scroll-padding-bottom:7rem}
