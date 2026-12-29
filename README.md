@@ -53,9 +53,9 @@ The verified @donfelohke portfolio contains eight repositories:
 1. [`donfelohke.github.io`](https://github.com/donfelohke/donfelohke.github.io) — public platform.
 2. [`NAKEBUSEN`](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) — loc-care enterprise.
 3. [`WARENA`](https://github.com/donfelohke/WARENA-Digital) — engineering and infrastructure.
-4. [`Genje`](https://github.com/donfelohke/GENJE-Digital-Natives) — creative practice.
-5. [`Black-Afrika` (FELOH Corpus)](https://github.com/donfelohke/Black-Afrika) — shared governance and evidence.
-6. [`Ikai`](https://github.com/donfelohke/IKAI-Reflective-Computing) — reflective-computing research.
+4. [`GENJE`](https://github.com/donfelohke/GENJE-Digital-Natives) — creative practice.
+5. [FELOH Corpus (repository: `Black-Afrika`)](https://github.com/donfelohke/Black-Afrika) — shared governance and evidence.
+6. [`IKAI`](https://github.com/donfelohke/IKAI-Reflective-Computing) — reflective-computing research.
 7. [`Gallery`](https://github.com/donfelohke/Gallery) — asset governance.
 8. [`donfelohke`](https://github.com/donfelohke/donfelohke) — founder profile.
 
@@ -146,7 +146,7 @@ The interface demonstrates its purpose through the actual customer path, readabl
 
 ## SHOW, DON'T TELL
 
-This public platform applies **BRANDCOPY · DESIGNCOPY · TECHCOPY · WEBCOPY · ADCOPY · CREATIVE COPY** under the shared [FELOH production system](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SHOW-DONT-TELL-COMMUNICATION-SYSTEM-2026-12-29.md). The [website application](docs/SHOW-DONT-TELL-APPLICATION-2026-12-29.md) defines audience journeys, conversion and channel boundaries. The [website design and integration record](docs/FELOH-WEBSITE-DESIGN-SYSTEM-AND-INTEGRATION-2026-12-29.md) defines visual intent and release gates. The interface must show real service scope, evidence and actions; **OUTCOME → MECHANISM → EVIDENCE → BOUNDARY → NEXT ACTION**.
+This public platform applies **BRANDCOPY · DESIGNCOPY · TECHCOPY · WEBCOPY · ADCOPY · CREATIVE COPY** under the shared [FELOH production system](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md). The [website application](docs/SHOW-DONT-TELL-APPLICATION-2026-12-29.md) defines audience journeys, conversion and channel boundaries. The [website design and integration record](docs/FELOH-WEBSITE-DESIGN-SYSTEM-AND-INTEGRATION-2026-12-29.md) defines visual intent and release gates. The interface must show real service scope, evidence and actions; **OUTCOME → MECHANISM → EVIDENCE → BOUNDARY → NEXT ACTION**.
 
 ## Shared communication and copy research
 
