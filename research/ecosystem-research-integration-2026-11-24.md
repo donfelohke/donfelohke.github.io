@@ -32,10 +32,10 @@ The ten existing public repositories remain the approved portfolio:
 
 1. [donfelohke.github.io](https://github.com/donfelohke/donfelohke.github.io) — public website.
 2. [Black-Afrika](https://github.com/donfelohke/Black-Afrika) — shared canon, evidence and provenance.
-3. [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) — ROOT practice and commercial operations.
-4. [WARENA](https://github.com/donfelohke/WARENA) — CAPABILITY engineering and infrastructure.
-5. [Ikai](https://github.com/donfelohke/Ikai) — reflective-computing research.
-6. [Genje](https://github.com/donfelohke/Genje) — creative and embodied practice.
+3. [`NAKEBUSEN-The-Black-Pearl`](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) — ROOT practice and commercial operations.
+4. [`WARENA-Digital`](https://github.com/donfelohke/WARENA-Digital) — CAPABILITY engineering and infrastructure.
+5. [`IKAI-Reflective-Computing`](https://github.com/donfelohke/IKAI-Reflective-Computing) — reflective-computing research.
+6. [`GENJE-Digital-Natives`](https://github.com/donfelohke/GENJE-Digital-Natives) — creative and embodied practice.
 7. [Gallery](https://github.com/donfelohke/Gallery) — approval-controlled asset provenance.
 8. [donfelohke](https://github.com/donfelohke/donfelohke) — public profile.
 9. [dwl-guile](https://github.com/engstrand-config/dwl-guile) — external fork of djpohly/dwl; not FELOH-owned.
