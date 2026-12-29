@@ -170,7 +170,7 @@ class SiteTests(unittest.TestCase):
 
     def test_multi_page_experience(self):
         expected = {
-            "about.html": ("One author. Distinct practices. Shared direction.", "Grace · NAKEBUSEN"),
+            "about.html": ("One author. Distinct practices. Shared direction.", "GRACE / NAKEBUSEN"),
             "nakebusen.html": ("Beautiful Roots.", "KES 700"),
             "practices.html": ("Different disciplines. Clear boundaries.", "WARENA"),
             "work.html": ("Work. Evidence. Records.", "IKAI"),
