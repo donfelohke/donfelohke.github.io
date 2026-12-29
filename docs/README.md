@@ -1,3 +1,4 @@
+- [FELOH Canonical Dictionary & Metadata Vocabulary]( https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md ) — controlling vocabulary for repository identities, About descriptions, terminology, evidence/maturity labels, copy disciplines and cross-project boundaries.
 - [FELOH Ecosystem Reconciliation Audit — 29 December 2026](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-ECOSYSTEM-RECONCILIATION-AUDIT-2026-12-29.md) — cross-repository identity, website source, bilingual parity and release-gate status.
 # Website Documentation Index
 
