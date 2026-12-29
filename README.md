@@ -147,3 +147,7 @@ The interface demonstrates its purpose through the actual customer path, readabl
 ## SHOW, DON'T TELL
 
 This public platform applies **DESIGNCOPY · TECHCOPY · WEBCOPY · ADCOPY · BRANDCOPY · CREATIVE COPY** under the shared [FELOH production system](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SHOW-DONT-TELL-COMMUNICATION-SYSTEM-2026-12-29.md). The [website application](docs/SHOW-DONT-TELL-APPLICATION-2026-12-29.md) defines audience journeys, conversion and channel boundaries. The [website design and integration record](docs/FELOH-WEBSITE-DESIGN-SYSTEM-AND-INTEGRATION-2026-12-29.md) defines visual intent and release gates. The interface must show real service scope, evidence and actions; **OUTCOME → MECHANISM → EVIDENCE → BOUNDARY → ACTION**.
+
+## Shared communication and copy research
+
+The cross-project source library and method are maintained in the [FELOH Copy Research Master Bibliography](https://github.com/donfelohke/Black-Afrika/blob/bdb3733b89913c8fb9f58450b68cad9caca46f10/research/FELOH-COPY-RESEARCH-MASTER-BIBLIOGRAPHY-2026-12-29.md). **Research focus for this repository:** Public platform: audience journeys, search intent, page hierarchy, interface language, accessibility, customer conversion and research discovery. Copy research informs BRANDCOPY, DESIGNCOPY, TECHCOPY, WEBCOPY, ADCOPY and CREATIVE COPY; Researchcopy is the cross-cutting evidence discipline. This repository remains authoritative for its own project facts, source evidence, operations and release status.
