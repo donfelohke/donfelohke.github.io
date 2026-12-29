@@ -75,4 +75,4 @@ Reviewed the PR head after the About-copy update and architecture restoration.
 - Test reduced motion, forced colours and reduced-transparency settings.
 - Inspect the built Pages artifact and deployed site after merge.
 
-**Limit:** this was a repository/source and CI acceptance review, not a rendered-browser visual sign-off. No claim of mobile visual acceptance or deployed correctness is made until the manual checks above are completed.
+**Limit:** the review artifact was built and its contents inspected, but this pass did not complete rendered-browser screenshots, real-device interaction or assistive-technology testing. No claim of mobile visual acceptance or deployed correctness is made until the manual checks above are completed.
