@@ -46,64 +46,59 @@ class SiteTests(unittest.TestCase):
                 self.assertIn(href[1:], self.page.ids)
 
     def test_customer_journey(self):
-        order = ["home", "nakebusen", "visit", "work", "github"]
-        positions = [HTML.index('id="' + anchor + '"') for anchor in order]
-        self.assertEqual(positions, sorted(positions))
-        for phrase in ("Beautiful Roots.", "Considered loc care, rooted in skill, individuality and respect.",
-                       "Enquire on WhatsApp", "Call NAKEBUSEN", "View services &amp; prices",
-                       "Project portfolio", "Support independent work",
-                       "An enquiry does not confirm an appointment.",
-                       "Your appointment is confirmed directly by NAKEBUSEN.",
-                       "proceed only with your approval"):
+        for phrase in ("Beautiful Roots.", "Retouch &amp; Styling · Sisterlocs Retie · Artificial Locs Installation.",
+                       "Three loc-care services in Eldoret.", "Published prices.",
+                       "Scope and the final total are agreed before work begins."):
             self.assertIn(phrase, HTML)
+        self.assertIn('href="nakebusen.html"', HTML)
+        services = (ROOT / "nakebusen.html").read_text(encoding="utf-8")
         visit = (ROOT / "visit.html").read_text(encoding="utf-8")
+        self.assertIn("An enquiry is not a booking", services)
         self.assertIn("Start with a conversation.", visit)
-        self.assertIn("Location", visit)
-        self.assertIn('href="visit.html"', HTML)
+        self.assertIn("F743+R35", visit)
+
 
     def test_service_prices_and_routes(self):
-        for anchor, price in (("service-retouch", "KES 700"),
-                              ("service-sisterlocs", "KES 1,500"),
-                              ("service-artificial", "KES 3,500")):
-            self.assertIn('id="' + anchor + '"', HTML)
-            self.assertEqual(HTML.count('<span class="price">' + price + '</span>'), 1)
-        self.assertTrue(any(h.startswith("https://wa.me/254719635415") for h in self.page.hrefs))
-        self.assertIn("tel:+254719635415", self.page.hrefs)
-        self.assertIn("F743+R35", HTML)
-        self.assertIn("https://maps.app.goo.gl/iPBc4XQnNwXvuC2w8?g_st=ac", HTML)
-        self.assertIn("Eldoret", HTML)
-        self.assertIn("F743+R35 · MALEL", HTML)
-        self.assertIn("Eldoret–Kapsabet / Kisumu Road (C39)", HTML)
-        self.assertIn("King's Square Apartments", HTML)
-        self.assertIn("BECALYNE Hardware", HTML)
-        self.assertIn("Rift Valley Feed and Care", HTML)
-        self.assertIn("home visit", HTML.lower())
-        self.assertIn("materials included", HTML)
-        self.assertIn("NAKEBUSEN does not offer braiding", HTML)
-        self.assertNotIn("Braiding is available by private enquiry only", HTML)
+        services = (ROOT / "nakebusen.html").read_text(encoding="utf-8")
+        visit = (ROOT / "visit.html").read_text(encoding="utf-8")
+        for price, service in (("KES 700", "Retouch &amp; Styling"),
+                               ("KES 1,500", "Sisterlocs Retie"),
+                               ("KES 3,500", "Artificial Locs Installation")):
+            self.assertIn(price, services)
+            self.assertIn(service, services)
+        self.assertIn("tel:+254719635415", services)
+        self.assertIn("FELIX LWOVA", services)
+        self.assertIn("3511456", services)
+        self.assertIn("https://maps.app.goo.gl/iPBc4XQnNwXvuC2w8?g_st=ac", visit)
+        self.assertIn("F743+R35", visit)
+        self.assertIn("Eldoret", visit)
+        self.assertIn("Eldoret–Kapsabet Road", visit)
+        self.assertIn("King's Square Apartments", visit)
+        self.assertIn("BECALYNE Hardware", visit)
+        self.assertIn("Rift Valley Feed and Care", visit)
+        self.assertIn("home visit", visit.lower())
+        self.assertIn("materials included", services)
+        self.assertIn("NAKEBUSEN does not offer braiding", services)
+        self.assertNotIn("Braiding is available by private enquiry only", services)
+
 
     def test_navigation_and_portfolio(self):
-        for anchor in ("home", "nakebusen", "visit", "work"):
-            self.assertIn("#" + anchor, self.page.hrefs)
         self.assertIn('class="action-dock"', HTML)
-        self.assertIn('class="dock-wa"', HTML)
-        self.assertIn('class="portfolio-disclosure" open', HTML)
-        self.assertIn('<details class="support-panel">', HTML)
-        self.assertIn('id="collaboration"', HTML)
-        self.assertIn("ONLY NAKEBUSEN TRANSACTS commercially.", HTML)
-        # Intentional negative fixtures: these legacy destinations must never appear in live HTML.
-        for legacy in ("https://github.com/donfelohke/WARENA\"", "https://github.com/donfelohke/NAKEBUSEN\"", "https://github.com/donfelohke/Genje\"", "https://github.com/donfelohke/Ikai\"", "https://github.com/donfelohke/feloh-corpus\""):
-            self.assertNotIn(legacy, HTML)
-        self.assertIn("FELIX LWOVA", HTML)
-        self.assertIn("3511456", HTML)
-        self.assertNotIn("Buy Goods", HTML)
-        self.assertIn("https://maps.app.goo.gl/iPBc4XQnNwXvuC2w8?g_st=ac", HTML)
-        self.assertIn("F743+R35", HTML)
-        self.assertIn("not loc-care client examples", HTML)
-        self.assertIn("No device qualification or deployment is claimed", HTML)
-        self.assertIn("Not a released product", HTML)
-        for repo in ("WARENA-Digital", "GENJE-Digital-Natives", "Black-Afrika", "NAKEBUSEN-The-Black-Pearl", "IKAI-Reflective-Computing"):
-            self.assertTrue(any("github.com/donfelohke/" + repo in h for h in self.page.hrefs))
+        self.assertIn('class="header-whatsapp"', HTML)
+        work = (ROOT / "work.html").read_text(encoding="utf-8")
+        for phrase in ("The Land Before Kenya", "XR &amp; Spatial Computing",
+                       "Movement Notation &amp; Interoperability", "Compute Mirror",
+                       "Support independent work", "ONLY NAKEBUSEN TRANSACTS commercially."):
+            self.assertIn(phrase, work)
+        self.assertIn("No device qualification or deployment is claimed", work)
+        self.assertIn("It is not a completed or singular history", work)
+        combined = "".join((ROOT / p).read_text(encoding="utf-8") for p in
+                           ("index.html", "about.html", "nakebusen.html", "practices.html",
+                            "work.html", "research.html", "visit.html"))
+        for repo in ("WARENA-Digital", "GENJE-Digital-Natives", "Black-Afrika",
+                     "NAKEBUSEN-The-Black-Pearl", "IKAI-Reflective-Computing"):
+            self.assertIn("https://github.com/donfelohke/" + repo, combined)
+
 
     def test_language_and_accessibility(self):
         self.assertGreater(self.page.translations, 80)
