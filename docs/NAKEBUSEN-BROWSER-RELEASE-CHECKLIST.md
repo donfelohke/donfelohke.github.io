@@ -4,8 +4,8 @@ This checklist is the manual acceptance gate for the seven-page static website. 
 
 ## Source and automated validation
 - [ ] `python -m unittest discover -s tests -v` passes.
-- [ ] One public HTML document and one primary CSS stylesheet.
-- [ ] No JavaScript runtime, Node dependencies, trackers or remote fonts.
+- [ ] Seven root-level HTML routes and their canonical metadata are complete.
+- [ ] No framework, Node dependencies, trackers or remote fonts; minimal local JavaScript is limited to approved progressive enhancement.
 - [ ] Sitemap and canonical metadata match all seven published HTML routes.
 - [ ] All seven routes use a coherent shared header, navigation and footer.
 - [ ] EN/SW control is present only where the full page translation is implemented and reviewed; do not expose an inert toggle.
@@ -39,6 +39,11 @@ A passing test suite is not proof of visual accessibility or production deployme
 ## Known default-branch gaps · 29 December 2026
 
 - The homepage has the EN/SW toggle; the six subpages do not yet have equivalent bilingual content.
-- The homepage has the intended customer-first identity header; subpages retain a generic legacy header.
-- The homepage floating dock is not consistently implemented across all subpages.
+- All seven routes now use the shared NAKEBUSEN / Call / Powered by WARENA / F3L0H identity header; verify rendered balance and accessibility.
+- The five-action floating dock has now been applied to all seven routes; verify viewport fit, content clearance and focus.
 - Real-browser acceptance is still open. These are release blockers until tested and corrected or explicitly accepted as scoped limitations.
+
+
+## Source reconciliation update · 29 December 2026
+
+The six subpages now share the homepage identity header, primary route navigation and five-action dock. The EN/SW translation control remains homepage-only because the other six routes have not yet been fully translated and reviewed. The source changes are committed; rendered browser acceptance remains pending.
