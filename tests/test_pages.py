@@ -89,10 +89,10 @@ class PublicPageContracts(unittest.TestCase):
         ):
             self.assertIn(name, sources)
         self.assertIn("ONLY NAKEBUSEN TRANSACTS", sources)
-        about = (ROOT / "about.html").read_text(encoding="utf-8")
-        self.assertIn("GRACE = NAKEBUSEN", about)
-        self.assertIn("GRIT = WARENA", about)
-        self.assertIn("GLORY = GENJE", about)
+        practices = (ROOT / "practices.html").read_text(encoding="utf-8")
+        self.assertIn("GRACE", practices)
+        self.assertIn("WARENA", practices)
+        self.assertIn("GENJE", practices)
 
     def test_research_atlas_uses_shared_vertical_hero_layout(self):
         research = (ROOT / "research.html").read_text(encoding="utf-8")
@@ -104,30 +104,26 @@ class PublicPageContracts(unittest.TestCase):
 
 
     def test_primary_navigation_is_consistent_across_routes(self):
-        expected_discovery = ["About", "Practices", "Research"]
-        expected_actions = ["Home", "Services", "Visit", "Work", "WhatsApp"]
+        expected = ["Home", "Services", "Visit", "Work", "Research"]
         for route in sorted(ROUTES):
             source = (ROOT / route).read_text(encoding="utf-8")
-            nav = re.search(r'<nav class="site-nav"[^>]*>([\s\S]*?)</nav>', source)
+            self.assertNotIn('class="site-nav"', source, route)
             dock = re.search(r'<nav class="action-dock"[^>]*>([\s\S]*?)</nav>', source)
-            self.assertIsNotNone(nav, route)
             self.assertIsNotNone(dock, route)
-            nav_links = re.findall(r'<a\b[^>]*href="([^"]+)"[^>]*>([\s\S]*?)</a>', nav.group(1))
-            nav_labels = [re.sub(r"<[^>]+>", "", label).replace("&amp;", "&").strip()
-                          for _, label in nav_links]
-            dock_labels = re.findall(r'<span(?:\s+data-sw="[^"]+")?>(Home|Services|Visit|Work|WhatsApp)</span>', dock.group(1))
-            with self.subTest(route=route):
-                self.assertEqual(nav_labels, expected_discovery)
-                self.assertEqual(dock_labels, expected_actions)
-                self.assertEqual(source.count('aria-current="page"'), 1)
+            links = re.findall(r'<a\b[^>]*href="([^"]+)"[^>]*><span(?:\s+data-sw="[^"]+")?>(Home|Services|Visit|Work|Research)</span></a>', dock.group(1))
+            self.assertEqual([label for _, label in links], expected, route)
+            self.assertEqual(source.count('aria-current="page"'), 1, route)
+            self.assertIn('class="header-whatsapp"', source, route)
+
 
     def test_research_page_uses_the_shared_document_shell(self):
         source = (ROOT / "research.html").read_text(encoding="utf-8")
-        self.assertRegex(source, r'</header>\s*<nav class="site-nav"')
-        self.assertRegex(source, r'</nav>\s*<main id="main" class="page-shell">')
+        self.assertRegex(source, r'</header>\s*<main id="main" class="page-shell">')
+        self.assertIn('<nav class="atlas-jump"', source)
         self.assertIn('<footer class="page-shell page-footer">', source)
         self.assertNotIn('<div class="wrap">', source)
         self.assertNotIn('<footer class="footer">', source)
+
 
     def test_research_styles_are_component_scoped(self):
         css = (ROOT / "assets/css/research-atlas-2026-12-29.css").read_text(encoding="utf-8")
@@ -145,16 +141,16 @@ class PublicPageContracts(unittest.TestCase):
         self.assertIn("test -s _site/assets/css/research-atlas-2026-12-29.css", workflow)
         self.assertTrue((ROOT / "404.html").exists())
 
-    def test_primary_navigation_has_fixed_header_clearance_and_mobile_grid(self):
+    def test_primary_navigation_uses_one_five_destination_dock(self):
         css = (ROOT / "assets/css/page-refinement-2026-12-29.css").read_text(encoding="utf-8")
-        self.assertIn(".site-nav{margin-top:6.5rem}", css)
-        self.assertIn("margin-top:5.5rem", css)
-        self.assertIn("grid-template-columns:repeat(3,minmax(0,1fr))", css)
-        self.assertIn("min-height:44px", css)
-        self.assertIn("flex-wrap:wrap", css)
-        self.assertNotIn("overflow-x:auto", css)
-        self.assertNotIn("scroll-snap-type:x proximity", css)
-        self.assertIn("scroll-padding-bottom:7rem", css)
+        self.assertIn(".action-dock{flex-wrap:nowrap;gap:.35rem}", css)
+        self.assertIn("min-height:48px", css)
+        self.assertIn("grid-template-columns:minmax(0,1fr) auto auto", css)
+        for route in sorted(ROUTES):
+            source = (ROOT / route).read_text(encoding="utf-8")
+            self.assertNotIn('class="site-nav"', source)
+            self.assertIn('class="action-dock"', source)
+
 
     def test_sitemap_lists_all_public_routes_not_404(self):
         sitemap = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
@@ -163,16 +159,15 @@ class PublicPageContracts(unittest.TestCase):
         self.assertNotIn("/404.html", sitemap)
 
 
-    def test_homepage_repository_directory_has_kiswahili_translations(self):
+    def test_homepage_is_a_concise_nakebusen_front_door(self):
         source = (ROOT / "index.html").read_text(encoding="utf-8")
-        entries = re.findall(r'<article class="source-entry">([\s\S]*?)</article>', source)
-        self.assertEqual(len(entries), 9)
-        for index, entry in enumerate(entries):
-            with self.subTest(entry=index):
-                self.assertRegex(entry, r'<strong[^>]*data-sw="')
-                self.assertRegex(entry, r'<p[^>]*data-sw="')
-                for anchor in re.findall(r'<a\b[^>]*>', entry):
-                    self.assertRegex(anchor, r'data-sw="')
+        self.assertIn("Beautiful Roots.", source)
+        self.assertIn("Services, prices &amp; details", source)
+        self.assertNotIn('id="work"', source)
+        self.assertNotIn('id="visit"', source)
+        self.assertNotIn('class="source-entry"', source)
+        self.assertIn('class="language-toggle"', source)
+
 
     def test_custom_404_page_has_accessible_structure(self):
         source = (ROOT / "404.html").read_text(encoding="utf-8")
