@@ -41,6 +41,8 @@ jobs:
           mkdir -p _site
           cp index.html _site/index.html
           cp research.html _site/research.html
+          mkdir -p _site/assets/css
+          cp assets/css/site.css _site/assets/css/site.css
           for file in robots.txt sitemap.xml CNAME .nojekyll; do
             if [ -f "$file" ]; then cp "$file" _site/; fi
           done
