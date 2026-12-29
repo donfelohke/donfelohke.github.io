@@ -136,7 +136,7 @@ Customers may enquire about a home visit, but this is not a guaranteed or standa
 
 - **NAKEBUSEN — GRACE:** loc-care enterprise and customer experience.
 - **WARENA — GRIT:** distinct engineering and infrastructure practice; attribution only, not a NAKEBUSEN service menu.
-- **DON FELOH:** founder, author and creative/technical direction.
+- **F3L0H:** founder, author and creative/technical direction.
 - **GENJE ZA WARENA — GLORY:** creative and embodied practice; not a separate NAKEBUSEN checkout.
 - **Independent work:** correspondence and collaboration only. No donation or payment route is offered. **ONLY NAKEBUSEN TRANSACTS commercially.**
 
