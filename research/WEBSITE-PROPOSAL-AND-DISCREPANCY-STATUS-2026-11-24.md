@@ -4,7 +4,7 @@
 **Website source baseline:** `main` after PR #200, merge commit `548909a0f8335b4cf5696dae30c2ac718d7c802b`  
 **Design authority:** [Front-Page Portal — Consolidated Design, Copy and Standards Research](FRONT-PAGE-PORTAL-DESIGN-COPY-AND-STANDARDS-2026-11-24.md)  
 **Factual authority:** `docs/PUBLIC-FACTS-REGISTER.md`, `docs/SERVICE-CATALOG.md`, NAKEBUSEN source catalogue  
-**Programme:** [FELOH Corpus issue #78](https://github.com/donfelohke/feloh-corpus/issues/78)
+**Programme:** [FELOH Corpus issue #78](https://github.com/donfelohke/Black-Afrika/issues/78)
 
 ## 1. Purpose and audit boundary
 
