@@ -1,5 +1,8 @@
 # Current Identity Clarification — 26 November 2026
 
+> **Supersession notice — 29 December 2026:** This dated document is retained as historical research/decision provenance, not current founder-identity authority. Use **F3L0H** as the single public founder identity; **@donfelohke** is the account handle and **#HisGenjeness** the expressive signature. Retired aliases and former lockups must not be reused in current copy. See the [FELOH Identity Consolidation standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-IDENTITY-CONSOLIDATION-2026-12-29.md).
+
+
 > **Supersession notice — 29 December 2026:** This dated note remains historical context. Its multi-name founder lockup is superseded by the [F3L0H Identity Consolidation standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-IDENTITY-CONSOLIDATION-2026-12-29.md). Use F3L0H as the single public founder identity; retain older names only as historical aliases or in legally necessary payment records.
 
 
