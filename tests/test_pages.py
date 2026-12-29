@@ -108,9 +108,9 @@ class PublicPageContracts(unittest.TestCase):
         nav_contracts = {}
         for route in sorted(ROUTES):
             source = (ROOT / route).read_text(encoding="utf-8")
-            match = re.search(r'<nav class="site-nav"[^>]*>([\\s\\S]*?)</nav>', source)
+            match = re.search(r'<nav class="site-nav"[^>]*>([\s\S]*?)</nav>', source)
             self.assertIsNotNone(match, route)
-            links = re.findall(r'<a\\b[^>]*href="([^"]+)"[^>]*>([\\s\\S]*?)</a>', match.group(1))
+            links = re.findall(r'<a\b[^>]*href="([^"]+)"[^>]*>([\s\S]*?)</a>', match.group(1))
             nav_contracts[route] = [re.sub(r"<[^>]+>", "", label).replace("&amp;", "&").strip()
                                     for _, label in links]
         expected = ["Home", "About", "NAKEBUSEN", "Practices", "Work", "Research", "Visit & contact"]
@@ -120,8 +120,8 @@ class PublicPageContracts(unittest.TestCase):
 
     def test_research_page_uses_the_shared_document_shell(self):
         source = (ROOT / "research.html").read_text(encoding="utf-8")
-        self.assertRegex(source, r'</header>\\s*<nav class="site-nav"')
-        self.assertRegex(source, r'</nav>\\s*<main id="main" class="page-shell">')
+        self.assertRegex(source, r'</header>\s*<nav class="site-nav"')
+        self.assertRegex(source, r'</nav>\s*<main id="main" class="page-shell">')
         self.assertIn('<footer class="page-shell page-footer">', source)
         self.assertNotIn('<div class="wrap">', source)
         self.assertNotIn('<footer class="footer">', source)
