@@ -87,6 +87,7 @@ class SiteTests(unittest.TestCase):
         self.assertIn('<details class="support-panel">', HTML)
         self.assertIn('id="collaboration"', HTML)
         self.assertIn("ONLY NAKEBUSEN TRANSACTS commercially.", HTML)
+        # Intentional negative fixtures: these legacy destinations must never appear in live HTML.
         for legacy in ("https://github.com/donfelohke/WARENA\"", "https://github.com/donfelohke/NAKEBUSEN\"", "https://github.com/donfelohke/Genje\"", "https://github.com/donfelohke/Ikai\"", "https://github.com/donfelohke/feloh-corpus\""):
             self.assertNotIn(legacy, HTML)
         self.assertIn("FELIX LWOVA", HTML)
@@ -242,6 +243,19 @@ class SiteTests(unittest.TestCase):
             destinations = re.findall(r'https://github[.]com/donfelohke/([A-Za-z0-9_.-]+)', source)
             for repository in destinations:
                 self.assertIn(repository, canonical_repositories, f"{filename}: non-canonical repository {repository}")
+
+    def test_ecosystem_register_uses_exact_repository_slugs(self):
+        register = (ROOT / "docs" / "ECOSYSTEM.md").read_text(encoding="utf-8")
+        canonical = (
+            "donfelohke", "donfelohke.github.io", "Black-Afrika",
+            "NAKEBUSEN-The-Black-Pearl", "WARENA-Digital",
+            "GENJE-Digital-Natives", "IKAI-Reflective-Computing", "Gallery",
+        )
+        for slug in canonical:
+            self.assertIn("https://github.com/donfelohke/" + slug, register)
+        self.assertIn("FELOH-REPOSITORY-METADATA-STANDARD-2026-12-29.md", register)
+        self.assertIn("ONLY NAKEBUSEN TRANSACTS", register)
+        self.assertIn("Exact repository slug", register)
 
 if __name__ == "__main__":
     unittest.main()
