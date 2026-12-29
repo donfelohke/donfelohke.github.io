@@ -321,3 +321,12 @@ Apply Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy and Creative Copy. Resear
 - [ ] All GitHub destinations use canonical repository slugs.
 - [ ] Research/proposal/implementation/deployment states remain distinct.
 - [ ] EN/SW labels remain semantically aligned after copy changes.
+
+
+## Canonical alignment update · 29 December 2026
+
+The shared authority is the [FELOH Ecosystem Copy, Design & Technical Alignment](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-ECOSYSTEM-COPY-DESIGN-AND-TECHNICAL-ALIGNMENT-2026-12-29.md). This blueprint remains the page-level editorial plan; it must not override live service facts, specialist repository evidence or current source implementation.
+
+The active seven-page map is: index.html (NAKEBUSEN-led home), about.html (F3L0H and ecosystem identity), nakebusen.html (commercial offer and payment safeguards), practices.html (practice boundaries), work.html (source-linked portfolio), research.html (research atlas), and visit.html (Eldoret visit/contact). Supporting roles—Black-Afrika / FELOH Corpus and Gallery—must be visible without being misrepresented as additional practice or commercial domains.
+
+**Current limitation:** EN/SW is homepage-only; the six subpages are English-only pending translation. The image-free constraint remains. A source-level copy update is not a visual QA, accessibility audit, or deployment certificate.
