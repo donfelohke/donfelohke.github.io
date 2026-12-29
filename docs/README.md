@@ -73,3 +73,4 @@ Dated research, proposals, audits and before/after records remain available for 
 - [TECHCOPY](TECHCOPY.md) — current technical messaging standard; supersedes the former NAKEBUSEN DIGITAL service copy.
 - [Website design system](FELOH-WEBSITE-DESIGN-SYSTEM-AND-INTEGRATION-2026-12-29.md) — visual language, navigation and implementation constraints.
 - [Designcopy conversion pass](DESIGNCOPY-CONVERSION-PASS-2026-12-29.md) — homepage hierarchy and conversion contract.
+- [Final FELOH Public Website Proposal](FINAL-FELOH-WEBPAGE-PROPOSAL-2026-12-29.md) — seven-page information architecture, final copy direction, navigation, visual constraints, accessibility, translation, ownership and release gates; proposal, not implementation certification.
