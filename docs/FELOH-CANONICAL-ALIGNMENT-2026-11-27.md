@@ -44,4 +44,4 @@ FELOH / Don Feloh is the human author and decision-maker.
 
 Maintain the existing native, text-first, bilingual and accessible implementation constraints. This document is a copy and identity alignment source; it does not authorise a framework, JavaScript runtime, analytics, trackers, remote fonts, CDN dependency or unreviewed media assets. Gallery assets require explicit rights, consent, provenance and publication approval before embedding.
 
-See the [FELOH Corpus canonical synthesis](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-CANONICAL-RESEARCH-SYNTHESIS-2026-11-27.md).
+See the [FELOH Corpus canonical synthesis](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-RESEARCH-SYNTHESIS-2026-11-27.md).
