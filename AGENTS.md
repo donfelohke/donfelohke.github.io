@@ -39,7 +39,7 @@
 ## Eye-candy copy and public presentation
 - Apply the current [FELOH SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md) to every active public-facing page, README, metadata field, navigation label, CTA, project summary and documentation index. The six production disciplines are Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy and Creative Copy. Copy Research / Researchcopy is the cross-cutting evidence discipline, not a seventh production channel. Dated 23 December playbooks remain historical lineage.
 - Governing idea: **BEAUTY × TECH × CREATIVE — SHOW, DON'T TELL.** Compose copy as part of the interface: concise, distinctive, concrete and evidence-led.
-- Keep GRACE / NAKEBUSEN tactile and service-specific; GRIT / WARENA technically precise and capability-led; GLORY / GENJE rhythmic, culturally grounded and creatively specific.
+- Keep GRACE · NAKEBUSEN tactile and service-specific; GRIT · WARENA technically precise and capability-led; GLORY · GENJE rhythmic, culturally grounded and creatively specific.
 - Replace unsupported adjectives with verifiable details. Never invent testimonials, metrics, credentials, performance, availability, releases, outcomes or cultural claims.
 - CTAs must describe real actions and working destinations. Do not use false urgency, scarcity, booking or checkout language.
 - Preserve service scope, fixed prices, payment safeguards, consent and enquiry/booking boundaries even when shortening copy.
