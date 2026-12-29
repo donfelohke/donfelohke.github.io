@@ -63,5 +63,5 @@
 
 
 ## Cross-repository editorial authority
-- Apply the [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) together with the page-by-page blueprint in this repository.
+- Apply the [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md) together with the page-by-page blueprint in this repository.
 - Specialist repositories remain authoritative for service, engineering, research, creative and asset facts. Do not substitute presentation copy for source evidence.
