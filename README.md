@@ -179,3 +179,8 @@ The current eight-repository inventory, source-level website inspection, confirm
 - **Architecture and ecosystem alignment:** [Issue #35](https://github.com/donfelohke/donfelohke.github.io/issues/35) tracks the public-site relationship to the eight-repository FELOH architecture. The current-source reconciliation comment supersedes older PR-state notes in its history.
 
 The latest Pages-validated website source commit `341430f277639784409384d09835a5c2df84eccc` passed GitHub Pages, Site checks and Static site validation. The later documentation-only README update merged as `3ebd1bc10c8be27d49aecc375b6d63d2c2d5ab32`; no workflow run was returned for that docs-only commit. These workflow results do not close the language or browser gates. No accessibility conformance or complete production acceptance is claimed.
+
+
+## Shared copy, design and technical authority
+
+Apply the [FELOH Ecosystem Copy, Design & Technical Alignment · 29 December 2026](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-ECOSYSTEM-COPY-DESIGN-AND-TECHNICAL-ALIGNMENT-2026-12-29.md) for cross-project identity, brandcopy, designcopy, techcopy, webcopy, adcopy, creative copy, website presentation and ownership boundaries. This shared standard does not replace this repository's specialist facts, evidence, implementation or release authority.
