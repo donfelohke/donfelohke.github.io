@@ -170,3 +170,12 @@ The shared eight-repository documentation audit, canonical ownership boundaries,
 ## Live portfolio reconciliation · 29 December 2026
 
 The current eight-repository inventory, source-level website inspection, confirmed release gaps and remaining cross-project acceptance work are recorded in the [FELOH Portfolio Reconciliation — Live Checkpoint](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-PORTFOLIO-RECONCILIATION-LIVE-CHECKPOINT-2026-12-29.md). This is a partially verified checkpoint, not a completion certificate. Specialist repositories remain authoritative for their own facts and evidence. **ONLY NAKEBUSEN TRANSACTS COMMERCIALLY.**
+
+
+## Active release gates · 29 December 2026
+
+- **Language parity:** [Issue #391](https://github.com/donfelohke/donfelohke.github.io/issues/391) tracks reviewed English/Kiswahili parity across all six secondary routes. The homepage toggle is not evidence that the entire seven-route site is bilingual.
+- **Deployment and browser acceptance:** [Issue #187](https://github.com/donfelohke/donfelohke.github.io/issues/187) remains the release gate for deployed-commit confirmation, clean-browser desktop/mobile review, keyboard and assistive-technology checks, contrast, reduced motion/transparency and real link handoffs.
+- **Architecture and ecosystem alignment:** [Issue #35](https://github.com/donfelohke/donfelohke.github.io/issues/35) tracks the public-site relationship to the eight-repository FELOH architecture. The current-source reconciliation comment supersedes older PR-state notes in its history.
+
+The latest observed website commit `341430f277639784409384d09835a5c2df84eccc` passed GitHub Pages, Site checks and Static site validation. These workflow results do not close the language or browser gates. No accessibility conformance or complete production acceptance is claimed.
