@@ -147,6 +147,9 @@ class SiteTests(unittest.TestCase):
         self.assertIn("Before Africa", research)
         self.assertIn("Africa Today", research)
         self.assertIn("Becoming Africa", research)
+        self.assertIn('id="outputs"', research)
+        self.assertIn('id="contribute"', research)
+        self.assertNotIn("github.com/donfelohke/feloh-corpus", research)
         sitemap = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
         self.assertIn("https://donfelohke.github.io/research.html", sitemap)
         for page in ("about", "nakebusen", "practices", "work", "visit"):
