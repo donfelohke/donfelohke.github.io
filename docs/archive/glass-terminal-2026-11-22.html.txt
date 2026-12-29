@@ -67,7 +67,7 @@
 <section class="section" id="domains"><div class="wrap">
 <div class="section-head"><div><p class="kicker">03 / Project ownership</p><h2>Four domains. Clear authority.</h2></div><p class="section-intro">The work should not collapse into a single monolithic application or create duplicated ownership. Each project contributes a distinct layer.</p></div>
 <div class="grid">
-<article class="card"><p class="micro">CAPABILITY / SYSTEMS</p><h3>WARENA</h3><p>Native Linux desktop, graphics, window management, spatial services, runtime integration, Guix, packaging and reproducibility. X11-first remains the current desktop policy; Wayland remains experimental.</p><p><a href="https://github.com/donfelohke/WARENA-Digital">WARENA source and architecture →</a></p></article>
+<article class="card"><p class="micro">CAPABILITY / SYSTEMS</p><h3>WARENA</h3><p>Native Linux desktop, graphics, window management, spatial services, runtime integration, Guix, packaging and reproducibility. X11-first remains the current desktop policy; Wayland remains experimental.</p><p><a href="https://github.com/donfelohke/WARENA-Digital-Digital">WARENA source and architecture →</a></p></article>
 <article class="card"><p class="micro">REFLECTION / HOME</p><h3>IKAI</h3><p>Reflective interaction, mirror optics, participant-controlled context, consent, privacy and memory semantics. IKAI is research / work in progress, not a released product.</p><p><a href="https://github.com/donfelohke/IKAI-Reflective-Computing">IKAI research →</a></p></article>
 <article class="card"><p class="micro">EXPRESSION / EMBODIMENT</p><h3>GENJE</h3><p>Movement, choreography, sound, livecoding and authored spatial performance. Movement is not automatically converted into identity, emotion, health or ability labels.</p><p><a href="https://github.com/donfelohke/GENJE-Digital-Natives">GENJE research →</a></p></article>
 </div>
@@ -128,7 +128,7 @@
 <section class="section" id="repositories"><div class="wrap">
 <p class="kicker">09 / Source of record</p><h2>Follow the work.</h2>
 <div class="links">
-<a class="primary" href="https://github.com/donfelohke/WARENA-Digital">WARENA architecture</a>
+<a class="primary" href="https://github.com/donfelohke/WARENA-Digital-Digital">WARENA architecture</a>
 <a href="https://github.com/donfelohke/IKAI-Reflective-Computing">IKAI mirror research</a>
 <a href="https://github.com/donfelohke/GENJE-Digital-Natives">GENJE embodied practice</a>
 <a href="https://github.com/donfelohke/Black-Afrika">FELOH Corpus governance</a>
