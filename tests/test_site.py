@@ -94,7 +94,7 @@ class SiteTests(unittest.TestCase):
         self.assertIn("not loc-care client examples", HTML)
         self.assertIn("No device qualification or deployment is claimed", HTML)
         self.assertIn("Not a released product", HTML)
-        for repo in ("WARENA", "Genje", "feloh-corpus"):
+        for repo in ("WARENA-Digital", "GENJE-Digital-Natives", "Black-Afrika"):
             self.assertTrue(any("github.com/donfelohke/" + repo in h for h in self.page.hrefs))
 
     def test_language_and_accessibility(self):
@@ -145,8 +145,11 @@ class SiteTests(unittest.TestCase):
         self.assertIn("RESEARCH · ARCHITECTURE STUDY", HTML)
         self.assertIn("PROPOSED · VALIDATION PROTOCOL", HTML)
         self.assertIn("IKAI · RESEARCH PLAN · NOT RELEASED", HTML)
-        self.assertIn("Discuss WARENA", HTML)
-        self.assertIn("Discuss GENJE", HTML)
+        self.assertIn("Correspond about WARENA engineering", HTML)
+        self.assertIn("Correspond about GENJE creative work", HTML)
+        self.assertNotIn("Discuss a digital project", HTML)
+        self.assertNotIn("Discuss WARENA ↗", HTML)
+        self.assertNotIn("Discuss GENJE ↗", HTML)
 
 if __name__ == "__main__":
     unittest.main()

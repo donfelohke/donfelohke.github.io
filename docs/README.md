@@ -102,3 +102,8 @@ The verified @donfelohke portfolio contains **eight owned repositories**. The tw
 ## FELOH master architecture baseline · 26 December 2026
 
 - [FELOH 347-Question Architecture Consolidation](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-347-QUESTION-CONSOLIDATION-2026-12-26.md) — shared discovery baseline for FELOH identity and domain boundaries, research scope, technical foundations, sovereignty, evidence, ethics, rights and the GitHub transformation sequence. This is a working architecture and discovery consolidation, not a ratified charter or proof of implementation. Each repository remains authoritative for its specialist work.
+
+
+## SHOW, DON'T TELL — current website specification · 29 December 2026
+
+- [Designcopy, Webcopy & Conversion Research](FELOH-DESIGNCOPY-WEBCOPY-AND-CONVERSION-RESEARCH-2026-12-29.md) — owner-approved homepage hierarchy, NAKEBUSEN customer journey, WARENA/GENJE commercial boundary, copy disciplines, evidence maturity and acceptance checklist.

@@ -1,8 +1,10 @@
+> **Current-state notice · 29 December 2026:** This November experience proposal is retained as historical design provenance. The active page is the single static NAKEBUSEN-led homepage described in [Navigation & Information Structure](NAV-STRUCTURE.md) and the [Designcopy, Webcopy & Conversion Research](FELOH-DESIGNCOPY-WEBCOPY-AND-CONVERSION-RESEARCH-2026-12-29.md). WARENA and GENJE are not separate sales storefronts; only NAKEBUSEN transacts commercially.
+
 # Distinct Native Experience System
 
 **Document ID:** EC-DNES-01  
 **Version:** M3 · 24 November 2026  
-**Status:** Implemented and merged to `main`; browser, keyboard and assistive-technology verification remains pending  
+**Status:** HISTORICAL DESIGN RECORD · superseded for active navigation and commercial presentation by the 29 December 2026 public-site alignment. Retained for design provenance; do not use as current navigation or offer authority.  
 **Implementation:** `index.html`  
 **Scope:** Public NAKEBUSEN gateway and its Locs, Digital and founder sections
 
