@@ -27,7 +27,7 @@ NAKEBUSEN remains the primary customer-facing enterprise. WARENA remains technic
 
 **Reproducible Systems and Real-Time I/O Validation — 24 November 2026**
 
-https://github.com/donfelohke/WARENA-Digital/blob/main/docs/REPRODUCIBLE-SYSTEMS-AND-REALTIME-IO-VALIDATION-2026-11-24.md
+https://github.com/donfelohke/WARENA-Digital-Digital/blob/main/docs/REPRODUCIBLE-SYSTEMS-AND-REALTIME-IO-VALIDATION-2026-11-24.md
 
 Proposed validation protocol covering Guix reproducibility, software provenance, native media paths, camera/display workloads, performance metrics and repeatability. It explicitly says no workstation is assumed qualified and no benchmark has been completed. It is a research method, not a customer case study or delivered system.
 
