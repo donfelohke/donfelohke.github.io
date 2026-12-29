@@ -149,6 +149,31 @@ class SiteTests(unittest.TestCase):
         self.assertIn("cp assets/css/site.css _site/assets/css/site.css", workflow)
         self.assertIn("cp assets/css/designcopy-2026-12-29.css _site/assets/css/designcopy-2026-12-29.css", workflow)
 
+
+    def test_top_and_dock_component_layer(self):
+        css_path = ROOT / "assets" / "css" / "top-dock-2026-12-29.css"
+        self.assertTrue(css_path.is_file())
+        css = css_path.read_text(encoding="utf-8")
+        for selector in (".top{", ".top .top-left-group", ".top .top-mid", ".top .top-right-group",
+                         ".action-dock{", ".action-dock .dock-links a[aria-current=\"page\"]",
+                         "env(safe-area-inset-top", "env(safe-area-inset-bottom",
+                         "prefers-reduced-motion:reduce", "prefers-reduced-transparency:reduce",
+                         "forced-colors:active"):
+            self.assertIn(selector, css)
+        for name in ("index.html", "about.html", "nakebusen.html", "practices.html",
+                     "work.html", "research.html", "visit.html"):
+            page = (ROOT / name).read_text(encoding="utf-8")
+            self.assertIn('href="assets/css/top-dock-2026-12-29.css"', page)
+            self.assertIn('class="top-left-group"', page)
+            self.assertIn('class="top-mid"', page)
+            self.assertIn('class="top-right-group"', page)
+            self.assertIn('class="action-dock"', page)
+            self.assertIn('aria-label="WhatsApp NAKEBUSEN"', page)
+            self.assertIn('class="wa-mark" aria-hidden="true"', page)
+        workflow = (ROOT / ".github" / "workflows" / "pages.yml").read_text(encoding="utf-8")
+        self.assertIn("cp assets/css/top-dock-2026-12-29.css _site/assets/css/top-dock-2026-12-29.css", workflow)
+        self.assertIn("test -s _site/assets/css/top-dock-2026-12-29.css", workflow)
+
     def test_pages_build(self):
         workflow = (ROOT / ".github" / "workflows" / "pages.yml").read_text(encoding="utf-8")
         self.assertIn("cp *.html _site/", workflow)
