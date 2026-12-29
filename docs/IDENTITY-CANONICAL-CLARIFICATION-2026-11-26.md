@@ -1,7 +1,7 @@
 # Current Identity Clarification — 26 November 2026
 
 **Authority:** Founder-directed current identity clarification  
-**Shared source:** [FELOH Corpus identity clarification](https://github.com/donfelohke/feloh-corpus/blob/main/docs/IDENTITY-CANONICAL-CLARIFICATION-2026-11-26.md)  
+**Shared source:** [FELOH Corpus identity clarification](https://github.com/donfelohke/Black-Afrika/blob/main/docs/IDENTITY-CANONICAL-CLARIFICATION-2026-11-26.md)  
 **Purpose:** Align active website copy and design documentation without erasing historical records.
 
 ## Human authorship
