@@ -1,5 +1,8 @@
 > **Current publication correction — 2026-12-02:** The owner-approved NAKEBUSEN prices are fixed for their listed scopes: Retouch & Styling — KES 700; Sisterlocs Retie — KES 1,500; Artificial Locs Installation — KES 3,500. This dated architecture record is retained for design and implementation provenance; any older price notation below is superseded for current publication. Use the [NAKEBUSEN service catalogue](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl/blob/main/docs/service-catalogue.md) and current website [Public Facts Register](PUBLIC-FACTS-REGISTER.md) for current facts.
 
+> **Supersession notice — 29 December 2026:** This dated document is retained as historical research/decision provenance, not current founder-identity authority. Use **F3L0H** as the single public founder identity; **@donfelohke** is the account handle and **#HisGenjeness** the expressive signature. Retired aliases and former lockups must not be reused in current copy. See the [FELOH Identity Consolidation standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-IDENTITY-CONSOLIDATION-2026-12-29.md).
+
+
 # Public Website — Single-Page Architecture
 
 **Original decision:** 22 November 2026  
