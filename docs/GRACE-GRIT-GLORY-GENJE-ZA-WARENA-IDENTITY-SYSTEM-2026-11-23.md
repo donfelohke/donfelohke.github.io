@@ -1,5 +1,8 @@
 # Public hero implementation specification · historical baseline
 
+> **Supersession notice — 29 December 2026:** This dated document is retained as historical research/decision provenance, not current founder-identity authority. Use **F3L0H** as the single public founder identity; **@donfelohke** is the account handle and **#HisGenjeness** the expressive signature. Retired aliases and former lockups must not be reused in current copy. See the [FELOH Identity Consolidation standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-IDENTITY-CONSOLIDATION-2026-12-29.md).
+
+
 Current copy authority: [FELOH Five-Identity Architecture & Copy Standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-FIVE-IDENTITY-ARCHITECTURE-AND-COPY-STANDARD-2026-11-24.md). This 23 November implementation specification is retained for design provenance; its former verb-led identity line is superseded.
 
 **FELOH** — Authorship · Intellectual work · Creative direction  
