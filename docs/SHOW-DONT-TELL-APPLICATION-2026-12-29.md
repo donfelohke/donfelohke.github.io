@@ -1,5 +1,7 @@
 # Public platform — SHOW, DON'T TELL application
 
+**Canonical standard:** [FELOH SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md).
+
 **Scope:** Website information architecture, editorial design, conversion, search presentation and interface language.  
 **Authority:** This repository owns the rendered website, page copy, frontend behaviour and deployment evidence. Specialist repositories own their underlying facts.
 
@@ -40,3 +42,11 @@ This site is not an ad network, booking engine, checkout or CRM. Use conversion 
 - No image, tracking, remote dependency or unimplemented control is introduced.
 - Mobile and desktop, EN/SW, keyboard, focus, contrast, zoom and reduced-motion checks are recorded.
 - Source merge is not represented as deployment; verify Pages workflow and public fetch separately.
+
+## Shared production taxonomy
+
+Apply the owner-approved FELOH SHOW, DON'T TELL Communication & Production System as the single cross-project standard: [canonical standard](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md).
+
+The six production disciplines are **Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy and Creative Copy**. **Copy Research / Researchcopy is the cross-cutting evidence discipline** informing all six; it is not a seventh production channel. Technical Communication, UX Microcopy and Research Communication remain cross-cutting modes with their own specialist methods.
+
+Use **AUDIENCE → OUTCOME → MECHANISM → EVIDENCE → BOUNDARY → NEXT ACTION**. Preserve specialist source authority, evidence maturity, consent, accessibility and the actual channel constraints. This local application explains how the shared standard operates in this repository; it does not replace the canonical standard or claim formal institutional ratification.
