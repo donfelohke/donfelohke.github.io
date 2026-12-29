@@ -163,3 +163,19 @@ Independent-work correspondence is non-financial. No donation or payment route i
 - English default; Kiswahili alternate. Both languages cover the full customer journey and operational safeguards.
 - No digital-services menu, public IKAI feature, booking engine, checkout, QR code, M-PESA API or automated payment-success claim.
 - Prices are in KES; the listed services are based in Eldoret, Kenya.
+
+
+## FELOH platform webcopy alignment · 29 December 2026
+
+This commercial module is governed by the shared [FELOH Ecosystem Copy, Design & Technical Alignment](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-ECOSYSTEM-COPY-DESIGN-AND-TECHNICAL-ALIGNMENT-2026-12-29.md). Its NAKEBUSEN service facts remain specialist-source-owned; the shared standard does not alter prices, inclusions, payment instructions or operating facts.
+
+The wider seven-page site must retain the distinct route purpose:
+- Home: NAKEBUSEN service conversion first; FELOH discovery second.
+- About: founder identity, GRACE · GRIT · GLORY and supporting governance.
+- NAKEBUSEN: service detail, scope and payment safeguards.
+- Practices: distinct ownership and non-commercial boundaries.
+- Work: source-linked evidence and maturity.
+- Research: BEFORE AFRICA · AFRICA TODAY · BECOMING AFRICA and research methods.
+- Visit: Eldoret contact, directions and enquiry → agree → confirm.
+
+Keep the current customer-facing hero copy and fixed service data intact. Do not repurpose NAKEBUSEN's module as generic ecosystem marketing. EN/SW switching is homepage-only until subpages receive full translation and review.
