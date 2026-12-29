@@ -3,7 +3,7 @@
 **Issued:** 23 December 2026  
 **Status:** Implementation specification for the active public platform  
 **Historical design blueprint:** FELOH Eye-Candy Copy & Editorial System. Current production authority: [FELOH SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md)  
-**Scope:** Public homepage, every section, metadata, navigation, project records, contact, non-financial collaboration, repository discovery and future public copy.
+**Scope:** Public homepage, every section, metadata, navigation, project records, contact, independent-work support and collaboration, repository discovery and future public copy.
 
 ## 1. Strategic decision
 
@@ -198,15 +198,15 @@ Describe Genge-rooted sound, Benga and electronic music research, choreography, 
 
 ### 4.9 Independent work & collaboration
 
-**Job:** Provide a non-financial route for correspondence about WARENA, GENJE and FELOH research without creating a second commercial or payment channel.
+**Job:** Provide a distinct voluntary-support and correspondence route for WARENA, GENJE and FELOH research without creating a second commercial service channel or confusing independent support with NAKEBUSEN transactions.
 
 **Headline direction:** Explore or discuss the work.
 
-**Required boundary:** The portfolio does not solicit or accept payments or financial contributions for independent work. **ONLY NAKEBUSEN TRANSACTS commercially.** Commercial services and payments are handled only through NAKEBUSEN's official customer-facing service journey.
+**Required boundary:** Voluntary independent-work support is separate from NAKEBUSEN service sales, bookings and payments. **ONLY NAKEBUSEN TRANSACTS commercially.** A dedicated independent-work recipient and payment destination must be verified before any contribution CTA or payment instruction is published. Never reuse NAKEBUSEN merchant name or Till 3511456 for independent-work support.
 
-**Interaction:** Use email for non-financial correspondence and GitHub for source inspection. Do not publish payment rails, merchant identifiers, donation prompts, contribution amounts or payment instructions in this section.
+**Interaction:** Until a separate payment destination is verified, use email for correspondence and GitHub for source inspection; explicitly state that no independent-work payment destination is currently published. Once verified, publish the recipient, destination, contribution instructions and a pre-confirmation verification checklist here. Keep enquiry, contribution, NAKEBUSEN service payment and appointment confirmation as distinct states.
 
-**Acceptance:** The collaboration route remains usable; no independent-work payment path is present in the page, its navigation or its active documentation. Preserve the superseded 21 December payment record only as a redacted historical governance note.
+**Acceptance:** The support route remains visible and accurately states whether a verified contribution destination is available. No payment CTA appears before verification. Never reuse NAKEBUSEN payment details for independent-work contributions. Preserve the superseded 21 December payment record only as a redacted historical governance note.
 
 ### 4.10 Contact and collaboration
 
@@ -222,7 +222,7 @@ Describe Genge-rooted sound, Benga and electronic music research, choreography, 
 
 **Job:** Close the experience with a compact identity and complete route map.
 
-Retain the identity system and the footer phrase LOCS · LINUX · LIVE where appropriate. Group links by purpose rather than creating a flat dump. Keep commercial contact distinct from independent-work support. Preserve the top-bar identity and current public locality.
+Retain the identity system and the footer phrase LOCS · LINUX · LIVE where appropriate. Group links by purpose rather than creating a flat dump. Keep commercial contact distinct from independent-work support and its separate contribution destination. Preserve the top-bar identity and current public locality.
 
 ## 5. Repository-wide application map
 
