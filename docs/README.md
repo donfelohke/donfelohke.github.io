@@ -88,3 +88,12 @@ Dated research, proposals, audits and before/after records remain available for 
 - [Website design system](FELOH-WEBSITE-DESIGN-SYSTEM-AND-INTEGRATION-2026-12-29.md) — visual language, navigation and implementation constraints.
 - [Designcopy conversion pass](DESIGNCOPY-CONVERSION-PASS-2026-12-29.md) — homepage hierarchy and conversion contract.
 - [Final FELOH Public Website Proposal](FINAL-FELOH-WEBPAGE-PROPOSAL-2026-12-29.md) — seven-page information architecture, final copy direction, navigation, visual constraints, accessibility, translation, ownership and release gates; proposal, not implementation certification.
+
+## Canonical repository identity and public description
+
+**Repository:** `donfelohke/donfelohke.github.io`  
+**Public identity:** FELOH Public Platform — the public, seven-page orientation and navigation layer connecting the specialist repositories and presenting NAKEBUSEN customer pathways. ONLY NAKEBUSEN TRANSACTS.  
+**Canonical public platform:** https://donfelohke.github.io/  
+**Cross-repository authority:** [FELOH Canonical Dictionary and Metadata Vocabulary](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md).
+
+This identity block is the current public-facing description for this repository. Older dated planning and audit documents remain historical records; they must not be treated as alternate current names, descriptions or repository roles.
