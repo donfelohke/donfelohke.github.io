@@ -1,5 +1,13 @@
 # FELOH — Public Platform
 
+
+<!-- Canonical repository identity -->
+**Canonical repository:** `donfelohke/donfelohke.github.io`  
+**Project identity:** FELOH Public Platform  
+**Repository function:** Public website and seven-page ecosystem experience  
+**Identity boundary:** The public presentation layer; specialist repositories remain authoritative for their own facts.
+<!-- End canonical repository identity -->
+
 **Public address:** [donfelohke.github.io](https://donfelohke.github.io/)  
 **Identity:** F3L0H 🇰🇪 · [@donfelohke](https://github.com/donfelohke) · #HisGenjeness  
 **Public role:** Primary public front door for the FELOH ecosystem.
