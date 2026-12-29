@@ -1,85 +1,38 @@
 # FELOH — Site Architecture
 
-**Version:** 4.0 · 29 December 2026  
-**Status:** Seven HTML routes implemented on `main`; static validation is passing; real-browser, accessibility and deployment acceptance remain release gates.  
-**Runtime:** Static HTML/CSS with minimal progressive JavaScript for the homepage EN/SW toggle.
+**Status:** Current seven-route architecture · 29 December 2026  
+**Canonical architecture record:** [ARCHITECTURE.md](ARCHITECTURE.md)  
+**Public URL:** https://donfelohke.github.io/
 
-## Purpose
+This file is retained as the established site-architecture entry point. The canonical architecture is maintained in `docs/ARCHITECTURE.md`; this summary must remain aligned with it.
 
-The public website is the primary public front door for the FELOH ecosystem. It introduces the author and worldview, presents three distinct practices, connects editorial ideas with research and projects, maps the supporting repository ecosystem and invites meaningful participation. NAKEBUSEN retains a complete customer-facing commercial journey.
+## Public routes
 
-## Canonical identity and boundaries
+- `/` — NAKEBUSEN-first customer entry, followed by FELOH ecosystem discovery.
+- `/about.html` — FELOH authorship, five canonical repository identities, triad and governance.
+- `/nakebusen.html` — loc-care services, scope, prices and payment safeguards.
+- `/practices.html` — five domain definitions and operating boundaries.
+- `/work.html` — source-led portfolio and maturity discipline.
+- `/research.html` — research programmes, methods, evidence and source records.
+- `/visit.html` — Eldoret location, contact and appointment safeguards.
+- `/404.html` — helpful not-found route; excluded from the sitemap.
 
-- **FELOH:** author and connecting identity, not a fourth practice.
-- **GRACE — NAKEBUSEN:** specialist loc-care enterprise.
-- **GRIT — WARENA:** separate systems-engineering and infrastructure practice.
-- **GLORY — GENJE:** separate creative and embodied practice.
-- **FELOH Corpus:** shared identity, governance, evidence and provenance.
-- **IKAI:** reflective-computing research / work in progress; not a released product.
-- **Gallery:** asset rights, consent, provenance and publication governance.
-- **ONLY NAKEBUSEN TRANSACTS commercially.** Independent-work correspondence is non-financial; no separate payment or contribution route exists.
-- WARENA powers digital foundations across FELOH, improving NAKEBUSEN experiences and enabling FELOH research and creative expression.
-- Independent-work collaboration uses email and source links only; it does not accept or solicit money.
+## Canonical identity
 
-## Page architecture
+1. **Black-Afrika** — Research & Knowledge Preservation.
+2. **WARENA-Digital** — Engineering & Technology.
+3. **GENJE-Digital-Natives** — Creative Expression.
+4. **IKAI-Reflective-Computing** — Research & Experimentation.
+5. **NAKEBUSEN-The-Black-Pearl** — Commercial & Cultural Expression.
 
-1. FELOH masthead and navigation: About, Practices, Ideas & Work, Ecosystem, Connect and NAKEBUSEN; persistent direct-call action.
-2. Editorial hero: **Beautiful Roots. Considered Loc Care.**; concise loc-care proposition, direct WhatsApp/call/visit actions and proof points. The wider FELOH portfolio follows as a distinct discovery journey.
-3. Founder and worldview: ROOTED · SOVEREIGN · OPEN.
-4. Three practices with distinct roles and authoritative destinations.
-5. Ideas, perspectives, research and projects as a connected editorial model.
-6. Eight-repository directory grouped by public platform, practices and supporting ecosystem.
-7. FELOH Corpus, IKAI and Gallery supporting ecosystem.
-8. Audience/contextual participation routes.
-9. NAKEBUSEN commercial module: service catalogue, customer journey, FAQ, service-payment boundary, Eldoret location and contact.
-10. Non-financial independent-work collaboration module: correspondence and source inspection only.
-11. Closing invitation and footer.
+FELOH is the overarching authorship and shared direction. FELOH Corpus is the shared governance framework; Gallery governs asset provenance, rights, consent and publication. GRACE = NAKEBUSEN · GRIT = WARENA · GLORY = GENJE is a triadic expression, not the complete repository map.
 
-## Public services
+**ONLY NAKEBUSEN TRANSACTS commercially.**
 
-- Retouch & Styling — KES 700 fixed.
-- Sisterlocs Retie — KES 1,500 fixed; maintenance for an established installation.
-- Artificial Locs Installation — KES 3,500 fixed; finished mid-back length and required installation materials included.
-- NAKEBUSEN does not offer braiding. Nail care is a private/on-demand enquiry, not a public headline offer or published price.
-- Additional work and non-standard specifications are explained and approved separately.
+## Design and implementation constraints
 
-## Contact, location and payment
+The established NAKEBUSEN-first designcopy remains the visual foundation. The site stays static, text-first and image-free, with local CSS, minimal approved JavaScript, no frameworks, remote fonts, CDN, analytics, tracking or third-party UI runtime. The additive page-refinement stylesheet improves shared hierarchy, reading rhythm, navigation and accessibility without replacing existing designcopy.
 
-- Operating base: Eldoret Town, Uasin Gishu County, Kenya.
-- Directional reference: Beside King's Square · Kisumu Road. Exact shop entrance is not verified.
-- Lodwar/Kanamkemer is provenance, not an operating branch.
-- Call / WhatsApp: +254 719 635 415.
-- Email: mela9ine@proton.me.
-- NAKEBUSEN service-payment instructions are provided only after service scope and exact total are agreed; customers verify the displayed recipient and amount before authorising.
-- No independent-work donation, contribution or payment route is published. Collaboration is non-financial.
-- **ONLY NAKEBUSEN TRANSACTS commercially.**
-- An enquiry is not a booking. Service payment does not confirm an appointment.
+English is the default. The homepage EN/SW toggle covers its translated customer-facing journey; subpage translation remains incomplete.
 
-## Editorial and copy system
-
-The active public copy follows **BEAUTY × TECH × CREATIVE — SHOW, DON'T TELL.** Apply the current [FELOH SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md): Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy and Creative Copy, with Copy Research / Researchcopy as the cross-cutting evidence discipline. NAKEBUSEN uses tactile, service-specific language; WARENA uses concrete engineering vocabulary and documented capability; GENJE uses rhythmic, culturally grounded creative language. Project cards link to evidence and label maturity honestly. Eye-candy is typographic and compositional, not a substitute for facts.
-
-## Runtime and privacy boundaries
-
-- Static HTML/CSS with minimal progressive JavaScript only for approved progressive enhancements; no framework, analytics, tracking, remote fonts, CDN or unnecessary scripts.
-- No decorative graphics, photos, illustrations or embedded media on the public page.
-- No forms, databases, booking engine, calendar, checkout, STK push, payment API or automated payment confirmation.
-- No visitor accounts, tracking, profiling or unnecessary data collection.
-- English/Kiswahili is an approved requirement. The homepage has the EN/SW toggle and translated strings; six subpages remain English-only. Complete translation and native-speaker review before claiming full-site bilingual parity.
-- No portfolio imagery until authentic assets have separate explicit publication consent.
-- No invented opening hours, entrance instructions, availability, credentials, testimonials or outcomes.
-
-## Accessibility and release
-
-Semantic landmarks; one H1; skip link; keyboard-operable links and disclosures; visible focus; responsive reflow; reduced-motion, reduced-transparency and forced-colour fallbacks. Manual WCAG contrast, Android/mobile, keyboard, screen-reader, link-routing and deployed-page checks remain release gates.
-
-## Publication precedence
-
-1. NAKEBUSEN enterprise service catalogue — service names, prices and scope.
-2. Public Facts Register — approved public claims and evidence classes.
-3. Approved NAKEBUSEN copy — commercial wording and operational safeguards.
-4. FELOH Corpus — shared identity, terminology and cultural evidence.
-5. This architecture — website hierarchy and technical boundaries.
-6. Specialist repositories — detailed authority for their own work.
-
-This architecture supersedes the previous NAKEBUSEN-first site hierarchy. Dated baseline and comparison records are retained for provenance.
+For service prices, scope, payment and operating facts, NAKEBUSEN's specialist source is authoritative. Specialist repositories remain authoritative for their own research, engineering and creative work. Automated checks do not replace manual browser, keyboard, screen-reader, mobile and deployed-artifact acceptance.
