@@ -1,4 +1,12 @@
 - [FELOH Canonical Dictionary & Metadata Vocabulary]( https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md ) — controlling vocabulary for repository identities, About descriptions, terminology, evidence/maturity labels, copy disciplines and cross-project boundaries.
+
+## Canonical ecosystem identity and metadata
+
+- [FELOH Repository Metadata Standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-REPOSITORY-METADATA-STANDARD-2026-12-29.md) — exact repository descriptions, topic proposals and GitHub metadata boundaries.
+- [FELOH Canonical Dictionary & Metadata Vocabulary](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md) — canonical project identities, roles, terminology and evidence vocabulary.
+- [Canonical Repository Identity & Reference Policy](https://github.com/donfelohke/Black-Afrika/blob/main/docs/REPOSITORY-IDENTITY-AND-CANONICAL-REFERENCE-POLICY-2026-12-29.md) — exact repository slugs, links, authority boundaries and historical-reference rules.
+- [SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md) — shared copy, design, technical and evidence standard.
+
 - [FELOH Ecosystem Reconciliation Audit — 29 December 2026](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-ECOSYSTEM-RECONCILIATION-AUDIT-2026-12-29.md) — cross-repository identity, website source, bilingual parity and release-gate status.
 # Website Documentation Index
 
