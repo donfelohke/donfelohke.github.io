@@ -189,3 +189,7 @@ Apply the [FELOH Ecosystem Copy, Design & Technical Alignment · 29 December 202
 ## Final website proposal
 
 The [Final FELOH Public Website Proposal · 29 December 2026](docs/FINAL-FELOH-WEBPAGE-PROPOSAL-2026-12-29.md) defines the seven-page information architecture, customer and portfolio journeys, canonical identity model, page-by-page copy, global navigation, visual constraints, accessibility and translation requirements, content ownership and release gates. It is a proposal and does not imply that all specified work is implemented or deployed.
+
+## Canonical dictionary and metadata vocabulary
+
+Use the [FELOH Canonical Dictionary & Metadata Vocabulary]( https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md ) as the shared authority for canonical names, repository identities, About descriptions, terminology, evidence and maturity labels, copy disciplines and cross-project boundaries. This README remains authoritative for this repository's specialist facts, evidence, implementation and release status.
