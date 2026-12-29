@@ -119,7 +119,7 @@ Topics and homepage values above are canonical proposals; verify the actual GitH
 | **GLORY** | Practice principle embodied by GENJE. | Generic motivational copy |
 | **GENJE** | Genge-rooted digital arts, research and creative expression. Founder interpretation: GENJE = GREATNESS. | An assertion of linguistic consensus or a separate checkout |
 | **GENJENESS** | Expressive extension associated with GENJE and founder identity. | A technical standard |
-| **GENJE ZA WARENA** | Preferred expression connecting GENJE's creative practice with WARENA's technical practice. | GENJE WORKS as the preferred name |
+| **GENJE ZA WARENA** | Canonical expression connecting GENJE's creative practice with WARENA's technical practice. | GENJE WORKS; retired alternative, not a preferred name |
 | **IKAI** | Reflective-computing research identity. Treat the name's linguistic interpretation with the stated evidence and uncertainty. | A launched product or autonomous biometric authority |
 | **Black-Afrika** | Exact repository and research identity. | An alternative repo slug for FELOH Corpus |
 | **FELOH Corpus** | Shared research, governance, evidence, terminology and cross-project knowledge system housed in Black-Afrika. | A separate ninth repository |
@@ -250,8 +250,8 @@ Use the following current service names and prices exactly:
 
 | Prefer | Avoid / qualify |
 |---|---|
-| **GENJE ZA WARENA** | GENJE WORKS as the preferred expression |
-| **WARENA** / **Warena** | Warna |
+| **GENJE ZA WARENA** | GENJE WORKS is a retired alternative, not the preferred expression |
+| **WARENA** / **Warena** | Warna is a misspelling and must not be used |
 | **Black-Afrika** repository / **FELOH Corpus** project | `feloh-corpus` or `FELOH-Corpus` repo slug |
 | **ONLY NAKEBUSEN TRANSACTS** | Implying WARENA, GENJE, IKAI or Gallery has its own checkout |
 | **Eldoret** current operations | Presenting Lodwar/Kanamkemer as a current branch |
