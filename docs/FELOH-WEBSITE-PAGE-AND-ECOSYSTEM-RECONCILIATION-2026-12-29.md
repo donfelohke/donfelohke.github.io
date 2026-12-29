@@ -43,3 +43,25 @@
 ## Evidence and change control
 
 Source-level changes are not browser acceptance. Preserve dated historical audit snapshots; add dated corrections and supersession notes rather than silently rewriting historical evidence. Do not rename repositories, rewrite history, merge unrelated work or claim tests not actually run.
+
+
+## 29 December 2026 — public-page refinement addendum
+
+This addendum records the subsequent refinement without erasing the earlier reconciliation snapshot.
+
+- The seven public routes remain unchanged; the NAKEBUSEN-first homepage and customer conversion path are preserved.
+- The About, Practices and Work pages now present the five canonical repository identities:
+  - Black-Afrika — Research & Knowledge Preservation.
+  - WARENA-Digital — Engineering & Technology.
+  - GENJE-Digital-Natives — Creative Expression.
+  - IKAI-Reflective-Computing — Research & Experimentation.
+  - NAKEBUSEN-The-Black-Pearl — Commercial & Cultural Expression.
+- GRACE = NAKEBUSEN · GRIT = WARENA · GLORY = GENJE remains a triadic expression, not the full repository map.
+- FELOH Corpus is shared identity, doctrine and research governance; Gallery is asset provenance, rights, consent and publication governance.
+- The homepage repository directory has been aligned with the canonical identities while retaining its bilingual customer-facing copy and established designcopy.
+- Existing designcopy stylesheets remain intact. An additive page-refinement stylesheet improves page rhythm, responsive consistency, navigation, focus and reduced-transparency fallbacks.
+- Research Atlas retains its source-linked research records and now receives its page-specific stylesheet in the Pages artifact.
+- A root custom 404 page and cross-page source/deployment tests have been added.
+- The shared architecture and README records now describe the canonical seven-route and five-repository model.
+
+**Verification state:** source changes are in a draft pull request. CI and deployed browser acceptance must be checked against the latest PR head; this addendum does not claim successful release or deployment.
