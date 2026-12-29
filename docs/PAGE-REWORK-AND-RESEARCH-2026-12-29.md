@@ -76,3 +76,22 @@ Reviewed the PR head after the About-copy update and architecture restoration.
 - Inspect the built Pages artifact and deployed site after merge.
 
 **Limit:** the review artifact was built and its contents inspected, but this pass did not complete rendered-browser screenshots, real-device interaction or assistive-technology testing. No claim of mobile visual acceptance or deployed correctness is made until the manual checks above are completed.
+
+
+## Rendered source-preview review · 29 December 2026
+
+A headless Chromium render of the PR review artifact was inspected at 320, 390, 768 and 1440 CSS-pixel viewport widths. All seven routes were also rendered at 320 and 390 CSS pixels. The Research Atlas was rendered with its actual stylesheet order.
+
+**Issues found and corrected**
+- The fixed identity header obscured the first row of the seven-link primary navigation. The shared navigation now sits below the header; on narrow viewports it becomes a single-row horizontally scrollable navigation rail, with all seven links still present and keyboard reachable.
+- The Research Atlas inherited the homepage's flex-based hero layout, causing the title, lead and programme cards to compete horizontally. The Research page now has an explicit page class and a scoped vertical hero/programme layout; its outer wrapper clips the navigation rail's scrollable overflow without removing the rail's own horizontal scrolling.
+- Keyboard focus clearance is reserved below the page content for the floating dock.
+
+**Observed source-preview results**
+- No document-level horizontal overflow at 320 or 390 CSS pixels on any of the seven routes.
+- No document-level horizontal overflow on the homepage or Research Atlas at 768 and 1440 CSS pixels.
+- Research Atlas programme cards stack at mobile widths and use three columns at wider widths.
+- The 16-step homepage keyboard traversal reaches the primary navigation and customer actions; primary navigation targets are no longer under the fixed identity header. The floating dock does not fully obscure focused links.
+- A 200% root-font scaling stress test at 640, 780 and 1280 CSS-pixel viewports did not create document-level horizontal overflow.
+
+**Limit:** these are headless Chromium source-preview checks using the built HTML/CSS, not tests on physical Android devices, TalkBack, external browser engines, or a deployed Pages URL. Colour contrast has not been measured with a formal contrast analyser. Final accessibility sign-off remains open.
