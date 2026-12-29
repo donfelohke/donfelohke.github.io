@@ -61,6 +61,7 @@ class PublicPageContracts(unittest.TestCase):
                 self.assertEqual(parser.current_pages, 1)
                 self.assertEqual(len(parser.ids), len(set(parser.ids)))
                 self.assertEqual(parser.images, 0, "Public pages remain image-free.")
+                self.assertNotIn("F743+R35", source, "Technical map identifiers stay out of visible page copy.")
                 for href in parser.hrefs:
                     if href.startswith("#"):
                         self.assertIn(href[1:], parser.ids, f"{route}: missing target {href}")
@@ -163,16 +164,18 @@ class PublicPageContracts(unittest.TestCase):
         self.assertNotIn("/404.html", sitemap)
 
 
-    def test_homepage_repository_directory_has_kiswahili_translations(self):
+    def test_homepage_route_sections_have_kiswahili_translations(self):
         source = (ROOT / "index.html").read_text(encoding="utf-8")
-        entries = re.findall(r'<article class="source-entry">([\s\S]*?)</article>', source)
-        self.assertEqual(len(entries), 9)
-        for index, entry in enumerate(entries):
-            with self.subTest(entry=index):
-                self.assertRegex(entry, r'<strong[^>]*data-sw="')
-                self.assertRegex(entry, r'<p[^>]*data-sw="')
-                for anchor in re.findall(r'<a\b[^>]*>', entry):
-                    self.assertRegex(anchor, r'data-sw="')
+        github = re.search(r'<section class="section" id="github">([\s\S]*?)</section>', source)
+        self.assertIsNotNone(github)
+        self.assertIn('<h2 data-sw="', github.group(1))
+        self.assertIn('<p data-sw="', github.group(1))
+        route_links = re.findall(r'<a\b[^>]*data-sw="[^"]+"[^>]*>', github.group(1))
+        self.assertEqual(len(route_links), 4)
+        visit = re.search(r'<section class="section visit-section" id="visit"([\s\S]*?)</section>', source)
+        self.assertIsNotNone(visit)
+        self.assertIn('<h2 id="visit-title" data-sw="', visit.group(1))
+        self.assertIn('<p data-sw="', visit.group(1))
 
     def test_custom_404_page_has_accessible_structure(self):
         source = (ROOT / "404.html").read_text(encoding="utf-8")

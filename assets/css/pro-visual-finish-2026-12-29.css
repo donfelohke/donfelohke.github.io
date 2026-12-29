@@ -223,3 +223,98 @@ body{
   .page-item,.commercial,.site-nav,.page-actions a{border:1px solid CanvasText}
   .page-hero:before,.hero .proof-point:before{display:none}
 }
+
+
+/* Homepage orientation: a compact editorial index, after the customer journey. */
+.feloh-orientation{
+  padding-block:clamp(2.8rem,5vw,4.6rem);
+  border-block:1px solid rgba(201,185,156,.17);
+}
+.feloh-orientation .wrap{max-width:78rem}
+.feloh-orientation-head{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(16rem,.8fr);
+  align-items:end;
+  column-gap:2rem;
+}
+.feloh-orientation-head .eyebrow{grid-column:1/-1;margin-bottom:.6rem}
+.feloh-orientation-head h2{
+  margin:0;
+  max-width:15ch;
+  font:400 clamp(2rem,4.5vw,3.6rem)/1 var(--serif,Georgia,serif);
+  letter-spacing:-.045em;
+  text-wrap:balance;
+}
+.feloh-orientation-head>p:last-child{
+  max-width:34rem;
+  margin:0 0 .15rem;
+  color:var(--muted);
+  line-height:1.65;
+}
+.feloh-domains{
+  display:grid;
+  grid-template-columns:repeat(5,minmax(0,1fr));
+  gap:0;
+  margin:2rem 0 0;
+  padding:0;
+  list-style:none;
+  border-block:1px solid rgba(201,185,156,.17);
+}
+.feloh-domains li{
+  display:flex;
+  min-width:0;
+  flex-direction:column;
+  gap:.42rem;
+  padding:1rem .85rem 1rem 1rem;
+  border-left:1px solid rgba(201,185,156,.14);
+}
+.feloh-domains li:first-child{border-left:0;padding-left:0}
+.feloh-domains li>span{
+  color:var(--gold);
+  font:700 .65rem/1.4 var(--mono,monospace);
+  letter-spacing:.12em;
+}
+.feloh-domains strong{
+  overflow-wrap:anywhere;
+  color:var(--pearl);
+  font-size:.9rem;
+  line-height:1.35;
+}
+.feloh-domains small{
+  color:var(--muted);
+  font-size:.76rem;
+  line-height:1.5;
+}
+.feloh-orientation-actions{
+  display:flex;
+  flex-wrap:wrap;
+  gap:1.2rem;
+  margin-top:1.15rem;
+}
+.feloh-orientation-actions a{
+  min-height:44px;
+  display:inline-flex;
+  align-items:center;
+  color:var(--pearl);
+  font-size:.82rem;
+  font-weight:750;
+  text-underline-offset:.28em;
+}
+.feloh-orientation-actions a:hover{color:#fff}
+@media(max-width:52rem){
+  .feloh-orientation-head{grid-template-columns:1fr;gap:.8rem}
+  .feloh-orientation-head>p:last-child{max-width:46rem}
+  .feloh-domains{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .feloh-domains li{border-left:0;border-top:1px solid rgba(201,185,156,.14);padding:1rem .7rem}
+  .feloh-domains li:nth-child(odd){border-right:1px solid rgba(201,185,156,.14)}
+  .feloh-domains li:first-child,.feloh-domains li:nth-child(2){border-top:0}
+  .feloh-domains li:first-child{padding-left:.7rem}
+  .feloh-domains li:last-child{grid-column:1/-1;border-right:0}
+}
+@media(max-width:24rem){
+  .feloh-domains strong{font-size:.82rem}
+  .feloh-domains small{font-size:.72rem}
+}
+@media(prefers-reduced-motion:reduce){
+  .feloh-orientation-actions a{transition:none}
+}
