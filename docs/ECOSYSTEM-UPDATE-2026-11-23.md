@@ -12,7 +12,7 @@
 The 23 November research snapshot listed ten source repositories: eight @donfelohke-owned portfolio repositories and two external engineering references:
 
 1. [donfelohke.github.io](https://github.com/donfelohke/donfelohke.github.io) — public website and publication controls.
-2. [feloh-corpus](https://github.com/donfelohke/Black-Afrika) — shared canon, governance, evidence and provenance.
+2. [Black-Afrika](https://github.com/donfelohke/Black-Afrika) — shared canon, governance, evidence and provenance.
 3. [WARENA](https://github.com/donfelohke/WARENA) — CAPABILITY systems engineering and infrastructure research.
 4. [Genje](https://github.com/donfelohke/Genje) — EXPRESSION creative and embodied practice.
 5. [Ikai](https://github.com/donfelohke/Ikai) — MIRROR reflective-computing research.
