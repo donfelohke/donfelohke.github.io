@@ -1,4 +1,6 @@
 > **Current correction — 27 December 2026:** This dated alignment record is retained for provenance. Its earlier “braiding available on demand” statement is superseded: **NAKEBUSEN does not offer braiding.** Independent-work correspondence is non-financial; **ONLY NAKEBUSEN TRANSACTS commercially.**
+>
+> **Further owner correction — 29 December 2026:** This is a historical alignment baseline, not the current source of truth for every name or operational fact. WARENA's current recursive expansion is **Warena Advanced Reproducible Extensible Networked Artefact/s**; “Architecture Re Network/ed Artefact” is superseded historical wording. IKAI's founder-provided naming context associates **Akai** (with reported Ikai/Ekai spelling variants) with **house/homestead**; Akai is the clearest word-level gloss, and spelling equivalence and community/linguistic validation remain open. See the [current WARENA name note](https://github.com/donfelohke/WARENA-Digital/blob/main/docs/WARENA-NAME-NOTE.md) and [IKAI name note](https://github.com/donfelohke/IKAI-Reflective-Computing/blob/main/docs/IKAI-NAME-NOTE.md). Specialist repositories govern their respective facts; the FELOH Corpus governs shared canon.
 
 # Public Website — Canonical Identity and Content Alignment · 27 November 2026
 
@@ -34,9 +36,9 @@ FELOH / Don Feloh is the human author and decision-maker.
 
 - NAKEBUSEN's founder-provided Turkana naming meaning is “beautiful”; exact spelling/pronunciation/morphology remain subject to fluent-speaker validation.
 - NAKEBUSEN's historical origin is Kanamkemer / Lodwar, Turkana County. Its current loc-care operating address remains Eldoret Town, Uasin Gishu County, Kenya. Keep these separate.
-- WARENA's current expansion is **Warena Architecture Re Network/ed Artefact**. Preserve the slash. “Power-full” is an attributed interpretive Sheng resonance, not a universal lexical definition.
+- This historical note recorded WARENA as **Warena Architecture Re Network/ed Artefact**. That expansion is superseded; use **Warena Advanced Reproducible Extensible Networked Artefact/s** in current copy. “Power-full” remains an attributed interpretive Sheng resonance, not a universal lexical definition.
 - GENJENESS is an authored -ness construction. SHENGE as “great(-ness)” remains founder-supplied interpretation pending speaker validation. “The Fire of the Formidable” is creative brand language, not literal etymology.
-- IKAI's “home” meaning is the founder-provided Turkana naming context, not independently validated dictionary etymology.
+- The older “home” gloss is superseded by the current founder-provided context: Akai is the clearest word-level gloss for house/homestead; reported Ikai/Ekai spelling variants and linguistic/community validation remain qualified as unresolved.
 - Approved loc-care pricing: Retouch & Styling — KES 700; Sisterlocs Retie — KES 1,500; Artificial Locs Installation — KES 3,500, each fixed for its listed scope. Braiding is not offered. No shaving. The earlier on-demand statement in this dated record is superseded by the current owner-approved service boundary.
 - An enquiry does not confirm a booking. Do not invent availability, guarantees, discounts, testimonials or deployment claims.
 
