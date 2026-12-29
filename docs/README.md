@@ -1,3 +1,7 @@
+# Documentation Index
+
+- [Project overview](PROJECT-OVERVIEW-2026-12-29.md) — purpose, scope, workstreams, authority boundaries, evidence expectations and current documentation entry points.
+
 - [FELOH Canonical Dictionary & Metadata Vocabulary]( https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md ) — controlling vocabulary for repository identities, About descriptions, terminology, evidence/maturity labels, copy disciplines and cross-project boundaries.
 
 ## Canonical ecosystem identity and metadata
