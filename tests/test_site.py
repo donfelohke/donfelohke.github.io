@@ -199,5 +199,32 @@ class SiteTests(unittest.TestCase):
             content = (ROOT / page).read_text(encoding="utf-8")
             self.assertIn('aria-current="page"', content, page)
 
+
+    def test_social_metadata_for_all_routes(self):
+        canonical = {
+            "index.html": "https://donfelohke.github.io/",
+            "about.html": "https://donfelohke.github.io/about.html",
+            "nakebusen.html": "https://donfelohke.github.io/nakebusen.html",
+            "practices.html": "https://donfelohke.github.io/practices.html",
+            "work.html": "https://donfelohke.github.io/work.html",
+            "research.html": "https://donfelohke.github.io/research.html",
+            "visit.html": "https://donfelohke.github.io/visit.html",
+        }
+        for filename, url in canonical.items():
+            page = (ROOT / filename).read_text(encoding="utf-8")
+            self.assertIn(f'<link rel="canonical" href="{url}">', page, filename)
+            self.assertIn('property="og:site_name" content="FELOH"', page, filename)
+            self.assertIn(f'property="og:url" content="{url}"', page, filename)
+            self.assertIn('property="og:locale" content="en_KE"', page, filename)
+            self.assertIn('name="twitter:card" content="summary"', page, filename)
+            self.assertIn('name="twitter:title"', page, filename)
+            self.assertIn('name="twitter:description"', page, filename)
+            self.assertIn('property="og:description"', page, filename)
+            if filename != "index.html":
+                self.assertNotIn('property="og:locale:alternate"', page, filename)
+        practices = (ROOT / "practices.html").read_text(encoding="utf-8")
+        self.assertIn("Three practices across care, engineering and creative expression", practices)
+        self.assertNotIn("Four distinct practices", practices)
+
 if __name__ == "__main__":
     unittest.main()
