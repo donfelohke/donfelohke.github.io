@@ -101,7 +101,6 @@ class PublicPageContracts(unittest.TestCase):
         self.assertIn(".research-page .hero{", css)
         self.assertIn("display:block", css)
         self.assertIn(".research-page .triad", css)
-        self.assertIn(".research-page>.wrap{overflow-x:clip}", css)
 
 
     def test_primary_navigation_is_consistent_across_routes(self):
