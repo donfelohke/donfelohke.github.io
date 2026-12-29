@@ -44,7 +44,7 @@
 <p><a href="https://github.com/donfelohke/IKAI-Reflective-Computing/blob/main/wiki/engineering/optical-compute/">REFLECTION± — Light In, Light Out, Compute →</a></p>
 <p><a href="https://github.com/donfelohke/IKAI-Reflective-Computing/blob/main/docs/REFLECTION-PLUS-MINUS-LIGHT-IN-LIGHT-OUT-COMPUTE-RESEARCH-2026-11-21.md">Full REFLECTION± research dossier →</a></p></article>
 <article class="card"><p class="kicker">EMBODIMENT · CREATIVE PRACTICE</p><h3>GENJE</h3><p>Genge-rooted sound and aesthetics, AfroTech, livecoding, audiovisual experimentation, movement, choreography and choreohacking. Sound, code and embodied movement meet as authored creative practice.</p><p class="meta">Status: Creative practice / research · Not a checkout brand.</p><p><a href="https://github.com/donfelohke/GENJE-Digital-Natives">Explore GENJE →</a></p></article>
-<article class="card"><p class="kicker">SYSTEMS · INFRASTRUCTURE</p><h3>WARENA</h3><p>Libre software, GNU/Linux, local-first computing, reproducible systems, infrastructure engineering and maintainable technical environments. WARENA provides the systems capability behind NAKEBUSEN Digital.</p><p class="meta">Status varies by project: distinguish LIVE, PROTOTYPE, RESEARCH and PROPOSAL.</p><p><a href="https://github.com/donfelohke/WARENA-Digital">Explore WARENA →</a></p></article>
+<article class="card"><p class="kicker">SYSTEMS · INFRASTRUCTURE</p><h3>WARENA</h3><p>Libre software, GNU/Linux, local-first computing, reproducible systems, infrastructure engineering and maintainable technical environments. WARENA provides the systems capability behind NAKEBUSEN Digital.</p><p class="meta">Status varies by project: distinguish LIVE, PROTOTYPE, RESEARCH and PROPOSAL.</p><p><a href="https://github.com/donfelohke/WARENA-Digital-Digital">Explore WARENA →</a></p></article>
 </div>
 </div></section>
 <section class="section"><div class="wrap">
@@ -105,7 +105,7 @@
 <a class="primary" href="https://github.com/donfelohke/Black-Afrika">FELOH Corpus</a>
 <a href="https://github.com/donfelohke/IKAI-Reflective-Computing">IKAI</a>
 <a href="https://github.com/donfelohke/GENJE-Digital-Natives">GENJE</a>
-<a href="https://github.com/donfelohke/WARENA-Digital">WARENA</a>
+<a href="https://github.com/donfelohke/WARENA-Digital-Digital">WARENA</a>
 <a href="https://github.com/donfelohke">GitHub profile</a>
 </div>
 </div></section>
