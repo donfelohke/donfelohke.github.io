@@ -4,7 +4,7 @@
 **Version:** 1.3 · 19 December 2026  
 **Status:** Current publication control  
 **Authority:** @donfelohke  
-**Enterprise service authority:** [NAKEBUSEN repository](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl-The-Black-Pearl)  
+**Enterprise service authority:** [NAKEBUSEN repository](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl)  
 **Shared identity/evidence authority:** [FELOH Corpus](https://github.com/donfelohke/Black-Afrika)
 
 This register controls factual claims used on the website and public profiles. It mirrors, but does not override, the NAKEBUSEN enterprise service catalogue. A source merge or successful CI run does not prove that an operational fact has been independently verified or that GitHub Pages has deployed it.
@@ -84,7 +84,7 @@ The public location line is **F743+R35 · Eldoret · Kenya**, linked to the owne
 
 ## 4. Publication controls
 
-1. Service names, prices and public scope must match the [NAKEBUSEN service catalogue](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl-The-Black-Pearl/blob/main/docs/service-catalogue.md).
+1. Service names, prices and public scope must match the [NAKEBUSEN service catalogue](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl/blob/main/docs/service-catalogue.md).
 2. The approved service-payment details are merchant name FELIX LWOVA and Till number 3511456. Customer-facing copy must not use “Buy Goods”. Publish only these approved details; do not revive historical identifiers. Reconfirm any future change directly with the owner.
 3. Digital/engineering capability belongs to WARENA's technical context; do not publish it as a NAKEBUSEN public service.
 4. Linguistic claims preserve original forms, source attribution and open questions. Do not present related forms as identical or morphology as settled.
