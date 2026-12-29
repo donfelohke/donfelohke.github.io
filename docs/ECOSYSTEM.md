@@ -15,7 +15,7 @@ The three practices are distinct. FELOH connects them without becoming a fourth 
 
 ## Supporting ecosystem
 
-- **FELOH Corpus:** shared identity, terminology, governance, evidence, provenance and cross-project navigation.
+- **Black-Afrika / FELOH Corpus:** Afrika-focused research and documentation alongside shared identity, terminology, governance, evidence, provenance and cross-project navigation. The research programme and Corpus governance are related but distinct responsibilities.
 - **IKAI:** reflective-computing research / work in progress; not a released product.
 - **Gallery:** asset provenance, rights, consent, attribution, integrity and publication approval; not a public image CDN.
 
@@ -28,7 +28,7 @@ The three practices are distinct. FELOH connects them without becoming a fourth 
 | [`NAKEBUSEN-The-Black-Pearl`](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) | Loc-care enterprise and commercial authority | GRACE |
 | [`WARENA-Digital`](https://github.com/donfelohke/WARENA-Digital) | Systems engineering and infrastructure | GRIT |
 | [GENJE](https://github.com/donfelohke/GENJE-Digital-Natives) | Creative and embodied expression | GLORY |
-| [FELOH Corpus (`Black-Afrika`)](https://github.com/donfelohke/Black-Afrika) | Shared identity and governance | Corpus |
+| [Black-Afrika / FELOH Corpus](https://github.com/donfelohke/Black-Afrika) | Afrika research, recovery and documentation; shared identity, evidence and governance | Research / Corpus |
 | [IKAI](https://github.com/donfelohke/IKAI-Reflective-Computing) | Reflective-computing research | Research |
 | [Gallery](https://github.com/donfelohke/Gallery) | Asset governance and publication approval | Governance |
 
