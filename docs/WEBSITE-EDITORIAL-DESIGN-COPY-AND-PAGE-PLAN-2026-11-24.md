@@ -1,5 +1,8 @@
 > **Current correction — 27 December 2026:** This dated editorial plan is retained for provenance. Independent-work correspondence is non-financial; the former voluntary-support payment route is withdrawn. **ONLY NAKEBUSEN TRANSACTS commercially.** NAKEBUSEN does not offer braiding.
 
+> **Identity supersession — 29 December 2026:** Use **F3L0H** as the single public founder identity. **@donfelohke** is the account handle; **#HisGenjeness** is the expressive signature. Older founder names and lockups below are historical only and must not be reused in current public copy. See the [FELOH Identity Consolidation standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-IDENTITY-CONSOLIDATION-2026-12-29.md).
+
+
 # Website Editorial, Design Copy and Page Plan
 
 **Date:** 24 November 2026  
