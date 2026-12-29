@@ -123,7 +123,6 @@ class PublicPageContracts(unittest.TestCase):
 
     def test_research_page_uses_the_shared_document_shell(self):
         source = (ROOT / "research.html").read_text(encoding="utf-8")
-        self.assertRegex(source, r'</header>\s*<nav class="site-nav"')
         self.assertRegex(source, r'</header>\s*<main id="main" class="page-shell">')
         self.assertIn('<footer class="page-shell page-footer">', source)
         self.assertNotIn('<div class="wrap">', source)
