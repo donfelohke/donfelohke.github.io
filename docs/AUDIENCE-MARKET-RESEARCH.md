@@ -1,3 +1,5 @@
+> **HISTORICAL RESEARCH — 29 DECEMBER 2026:** This research predates the current separation of NAKEBUSEN loc care from WARENA engineering. Its former NAKEBUSEN DIGITAL customer path is superseded and must not be reused as a current commercial offer. The active audience hierarchy is NAKEBUSEN loc-care customers first, then source-led FELOH portfolio/research discovery and non-financial collaboration. See [current webcopy](WEBCOPY.md) and [ecosystem copy/design authority](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-ECOSYSTEM-COPY-DESIGN-AND-TECHNICAL-ALIGNMENT-2026-12-29.md).
+
 # Audience, Clientele and Data-Informed Webcopy Research
 
 **Repository:** `donfelohke/donfelohke.github.io`  
