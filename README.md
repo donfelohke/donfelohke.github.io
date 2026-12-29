@@ -192,4 +192,4 @@ The [Final FELOH Public Website Proposal · 29 December 2026](docs/FINAL-FELOH-W
 
 ## Canonical dictionary and metadata vocabulary
 
-Use the [FELOH Canonical Dictionary & Metadata Vocabulary](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md) as the shared authority for canonical names, repository identities, About descriptions, terminology, evidence and maturity labels, copy disciplines and cross-project boundaries. This README remains authoritative for this repository's specialist facts, evidence, implementation and release status.
+Use this repository's [local FELOH Canonical Dictionary & Metadata Vocabulary](docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md) as its maintained reference copy. The canonical master is maintained in [Black-Afrika / FELOH Corpus](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md). This README remains authoritative for this repository's specialist facts, evidence, implementation and release status.
