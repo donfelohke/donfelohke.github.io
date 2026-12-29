@@ -118,6 +118,7 @@ class PublicPageContracts(unittest.TestCase):
             dock_labels = re.findall(r'<span[^>]*>(Home|Services|Visit|Work|WhatsApp)</span>', dock.group(1))
             with self.subTest(route=route):
                 self.assertEqual(footer_labels, expected_discovery)
+                self.assertNotIn("Research Atlas", footer.group(1), "Research must have one footer destination.")
                 self.assertEqual(dock_labels, expected_actions)
                 self.assertEqual(source.count('aria-current="page"'), 1)
 
