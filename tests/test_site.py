@@ -86,6 +86,8 @@ class SiteTests(unittest.TestCase):
         self.assertIn('<details class="support-panel">', HTML)
         self.assertIn('id="collaboration"', HTML)
         self.assertIn("ONLY NAKEBUSEN TRANSACTS commercially.", HTML)
+        for legacy in ("https://github.com/donfelohke/WARENA\"", "https://github.com/donfelohke/NAKEBUSEN\"", "https://github.com/donfelohke/Genje\"", "https://github.com/donfelohke/Ikai\"", "https://github.com/donfelohke/feloh-corpus\""):
+            self.assertNotIn(legacy, HTML)
         self.assertIn("FELIX LWOVA", HTML)
         self.assertIn("3511456", HTML)
         self.assertNotIn("Buy Goods", HTML)
@@ -94,7 +96,7 @@ class SiteTests(unittest.TestCase):
         self.assertIn("not loc-care client examples", HTML)
         self.assertIn("No device qualification or deployment is claimed", HTML)
         self.assertIn("Not a released product", HTML)
-        for repo in ("WARENA-Digital", "GENJE-Digital-Natives", "Black-Afrika"):
+        for repo in ("WARENA-Digital", "GENJE-Digital-Natives", "Black-Afrika", "NAKEBUSEN-The-Black-Pearl", "IKAI-Reflective-Computing"):
             self.assertTrue(any("github.com/donfelohke/" + repo in h for h in self.page.hrefs))
 
     def test_language_and_accessibility(self):
@@ -103,9 +105,10 @@ class SiteTests(unittest.TestCase):
         self.assertIn('aria-pressed="false"', HTML)
         self.assertIn('data-sw-aria-label=', HTML)
         self.assertIn('page.lang = language', HTML)
-        self.assertIn('focus-visible', HTML)
-        self.assertIn('prefers-reduced-motion', HTML)
-        self.assertIn('safe-area-inset-bottom', HTML)
+        css = (ROOT / "assets" / "css" / "site.css").read_text(encoding="utf-8")
+        self.assertIn('focus-visible', css)
+        self.assertIn('prefers-reduced-motion', css)
+        self.assertIn('safe-area-inset-bottom', css)
 
 
     def test_eye_candy_copy_system(self):
@@ -119,6 +122,17 @@ class SiteTests(unittest.TestCase):
         self.assertIn("NAKEBUSEN | Loc Care in Eldoret", HTML)
         self.assertNotIn("99.4%", HTML)
         self.assertNotIn("4,200+", HTML)
+
+    def test_stylesheet_is_local_and_staged(self):
+        stylesheet = ROOT / "assets" / "css" / "site.css"
+        self.assertTrue(stylesheet.is_file())
+        self.assertIn('<link rel="stylesheet" href="assets/css/site.css">', HTML)
+        self.assertNotIn("<style>", HTML)
+        css = stylesheet.read_text(encoding="utf-8")
+        self.assertNotIn("@import", css)
+        self.assertNotIn("fonts.googleapis.com", css)
+        workflow = (ROOT / ".github" / "workflows" / "pages.yml").read_text(encoding="utf-8")
+        self.assertIn("cp assets/css/site.css _site/assets/css/site.css", workflow)
 
     def test_pages_build(self):
         workflow = (ROOT / ".github" / "workflows" / "pages.yml").read_text(encoding="utf-8")
@@ -145,11 +159,8 @@ class SiteTests(unittest.TestCase):
         self.assertIn("RESEARCH · ARCHITECTURE STUDY", HTML)
         self.assertIn("PROPOSED · VALIDATION PROTOCOL", HTML)
         self.assertIn("IKAI · RESEARCH PLAN · NOT RELEASED", HTML)
-        self.assertIn("Correspond about WARENA engineering", HTML)
-        self.assertIn("Correspond about GENJE creative work", HTML)
-        self.assertNotIn("Discuss a digital project", HTML)
-        self.assertNotIn("Discuss WARENA ↗", HTML)
-        self.assertNotIn("Discuss GENJE ↗", HTML)
+        self.assertIn("Discuss WARENA", HTML)
+        self.assertIn("Discuss GENJE", HTML)
 
 if __name__ == "__main__":
     unittest.main()
