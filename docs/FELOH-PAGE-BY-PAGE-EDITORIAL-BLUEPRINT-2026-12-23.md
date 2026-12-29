@@ -312,7 +312,7 @@ Do not mass-rewrite specialist repositories from this presentation repository. W
 
 **Audience → outcome → mechanism → evidence → boundary → next action.**
 
-Apply Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy and Creativecopy. Researchcopy remains the cross-cutting evidence mode: sources, method, confidence, uncertainty, limitations and open questions must support public research claims.
+Apply Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy and Creative Copy. Researchcopy remains the cross-cutting evidence mode: sources, method, confidence, uncertainty, limitations and open questions must support public research claims.
 
 ### Current acceptance additions
 
