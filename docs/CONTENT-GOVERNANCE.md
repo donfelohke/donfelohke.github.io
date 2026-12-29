@@ -68,7 +68,7 @@ The active public presentation follows **BEAUTY × TECH × CREATIVE — SHOW, DO
 - Use concise headlines, one idea per section and CTAs that describe real actions.
 - Never invent metrics, testimonials, credentials, customer outcomes, availability, performance claims, releases or cultural attestations.
 - Keep payment, consent, privacy, safety and commercial boundaries in plain language even when the surrounding copy is expressive.
-- Apply the [FELOH Eye-Candy Copy & Editorial System](FELOH-EYE-CANDY-COPY-DOCTRINE-2026-12-23.md) to all active pages and repository-facing presentation. Preserve dated archives and before-state records unchanged for provenance.
+- Apply the current [FELOH SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md) to active pages and repository-facing presentation. Its six production disciplines are Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy and Creative Copy; Copy Research / Researchcopy is cross-cutting evidence work, not a seventh production channel. Preserve dated archives and before-state records for provenance.
 
 ## Design, privacy and asset publication
 
@@ -76,7 +76,7 @@ The active public presentation follows **BEAUTY × TECH × CREATIVE — SHOW, DO
 - No decorative graphics, photos, illustrations or embedded media on the public page.
 - No analytics, tracking, visitor profiling, accounts or unnecessary data collection.
 - No remote fonts, CDN or unnecessary runtime dependencies.
-- English-led copy; natural Kiswahili where useful; no language switch by default.
+- English/Kiswahili is an approved website requirement. The homepage currently implements the EN/SW toggle and translated strings; six subpages remain English-only. Complete route-by-route translation and native-speaker review before claiming bilingual parity. Do not expose an inert toggle.
 - No customer records, private conversations or photos without consent.
 - Separate service consent, photography consent, publication consent, research consent and follow-up consent.
 - Gallery approval is required for relevant creative assets; no automatic publication.
