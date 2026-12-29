@@ -1,3 +1,5 @@
+> **Historical extraction register — current canon updated 29 December 2026:** Preserve the source corpus as historical evidence. Where extracted drafts describe NAKEBUSEN DIGITAL as a current service, a LOCS / DIGITAL architecture, or former repository destinations, those statements are not current instructions. Apply the [current FELOH ecosystem copy, design and technical alignment](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-ECOSYSTEM-COPY-DESIGN-AND-TECHNICAL-ALIGNMENT-2026-12-29.md) and current specialist repositories when making present-tense claims.
+
 # FELOH / NAKEBUSEN HTML Corpus — Extraction Register
 
 **Revision:** 2026-10-26  
