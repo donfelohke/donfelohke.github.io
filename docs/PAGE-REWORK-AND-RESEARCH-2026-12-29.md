@@ -45,3 +45,9 @@ Improve the existing seven-page public website without discarding the establishe
 ## Publication boundaries
 
 **ONLY NAKEBUSEN TRANSACTS commercially.** No new commercial claims, prices, hours, credentials, testimonials, product releases or performance outcomes are introduced by this refinement.
+
+## References
+
+- [Google Search Essentials](https://developers.google.com/search/docs/essentials) — people-first content, prominent and descriptive titles/headings, crawlable internal links and search eligibility requirements.
+- [Google Search Engine Optimization Starter Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) — useful, readable and current content; logical information architecture; canonical URLs and caution against unnecessary structural changes.
+- [W3C Web Content Accessibility Guidelines 2.2](https://www.w3.org/TR/WCAG22/) — semantic and perceivable content, keyboard operation, visible focus, reflow, target size and predictable navigation.
