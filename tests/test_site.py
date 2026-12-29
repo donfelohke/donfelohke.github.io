@@ -48,8 +48,8 @@ class SiteTests(unittest.TestCase):
         order = ["home", "nakebusen", "visit", "work", "github"]
         positions = [HTML.index('id="' + anchor + '"') for anchor in order]
         self.assertEqual(positions, sorted(positions))
-        for phrase in ("Beautiful Roots.", "Considered Loc Care.",
-                       "Enquire on WhatsApp", "Call NAKEBUSEN", "Plan your visit", "Services &amp; prices",
+        for phrase in ("Beautiful Roots.", "Considered loc care, rooted in skill, individuality and respect.",
+                       "Enquire on WhatsApp", "Call NAKEBUSEN", "Plan your visit", "View services &amp; prices",
                        "Project portfolio", "Independent work &amp; collaboration",
                        "An enquiry does not confirm an appointment.",
                        "Your appointment is confirmed directly by NAKEBUSEN.",
@@ -127,12 +127,15 @@ class SiteTests(unittest.TestCase):
         stylesheet = ROOT / "assets" / "css" / "site.css"
         self.assertTrue(stylesheet.is_file())
         self.assertIn('<link rel="stylesheet" href="assets/css/site.css">', HTML)
+        self.assertIn('<link rel="stylesheet" href="assets/css/designcopy-2026-12-29.css">', HTML)
+        self.assertTrue((ROOT / "assets" / "css" / "designcopy-2026-12-29.css").is_file())
         self.assertNotIn("<style>", HTML)
         css = stylesheet.read_text(encoding="utf-8")
         self.assertNotIn("@import", css)
         self.assertNotIn("fonts.googleapis.com", css)
         workflow = (ROOT / ".github" / "workflows" / "pages.yml").read_text(encoding="utf-8")
         self.assertIn("cp assets/css/site.css _site/assets/css/site.css", workflow)
+        self.assertIn("cp assets/css/designcopy-2026-12-29.css _site/assets/css/designcopy-2026-12-29.css", workflow)
 
     def test_pages_build(self):
         workflow = (ROOT / ".github" / "workflows" / "pages.yml").read_text(encoding="utf-8")
