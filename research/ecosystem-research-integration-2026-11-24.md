@@ -31,7 +31,7 @@ The website is an audience-facing index, not a replacement for specialist resear
 The ten existing public repositories remain the approved portfolio:
 
 1. [donfelohke.github.io](https://github.com/donfelohke/donfelohke.github.io) — public website.
-2. [feloh-corpus](https://github.com/donfelohke/feloh-corpus) — shared canon, evidence and provenance.
+2. [feloh-corpus](https://github.com/donfelohke/Black-Afrika) — shared canon, evidence and provenance.
 3. [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) — ROOT practice and commercial operations.
 4. [WARENA](https://github.com/donfelohke/WARENA) — CAPABILITY engineering and infrastructure.
 5. [Ikai](https://github.com/donfelohke/Ikai) — reflective-computing research.
