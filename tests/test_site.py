@@ -223,12 +223,15 @@ class SiteTests(unittest.TestCase):
             self.assertIn('<main id="main"', page, filename)
             self.assertEqual(page.count("<h1"), 1, filename)
             self.assertIn('assets/css/multipage-2026-12-29.css', page, filename)
-            self.assertIn('class="site-nav"', page, filename)
+            self.assertNotIn('class="site-nav"', page, filename)
             self.assertIn('class="action-dock"', page, filename)
             self.assertIn('class="wa-mark" aria-hidden="true">☎</span><span>WhatsApp</span>', page, filename)
             self.assertNotIn('>WA<span>WhatsApp</span>', page, filename)
             for phrase in phrases:
                 self.assertIn(phrase, page, filename)
+        home = (ROOT / "index.html").read_text(encoding="utf-8")
+        self.assertNotIn('class="site-nav"', home)
+        self.assertIn('class="action-dock"', home)
         css = ROOT / "assets" / "css" / "multipage-2026-12-29.css"
         self.assertTrue(css.is_file())
         self.assertNotIn("@import", css.read_text(encoding="utf-8"))
