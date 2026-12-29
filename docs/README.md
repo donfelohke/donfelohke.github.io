@@ -64,3 +64,12 @@ NAKEBUSEN's enterprise repository is authoritative for its service names, prices
 ## Historical records
 
 Dated research, proposals, audits and before/after records remain available for provenance. Their dates and statuses matter: a historical design proposal is not automatically the current implementation, and a successful static check is not proof of deployed behaviour. Use the current source files and release evidence for present-state claims.
+
+
+## Current copy and design authorities
+
+- [FELOH ecosystem copy, design and technical alignment](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-ECOSYSTEM-COPY-DESIGN-AND-TECHNICAL-ALIGNMENT-2026-12-29.md) — cross-repository identity, copy disciplines, practice boundaries and seven-page map.
+- [WEBCOPY](WEBCOPY.md) — current NAKEBUSEN commercial module and page-level copy boundaries.
+- [TECHCOPY](TECHCOPY.md) — current technical messaging standard; supersedes the former NAKEBUSEN DIGITAL service copy.
+- [Website design system](FELOH-WEBSITE-DESIGN-SYSTEM-AND-INTEGRATION-2026-12-29.md) — visual language, navigation and implementation constraints.
+- [Designcopy conversion pass](DESIGNCOPY-CONVERSION-PASS-2026-12-29.md) — homepage hierarchy and conversion contract.
