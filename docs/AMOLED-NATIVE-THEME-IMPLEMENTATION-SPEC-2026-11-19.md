@@ -1,3 +1,5 @@
+> **HISTORICAL IMPLEMENTATION SPECIFICATION — 29 DECEMBER 2026:** This specification describes a prior single-page, dual-theme implementation and its former LOCS / DIGITAL information architecture. Retain for provenance; do not treat its old route, service or brand hierarchy as current. The active public platform is a seven-page, text-first, image-free FELOH experience. See [current design system](FELOH-WEBSITE-DESIGN-SYSTEM-AND-INTEGRATION-2026-12-29.md) and [ecosystem copy/design authority](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-ECOSYSTEM-COPY-DESIGN-AND-TECHNICAL-ALIGNMENT-2026-12-29.md).
+
 # NAKEBUSEN — AMOLED / Dark-Mode Native Experience Implementation Specification
 
 **Document ID:** NB-UX-IMPL-2026-11-19  
