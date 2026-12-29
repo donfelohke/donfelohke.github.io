@@ -6,7 +6,7 @@
 
 This repository contains the source for the public, editorial and ecosystem platform. It introduces the person and worldview behind FELOH, presents the distinct practices, connects ideas with research and projects, and provides context-sensitive routes for clients, collaborators, contributors, researchers and partners.
 
-The site is a static, text-first, seven-page public experience. It is not a GitHub mirror, generic corporate brochure, marketplace, CRM, booking engine or universal checkout. The seven-page platform serves two journeys: a direct NAKEBUSEN loc-care path and a deeper FELOH discovery path.
+The site is a static, text-first, seven-page public experience. All seven routes now share the same identity header, primary route navigation and five-action floating dock. The EN/SW toggle is currently implemented on the homepage only; the six subpages remain English-only pending full translation and review. It is not a GitHub mirror, generic corporate brochure, marketplace, CRM, booking engine or universal checkout. The seven-page platform serves two journeys: a direct NAKEBUSEN loc-care path and a deeper FELOH discovery path.
 
 ## Identity and public hierarchy
 
