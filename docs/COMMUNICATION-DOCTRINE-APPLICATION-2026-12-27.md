@@ -12,7 +12,7 @@ The public platform serves two journeys: direct NAKEBUSEN loc-care enquiries in 
 
 ## Local application
 
-Apply the six copy disciplines: **Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy and Creativecopy.** Researchcopy, technical communication and UX microcopy are cross-cutting modes. Build substantive messages around audience → outcome → mechanism → evidence → boundary → next action. The work must demonstrate the claim through inspectable artefacts and real behaviour. Mark every claim with its actual maturity; do not promote research or proposals into implementation, validation or deployment.
+Apply the six copy disciplines: **Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy and Creative Copy.** Researchcopy, technical communication and UX microcopy are cross-cutting modes. Build substantive messages around audience → outcome → mechanism → evidence → boundary → next action. The work must demonstrate the claim through inspectable artefacts and real behaviour. Mark every claim with its actual maturity; do not promote research or proposals into implementation, validation or deployment.
 
 Designcopy: hierarchy, typography and concise text are the interface. Preserve the static, text-first site: no images, fabricated gallery, remote fonts, CDN, tracking, analytics, frameworks or autoplay. Techcopy links capability claims to specialist evidence. Webcopy and Adcopy describe actual offers; NAKEBUSEN alone transacts; independent-work correspondence is non-financial. Microcopy distinguishes enquiry, agreed scope, appointment confirmation and payment receipt. Research communication labels research, proposal, prototype, tested implementation and deployment accurately.
 
