@@ -1,107 +1,74 @@
-# FELOH Public Platform Architecture
+# FELOH Public Website Architecture
 
-**Status:** Current target architecture · 22 December 2026  
-**Public surface:** https://donfelohke.github.io/  
-**Runtime:** Static HTML/CSS with one local JavaScript language toggle; no application framework or remote runtime.
+**Status:** Current seven-page architecture · 29 December 2026  
+**Public URL:** https://donfelohke.github.io/  
+**Runtime:** Static HTML and local CSS, with minimal progressive JavaScript for the homepage EN/SW customer-language toggle.
 
-## Purpose
+## Purpose and hierarchy
 
-The website is the primary public front door for FELOH. It introduces the author and worldview, explains the distinct practices, connects ideas with research and projects, and offers context-sensitive routes for clients, collaborators, contributors, researchers and partners.
+The website is the public front door for the FELOH ecosystem. It preserves the established NAKEBUSEN customer journey while making FELOH authorship, research, engineering, creative practice and source records easier to discover.
 
-It is an editorial–ecosystem hybrid: intellectual depth with clear project discovery and practical conversion. It is not a GitHub mirror, corporate brochure, marketplace, CRM, booking engine or universal checkout.
+- **FELOH** is the overarching authorship, research direction and shared governance identity.
+- **Black-Afrika** — Research & Knowledge Preservation.
+- **WARENA-Digital** — Engineering & Technology.
+- **GENJE-Digital-Natives** — Creative Expression.
+- **IKAI-Reflective-Computing** — Research & Experimentation.
+- **NAKEBUSEN-The-Black-Pearl** — Commercial & Cultural Expression.
+- **FELOH Corpus** is shared doctrine, terminology, evidence and governance; it is not a sixth specialist practice.
+- **Gallery** governs asset provenance, rights, consent, attribution and publication approval.
 
-## Identity and hierarchy
+**GRACE = NAKEBUSEN · GRIT = WARENA · GLORY = GENJE.** This triad describes three central expressions; it does not replace the five-repository architecture.
 
-1. **FELOH** — human author and connecting identity; not a fourth practice.
-2. **GRACE / NAKEBUSEN** — specialist loc-care enterprise and only transaction interface.
-3. **GRIT / WARENA** — systems engineering and infrastructure practice.
-4. **GLORY / GENJE** — creative and embodied expression.
-5. **FELOH Corpus** — shared identity, terminology, governance, evidence, provenance and cross-project navigation.
-6. **IKAI** — reflective-computing research / work in progress; not a released product.
-7. **Gallery** — asset provenance, rights, consent and publication governance.
-8. Supporting WARENA engineering repositories remain grouped under WARENA, not elevated into separate practices.
+**ONLY NAKEBUSEN TRANSACTS commercially.** Other research, engineering and creative engagement routes are non-financial correspondence.
 
-**ONLY NAKEBUSEN TRANSACTS.**
+## Page map
 
-## Narrative and page hierarchy
+| Route | Page responsibility | Primary action |
+|---|---|---|
+| `/` | NAKEBUSEN-first public entry, then FELOH discovery and portfolio | Enquire on WhatsApp / view services |
+| `/about.html` | Authorship, worldview, five identities and governance | Explore practices |
+| `/nakebusen.html` | Service scope, published prices, payment safeguards | Enquire about a service |
+| `/practices.html` | Five canonical domains and operating boundaries | Inspect specialist sources |
+| `/work.html` | Source-led portfolio and work maturity | Open repositories |
+| `/research.html` | Research programmes, methods, evidence and maturity | Inspect research records |
+| `/visit.html` | Eldoret location, contact and appointment safeguards | Call / WhatsApp / directions |
 
-1. Floating FELOH identity, primary section navigation, direct NAKEBUSEN call action, WARENA signature and English/Kiswahili control.
-2. Hero: **Beautiful Roots. Considered Loc Care.** A concise loc-care offer, three-service index and direct enquiry route.
-3. LOCS introduction: The Black Pearl / NAKEBUSEN positioning, service standards and customer trust boundaries.
-4. NAKEBUSEN service catalogue: exact fixed prices, scope, WhatsApp enquiries, human-confirmed appointment process and tap-to-reveal FAQs.
-5. Visit: Eldoret location and map/directions links, with the entrance caveat preserved.
-6. Practices: NAKEBUSEN, WARENA and GENJE remain distinct; only NAKEBUSEN transacts commercially.
-7. Digital and creative capabilities, then selected work and GitHub source/contribution routes.
-8. Non-financial independent-work collaboration and source inspection.
-9. Contact and footer navigation.
+## Editorial and design system
 
-## Editorial model
+The established designcopy remains the foundation: customer-first editorial composition, Beautiful Roots / Considered Loc Care, restrained glass-terminal navigation, text-first presentation, clear prices and scope, independent floating actions and the five-action dock.
 
-Ideas and perspectives lead to research and investigation; research informs projects and experiments; work generates new evidence and questions. These are connected content types, not isolated silos.
+The additive page-refinement layer improves reading rhythm, page hierarchy, navigation clarity, focus visibility, reduced-transparency fallbacks and responsive consistency. It must not replace or flatten the existing designcopy layers.
 
-Public entries distinguish authored opinion, research findings, established practice positions, proposals, maturity and evidence. A repository is not automatically a released project.
+The public site remains image-free. No stock photography, fabricated gallery, remote fonts, CDN, analytics, tracking pixels or third-party UI runtime.
 
-## Visual system
+## Commercial and operational facts
 
-- Charcoal/near-black foundation with warm ivory, muted jade, clay and restrained ochre/gold accents.
-- Editorial hierarchy: expressive serif headings, legible sans-serif reading text and monospaced prices/metadata. Font stacks are local/system fallbacks; no remote font requests.
-- Independent floating identity, navigation, call and language controls; restrained glass treatment is limited to navigation/identity surfaces.
-- Service, payment and long-form content remain high-contrast and readable. Borders and cards are used only where they clarify grouping; they are not applied as a universal decoration.
-- The text-first page uses no stock imagery or remote embeds. Real loc-care imagery requires provenance, rights and explicit consent.
-
-## Runtime and trust boundaries
-
-- One hand-authored public HTML document: `index.html`, containing the page's single inline stylesheet, structured-data script and one small runtime language-toggle script.
-- No external stylesheet is loaded. The obsolete, unused `assets/css/site.css` is removed; Pages stages the canonical HTML document and approved public metadata files.
-- No framework, package manager, generator, CMS, remote fonts, CDN, analytics, tracking pixels, remote embeds or third-party UI runtime.
-- English is the default. A local English/Kiswahili toggle translates the customer-facing loc-care journey, updates the document language and control state, and makes no network request or persistent storage write. Founder portfolio/research and collaboration copy remains English unless a human-reviewed Kiswahili translation is approved.
-- Native anchors, `details/summary`, telephone, email and WhatsApp links provide interaction; the language toggle is the only runtime JavaScript.
-- Floating navigation and a compact mobile dock provide anchor-based discovery; the footer remains the expanded navigation surface.
-- No accounts, tracking, visitor profiling, CRM or collection of visitor data.
-- No form, booking engine, calendar, checkout, STK push, payment API or automated payment confirmation.
-- NAKEBUSEN customer enquiries and service transactions remain within NAKEBUSEN.
-
-## NAKEBUSEN commercial facts
-
-- Retouch & Styling — KES 700 fixed.
-- Sisterlocs Retie — KES 1,500 fixed.
-- Artificial Locs Installation — KES 3,500 fixed; mid-back length and required materials included.
-- NAKEBUSEN does not offer braiding. Nail care remains a private/on-demand enquiry, not a public headline offer or published price.
-- Eldoret Town, Uasin Gishu County is the sole current operating base; Lodwar/Kanamkemer is provenance.
-- Owner-supplied map pin: F743+R35 · Eldoret, Kenya · https://maps.app.goo.gl/iPBc4XQnNwXvuC2w8?g_st=ac. Exact entrance remains unverified.
-- Call / WhatsApp: +254 719 635 415; email: mela9ine@proton.me.
-- Manual M-PESA payment: merchant name FELIX LWOVA; Till number 3511456. Customer-facing copy must not say “Buy Goods”.
+- Retouch & Styling — KES 700.
+- Sisterlocs Retie — KES 1,500.
+- Artificial Locs Installation — KES 3,500; mid-back length and required materials included.
+- NAKEBUSEN does not offer braiding.
+- Operating base: Eldoret Town, Uasin Gishu County, Kenya. Lodwar/Kanamkemer is origin and heritage, not a current branch.
+- Call / WhatsApp: +254 719 635 415.
+- Manual M-PESA merchant: FELIX LWOVA; Till 3511456.
+- Exact entrance and opening hours are not verified.
 - An enquiry is not a booking. Payment does not confirm an appointment.
 
-The NAKEBUSEN enterprise service catalogue controls service names, prices and scope.
+The NAKEBUSEN enterprise source of truth controls service names, prices and scope.
 
-## Accessibility and release
+## Technical and release boundaries
 
-Semantic landmarks, one H1, skip link, logical headings, visible focus, responsive reflow, large touch targets, reduced-motion and reduced-transparency support are requirements. Automated source checks do not replace manual browser, screen-reader, contrast, mobile and deployed-page acceptance.
+- Seven public HTML routes plus a custom `404.html`.
+- Static HTML/CSS; local assets only.
+- The Pages workflow must stage every stylesheet referenced by the public HTML, including Research Atlas CSS.
+- Every page must have one H1, a unique title and description, canonical URL, skip link, shared navigation and a valid primary landmark.
+- All local links and fragment targets must resolve.
+- Automated tests are necessary but do not replace browser, keyboard, screen-reader, mobile, contrast and deployed-artifact checks.
+- English is the default. The homepage EN/SW toggle covers its translated customer-facing journey; subpage translation remains incomplete and must not be represented as full-site bilingual parity.
 
-A passing test is not proof of deployment. Pages artifact creation, manual deployment authorization, deployment result and post-deployment inspection are separate evidence stages.
+## Publication precedence
 
-
-## Navigation model — independent floating controls and mobile dock
-
-The navigation uses separate, independently legible controls rather than one oversized universal bar:
-
-- **Floating identity:** FELOH / @donfelohke / #HisGenjeness.
-- **Primary section navigation:** LOCS, Services, Visit, Work and Collaboration.
-- **Direct-call action:** opens the native dialler for the published NAKEBUSEN number.
-- **Commercial signature:** Powered by WARENA; it endorses the NAKEBUSEN route but is not a separate checkout.
-- **Language control:** switches the customer-facing loc-care journey between English and Kiswahili.
-- **Mobile dock:** Home, Services, Visit, Collaboration and Contact.
-- **Footer:** expanded links to services, practices, capabilities, work, GitHub and contact.
-
-All navigation destinations are native anchors. The language control is local-only; fixed surfaces retain visible focus, reduced-transparency fallbacks, safe-area spacing and scroll clearance.
-
-
-## Direct-call affordance — 19 December 2026
-
-A compact circular telephone action sits beside the NAKEBUSEN / Powered by WARENA route in the floating header. It opens the device's native dialler using the verified public NAKEBUSEN contact number. The icon is labelled for assistive technology, retains a 44px+ touch target, has visible focus, and includes reduced-transparency and forced-colors fallbacks. It does not create a booking or bypass the human-confirmation process. WhatsApp remains the alternative enquiry route within the NAKEBUSEN service section.
-
-
-## Non-financial collaboration route — 27 December 2026
-
-The collaboration section supports correspondence about WARENA, GENJE and FELOH research. It is non-financial: the public portfolio does not solicit or accept payments or contributions for independent work. **ONLY NAKEBUSEN TRANSACTS commercially.**
+1. Specialist repository records for their own domain.
+2. NAKEBUSEN enterprise source for service names, prices, scope and operating facts.
+3. FELOH Corpus for shared identity, doctrine, evidence and governance.
+4. This architecture for page hierarchy, navigation and technical boundaries.
+5. Historical design proposals for provenance only; they do not override the current implementation.
