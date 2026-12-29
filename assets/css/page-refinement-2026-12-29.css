@@ -84,3 +84,22 @@ main{isolation:isolate}
 
 /* Reserve a keyboard-scroll clearance zone above the fixed mobile action dock. */
 html{scroll-padding-bottom:7rem}
+
+
+/* Research Atlas uses the shared site shell; its hero content remains a vertical reading flow. */
+.research-page .hero{
+  display:block;
+  min-height:0;
+  padding:clamp(3rem,7vw,6rem) 0 3rem;
+  overflow:visible;
+}
+.research-page .hero h1{max-width:16ch;margin:.8rem 0 1rem}
+.research-page .hero .lead{max-width:49rem}
+.research-page .triad{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:2.5rem 0}
+.research-page .section{padding:3.5rem 0;border-top:1px solid var(--line)}
+.research-page .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 2rem;margin-top:1.5rem}
+.research-page .method{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem;margin-top:1.5rem}
+@media(max-width:42rem){
+  .research-page .triad,.research-page .grid,.research-page .method{grid-template-columns:1fr}
+  .research-page .hero{padding-top:4rem}
+}
