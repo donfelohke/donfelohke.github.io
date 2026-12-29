@@ -127,7 +127,7 @@ A repository is not proof of deployment. A design is not a working system. A res
 | **Techcopy** | Mechanism, architecture, tests, reproducibility and limits. |
 | **Webcopy** | Audience, page job, navigation, evidence and next action. |
 | **Adcopy** | Truthful offer, relevant need, substantiated proof and clear response path. |
-| **Creativecopy** | Authorship, cultural context, credits, provenance and artistic intent. |
+| **Creative Copy** | Authorship, cultural context, credits, provenance and artistic intent. |
 | **Researchcopy** | Questions, sources, method, evidence class, uncertainty, interpretation and open gaps. |
 
 These are complementary disciplines, not interchangeable tones. Researchcopy is the evidence layer beneath public claims; it must not become promotional language.
