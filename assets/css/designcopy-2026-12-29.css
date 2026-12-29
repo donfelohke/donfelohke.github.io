@@ -1,0 +1,147 @@
+/* FELOH designcopy / conversion pass — 29 December 2026.
+   Additive homepage layer: keep the static, image-free, dependency-free system. */
+
+.hero{padding-top:clamp(8.5rem,13vw,10.5rem)}
+.hero .wrap{max-width:68rem}
+.hero h1{
+  max-width:none;
+  width:fit-content;
+  margin:.25rem 0 1.1rem;
+  font-size:clamp(2.65rem,8.7vw,6rem);
+  line-height:.98;
+  letter-spacing:-.055em;
+  text-wrap:balance;
+}
+.hero h1 .hero-line-one{white-space:nowrap}
+.hero .lead{
+  max-width:42rem;
+  margin-bottom:.8rem;
+  font-size:clamp(1.12rem,2vw,1.42rem);
+  line-height:1.5;
+  color:var(--pearl);
+  text-wrap:pretty;
+}
+.hero .hero-detail{
+  max-width:48rem;
+  margin:0 0 1.4rem;
+  color:var(--muted);
+  font-size:.94rem;
+  line-height:1.75;
+  text-wrap:pretty;
+}
+.hero-actions{gap:.65rem}
+.hero-actions .button{min-height:52px}
+.hero-actions .button.primary{min-width:13rem}
+.hero-actions .button.secondary{
+  background:transparent;
+  border-color:rgba(201,185,156,.34);
+  color:var(--pearl);
+}
+.hero-actions .button.secondary:hover{background:rgba(201,185,156,.09);border-color:var(--gold)}
+.hero-quick{
+  gap:.2rem 1.25rem;
+  margin-top:1.05rem;
+  padding-top:.75rem;
+  border-top:1px solid var(--line);
+}
+.hero-quick a{font-size:.78rem;text-underline-offset:.24em}
+.hero .proof-points{margin-top:1.45rem}
+
+/* Price, service and scope remain a single readable list—not competing cards. */
+#nakebusen .service{row-gap:.7rem}
+#nakebusen .service .price{
+  padding:.28rem 0;
+  font-size:1.12rem;
+  letter-spacing:-.025em;
+  white-space:nowrap;
+}
+#nakebusen .service>a{
+  font-weight:750;
+  text-underline-offset:.28em;
+}
+#nakebusen .service>a:focus-visible,
+.hero-quick a:focus-visible{
+  outline:2px solid var(--gold);
+  outline-offset:4px;
+  border-radius:.2rem;
+}
+
+/* Five independent floating actions; WhatsApp remains icon-only visually. */
+.action-dock{
+  width:max-content;
+  max-width:calc(100% - 1rem);
+  padding:0;
+  gap:.5rem;
+  border:0;
+  border-radius:0;
+  background:transparent;
+  box-shadow:none;
+  backdrop-filter:none;
+  -webkit-backdrop-filter:none;
+}
+.action-dock .dock-links a,
+.action-dock>a.dock-wa{
+  min-width:46px;
+  min-height:48px;
+  padding:.62rem .82rem;
+  border:1px solid rgba(201,185,156,.27);
+  border-radius:1rem;
+  background:rgba(20,25,21,.97);
+  box-shadow:0 10px 26px rgba(0,0,0,.38),inset 0 1px rgba(255,255,255,.055);
+  color:var(--pearl);
+  font-size:.78rem;
+  font-weight:750;
+  backdrop-filter:blur(12px);
+  -webkit-backdrop-filter:blur(12px);
+}
+.action-dock>a.dock-wa{
+  width:48px;
+  min-width:48px;
+  padding:.5rem;
+  border-color:rgba(255,255,255,.22);
+  background:#16864a;
+  color:#fff;
+}
+.action-dock .dock-links a:hover,
+.action-dock .dock-links a:focus-visible{
+  border-color:var(--gold);
+  background:#28332b;
+  transform:translateY(-2px);
+}
+.action-dock>a.dock-wa:hover{background:#11753e;transform:translateY(-2px)}
+.action-dock a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+@media(max-width:47.99rem){
+  .hero{padding-block:8rem 3rem}
+  .hero h1{font-size:clamp(2.65rem,9.5vw,4.2rem)}
+  .hero .lead{font-size:1.08rem}
+  .hero .hero-detail{font-size:.88rem;line-height:1.7}
+  .hero-actions{display:grid;grid-template-columns:1fr 1fr;gap:.55rem}
+  .hero-actions .button{width:100%;min-width:0;padding-inline:.72rem}
+  .hero-actions .button.primary{grid-column:1/-1}
+  .hero-quick{gap:.1rem .85rem}
+  .hero-quick a{font-size:.72rem}
+  .hero .proof-points{margin-top:1.15rem}
+  .action-dock{gap:.32rem}
+  .action-dock .dock-links a,
+  .action-dock>a.dock-wa{
+    min-width:42px;
+    min-height:46px;
+    padding:.48rem .52rem;
+    border-radius:.88rem;
+    font-size:.7rem;
+  }
+  .action-dock>a.dock-wa{width:46px;min-width:46px;padding:.45rem}
+}
+@media(max-width:22rem){
+  .hero h1{font-size:2.58rem}
+  .action-dock{gap:.24rem}
+  .action-dock .dock-links a{padding-inline:.43rem;font-size:.66rem}
+  .action-dock>a.dock-wa{width:44px;min-width:44px;min-height:44px}
+}
+@media(prefers-reduced-transparency:reduce){
+  .action-dock .dock-links a,.action-dock>a.dock-wa{backdrop-filter:none;-webkit-backdrop-filter:none}
+}
+@media(prefers-reduced-motion:reduce){
+  .action-dock .dock-links a,.action-dock>a.dock-wa{transition:none}
+}
