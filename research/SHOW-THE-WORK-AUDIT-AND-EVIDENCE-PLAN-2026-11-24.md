@@ -27,7 +27,7 @@ NAKEBUSEN remains the primary customer-facing enterprise. WARENA remains technic
 
 **Reproducible Systems and Real-Time I/O Validation — 24 November 2026**
 
-https://github.com/donfelohke/WARENA/blob/main/docs/REPRODUCIBLE-SYSTEMS-AND-REALTIME-IO-VALIDATION-2026-11-24.md
+https://github.com/donfelohke/WARENA-Digital/blob/main/docs/REPRODUCIBLE-SYSTEMS-AND-REALTIME-IO-VALIDATION-2026-11-24.md
 
 Proposed validation protocol covering Guix reproducibility, software provenance, native media paths, camera/display workloads, performance metrics and repeatability. It explicitly says no workstation is assumed qualified and no benchmark has been completed. It is a research method, not a customer case study or delivered system.
 
@@ -35,7 +35,7 @@ Proposed validation protocol covering Guix reproducibility, software provenance,
 
 **Mirror M1 — Optical and Display Bench Addendum — 24 November 2026**
 
-https://github.com/donfelohke/Ikai/blob/main/docs/IKAI-M1-OPTICAL-AND-DISPLAY-BENCH-ADDENDUM-2026-11-24.md
+https://github.com/donfelohke/IKAI-Reflective-Computing/blob/main/docs/IKAI-M1-OPTICAL-AND-DISPLAY-BENCH-ADDENDUM-2026-11-24.md
 
 Proposed test protocol covering optical stack variables, reflection/display task separation, colour/illumination, camera/latency/privacy gates and local operating conditions. It explicitly states no mirror assembly, optical measurement or display calibration has been completed. It must not be described as a working mirror prototype or validated beauty-tech system.
 
@@ -43,7 +43,7 @@ Proposed test protocol covering optical stack variables, reflection/display task
 
 **Movement Notation and Interoperability Validation — 24 November 2026**
 
-https://github.com/donfelohke/Genje/blob/main/docs/GENJE-MOVEMENT-NOTATION-AND-INTEROPERABILITY-VALIDATION-2026-11-24.md
+https://github.com/donfelohke/GENJE-Digital-Natives/blob/main/docs/GENJE-MOVEMENT-NOTATION-AND-INTEROPERABILITY-VALIDATION-2026-11-24.md
 
 Proposed validation protocol for notation, event timing, coordinate transformations, missing data and human interpretation. It explicitly states no parser, converter, notation corpus, motion-capture pipeline or round-trip benchmark is implemented. It is not a released performance system.
 
