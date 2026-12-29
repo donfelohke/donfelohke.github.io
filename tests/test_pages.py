@@ -104,28 +104,27 @@ class PublicPageContracts(unittest.TestCase):
         self.assertIn(".research-page .triad", css)
 
 
-    def test_primary_navigation_is_consistent_across_routes(self):
+    def test_footer_discovery_and_action_dock_are_consistent_across_routes(self):
         expected_discovery = ["About", "Practices", "Research"]
         expected_actions = ["Home", "Services", "Visit", "Work", "WhatsApp"]
         for route in sorted(ROUTES):
             source = (ROOT / route).read_text(encoding="utf-8")
-            nav = re.search(r'<nav class="site-nav"[^>]*>([\s\S]*?)</nav>', source)
-            dock = re.search(r'<nav class="action-dock"[^>]*>([\s\S]*?)</nav>', source)
-            self.assertIsNotNone(nav, route)
+            footer = re.search(r'<p class="[^"]*footer-nav[^"]*">(.*?)</p>', source)
+            dock = re.search(r'<nav class="action-dock"[^>]*>(.*?)</nav>', source, re.S)
+            self.assertIsNotNone(footer, route)
             self.assertIsNotNone(dock, route)
-            nav_links = re.findall(r'<a\b[^>]*href="([^"]+)"[^>]*>([\s\S]*?)</a>', nav.group(1))
-            nav_labels = [re.sub(r"<[^>]+>", "", label).replace("&amp;", "&").strip()
-                          for _, label in nav_links]
-            dock_labels = re.findall(r'<span(?:\s+data-sw="[^"]+")?>(Home|Services|Visit|Work|WhatsApp)</span>', dock.group(1))
+            footer_links = re.findall(r'<a[^>]*href="([^"]+)"[^>]*>(.*?)</a>', footer.group(1))
+            footer_labels = [re.sub(r"<[^>]+>", "", label).strip() for _, label in footer_links]
+            dock_labels = re.findall(r'<span[^>]*>(Home|Services|Visit|Work|WhatsApp)</span>', dock.group(1))
             with self.subTest(route=route):
-                self.assertEqual(nav_labels, expected_discovery)
+                self.assertEqual(footer_labels, expected_discovery)
                 self.assertEqual(dock_labels, expected_actions)
                 self.assertEqual(source.count('aria-current="page"'), 1)
 
     def test_research_page_uses_the_shared_document_shell(self):
         source = (ROOT / "research.html").read_text(encoding="utf-8")
         self.assertRegex(source, r'</header>\s*<nav class="site-nav"')
-        self.assertRegex(source, r'</nav>\s*<main id="main" class="page-shell">')
+        self.assertRegex(source, r'</header>\s*<main id="main" class="page-shell">')
         self.assertIn('<footer class="page-shell page-footer">', source)
         self.assertNotIn('<div class="wrap">', source)
         self.assertNotIn('<footer class="footer">', source)
