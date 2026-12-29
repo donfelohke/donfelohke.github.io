@@ -8,6 +8,8 @@
 **Identity boundary:** The public presentation layer; specialist repositories remain authoritative for their own facts.
 <!-- End canonical repository identity -->
 
+**GitHub About (canonical):** Static, text-first public platform for FELOH, its distinct practices, research and the NAKEBUSEN customer journey.
+
 Cross-repository naming and link authority: [Canonical Repository Identity & Reference Policy](https://github.com/donfelohke/Black-Afrika/blob/main/docs/REPOSITORY-IDENTITY-AND-CANONICAL-REFERENCE-POLICY-2026-12-29.md).
 
 **Public address:** [donfelohke.github.io](https://donfelohke.github.io/)  
