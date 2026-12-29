@@ -117,7 +117,7 @@ class SiteTests(unittest.TestCase):
                        "Work you can inspect.", "Source first. Status visible.",
                        "Sound. Movement. Live code.", "Support the work. Keep transactions distinct.",
                        "BEAUTY × TECH × CREATIVE"):
-            source = HTML + (ROOT / "docs" / "FELOH-EYE-CANDY-COPY-DOCTRINE-2026-12-23.md").read_text(encoding="utf-8")
+            source = HTML + (ROOT / "work.html").read_text(encoding="utf-8") + (ROOT / "docs" / "FELOH-EYE-CANDY-COPY-DOCTRINE-2026-12-23.md").read_text(encoding="utf-8")
             self.assertIn(phrase, source)
         self.assertIn("NAKEBUSEN | Loc Care in Eldoret", HTML)
         self.assertNotIn("99.4%", HTML)
