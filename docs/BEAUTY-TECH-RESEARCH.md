@@ -6,7 +6,7 @@
 
 ## Executive decision
 
-Build a beauty business enabled by technology—not a technology brand disguised as a salon. NAKEBUSEN is the customer-facing brand with two clear paths: **Locs** and **Digital**. WARENA powers the technical practice. Felix Lwova / Don Feloh is the human founder, author and point of contact. GENJE and IKAI remain supporting creative/research context rather than competing primary calls to action.
+Build a beauty business enabled by technology—not a technology brand disguised as a salon. NAKEBUSEN is the customer-facing brand with two clear paths: **Locs** and **Digital**. WARENA powers the technical practice. F3L0H is the single public founder identity and point of contact. Felix Lwova is reserved for legal/payment-recipient records. GENJE and IKAI remain supporting creative/research context rather than competing primary calls to action.
 
 The website's job is to help a visitor understand the offer, trust the work, find published prices and make the correct enquiry quickly on a phone.
 
@@ -26,7 +26,7 @@ Do not place a long founder biography, ecosystem manifesto, or research project 
 - **NAKEBUSEN Locs:** loc maintenance and styling.
 - **NAKEBUSEN Digital:** practical GNU/Linux, computer systems, networking and systems engineering.
 - **WARENA:** technical enablement and systems engineering; not a competing storefront.
-- **@donfelohke / Don Feloh:** founder, human author and contact identity.
+- **F3L0H / @donfelohke:** founder, human author and contact identity.
 - **GENJE:** creative and cultural practice; supporting context.
 - **IKAI:** reflective-compute research in progress; not a released product.
 
