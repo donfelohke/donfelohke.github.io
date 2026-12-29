@@ -1,5 +1,7 @@
 # GitHub Repository Bootstrap Runbook
 
+> **SUPERSEDED FOR CURRENT REPOSITORY SETUP · 29 DECEMBER 2026:** This runbook is retained as historical bootstrap guidance. All eight canonical repositories now exist; do not follow old repository-creation or “not yet created” instructions. Use the [canonical repository identity policy](https://github.com/donfelohke/Black-Afrika/blob/main/docs/REPOSITORY-IDENTITY-AND-CANONICAL-REFERENCE-POLICY-2026-12-29.md) and current repository settings review for present-day operations.
+
 This runbook turns the repository plan into an auditable sequence. It distinguishes work performed by the connected GitHub integration from settings that require the account owner to act in GitHub.
 
 ## Operating rules
@@ -33,7 +35,7 @@ Use [GitHub New repository](https://github.com/new) for each repository below. C
 |---|---|---|
 | `Black-Afrika` | Public only for approved canonical/public documents; otherwise private until reviewed | FELOH canon, glossary, document versions, governance, contributor onboarding and succession |
 | `WARENA-Digital` | Public for reproducible, non-sensitive code/config; secrets and host-specific data excluded | GNU/Linux/RDE integration, hardware profiles, networking, backup/recovery and reproducible deployment |
-| `ikai` | Private during early research; publish only reviewed prototypes and safety documentation | Reflexive Compute research, privacy model, non-diagnostic interactions and evaluation |
+| `IKAI-Reflective-Computing` | Private during early research; publish only reviewed prototypes and safety documentation | Reflexive Compute research, privacy model, non-diagnostic interactions and evaluation |
 | `GENJE-Digital-Natives` | Public for publishable performance code/compositions; review rights in recordings and samples | AfroTech, Genge, live coding, movement/choreohacking, workshops and reproducible show setups |
 | `NAKEBUSEN-The-Black-Pearl` | Private for internal operations; publish only approved assets and public service information | Locs business, approved public service catalogue, booking procedure and brand assets |
 
@@ -87,7 +89,7 @@ Update this table only with observed results. “Not verified” means exactly t
 | Pages deployment on latest known commit | Passed | [workflow run](https://github.com/donfelohke/donfelohke.github.io/actions/runs/40061128061) |
 | Live site content and mobile review | Not verified | Open the published site in a browser |
 | Branch protection / required checks | Not verified | Owner/admin review in Settings |
-| `Black-Afrika`, `WARENA-Digital`, `ikai`, `GENJE-Digital-Natives`, `NAKEBUSEN-The-Black-Pearl` | Not verified as created | Create/check each through GitHub UI |
+| `Black-Afrika`, `WARENA-Digital`, `IKAI-Reflective-Computing`, `GENJE-Digital-Natives`, `NAKEBUSEN-The-Black-Pearl` | Existing canonical repositories | No repository creation; review current settings and protections |
 | Upstream forks | Not created by this workflow | Fork only after Phase C review |
 | App permissions across all repositories | Not verified | Review installed-app settings and test scoped access |
 
