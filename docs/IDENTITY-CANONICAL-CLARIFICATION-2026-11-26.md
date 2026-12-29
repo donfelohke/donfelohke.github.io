@@ -1,5 +1,8 @@
 # Current Identity Clarification — 26 November 2026
 
+> **Supersession notice — 29 December 2026:** This dated note remains historical context. Its multi-name founder lockup is superseded by the [F3L0H Identity Consolidation standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-IDENTITY-CONSOLIDATION-2026-12-29.md). Use F3L0H as the single public founder identity; retain older names only as historical aliases or in legally necessary payment records.
+
+
 **Authority:** Founder-directed current identity clarification  
 **Shared source:** [FELOH Corpus identity clarification](https://github.com/donfelohke/Black-Afrika/blob/main/docs/IDENTITY-CANONICAL-CLARIFICATION-2026-11-26.md)  
 **Purpose:** Align active website copy and design documentation without erasing historical records.
