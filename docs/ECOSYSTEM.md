@@ -27,12 +27,12 @@ The three practices are distinct. FELOH connects them without becoming a fourth 
 | [donfelohke](https://github.com/donfelohke) | Founder profile / secondary discovery | FELOH |
 | [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) | Loc-care enterprise and commercial authority | GRACE |
 | [WARENA](https://github.com/donfelohke/WARENA-Digital) | Systems engineering and infrastructure | GRIT |
-| [Genje](https://github.com/donfelohke/GENJE-Digital-Natives) | Creative and embodied expression | GLORY |
-| [feloh-corpus](https://github.com/donfelohke/Black-Afrika) | Shared identity and governance | Corpus |
-| [Ikai](https://github.com/donfelohke/IKAI-Reflective-Computing) | Reflective-computing research | Research |
+| [GENJE](https://github.com/donfelohke/GENJE-Digital-Natives) | Creative and embodied expression | GLORY |
+| [FELOH Corpus (`Black-Afrika`)](https://github.com/donfelohke/Black-Afrika) | Shared identity and governance | Corpus |
+| [IKAI](https://github.com/donfelohke/IKAI-Reflective-Computing) | Reflective-computing research | Research |
 | [Gallery](https://github.com/donfelohke/Gallery) | Asset governance and publication approval | Governance |
 
-This is the authenticated eight-repository @donfelohke portfolio inventory as checked on 21 December 2026. Repository presence does not imply release maturity. Each specialist repository remains authoritative for its own details.
+This is the authenticated eight-repository @donfelohke portfolio inventory as checked on 29 December 2026. Repository presence does not imply release maturity. Each specialist repository remains authoritative for its own details.
 
 ## External engineering references
 
