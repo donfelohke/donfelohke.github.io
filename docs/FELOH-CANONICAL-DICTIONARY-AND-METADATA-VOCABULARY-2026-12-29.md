@@ -304,3 +304,8 @@ Any change to a canonical name, repository slug, role boundary, acronym expansio
 **ROOTED · SOVEREIGN · OPEN**  
 **GRACE · GRIT · GLORY**  
 **ONLY NAKEBUSEN TRANSACTS.**
+
+## Founder identity authority
+
+> **Identity supersession — 29 December 2026:** Use **F3L0H** as the single public founder identity. **@donfelohke** is the account handle; **#HisGenjeness** is the expressive signature. Older founder names and lockups below are historical only and must not be reused in current public copy. See the [FELOH Identity Consolidation standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-IDENTITY-CONSOLIDATION-2026-12-29.md).
+
