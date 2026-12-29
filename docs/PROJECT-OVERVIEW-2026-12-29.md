@@ -48,3 +48,12 @@ Separate source validation, browser validation and deployment evidence. A passin
 **Recommended GitHub topics:** `github-pages` · `static-site` · `html` · `css` · `accessibility` · `portfolio` · `editorial-design` · `kenya`
 
 These values are the repository's discovery metadata baseline. The description and topics must be applied in GitHub repository Settings → General; recording them here does not itself change those settings. Keep this block aligned with the canonical metadata standard in [FELOH Corpus](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-REPOSITORY-METADATA-STANDARD-2026-12-29.md). The public website is the shared homepage and discovery front door; this repository remains authoritative for the specialist scope defined above.
+
+## Canonical repository identity and public description
+
+**Repository:** `donfelohke/donfelohke.github.io`  
+**Public identity:** FELOH Public Platform — the public, seven-page orientation and navigation layer connecting the specialist repositories and presenting NAKEBUSEN customer pathways. ONLY NAKEBUSEN TRANSACTS.  
+**Canonical public platform:** https://donfelohke.github.io/  
+**Cross-repository authority:** [FELOH Canonical Dictionary and Metadata Vocabulary](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md).
+
+This identity block is the current public-facing description for this repository. Older dated planning and audit documents remain historical records; they must not be treated as alternate current names, descriptions or repository roles.
