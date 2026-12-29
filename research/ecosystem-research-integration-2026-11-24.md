@@ -12,8 +12,8 @@ The website is an audience-facing index, not a replacement for specialist resear
 
 | Domain | Canonical research record | Maturity |
 |---|---|---|
-| NAKEBUSEN | [Eldoret Loc-Care Operations and Regulatory Verification](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl/blob/main/docs/ELDORET-LOC-CARE-OPERATIONS-AND-REGULATORY-VERIFICATION-2026-11-24.md) | Research / verification checklist; not legal advice or a compliance certificate |
-| WARENA | [Reproducible Systems and Real-Time I/O Validation](https://github.com/donfelohke/WARENA-Digital/blob/main/docs/REPRODUCIBLE-SYSTEMS-AND-REALTIME-IO-VALIDATION-2026-11-24.md) | Research / proposed validation protocol |
+| NAKEBUSEN | [Eldoret Loc-Care Operations and Regulatory Verification](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl-The-Black-Pearl/blob/main/docs/ELDORET-LOC-CARE-OPERATIONS-AND-REGULATORY-VERIFICATION-2026-11-24.md) | Research / verification checklist; not legal advice or a compliance certificate |
+| WARENA | [Reproducible Systems and Real-Time I/O Validation](https://github.com/donfelohke/WARENA-Digital-Digital/blob/main/docs/REPRODUCIBLE-SYSTEMS-AND-REALTIME-IO-VALIDATION-2026-11-24.md) | Research / proposed validation protocol |
 | IKAI | [M1 Optical and Display Bench Addendum](https://github.com/donfelohke/IKAI-Reflective-Computing/blob/main/docs/IKAI-M1-OPTICAL-AND-DISPLAY-BENCH-ADDENDUM-2026-11-24.md) | Research / proposed test protocol |
 | GENJE | [Movement Notation and Interoperability Validation](https://github.com/donfelohke/GENJE-Digital-Natives/blob/main/docs/GENJE-MOVEMENT-NOTATION-AND-INTEROPERABILITY-VALIDATION-2026-11-24.md) | Research / proposed validation protocol |
 | FELOH Corpus | [Research Programme: Standards, Evidence, Benchmarks and Local Solutions](https://github.com/donfelohke/Black-Afrika/blob/main/docs/RESEARCH-PROGRAMME-STANDARDS-EVIDENCE-BENCHMARKS-LOCAL-SOLUTIONS-2026-11-24.md) | Cross-repository research programme |
@@ -32,8 +32,8 @@ The ten existing public repositories remain the approved portfolio:
 
 1. [donfelohke.github.io](https://github.com/donfelohke/donfelohke.github.io) — public website.
 2. [Black-Afrika](https://github.com/donfelohke/Black-Afrika) — shared canon, evidence and provenance.
-3. [`NAKEBUSEN-The-Black-Pearl`](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) — ROOT practice and commercial operations.
-4. [`WARENA-Digital`](https://github.com/donfelohke/WARENA-Digital) — CAPABILITY engineering and infrastructure.
+3. [`NAKEBUSEN-The-Black-Pearl`](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl-The-Black-Pearl) — ROOT practice and commercial operations.
+4. [`WARENA-Digital`](https://github.com/donfelohke/WARENA-Digital-Digital) — CAPABILITY engineering and infrastructure.
 5. [`IKAI-Reflective-Computing`](https://github.com/donfelohke/IKAI-Reflective-Computing) — reflective-computing research.
 6. [`GENJE-Digital-Natives`](https://github.com/donfelohke/GENJE-Digital-Natives) — creative and embodied practice.
 7. [Gallery](https://github.com/donfelohke/Gallery) — approval-controlled asset provenance.
