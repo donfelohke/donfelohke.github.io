@@ -3,7 +3,9 @@
 **Canonical date:** 29 December 2026  
 **Status:** Owner-approved working dictionary and cross-repository vocabulary baseline.  
 **Authority:** FELOH Corpus, repository `donfelohke/Black-Afrika`.  
+
 **Local copy:** Controlled mirror for this repository; the Black-Afrika copy is the master.  
+
 **Applies to:** All eight canonical repositories, the seven-page FELOH public website, GitHub metadata, README files, documentation, research, interfaces, creative work and future public communications.
 
 This dictionary is the shared lexical and metadata contract for the FELOH ecosystem. It is not a substitute for specialist source records, operational policies, legal review, cultural or linguistic validation, or project-specific evidence. Specialist repositories remain authoritative for their own facts, implementation and release state.
@@ -12,7 +14,50 @@ This dictionary is the shared lexical and metadata contract for the FELOH ecosys
 
 **FELOH** is an independently authored, African-centred body of work, intellectual identity and evolving framework connecting disciplines, people, knowledge, technologies, institutions and productive capabilities. It is not reducible to a software portfolio, startup, commercial company, research institute or collection of unrelated repositories.
 
-The five connected identity domains are:
+The five specialist repository identities and their canonical domain categories are:
+
+| Repository | Project identity | Canonical category | Responsibility |
+|---|---|---|---|
+| `Black-Afrika` | Black-Afrika | Research & Knowledge Preservation | Researching, recovering and documenting Afrika’s peoples, homelands, histories, civilisations, cultures, philosophies, knowledge systems and contributions to humanity. |
+| `WARENA-Digital` | WARENA | Engineering & Technology | Reproducible systems, digital infrastructure, software engineering, computing, networking and technological sovereignty. |
+| `GENJE-Digital-Natives` | GENJE | Creative Expression | Digital-native creativity, artistic exploration, cultural production, multimedia, performance and new forms of expression. |
+| `IKAI-Reflective-Computing` | IKAI | Research & Experimentation | Reflective computing, exploratory research, experimental architectures, interdisciplinary inquiry and emerging computational possibilities. |
+| `NAKEBUSEN-The-Black-Pearl` | NAKEBUSEN — The Black Pearl | Commercial & Cultural Expression | Productive enterprise, loc culture, considered craft, commercial transactions, cultural identity and independent creative work. |
+
+### Canonical repository domain categories & statements
+
+The following five domain categories and statements are owner-supplied canonical copy. Reproduce them verbatim wherever the repository domain is described; do not paraphrase them into the GitHub About descriptions.
+
+### 01 · Black-Afrika
+
+**Category:** Research & Knowledge Preservation
+
+**Canonical domain statement:** Researching, recovering & documenting Afrika’s peoples, homelands, histories, civilisations, cultures, philosophies, knowledge systems & contributions to humanity — from human origins to our multiplanetary cosmic future.
+
+### 02 · WARENA-Digital
+
+**Category:** Engineering & Technology
+
+**Canonical domain statement:** Reproducible systems, digital infrastructure, software engineering, computing, networking and technological sovereignty.
+
+### 03 · GENJE-Digital-Natives
+
+**Category:** Creative Expression
+
+**Canonical domain statement:** Digital-native creativity, artistic exploration, cultural production, multimedia, performance and new forms of expression.
+
+### 04 · IKAI-Reflective-Computing
+
+**Category:** Research & Experimentation
+
+**Canonical domain statement:** Reflective computing, exploratory research, experimental architectures, interdisciplinary inquiry and emerging computational possibilities.
+
+### 05 · NAKEBUSEN-The-Black-Pearl
+
+**Category:** Commercial & Cultural Expression
+
+**Canonical domain statement:** Productive enterprise, loc culture, considered craft, commercial transactions, cultural identity and independent creative work.
+
 
 - **FELOH** — human authorship, research direction, intellectual synthesis and cross-project governance.
 - **WARENA** — systems engineering, computing, infrastructure, technical research and qualification.
@@ -119,7 +164,11 @@ Topics and homepage values above are canonical proposals; verify the actual GitH
 | **GLORY** | Practice principle embodied by GENJE. | Generic motivational copy |
 | **GENJE** | Genge-rooted digital arts, research and creative expression. Founder interpretation: GENJE = GREATNESS. | An assertion of linguistic consensus or a separate checkout |
 | **GENJENESS** | Expressive extension associated with GENJE and founder identity. | A technical standard |
-| **GENJE ZA WARENA** | Canonical expression connecting GENJE's creative practice with WARENA's technical practice. | GENJE WORKS; retired alternative, not a preferred name |
+| **GENJE ZA WARENA** | Preferred expression connecting GENJE's creative practice with WARENA's technical practice. | GENJE WORKS is retired and must not be used as the preferred name |
+| **ROOT** | Functional descriptor for grounded human practice, especially the NAKEBUSEN context. | A replacement for the canonical **GRACE · NAKEBUSEN** identity |
+| **CAPABILITY** | Functional descriptor for enabling technical capability, especially WARENA engineering. | A replacement for the canonical **GRIT · WARENA** identity |
+| **INTEGRATION** | Functional descriptor for IKAI's research relationship between human practice and technical capability. | A fourth FELOH practice or a commercial venture |
+| **EXPRESSION** | Functional descriptor for GENJE's creative work across sound, movement and experience. | A replacement for the canonical **GLORY · GENJE** identity |
 | **IKAI** | Reflective-computing research identity. Treat the name's linguistic interpretation with the stated evidence and uncertainty. | A launched product or autonomous biometric authority |
 | **Black-Afrika** | Exact repository and research identity. | An alternative repo slug for FELOH Corpus |
 | **FELOH Corpus** | Shared research, governance, evidence, terminology and cross-project knowledge system housed in Black-Afrika. | A separate ninth repository |
@@ -250,7 +299,7 @@ Use the following current service names and prices exactly:
 
 | Prefer | Avoid / qualify |
 |---|---|
-| **GENJE ZA WARENA** | GENJE WORKS is a retired alternative, not the preferred expression |
+| **GENJE ZA WARENA** | Preferred expression; GENJE WORKS is retired |
 | **WARENA** / **Warena** | Warna is a misspelling and must not be used |
 | **Black-Afrika** repository / **FELOH Corpus** project | `feloh-corpus` or `FELOH-Corpus` repo slug |
 | **ONLY NAKEBUSEN TRANSACTS** | Implying WARENA, GENJE, IKAI or Gallery has its own checkout |
@@ -304,8 +353,3 @@ Any change to a canonical name, repository slug, role boundary, acronym expansio
 **ROOTED · SOVEREIGN · OPEN**  
 **GRACE · GRIT · GLORY**  
 **ONLY NAKEBUSEN TRANSACTS.**
-
-## Founder identity authority
-
-> **Identity supersession — 29 December 2026:** Use **F3L0H** as the single public founder identity. **@donfelohke** is the account handle; **#HisGenjeness** is the expressive signature. Older founder names and lockups below are historical only and must not be reused in current public copy. See the [FELOH Identity Consolidation standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-IDENTITY-CONSOLIDATION-2026-12-29.md).
-
