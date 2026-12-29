@@ -113,7 +113,7 @@ class SiteTests(unittest.TestCase):
 
 
     def test_eye_candy_copy_system(self):
-        for phrase in ("Specialist loc care in Eldoret", "Retouch & Styling", "Three distinct services.",
+        for phrase in ("Three loc-care services in Eldoret.", "Retouch & Styling", "Beautiful Roots.",
                        "Work you can inspect.", "Source first. Status visible.",
                        "Sound. Movement. Live code.", "Support the work. Keep transactions distinct.",
                        "BEAUTY × TECH × CREATIVE"):
@@ -224,7 +224,7 @@ class SiteTests(unittest.TestCase):
             if filename != "index.html":
                 self.assertNotIn('property="og:locale:alternate"', page, filename)
         practices = (ROOT / "practices.html").read_text(encoding="utf-8")
-        self.assertIn("Three practices across care, engineering and creative expression", practices)
+        self.assertIn("The triad expresses three central practices.", practices)
         self.assertNotIn("Four distinct practices", practices)
 
     def test_all_pages_preserve_canonical_ecosystem_and_image_free_boundary(self):
