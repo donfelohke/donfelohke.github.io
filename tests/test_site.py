@@ -76,7 +76,7 @@ class SiteTests(unittest.TestCase):
         self.assertIn("King's Square Apartments", visit)
         self.assertIn("BECALYNE Hardware", visit)
         self.assertIn("Rift Valley Feed and Care", visit)
-        self.assertIn("home visit", visit.lower())
+        self.assertIn("home-visit request", visit.lower())
         self.assertIn("materials included", services)
         self.assertIn("NAKEBUSEN does not offer braiding", services)
         self.assertNotIn("Braiding is available by private enquiry only", services)
