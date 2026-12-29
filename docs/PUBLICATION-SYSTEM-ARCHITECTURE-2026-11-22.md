@@ -66,7 +66,7 @@ Gallery remains approval-controlled. No unapproved images, recordings or third-p
 
 ## 5. Repository and publication scope
 
-The public site remains the audience view. Canon, evidence and deeper research remain in the existing repositories: NAKEBUSEN, WARENA, Genje, Ikai and feloh-corpus. The homepage presents NAKEBUSEN, WARENA and GENJE; IKAI remains a separate research repository and is intentionally not presented as a public homepage destination. The site links to public source repositories contextually rather than duplicating their full contents. No new repository is introduced.
+The public site remains the audience view. Canon, evidence and deeper research remain in the existing repositories: NAKEBUSEN, WARENA, Genje, Ikai and Black-Afrika. The homepage presents NAKEBUSEN, WARENA and GENJE; IKAI remains a separate research repository and is intentionally not presented as a public homepage destination. The site links to public source repositories contextually rather than duplicating their full contents. No new repository is introduced.
 
 The former `/nakebusen/`, `/technical/` and `/creative/` page files are removed in this migration; their substantive approved content is consolidated at the root page. Historical links should be updated to the root page.
 
