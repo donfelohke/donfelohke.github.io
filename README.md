@@ -87,7 +87,7 @@ The NAKEBUSEN service catalogue in the enterprise repository is the controlling 
 - Static HTML, CSS and Markdown; no framework or application runtime.
 - No decorative graphics, photos, illustrations or embedded media unless separately approved.
 - Expressive typography, colour, editorial composition, CSS layout and functional glassmorphism.
-- English-led copy today; a complete Kiswahili edition requires accurate translation and human review. Do not present incidental Sheng or brand language as a substitute for translation.
+- Bilingual English/Kiswahili presentation with a minimal language toggle. Translation completeness and native-speaker review remain release checks; do not present incidental Sheng or brand language as a substitute for translation.
 - Mobile-first, responsive, keyboard-operable, reduced-motion aware and tested against WCAG 2.2 requirements.
 - No analytics, tracking, profiling, remote fonts, CDN dependency or unnecessary JavaScript.
 - No fake forms, fake dashboards, placeholder controls or unimplemented search.
