@@ -1,7 +1,7 @@
 # BLACK HINTERLAND — Public Research Publication Boundary
 
 **Website repository note · 22 November 2026 · Status: DOCUMENTATION / RESEARCH POINTER**  
-**Canonical research source:** [FELOH Corpus master dossier](https://github.com/donfelohke/feloh-corpus/blob/main/docs/BLACK-HINTERLAND-BEFORE-AFRICA-MASTER-DOSSIER-2026-11-22.md)
+**Canonical research source:** [FELOH Corpus master dossier](https://github.com/donfelohke/Black-Afrika/blob/main/docs/BLACK-HINTERLAND-BEFORE-AFRICA-MASTER-DOSSIER-2026-11-22.md)
 
 ## Purpose
 
