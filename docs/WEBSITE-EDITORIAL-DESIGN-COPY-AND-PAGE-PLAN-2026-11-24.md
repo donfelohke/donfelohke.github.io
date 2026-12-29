@@ -15,7 +15,7 @@
 
 The current site already has the right structural foundation: a NAKEBUSEN-led hero, LOCS, DIGITAL / WARENA, ABOUT, IKAI, GENJE, FELOH CORPUS and CONNECT. A second top-level page would add navigation and maintenance cost without solving a demonstrated user problem.
 
-Use the existing About section as the human and philosophical centre. Link from it to the [F3L0H Sovereign Master Corpus](https://github.com/donfelohke/feloh-corpus/blob/main/docs/F3L0H-SOVEREIGN-MASTER-CORPUS-2026-11-20.md). Keep the home page focused on discovery, clear service information and credible introductions to the research and creative domains.
+Use the existing About section as the human and philosophical centre. Link from it to the [F3L0H Sovereign Master Corpus](https://github.com/donfelohke/Black-Afrika/blob/main/docs/F3L0H-SOVEREIGN-MASTER-CORPUS-2026-11-20.md). Keep the home page focused on discovery, clear service information and credible introductions to the research and creative domains.
 
 ### Proposed reading order
 
@@ -168,5 +168,5 @@ Use the same accurate title and description for Open Graph and Twitter metadata.
 - [Publication register](PUBLICATION-REGISTER.md)
 - [Navigation contract](NAV-STRUCTURE.md)
 - [Editorial website improvement specification](EDITORIAL-WEBSITE-IMPROVEMENT-2026-11-24.md)
-- [F3L0H Sovereign Master Corpus](https://github.com/donfelohke/feloh-corpus/blob/main/docs/F3L0H-SOVEREIGN-MASTER-CORPUS-2026-11-20.md)
+- [F3L0H Sovereign Master Corpus](https://github.com/donfelohke/Black-Afrika/blob/main/docs/F3L0H-SOVEREIGN-MASTER-CORPUS-2026-11-20.md)
 - [NAKEBUSEN campaign copy playbook](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/COPY-APPLICATION-2026-11-24.md)
