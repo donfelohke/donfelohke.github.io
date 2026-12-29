@@ -1,98 +1,83 @@
-# GitHub Repository Bootstrap Runbook
+# GitHub Portfolio Operations Runbook
 
-> **SUPERSEDED FOR CURRENT REPOSITORY SETUP · 29 DECEMBER 2026:** This runbook is retained as historical bootstrap guidance. All eight canonical repositories now exist; do not follow old repository-creation or “not yet created” instructions. Use the [canonical repository identity policy](https://github.com/donfelohke/Black-Afrika/blob/main/docs/REPOSITORY-IDENTITY-AND-CANONICAL-REFERENCE-POLICY-2026-12-29.md) and current repository settings review for present-day operations.
+**Status:** Current operations runbook · 29 December 2026  
+**Canonical inventory:** [Repository identity and canonical reference policy](https://github.com/donfelohke/Black-Afrika/blob/main/docs/REPOSITORY-IDENTITY-AND-CANONICAL-REFERENCE-POLICY-2026-12-29.md)
 
-This runbook turns the repository plan into an auditable sequence. It distinguishes work performed by the connected GitHub integration from settings that require the account owner to act in GitHub.
+> The former repository-bootstrap procedure is retired. All eight canonical first-party repositories already exist. Do not follow historical create-repository instructions or create replacement repositories.
 
-## Operating rules
+## 1. Canonical operating model
 
-1. Never record a repository, fork, permission, protection rule, workflow, or deployment as complete without checking the resulting GitHub state.
-2. Use one repository per independently maintained product or corpus; keep integrations and reproducible configuration in first-party repositories rather than forking upstream projects without a concrete patch.
-3. Use least privilege. Do not grant blanket write access to third-party apps or every repository unless the specific workflow requires it and the owner deliberately approves it.
-4. Never commit tokens, private customer information, private client photos, payment records, or production secrets.
-5. Keep public portfolio and enquiry pages informational. This repository does not collect bookings or payments; booking requests require direct confirmation.
-6. Keep IKAI non-diagnostic and non-surveillant: no face identification, covert monitoring, scoring, or hidden profiling.
-7. Preserve upstream licences and notices. Choose a licence for first-party work only after confirming ownership and compatibility.
+The portfolio consists only of these eight first-party repositories:
 
-## Phase A — Existing portfolio repository
+- [donfelohke](https://github.com/donfelohke/donfelohke) — F3L0H profile and authorship.
+- [donfelohke.github.io](https://github.com/donfelohke/donfelohke.github.io) — FELOH public platform.
+- [Black-Afrika](https://github.com/donfelohke/Black-Afrika) — FELOH Corpus and governance.
+- [NAKEBUSEN-The-Black-Pearl](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) — NAKEBUSEN commercial authority.
+- [WARENA-Digital](https://github.com/donfelohke/WARENA-Digital) — WARENA engineering.
+- [GENJE-Digital-Natives](https://github.com/donfelohke/GENJE-Digital-Natives) — GENJE creative practice.
+- [IKAI-Reflective-Computing](https://github.com/donfelohke/IKAI-Reflective-Computing) — IKAI research.
+- [Gallery](https://github.com/donfelohke/Gallery) — provenance and publication governance.
 
-Repository: [donfelohke/donfelohke.github.io](https://github.com/donfelohke/donfelohke.github.io)
+Project names are valid display identities, not alternate GitHub repository slugs. Use the exact canonical slug in every current link, badge, workflow, script, metadata record and integration. Historical identifiers may appear only in clearly labelled historical/provenance notes.
 
-- [x] Operations/recovery baseline merged (PR #3).
-- [x] Issue-template routing merged (PR #8).
-- [x] Static HTML workflow passed for commit `35c22b53a68ede4e351008a3fb496366a3ebf809`.
-- [x] GitHub Pages workflow completed successfully for that commit: [run #40061128061](https://github.com/donfelohke/donfelohke.github.io/actions/runs/40061128061).
-- [ ] Independently open the published site and confirm the expected content and mobile layout.
-- [ ] In Settings → Pages, confirm the selected source and published custom/default URL.
-- [ ] Configure branch protection/rulesets in repository settings and verify required checks. The connected integration cannot currently confirm or configure all protection settings.
-- [ ] Confirm repository licence, description, topics, and public/private status in Settings; do not infer them from files alone.
+## 2. Authority boundaries
 
-## Phase B — Create first-party repositories
+- NAKEBUSEN owns service names, published prices, customer safeguards and commercial transactions.
+- WARENA owns engineering and infrastructure records.
+- GENJE owns creative-practice and authorship records.
+- IKAI owns research records and maturity statements.
+- FELOH Corpus owns shared identity, terminology, governance, evidence standards and cross-project policy.
+- Gallery owns asset rights, consent, provenance and publication approval.
+- The profile introduces the author and routes to specialist sources.
+- The website controls public presentation and links, not specialist facts.
 
-Use [GitHub New repository](https://github.com/new) for each repository below. Check whether it already exists before creating it. Do not initialize with a README if you intend to push an existing prepared tree; otherwise a README is fine.
+**ONLY NAKEBUSEN TRANSACTS.** WARENA capability, GENJE correspondence and research participation do not imply a second storefront or payment route.
 
-| Repository | Visibility starting point | Purpose |
-|---|---|---|
-| `Black-Afrika` | Public only for approved canonical/public documents; otherwise private until reviewed | FELOH canon, glossary, document versions, governance, contributor onboarding and succession |
-| `WARENA-Digital` | Public for reproducible, non-sensitive code/config; secrets and host-specific data excluded | GNU/Linux/RDE integration, hardware profiles, networking, backup/recovery and reproducible deployment |
-| `IKAI-Reflective-Computing` | Private during early research; publish only reviewed prototypes and safety documentation | Reflexive Compute research, privacy model, non-diagnostic interactions and evaluation |
-| `GENJE-Digital-Natives` | Public for publishable performance code/compositions; review rights in recordings and samples | AfroTech, Genge, live coding, movement/choreohacking, workshops and reproducible show setups |
-| `NAKEBUSEN-The-Black-Pearl` | Private for internal operations; publish only approved assets and public service information | Locs business, approved public service catalogue, booking procedure and brand assets |
+## 3. Safe change procedure
 
-Visibility is a deliberate owner decision, not a permanent rule. Do not put private customer data or credentials in any repository, even if private.
+1. Identify the authoritative repository before editing a claim.
+2. Fetch the current default-branch file and current blob SHA.
+3. Make the smallest coherent change; preserve dated history and evidence.
+4. Update dependent copies only as summaries, with links to the authority.
+5. Check all changed internal and cross-repository links.
+6. Run the repository's actual tests and workflows.
+7. Review the resulting commit and workflow state.
+8. For website releases, verify the published Pages URL and rendered experience separately.
+9. Record unresolved human checks; do not claim they passed.
 
-For each repository:
-1. Create it under the intended owner and confirm the exact name.
-2. Set a clear one-sentence description and intended visibility.
-3. Select a licence only after ownership and dependency compatibility are reviewed.
-4. Add a README, governance/maintainer handover note, contributing guide, code of conduct, security policy, and pull-request/issue templates as appropriate.
-5. Add only the workflows needed for the actual languages/build system. Use minimum `GITHUB_TOKEN` permissions and pin third-party actions to reviewed versions/SHAs where practical.
-6. Enable Dependabot for the ecosystems actually present.
-7. Configure default branch and branch rules; require relevant CI checks before merging where supported.
-8. Run CI, verify the result, and record the exact commit and run URL.
-9. For Pages, verify Settings → Pages and open the published URL; a workflow file alone is not proof of a live site.
-10. Record the result in the inventory below.
+Never write multiple changes to the same file concurrently. Never bypass branch protection or force-push as a routine reconciliation method.
 
-## Phase C — Upstream projects and forks
+## 4. Security, privacy and permissions
 
-Do not fork everything listed in research notes. Before a fork:
-1. Open the project's canonical upstream, not an abandoned mirror.
-2. Verify default branch, recent activity, licence, contribution policy, and security/update channel.
-3. State the concrete downstream patch or maintenance reason.
-4. Create the fork through the upstream repository's **Fork** action.
-5. Clone the fork, add the canonical upstream as remote `upstream`, and document a sync procedure.
-6. Keep upstream copyright/licence notices; clearly mark local changes.
-7. Add tests for the patch and upstream a generally useful fix when appropriate.
-8. Record the fork URL, upstream URL, branch, licence, patch purpose, sync date and owner.
+- Use least privilege and repository-scoped GitHub App access.
+- Keep credentials, customer records, private client images, payment records and production secrets out of Git.
+- Preserve upstream copyright and licence notices.
+- Do not add analytics, remote fonts/CDNs, tracking, forms or customer databases without a documented purpose, data-flow and retention review and explicit owner approval.
+- IKAI remains non-diagnostic and non-surveillant: no face identification, covert monitoring, person scoring or hidden profiling.
 
-Research notes: the GitHub Guix mirror is obsolete in favour of the project's current official host; RDE's GitHub copy points to a SourceHut upstream; TidalCycles directs development to Codeberg. Verify those canonical locations before any fork. SuperCollider, Hydra and restic should be forked only if a specific maintained code change is required. Configurations, compositions and deployment recipes usually belong in `WARENA-Digital` or `GENJE-Digital-Natives`, not in upstream forks.
+## 5. Metadata and repository settings review
 
-## Phase D — Permission and security verification
+Repository descriptions, topics, visibility, licence settings, default branch, Actions permissions, branch rules and Pages configuration must be inspected in GitHub settings/API. A README, metadata proposal or successful workflow does not prove those settings are configured. Record each observed value and date. Do not report a setting as changed unless the write operation and resulting state are confirmed.
 
-- Review GitHub **Settings → Applications → Installed GitHub Apps** and verify the app identity, owner, selected repositories, and exact permission scopes.
-- For repository setup, prefer selecting only the repositories being worked on rather than granting all-repository access.
-- Approve write permissions only for the exact actions needed. Installation presence is not proof that every endpoint or repository is writable.
-- Test a low-risk branch write, fetch it back, then remove the test file in a separate commit. Never test by writing directly to `main`.
-- Confirm branch rules through repository Settings or an authorized API. An empty ruleset list does not prove that classic branch protection is configured, and a permission error is not proof that protection is absent.
-- Use a secret-scanning alert and rotate any credential that has been committed. Never paste secrets into issues or chat.
-- Review Actions permissions and ensure deployment workflows do not run untrusted pull-request code with write-capable tokens.
+## 6. Website release gates
 
-## Execution inventory
+- Static HTML/CSS validation and regression tests pass.
+- All seven page routes, local assets, sitemap and canonical metadata are included in the Pages artifact.
+- Internal anchors and external repository destinations resolve.
+- Pages deployment workflow succeeds for the exact main commit.
+- The published URL serves that commit's content.
+- Mobile, desktop, keyboard, reduced-motion, language and accessibility checks are completed and recorded.
+- No unsupported claims, stale prices, stale repository URLs or unauthorised media appear.
 
-Update this table only with observed results. “Not verified” means exactly that.
+A successful CI run is not a substitute for live-site, browser or human accessibility review.
 
-| Item | State | Evidence / next action |
-|---|---|---|
-| `donfelohke.github.io` operations baseline | Merged | PR #3 |
-| Issue-template routing | Merged | PR #8 |
-| Static HTML check on latest known commit | Passed | [workflow run](https://github.com/donfelohke/donfelohke.github.io/actions/runs/40061128037) |
-| Pages deployment on latest known commit | Passed | [workflow run](https://github.com/donfelohke/donfelohke.github.io/actions/runs/40061128061) |
-| Live site content and mobile review | Not verified | Open the published site in a browser |
-| Branch protection / required checks | Not verified | Owner/admin review in Settings |
-| `Black-Afrika`, `WARENA-Digital`, `IKAI-Reflective-Computing`, `GENJE-Digital-Natives`, `NAKEBUSEN-The-Black-Pearl` | Existing canonical repositories | No repository creation; review current settings and protections |
-| Upstream forks | Not created by this workflow | Fork only after Phase C review |
-| App permissions across all repositories | Not verified | Review installed-app settings and test scoped access |
+## 7. Current execution checkpoint
 
-## Evidence standard
+- Eight canonical repositories: observed to exist.
+- Eight README identity declarations: reconciled and merged.
+- Shared canonical repository identity policy and metadata standard: published in Black-Afrika.
+- Website repository plan: replaced with the current eight-repository inventory.
+- This runbook: replaced with current operations guidance.
+- Remaining: exhaustive code/documentation/workflow/link sweep across all eight repositories; confirm CI/link-integrity and Pages states; inspect settings; complete browser/device verification.
 
-For every completed item keep: date, repository, branch, commit SHA, pull request (if applicable), check/run URL, and a short verification note. Do not store secrets or sensitive client data in this record.
+Update this checkpoint only with observed evidence, including repository, branch, commit, workflow run and verification result.
