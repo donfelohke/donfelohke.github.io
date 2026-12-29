@@ -1,8 +1,8 @@
 # FELOH — Site Architecture
 
-**Version:** 3.0 · 19 December 2026  
-**Status:** Implemented on review branch; automated regression/static validation passed; manual accessibility and device QA remain release gates  
-**Runtime:** Static HTML + CSS; no JavaScript runtime.
+**Version:** 4.0 · 29 December 2026  
+**Status:** Seven HTML routes implemented on `main`; static validation is passing; real-browser, accessibility and deployment acceptance remain release gates.  
+**Runtime:** Static HTML/CSS with minimal progressive JavaScript for the homepage EN/SW toggle.
 
 ## Purpose
 
@@ -28,7 +28,7 @@ The public website is the primary public front door for the FELOH ecosystem. It 
 3. Founder and worldview: ROOTED · SOVEREIGN · OPEN.
 4. Three practices with distinct roles and authoritative destinations.
 5. Ideas, perspectives, research and projects as a connected editorial model.
-6. Ten-repository directory grouped by public platform, practices, shared governance and supporting WARENA engineering.
+6. Eight-repository directory grouped by public platform, practices and supporting ecosystem.
 7. FELOH Corpus, IKAI and Gallery supporting ecosystem.
 8. Audience/contextual participation routes.
 9. NAKEBUSEN commercial module: service catalogue, customer journey, FAQ, service-payment boundary, Eldoret location and contact.
@@ -57,15 +57,15 @@ The public website is the primary public front door for the FELOH ecosystem. It 
 
 ## Editorial and copy system
 
-The active public copy follows **BEAUTY × TECH × CREATIVE — SHOW, DON'T TELL.** NAKEBUSEN uses tactile, service-specific language; WARENA uses concrete engineering vocabulary and documented capability; GENJE uses rhythmic, culturally grounded creative language. Project cards link to evidence and label maturity honestly. Eye-candy is typographic and compositional, not a substitute for facts. See [FELOH Eye-Candy Copy & Editorial System](FELOH-EYE-CANDY-COPY-DOCTRINE-2026-12-23.md).
+The active public copy follows **BEAUTY × TECH × CREATIVE — SHOW, DON'T TELL.** Apply the current [FELOH SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md): Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy and Creative Copy, with Copy Research / Researchcopy as the cross-cutting evidence discipline. NAKEBUSEN uses tactile, service-specific language; WARENA uses concrete engineering vocabulary and documented capability; GENJE uses rhythmic, culturally grounded creative language. Project cards link to evidence and label maturity honestly. Eye-candy is typographic and compositional, not a substitute for facts.
 
 ## Runtime and privacy boundaries
 
-- Static HTML/CSS; no framework, analytics, tracking, remote fonts, CDN, external scripts or unnecessary JavaScript.
+- Static HTML/CSS with minimal progressive JavaScript only for approved progressive enhancements; no framework, analytics, tracking, remote fonts, CDN or unnecessary scripts.
 - No decorative graphics, photos, illustrations or embedded media on the public page.
 - No forms, databases, booking engine, calendar, checkout, STK push, payment API or automated payment confirmation.
 - No visitor accounts, tracking, profiling or unnecessary data collection.
-- English-led copy; no language switch. Natural Kiswahili may be used contextually.
+- English/Kiswahili is an approved requirement. The homepage has the EN/SW toggle and translated strings; six subpages remain English-only. Complete translation and native-speaker review before claiming full-site bilingual parity.
 - No portfolio imagery until authentic assets have separate explicit publication consent.
 - No invented opening hours, entrance instructions, availability, credentials, testimonials or outcomes.
 
