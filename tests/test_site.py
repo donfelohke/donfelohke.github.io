@@ -97,8 +97,9 @@ class SiteTests(unittest.TestCase):
         self.assertNotIn("F743+R35", HTML)
         self.assertIn("Explore selected work", HTML)
         self.assertIn('id="feloh-orientation"', HTML)
-        self.assertLess(HTML.index('id="feloh-orientation"'), HTML.index('id="nakebusen"'))
-        for phrase in ("One authorship. Five specialist domains.", "Research and knowledge preservation", "Engineering and technology", "Creative expression", "Research and experimentation", "Commercial and cultural expression", "Understand FELOH", "Explore the practices", "View selected work"):
+        self.assertGreater(HTML.index('id="feloh-orientation"'), HTML.index('id="nakebusen"'))
+        self.assertLess(HTML.index('id="feloh-orientation"'), HTML.index('id="visit"'))
+        for phrase in ("One authorship. Five domains.", "Black-Afrika", "WARENA-Digital", "GENJE-Digital-Natives", "IKAI-Reflective-Computing", "NAKEBUSEN", "Research &amp; knowledge preservation", "Engineering &amp; technology", "Creative expression", "Research &amp; experimentation", "Commercial &amp; cultural expression", "Explore the practices", "Inspect selected work"):
             self.assertIn(phrase, HTML)
         self.assertIn("not loc-care client examples", HTML)
         self.assertIn("No device qualification or deployment is claimed", HTML)
