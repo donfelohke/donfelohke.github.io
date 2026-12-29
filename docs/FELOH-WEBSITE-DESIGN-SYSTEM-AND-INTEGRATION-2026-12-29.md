@@ -83,3 +83,12 @@ The six subpages now use the same identity header, primary navigation, five-acti
 The homepage alone currently carries the EN/SW toggle and translated strings. Do not present the six English-only subpages as bilingual or add a non-functional language switch. Complete route-by-route Kiswahili translation and human language review as a separate release workstream.
 
 No rendered browser acceptance is claimed by this source update. The shared header, dock, route links, responsive fit, safe-area clearance, anchor positioning, keyboard focus and contrast still require browser verification on all seven routes.
+
+
+## Ecosystem copy and design alignment addendum · 29 December 2026
+
+The cross-repository editorial and technical authority is the [FELOH Ecosystem Copy, Design & Technical Alignment](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-ECOSYSTEM-COPY-DESIGN-AND-TECHNICAL-ALIGNMENT-2026-12-29.md). This site-specific document remains authoritative for website implementation and validation; the Corpus standard governs shared identity, practice boundaries and copy production.
+
+The seven routes have distinct jobs: Home (NAKEBUSEN enquiry and portfolio preview), About (founder and shared identity), NAKEBUSEN (services/prices/safeguards), Practices (domain boundaries), Work (source-linked portfolio), Research (programme and evidence navigation), Visit (Eldoret contact and arrival). Do not turn the homepage into an ecosystem-only landing page or let the customer path be obscured by founder narrative.
+
+**Current implementation facts:** the EN/SW switch is implemented on the homepage only; six subpages remain English-only. The site remains text-first and image-free. Header and dock requirements are design targets, not evidence of complete subpage parity. CSS consolidation and rendered browser QA remain outstanding. Do not claim WCAG conformance or a fully bilingual seven-page release without evidence.
