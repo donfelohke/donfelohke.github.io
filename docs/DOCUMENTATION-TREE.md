@@ -1,6 +1,6 @@
 # Documentation Tree
 
-The canonical FELOH identity, terminology, governance, cultural evidence and cross-project navigation live in the [FELOH Corpus](https://github.com/donfelohke/feloh-corpus).
+The canonical FELOH identity, terminology, governance, cultural evidence and cross-project navigation live in the [FELOH Corpus](https://github.com/donfelohke/Black-Afrika).
 
 This website repository owns the public presentation layer and its release evidence.
 
