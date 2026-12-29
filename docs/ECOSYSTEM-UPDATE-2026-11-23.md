@@ -1,5 +1,8 @@
 > **Current correction — 27 December 2026:** This dated document is retained for provenance, not current publication authority. NAKEBUSEN does not offer braiding. Independent-work correspondence is non-financial; the former Support Us payment route is withdrawn. **ONLY NAKEBUSEN TRANSACTS commercially.**
 
+> **Supersession notice — 29 December 2026:** This dated document is retained as historical research/decision provenance, not current founder-identity authority. Use **F3L0H** as the single public founder identity; **@donfelohke** is the account handle and **#HisGenjeness** the expressive signature. Retired aliases and former lockups must not be reused in current copy. See the [FELOH Identity Consolidation standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-IDENTITY-CONSOLIDATION-2026-12-29.md).
+
+
 # Ecosystem update — 23 November 2026
 
 **Status:** Portfolio-wide repository inventory and publication-fact reconciliation  
