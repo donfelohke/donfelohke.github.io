@@ -6,7 +6,7 @@
 
 This repository contains the source for the public, editorial and ecosystem platform. It introduces the person and worldview behind FELOH, presents the distinct practices, connects ideas with research and projects, and provides context-sensitive routes for clients, collaborators, contributors, researchers and partners.
 
-The site is a static, text-first public experience. It is not a GitHub mirror, generic corporate brochure, marketplace, CRM, booking engine or universal checkout. The homepage serves two journeys: a direct NAKEBUSEN loc-care path and a deeper FELOH discovery path.
+The site is a static, text-first, seven-page public experience. It is not a GitHub mirror, generic corporate brochure, marketplace, CRM, booking engine or universal checkout. The seven-page platform serves two journeys: a direct NAKEBUSEN loc-care path and a deeper FELOH discovery path.
 
 ## Identity and public hierarchy
 
@@ -29,20 +29,20 @@ Digital capability across FELOH is powered by WARENA: it strengthens NAKEBUSEN e
 
 ## Current release state
 
-The homepage and its documentation are maintained on `main` through reviewed pull requests. The current source includes the FELOH editorial architecture, NAKEBUSEN service journey, visible M-PESA merchant/Till details, payment safeguards, compact tap-to-reveal FAQ and a non-financial independent-work collaboration section. The superseded payment route is retained only as a redacted historical record in [Independent Works — Superseded Payment Route](docs/INDEPENDENT-WORKS-PAYMENTS-AND-SUPPORT-2026-12-21.md).
+The homepage and its documentation are maintained on `main` through reviewed pull requests. The current source includes seven HTML routes, a shared identity/navigation system, the NAKEBUSEN service journey, visible M-PESA merchant/Till details, payment safeguards, research and project routes, and non-financial independent-work collaboration. The superseded payment route is retained only as a redacted historical record in [Independent Works — Superseded Payment Route](docs/INDEPENDENT-WORKS-PAYMENTS-AND-SUPPORT-2026-12-21.md).
 
 **Deployment status must be checked against the latest successful GitHub Pages run and a fresh public-site fetch.** A source merge alone is not proof that the live URL has updated.
 
 ## Editorial model
 
-The homepage serves two parallel journeys:
+The seven-page platform serves two parallel journeys:
 
 - **Customer journey:** discover → enquire → agree scope and price → direct human appointment confirmation.
 - **Discovery journey:** FELOH and worldview → distinct practices → ideas and selected research records → repository directory → ecosystem → participation.
 
 The NAKEBUSEN customer route remains immediately discoverable. The editorial path must not become a barrier to loc-care conversion.
 
-Editorial standard: **BEAUTY × TECH × CREATIVE — SHOW, DON'T TELL.** Copy is composed as part of the interface: concise, sensory where truthful, technically precise and evidence-led. The shared [FELOH Communication & Design Doctrine](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/COMMUNICATION-AND-DESIGN-DOCTRINE.md) governs cross-practice principles; this repository's [website application](docs/COMMUNICATION-DOCTRINE-APPLICATION-2026-12-27.md) and page blueprint govern local execution. The [29 December production system](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md) supersedes earlier dated editorial playbooks as the current working standard; older records are retained for provenance. The owner-approved working standard is the [FELOH SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md). Historical playbooks remain source lineage, not competing authorities.
+Editorial standard: **BEAUTY × TECH × CREATIVE — SHOW, DON'T TELL.** The six production disciplines are Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy and Creative Copy; Copy Research / Researchcopy is the cross-cutting evidence discipline. Copy is composed as part of the interface: concise, sensory where truthful, technically precise and evidence-led. The shared [FELOH Communication & Design Doctrine](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/COMMUNICATION-AND-DESIGN-DOCTRINE.md) governs cross-practice principles; this repository's [website application](docs/COMMUNICATION-DOCTRINE-APPLICATION-2026-12-27.md) and page blueprint govern local execution. The [29 December production system](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md) supersedes earlier dated editorial playbooks as the current working standard; older records are retained for provenance. The owner-approved working standard is the [FELOH SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md). Historical playbooks remain source lineage, not competing authorities.
 
 Distinguish personal opinion, research findings, established practice positions, proposals, implementation evidence and unknowns. Do not present research as a released product or a repository as proof of deployment. Specialist repositories remain authoritative for their own work.
 
