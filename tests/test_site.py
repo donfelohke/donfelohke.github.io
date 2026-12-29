@@ -112,7 +112,7 @@ class SiteTests(unittest.TestCase):
 
 
     def test_eye_candy_copy_system(self):
-        for phrase in ("Retouch. Retie. Install.", "Three distinct services.",
+        for phrase in ("Specialist loc care in Eldoret", "Retouch & Styling", "Three distinct services.",
                        "Work. Evidence. Records.", "Systems with purpose.",
                        "Sound. Movement. Live code.", "Open the source.",
                        "Explore or discuss the work.",
