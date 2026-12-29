@@ -229,29 +229,21 @@ class SiteTests(unittest.TestCase):
 
     def test_all_pages_preserve_canonical_ecosystem_and_image_free_boundary(self):
         canonical_repositories = {
-            "donfelohke",
-            "donfelohke.github.io",
-            "Black-Afrika",
-            "NAKEBUSEN-The-Black-Pearl",
-            "WARENA-Digital",
-            "GENJE-Digital-Natives",
-            "IKAI-Reflective-Computing",
-            "Gallery",
+            "donfelohke", "donfelohke.github.io", "Black-Afrika",
+            "NAKEBUSEN-The-Black-Pearl", "WARENA-Digital",
+            "GENJE-Digital-Natives", "IKAI-Reflective-Computing", "Gallery",
         }
         pages = ("index.html", "about.html", "nakebusen.html", "practices.html",
                  "work.html", "research.html", "visit.html")
         for filename in pages:
             source = (ROOT / filename).read_text(encoding="utf-8")
-            self.assertNotRegex(source, r"<(?:img|svg|iframe)\\b", filename)
-            self.assertNotRegex(source, r"fonts\\.(?:googleapis|gstatic)|cdn\\.|googletagmanager|google-analytics|gtag\\(", filename)
-            destinations = re.findall(r"https://github\\.com/donfelohke/([^/?#\\\"' <>]+)", source)
+            self.assertNotRegex(source, r'<(?:img|svg|iframe)\b', filename)
+            self.assertNotRegex(source, r'fonts[.](?:googleapis|gstatic)|cdn[.]|googletagmanager|google-analytics|gtag[(]', filename)
+            destinations = re.findall(r'https://github[.]com/donfelohke/([A-Za-z0-9_.-]+)', source)
             for repository in destinations:
                 self.assertIn(repository, canonical_repositories, f"{filename}: non-canonical repository {repository}")
-            self.assertNotIn("https://github.com/donfelohke/feloh-corpus", source, filename)
-            self.assertNotIn("https://github.com/donfelohke/NAKEBUSEN", source, filename)
-            self.assertNotIn("https://github.com/donfelohke/WARENA", source, filename)
-            self.assertNotIn("https://github.com/donfelohke/Genje", source, filename)
-            self.assertNotIn("https://github.com/donfelohke/Ikai", source, filename)
+            for legacy in ("feloh-corpus", "NAKEBUSEN", "WARENA", "Genje", "Ikai"):
+                self.assertNotIn("https://github.com/donfelohke/" + legacy, source, filename)
 
 if __name__ == "__main__":
     unittest.main()
