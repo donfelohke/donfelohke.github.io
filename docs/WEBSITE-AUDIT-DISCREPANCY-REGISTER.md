@@ -52,7 +52,7 @@ This branch changes source and documentation only. It does not establish a verif
 2. [Public Facts Register](PUBLIC-FACTS-REGISTER.md) — public claims and evidence classes.
 3. [WEBCOPY](WEBCOPY.md) — approved page language.
 4. [Brand Canon](BRAND-CANON.md) and [Brand Manual](BRAND-MANUAL.md) — identity and design.
-5. [FELOH Corpus name evidence](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research-briefs/nakebusen-name-exploration-2026-11.md) — Turkana linguistic provenance.
+5. [FELOH Corpus name evidence](https://github.com/donfelohke/Black-Afrika/blob/main/docs/research-briefs/nakebusen-name-exploration-2026-11.md) — Turkana linguistic provenance.
 
 
 ## 2026-12-12 — Off-site service claim correction
