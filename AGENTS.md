@@ -37,7 +37,7 @@
 - Separate service consent, photography consent, publication consent, research consent and follow-up consent.
 
 ## Eye-candy copy and public presentation
-- Apply docs/FELOH-EYE-CANDY-COPY-DOCTRINE-2026-12-23.md and docs/FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md to every active public-facing page, README, metadata field, navigation label, CTA, project summary and documentation index.
+- Apply the current [FELOH SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md) to every active public-facing page, README, metadata field, navigation label, CTA, project summary and documentation index. The six production disciplines are Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy and Creative Copy. Copy Research / Researchcopy is the cross-cutting evidence discipline, not a seventh production channel. Dated 23 December playbooks remain historical lineage.
 - Governing idea: **BEAUTY × TECH × CREATIVE — SHOW, DON'T TELL.** Compose copy as part of the interface: concise, distinctive, concrete and evidence-led.
 - Keep GRACE / NAKEBUSEN tactile and service-specific; GRIT / WARENA technically precise and capability-led; GLORY / GENJE rhythmic, culturally grounded and creatively specific.
 - Replace unsupported adjectives with verifiable details. Never invent testimonials, metrics, credentials, performance, availability, releases, outcomes or cultural claims.
@@ -46,12 +46,12 @@
 - Preserve historical research and dated before-state records for provenance; do not silently rewrite archives. Mark superseded guidance clearly.
 
 ## Technical constraints
-- Prefer static HTML/CSS/Markdown. No framework, application runtime, analytics, trackers, remote fonts/CDNs or unnecessary JavaScript.
+- Prefer static HTML/CSS/Markdown with only minimal, progressive JavaScript where required for an approved interface control. No framework, application runtime, analytics, trackers, remote fonts/CDNs or unnecessary JavaScript.
 - No decorative graphics, photos, illustrations or embedded media on the public page.
 - No fake forms, fake dashboards, placeholder buttons or unimplemented controls.
 - Preserve the existing GPL-3.0 LICENSE file.
 - Keep semantic HTML, keyboard focus, readable contrast, responsive layout, reduced-motion support and reduced-transparency fallbacks.
-- English-led public copy; use Kiswahili naturally where it adds meaning. Do not add a language switch unless explicitly approved.
+- English/Kiswahili is an approved public-site requirement. The EN/SW toggle and reviewed strings currently exist on the homepage; six subpages remain English-only. Complete translation and native-speaker review before claiming portfolio-wide bilingual parity. Do not expose an inert language control.
 - Do not commit secrets, tokens, private keys, customer data or unapproved payment identifiers.
 - DonFeloh remains the human author and decision-maker; automation assists but does not own decisions.
 
