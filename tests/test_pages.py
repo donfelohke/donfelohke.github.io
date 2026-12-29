@@ -136,7 +136,7 @@ class PublicPageContracts(unittest.TestCase):
             with self.subTest(entry=index):
                 self.assertRegex(entry, r'<strong[^>]*data-sw="')
                 self.assertRegex(entry, r'<p[^>]*data-sw="')
-                for anchor in re.findall(r'<a\\b[^>]*>', entry):
+                for anchor in re.findall(r'<a\b[^>]*>', entry):
                     self.assertRegex(anchor, r'data-sw="')
 
     def test_custom_404_page_has_accessible_structure(self):
