@@ -1,6 +1,7 @@
 # NAKEBUSEN Ad Poster — Design and Publication Specification
 **Date:** 30 November 2026  
 **Status:** Design concept and implementation specification; not proof of a published campaign or live-site change  
+**Identity status:** This is a dated design exploration. The BADDIEFAHMR maker-emblem reference is a retired historical alias, not a current identity, approved logo or live brand direction. Use F3L0H for current founder attribution.
 **Authority:** Current [Public Facts Register](PUBLIC-FACTS-REGISTER.md), [Service Catalogue](SERVICE-CATALOG.md), [Website Copy](WEBCOPY.md), [Design Standards](WEB-DESIGN-STANDARDS.md) and NAKEBUSEN specialist service catalogue.
 
 ## Purpose and boundary
