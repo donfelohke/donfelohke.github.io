@@ -2,6 +2,7 @@
 """Regression checks for the customer-first static homepage."""
 from html.parser import HTMLParser
 from pathlib import Path
+import re
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -225,6 +226,32 @@ class SiteTests(unittest.TestCase):
         practices = (ROOT / "practices.html").read_text(encoding="utf-8")
         self.assertIn("Three practices across care, engineering and creative expression", practices)
         self.assertNotIn("Four distinct practices", practices)
+
+    def test_all_pages_preserve_canonical_ecosystem_and_image_free_boundary(self):
+        canonical_repositories = {
+            "donfelohke",
+            "donfelohke.github.io",
+            "Black-Afrika",
+            "NAKEBUSEN-The-Black-Pearl",
+            "WARENA-Digital",
+            "GENJE-Digital-Natives",
+            "IKAI-Reflective-Computing",
+            "Gallery",
+        }
+        pages = ("index.html", "about.html", "nakebusen.html", "practices.html",
+                 "work.html", "research.html", "visit.html")
+        for filename in pages:
+            source = (ROOT / filename).read_text(encoding="utf-8")
+            self.assertNotRegex(source, r"<(?:img|svg|iframe)\\b", filename)
+            self.assertNotRegex(source, r"fonts\\.(?:googleapis|gstatic)|cdn\\.|googletagmanager|google-analytics|gtag\\(", filename)
+            destinations = re.findall(r"https://github\\.com/donfelohke/([^/?#\\\"' <>]+)", source)
+            for repository in destinations:
+                self.assertIn(repository, canonical_repositories, f"{filename}: non-canonical repository {repository}")
+            self.assertNotIn("https://github.com/donfelohke/feloh-corpus", source, filename)
+            self.assertNotIn("https://github.com/donfelohke/NAKEBUSEN", source, filename)
+            self.assertNotIn("https://github.com/donfelohke/WARENA", source, filename)
+            self.assertNotIn("https://github.com/donfelohke/Genje", source, filename)
+            self.assertNotIn("https://github.com/donfelohke/Ikai", source, filename)
 
 if __name__ == "__main__":
     unittest.main()
