@@ -104,18 +104,22 @@ class PublicPageContracts(unittest.TestCase):
 
 
     def test_primary_navigation_is_consistent_across_routes(self):
-        nav_contracts = {}
+        expected_discovery = ["About", "Practices", "Research"]
+        expected_actions = ["Home", "Services", "Visit", "Work", "WhatsApp"]
         for route in sorted(ROUTES):
             source = (ROOT / route).read_text(encoding="utf-8")
-            match = re.search(r'<nav class="site-nav"[^>]*>([\s\S]*?)</nav>', source)
-            self.assertIsNotNone(match, route)
-            links = re.findall(r'<a\b[^>]*href="([^"]+)"[^>]*>([\s\S]*?)</a>', match.group(1))
-            nav_contracts[route] = [re.sub(r"<[^>]+>", "", label).replace("&amp;", "&").strip()
-                                    for _, label in links]
-        expected = ["Home", "About", "NAKEBUSEN", "Practices", "Work", "Research", "Visit & contact"]
-        for route, labels in nav_contracts.items():
+            nav = re.search(r'<nav class="site-nav"[^>]*>([\\s\\S]*?)</nav>', source)
+            dock = re.search(r'<nav class="action-dock"[^>]*>([\\s\\S]*?)</nav>', source)
+            self.assertIsNotNone(nav, route)
+            self.assertIsNotNone(dock, route)
+            nav_links = re.findall(r'<a\\b[^>]*href="([^"]+)"[^>]*>([\\s\\S]*?)</a>', nav.group(1))
+            nav_labels = [re.sub(r"<[^>]+>", "", label).replace("&amp;", "&").strip()
+                          for _, label in nav_links]
+            dock_labels = re.findall(r'<span(?:\\s+data-sw="[^"]+")?>(Home|Services|Visit|Work|WhatsApp)</span>', dock.group(1))
             with self.subTest(route=route):
-                self.assertEqual(labels, expected)
+                self.assertEqual(nav_labels, expected_discovery)
+                self.assertEqual(dock_labels, expected_actions)
+                self.assertEqual(source.count('aria-current="page"'), 1)
 
     def test_research_page_uses_the_shared_document_shell(self):
         source = (ROOT / "research.html").read_text(encoding="utf-8")
@@ -141,13 +145,15 @@ class PublicPageContracts(unittest.TestCase):
         self.assertIn("test -s _site/assets/css/research-atlas-2026-12-29.css", workflow)
         self.assertTrue((ROOT / "404.html").exists())
 
-    def test_primary_navigation_has_fixed_header_clearance_and_mobile_scroll(self):
+    def test_primary_navigation_has_fixed_header_clearance_and_mobile_grid(self):
         css = (ROOT / "assets/css/page-refinement-2026-12-29.css").read_text(encoding="utf-8")
         self.assertIn(".site-nav{margin-top:6.5rem}", css)
         self.assertIn("margin-top:5.5rem", css)
-        self.assertIn("flex-wrap:nowrap", css)
-        self.assertIn("overflow-x:auto", css)
-        self.assertIn("scroll-snap-type:x proximity", css)
+        self.assertIn("grid-template-columns:repeat(3,minmax(0,1fr))", css)
+        self.assertIn("min-height:44px", css)
+        self.assertIn("flex-wrap:wrap", css)
+        self.assertNotIn("overflow-x:auto", css)
+        self.assertNotIn("scroll-snap-type:x proximity", css)
         self.assertIn("scroll-padding-bottom:7rem", css)
 
     def test_sitemap_lists_all_public_routes_not_404(self):
