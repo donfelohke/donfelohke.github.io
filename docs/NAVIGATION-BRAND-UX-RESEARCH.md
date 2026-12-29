@@ -1,3 +1,5 @@
+> **HISTORICAL / SUPERSEDED — 29 DECEMBER 2026:** This research describes the earlier single-page LOCS / DIGITAL navigation model. Do not use its proposed service taxonomy, brand hierarchy, or menu as current. The active seven-page route map and current interface requirements are maintained in [FELOH Website Design System and Integration](FELOH-WEBSITE-DESIGN-SYSTEM-AND-INTEGRATION-2026-12-29.md) and the [canonical ecosystem copy/design standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-ECOSYSTEM-COPY-DESIGN-AND-TECHNICAL-ALIGNMENT-2026-12-29.md).
+
 # NAKEBUSEN Navigation and Brand UI/UX Research
 
 **Revision:** 2026-10-26  
