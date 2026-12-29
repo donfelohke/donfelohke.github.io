@@ -172,7 +172,7 @@ class SiteTests(unittest.TestCase):
         self.assertIn("Conversion hierarchy", blueprint_text)
         self.assertIn("Portfolio integrity", blueprint_text)
         self.assertIn("Independent work & collaboration", blueprint_text)
-        self.assertIn("NAKEBUSEN | Loc Care in Eldoret", HTML)
+        self.assertIn("FELOH · NAKEBUSEN | Loc Care &amp; Independent Work", HTML)
         self.assertIn("RESEARCH · SYNTHESIS IN PROGRESS", HTML)
         self.assertIn("RESEARCH · ARCHITECTURE STUDY", HTML)
         self.assertIn("PROPOSED · VALIDATION PROTOCOL", HTML)
