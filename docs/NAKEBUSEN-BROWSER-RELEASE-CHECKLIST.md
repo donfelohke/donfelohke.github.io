@@ -1,12 +1,16 @@
-# NAKEBUSEN — Browser and Release Verification
+# FELOH / NAKEBUSEN — Multi-page Browser and Release Verification
 
-This checklist remains the manual verification gate for the static one-page site.
+This checklist is the manual acceptance gate for the seven-page static website. It supersedes the historical one-page framing while preserving customer-journey checks.
 
 ## Source and automated validation
 - [ ] `python -m unittest discover -s tests -v` passes.
 - [ ] One public HTML document and one primary CSS stylesheet.
 - [ ] No JavaScript runtime, Node dependencies, trackers or remote fonts.
-- [ ] Sitemap and canonical metadata match the homepage.
+- [ ] Sitemap and canonical metadata match all seven published HTML routes.
+- [ ] All seven routes use a coherent shared header, navigation and footer.
+- [ ] EN/SW control is present only where the full page translation is implemented and reviewed; do not expose an inert toggle.
+- [ ] The floating action dock is consistent, accessible and does not obscure content on every intended route.
+- [ ] No inline SVG, image, CSS image, embedded media, graphic favicon or social image is present under the image-free website policy.
 
 ## Browser review
 Review the deployed candidate at 320, 360, 390, 430, 768, 1024, 1280 and 1440 CSS pixels.
@@ -30,3 +34,11 @@ Review the deployed candidate at 320, 360, 390, 430, 768, 1024, 1280 and 1440 CS
 Record commit SHA, test run, browser/version, device/viewport, procedure, expected and observed result, defects and retest. Record Pages artifact, separately authorized deployment and live URL inspection as distinct events.
 
 A passing test suite is not proof of visual accessibility or production deployment.
+
+
+## Known default-branch gaps · 29 December 2026
+
+- The homepage has the EN/SW toggle; the six subpages do not yet have equivalent bilingual content.
+- The homepage has the intended customer-first identity header; subpages retain a generic legacy header.
+- The homepage floating dock is not consistently implemented across all subpages.
+- Real-browser acceptance is still open. These are release blockers until tested and corrected or explicitly accepted as scoped limitations.
