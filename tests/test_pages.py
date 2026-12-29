@@ -103,6 +103,36 @@ class PublicPageContracts(unittest.TestCase):
         self.assertIn(".research-page .triad", css)
         self.assertIn(".research-page>.wrap{overflow-x:clip}", css)
 
+
+    def test_primary_navigation_is_consistent_across_routes(self):
+        nav_contracts = {}
+        for route in sorted(ROUTES):
+            source = (ROOT / route).read_text(encoding="utf-8")
+            match = re.search(r'<nav class="site-nav"[^>]*>([\\s\\S]*?)</nav>', source)
+            self.assertIsNotNone(match, route)
+            links = re.findall(r'<a\\b[^>]*href="([^"]+)"[^>]*>([\\s\\S]*?)</a>', match.group(1))
+            nav_contracts[route] = [re.sub(r"<[^>]+>", "", label).replace("&amp;", "&").strip()
+                                    for _, label in links]
+        expected = ["Home", "About", "NAKEBUSEN", "Practices", "Work", "Research", "Visit & contact"]
+        for route, labels in nav_contracts.items():
+            with self.subTest(route=route):
+                self.assertEqual(labels, expected)
+
+    def test_research_page_uses_the_shared_document_shell(self):
+        source = (ROOT / "research.html").read_text(encoding="utf-8")
+        self.assertRegex(source, r'</header>\\s*<nav class="site-nav"')
+        self.assertRegex(source, r'</nav>\\s*<main id="main" class="page-shell">')
+        self.assertIn('<footer class="page-shell page-footer">', source)
+        self.assertNotIn('<div class="wrap">', source)
+        self.assertNotIn('<footer class="footer">', source)
+
+    def test_research_styles_are_component_scoped(self):
+        css = (ROOT / "assets/css/research-atlas-2026-12-29.css").read_text(encoding="utf-8")
+        for selector in (":root", "html{", "body{", ".top{", ".hero{", ".section{", ".footer{"):
+            self.assertNotIn(selector, css)
+        self.assertIn(".research-page .triad", css)
+        self.assertIn(".research-page .method", css)
+
     def test_pages_workflow_stages_every_referenced_stylesheet(self):
         workflow = (ROOT / ".github/workflows/pages.yml").read_text(encoding="utf-8")
         for route in sorted(ROUTES):
