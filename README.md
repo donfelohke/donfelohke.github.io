@@ -42,7 +42,7 @@ The homepage serves two parallel journeys:
 
 The NAKEBUSEN customer route remains immediately discoverable. The editorial path must not become a barrier to loc-care conversion.
 
-Editorial standard: **BEAUTY × TECH × CREATIVE — SHOW, DON'T TELL.** Copy is composed as part of the interface: concise, sensory where truthful, technically precise and evidence-led. The shared [FELOH Communication & Design Doctrine](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/COMMUNICATION-AND-DESIGN-DOCTRINE.md) governs cross-practice principles; this repository's [website application](docs/COMMUNICATION-DOCTRINE-APPLICATION-2026-12-27.md) and page blueprint govern local execution. Read the [FELOH Eye-Candy Copy & Editorial System](docs/FELOH-EYE-CANDY-COPY-DOCTRINE-2026-12-23.md) and its [page-by-page editorial and conversion blueprint](docs/FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md). The proposed [Designcopy, Techcopy, Webcopy & Adcopy Playbook](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SHOW-DONT-TELL-COMMUNICATION-SYSTEM-2026-12-29.md) extends the shared production guidance; owner-approved working standard; see the consolidated system in FELOH Corpus.
+Editorial standard: **BEAUTY × TECH × CREATIVE — SHOW, DON'T TELL.** Copy is composed as part of the interface: concise, sensory where truthful, technically precise and evidence-led. The shared [FELOH Communication & Design Doctrine](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/COMMUNICATION-AND-DESIGN-DOCTRINE.md) governs cross-practice principles; this repository's [website application](docs/COMMUNICATION-DOCTRINE-APPLICATION-2026-12-27.md) and page blueprint govern local execution. The [29 December production system](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md) supersedes earlier dated editorial playbooks as the current working standard; older records are retained for provenance. The owner-approved working standard is the [FELOH SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md). Historical playbooks remain source lineage, not competing authorities.
 
 Distinguish personal opinion, research findings, established practice positions, proposals, implementation evidence and unknowns. Do not present research as a released product or a repository as proof of deployment. Specialist repositories remain authoritative for their own work.
 
@@ -54,7 +54,7 @@ The verified @donfelohke portfolio contains eight repositories:
 2. [`NAKEBUSEN`](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) — loc-care enterprise.
 3. [`WARENA`](https://github.com/donfelohke/WARENA-Digital) — engineering and infrastructure.
 4. [`Genje`](https://github.com/donfelohke/GENJE-Digital-Natives) — creative practice.
-5. [`feloh-corpus`](https://github.com/donfelohke/Black-Afrika) — shared governance and evidence.
+5. [`Black-Afrika` (FELOH Corpus)](https://github.com/donfelohke/Black-Afrika) — shared governance and evidence.
 6. [`Ikai`](https://github.com/donfelohke/IKAI-Reflective-Computing) — reflective-computing research.
 7. [`Gallery`](https://github.com/donfelohke/Gallery) — asset governance.
 8. [`donfelohke`](https://github.com/donfelohke/donfelohke) — founder profile.
@@ -146,7 +146,7 @@ The interface demonstrates its purpose through the actual customer path, readabl
 
 ## SHOW, DON'T TELL
 
-This public platform applies **DESIGNCOPY · TECHCOPY · WEBCOPY · ADCOPY · BRANDCOPY · CREATIVE COPY** under the shared [FELOH production system](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SHOW-DONT-TELL-COMMUNICATION-SYSTEM-2026-12-29.md). The [website application](docs/SHOW-DONT-TELL-APPLICATION-2026-12-29.md) defines audience journeys, conversion and channel boundaries. The [website design and integration record](docs/FELOH-WEBSITE-DESIGN-SYSTEM-AND-INTEGRATION-2026-12-29.md) defines visual intent and release gates. The interface must show real service scope, evidence and actions; **OUTCOME → MECHANISM → EVIDENCE → BOUNDARY → ACTION**.
+This public platform applies **BRANDCOPY · DESIGNCOPY · TECHCOPY · WEBCOPY · ADCOPY · CREATIVE COPY** under the shared [FELOH production system](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SHOW-DONT-TELL-COMMUNICATION-SYSTEM-2026-12-29.md). The [website application](docs/SHOW-DONT-TELL-APPLICATION-2026-12-29.md) defines audience journeys, conversion and channel boundaries. The [website design and integration record](docs/FELOH-WEBSITE-DESIGN-SYSTEM-AND-INTEGRATION-2026-12-29.md) defines visual intent and release gates. The interface must show real service scope, evidence and actions; **OUTCOME → MECHANISM → EVIDENCE → BOUNDARY → ACTION**.
 
 ## Shared communication and copy research
 
