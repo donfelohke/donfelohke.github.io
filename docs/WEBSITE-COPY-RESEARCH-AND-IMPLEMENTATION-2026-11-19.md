@@ -45,7 +45,7 @@ References:
 - https://developer.mozilla.org/en-US/docs/Web/Accessibility/Guides/Understanding_WCAG/Perceivable/Color_contrast
 - https://github.com/GoogleChrome/modern-web-guidance/blob/main/skills/modern-web-guidance/guides/visual-design/dark-mode.md
 - https://m2.material.io/design/color/dark-theme.html
-- https://github.com/donfelohke/Ikai/blob/main/docs/IKAI-MIRROR-TECHNOLOGY-AND-SCHOLARLY-RESEARCH-2026-11-18.md
+- https://github.com/donfelohke/IKAI-Reflective-Computing/blob/main/docs/IKAI-MIRROR-TECHNOLOGY-AND-SCHOLARLY-RESEARCH-2026-11-18.md
 - https://github.com/donfelohke/Genje
 - https://github.com/donfelohke/Black-Afrika
 - https://github.com/donfelohke/WARENA
