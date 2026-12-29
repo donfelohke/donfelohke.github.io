@@ -51,3 +51,28 @@ Improve the existing seven-page public website without discarding the establishe
 - [Google Search Essentials](https://developers.google.com/search/docs/essentials) — people-first content, prominent and descriptive titles/headings, crawlable internal links and search eligibility requirements.
 - [Google Search Engine Optimization Starter Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) — useful, readable and current content; logical information architecture; canonical URLs and caution against unnecessary structural changes.
 - [W3C Web Content Accessibility Guidelines 2.2](https://www.w3.org/TR/WCAG22/) — semantic and perceivable content, keyboard operation, visible focus, reflow, target size and predictable navigation.
+
+
+## Static acceptance review · 29 December 2026
+
+Reviewed the PR head after the About-copy update and architecture restoration.
+
+**Passed at source level**
+- Seven routes each have one page title, one canonical URL, one description, one H1, one main landmark and exactly one active primary-navigation item.
+- All seven routes declare `lang="en-KE"` and a responsive viewport.
+- All seven routes load the existing site, designcopy and multipage stylesheets plus the additive refinement layer; Research Atlas also loads its dedicated stylesheet.
+- No `img` elements or forms were introduced. The homepage remains image-free and its two new-tab links include `rel="noopener"`.
+- The sitemap still contains seven public routes and excludes the custom 404 page.
+- Pages workflow stages both the Research Atlas stylesheet and the new page-refinement stylesheet.
+- All seven route titles are unique; the five canonical repository identities are explicit in the specialist pages.
+- Both automated workflows passed on the prior PR head before the architecture-only documentation restoration. The updated head's checks must be re-read before merge.
+
+**Manual acceptance still open**
+- Render and inspect the PR head at 320, 360, 390, 768 and desktop CSS-pixel widths.
+- Test browser zoom to 200% and reflow at 320 CSS pixels; check that the fixed header, page navigation and floating dock do not obscure content or focus.
+- Test keyboard-only navigation, visible focus, native disclosure controls, call/WhatsApp destinations and the EN/SW toggle.
+- Test Android TalkBack and at least one desktop screen reader; measure text and control contrast rather than inferring it from palette tokens.
+- Test reduced motion, forced colours and reduced-transparency settings.
+- Inspect the built Pages artifact and deployed site after merge.
+
+**Limit:** this was a repository/source and CI acceptance review, not a rendered-browser visual sign-off. No claim of mobile visual acceptance or deployed correctness is made until the manual checks above are completed.
