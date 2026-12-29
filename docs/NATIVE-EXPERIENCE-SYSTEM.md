@@ -14,7 +14,7 @@ Build one connected ecosystem with independently recognisable experiences. Share
 
 - **NAKEBUSEN leads:** the public-facing, beauty-first commercial identity.
 - **WARENA enables:** the technical endorsement and engineering identity behind Digital.
-- **Don Feloh authors:** the human founder, CTO, loctician and creative technologist.
+- **F3L0H authors:** the human founder, CTO, loctician and creative technologist.
 - **IKAI, GENJE and FELOH Corpus:** research, creative practice and knowledge domains; do not present them as additional checkout brands or released products without evidence.
 
 **Commercial boundary:** ONLY NAKEBUSEN TRANSACTS. Enquiry is not booking.
@@ -25,7 +25,7 @@ Build one connected ecosystem with independently recognisable experiences. Share
 |---|---|---|---|
 | NAKEBUSEN / Locs | Loc care, craft, heritage and service | Warm paper, terracotta, ochre | Enquire about a loc service |
 | WARENA / Digital | Practical computing, systems and infrastructure | Deep forest, warm ivory, sage | Discuss a technical project |
-| Don Feloh / Connect | Human authorship, creative practice and contact | Charcoal, sandstone, terracotta | Explore authorship or connect |
+| F3L0H / Connect | Human authorship, creative practice and contact | Charcoal, sandstone, terracotta | Explore authorship or connect |
 
 The current site is a single-page NAKEBUSEN gateway. These are native section experiences, not a claim that three independent applications or domains have been deployed. Future standalone destinations require their own information architecture and review.
 
@@ -35,7 +35,7 @@ The current site is a single-page NAKEBUSEN gateway. These are native section ex
 |---|---|---|
 | Forest | `#173D32` | Ecosystem header and WARENA identity |
 | Deep forest | `#102D25` | WARENA base surface |
-| Charcoal | `#242923` | Don Feloh and dock surface |
+| Charcoal | `#242923` | F3L0H and dock surface |
 | Warm paper | `#F3EEE4` | Editorial canvas |
 | Terracotta | `#87402F` (light) / `#E2725B` (dark) | NAKEBUSEN identity and selected action accents |
 | Ochre | `#80540F` (light) / `#D4AF37` (dark) | Heritage accent and price emphasis |
