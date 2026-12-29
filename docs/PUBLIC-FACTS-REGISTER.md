@@ -4,7 +4,7 @@
 **Version:** 1.3 · 19 December 2026  
 **Status:** Current publication control  
 **Authority:** @donfelohke  
-**Enterprise service authority:** [NAKEBUSEN repository](https://github.com/donfelohke/NAKEBUSEN)  
+**Enterprise service authority:** [NAKEBUSEN repository](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl)  
 **Shared identity/evidence authority:** [FELOH Corpus](https://github.com/donfelohke/Black-Afrika)
 
 This register controls factual claims used on the website and public profiles. It mirrors, but does not override, the NAKEBUSEN enterprise service catalogue. A source merge or successful CI run does not prove that an operational fact has been independently verified or that GitHub Pages has deployed it.
