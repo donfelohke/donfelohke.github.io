@@ -48,7 +48,7 @@ This register controls factual claims used on the website and public profiles. I
 | PF-025 | GNU/Linux, computer maintenance and networking as NAKEBUSEN DIGITAL service areas | F5 | Historical draft only; not a NAKEBUSEN public offer. WARENA technical work is separate |
 | PF-026 | Local-first/offline systems as a NAKEBUSEN customer service | F5 | Do not publish as a NAKEBUSEN service promise; WARENA research must be represented in its own technical context |
 | PF-027 | Reproducible development environments as a NAKEBUSEN customer service | F5 | Do not publish as a NAKEBUSEN offer; technical claims require separate WARENA evidence |
-| PF-028 | Founder display name: Don Feloh · @donfelohke | F2 | Use public display form; do not infer legal-name or registration status |
+| PF-028 | Founder display identity: F3L0H · @donfelohke · #HisGenjeness | F2 | F3L0H is the single canonical public identity; see FELOH Identity Consolidation. |
 | PF-029 | Copyright holder | F4 | Confirm before changing legal attribution |
 | PF-030 | Opening hours and street address | F5 | Do not invent or infer |
 | PF-031 | Appointment availability | F5 | An enquiry is not a confirmed booking |
@@ -58,7 +58,7 @@ This register controls factual claims used on the website and public profiles. I
 | PF-035 | NAKEBUSEN began in Kanamkemer, Lodwar, Turkana County; current operations are in Eldoret Town | F1 | Founder-supplied business-history fact; Lodwar is provenance, not a current branch |
 | PF-036 | Owner-supplied Google Maps reference: https://maps.app.goo.gl/iPBc4XQnNwXvuC2w8?g_st=ac; Plus Code F743+R35, Eldoret, Kenya | F1 | Owner-supplied 27 December 2026; use as orientation pin only. Exact shop entrance is not independently verified |
 | PF-037 | Home visits may be arranged across the wider Eldoret Town service area | F5 | Superseded / not approved for publication; do not advertise or imply availability |
-| PF-038 | Master identity: DON FELOH / @donfelohke · GRACE · GRIT · GLORY · GENJE ZA WARENA | F2 | Canonical wider identity system; see FELOH Corpus |
+| PF-038 | Master identity: F3L0H · @donfelohke · #HisGenjeness; FELOH is the connected body of work | F2 | Current founder identity and ecosystem distinction; see FELOH Identity Consolidation and Canonical Dictionary. |
 | PF-039 | GRACE → NAKEBUSEN; GRIT → WARENA; GLORY → GENJE / GENJENESS | F2 | Current founder-directed pillar mapping; FELOH remains human author and decision-maker |
 | PF-040 | IKAI is a Turkana female name meaning “home” | F2 | Founder-approved identity meaning; internal research context only, not public NAKEBUSEN page copy |
 | PF-041 | Brand promise: Beautiful Roots. Considered Loc Care.; website H1: Beautiful Roots.; supporting hero lead: Specialist loc care, delivered with skill, clarity and respect. | F2 | Canonical promise retained; website headline/lead are a channel-specific expression; THE BLACK PEARL remains the editorial signature |
