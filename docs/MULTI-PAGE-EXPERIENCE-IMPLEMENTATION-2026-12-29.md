@@ -1,7 +1,9 @@
 # FELOH multi-page public experience
 
 **Date:** 29 December 2026  
-**Status:** Implementation proposal on branch `experience/multipage-web-2026-12-29`; not merged or deployed.  
+**Status:** IMPLEMENTED ON `main` · DEPLOYMENT EVIDENCE MUST BE RECHECKED · BROWSER ACCEPTANCE OPEN.
+
+The seven root-level HTML routes (`index.html`, `about.html`, `nakebusen.html`, `practices.html`, `work.html`, `research.html`, `visit.html`) are present on the default branch. This document is now the implementation record, not an unmerged proposal.  
 **Architecture:** Static multi-page HTML with shared local CSS. No framework, application runtime, analytics, remote fonts, CDN or image dependency.
 
 ## Why multiple pages
@@ -57,3 +59,17 @@ The homepage remains the default entry point. Existing section anchors remain av
 5. Confirm the public Pages deployment and fetch every published page after merge.
 
 A passing source test is not a human browser review; a merged change is not evidence of deployment; deployment is not evidence of improved conversion.
+
+
+## Default-branch reconciliation · 29 December 2026
+
+The multi-page structure is present on `main`. Do not describe this implementation as branch-only or undeployed. The current implementation is not yet fully conformant with the intended shared experience:
+
+- All seven pages contain the shared route navigation, but their header identity/action layouts are not yet consistent. The homepage has the full NAKEBUSEN / call / language / WARENA / F3L0H header; subpages retain an older generic FELOH header.
+- The EN/SW toggle and translated content currently exist on the homepage only. The other six pages are English-only; portfolio-wide bilingual parity is not complete.
+- The five-action floating dock is present on the homepage but not consistently implemented across the subpages.
+- The homepage's inline SVG artwork conflicted with the text-only asset policy. The inline SVGs and unused website mark asset have now been removed.
+- Multiple historical CSS layers remain. Their active use and cascade must be mapped before consolidation; do not delete files solely because their names appear historical.
+- A successful Pages artifact or static test does not replace real-browser testing at narrow mobile, tablet and desktop widths, keyboard/focus, zoom, reduced motion, translation, anchor offsets and CTA destinations.
+
+These are explicit release gaps, not reasons to describe the seven-page implementation as absent. Track final acceptance in website issue #187 and the shared portfolio audit in FELOH Corpus issue #229.
