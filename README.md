@@ -184,3 +184,8 @@ The latest Pages-validated website source commit `341430f277639784409384d09835a5
 ## Shared copy, design and technical authority
 
 Apply the [FELOH Ecosystem Copy, Design & Technical Alignment · 29 December 2026](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-ECOSYSTEM-COPY-DESIGN-AND-TECHNICAL-ALIGNMENT-2026-12-29.md) for cross-project identity, brandcopy, designcopy, techcopy, webcopy, adcopy, creative copy, website presentation and ownership boundaries. This shared standard does not replace this repository's specialist facts, evidence, implementation or release authority.
+
+
+## Final website proposal
+
+The [Final FELOH Public Website Proposal · 29 December 2026](docs/FINAL-FELOH-WEBPAGE-PROPOSAL-2026-12-29.md) defines the seven-page information architecture, customer and portfolio journeys, canonical identity model, page-by-page copy, global navigation, visual constraints, accessibility and translation requirements, content ownership and release gates. It is a proposal and does not imply that all specified work is implemented or deployed.
