@@ -24,4 +24,4 @@ Use LIVE / PROTOTYPE / RESEARCH / PROPOSED / UNKNOWN status labels as appropriat
 
 ## Shared references
 
-[Corpus](https://github.com/donfelohke/feloh-corpus) · [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) · [WARENA](https://github.com/donfelohke/WARENA) · [GENJE](https://github.com/donfelohke/Genje) · [IKAI](https://github.com/donfelohke/Ikai) · [Gallery](https://github.com/donfelohke/Gallery)
+[Corpus](https://github.com/donfelohke/Black-Afrika) · [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) · [WARENA](https://github.com/donfelohke/WARENA) · [GENJE](https://github.com/donfelohke/Genje) · [IKAI](https://github.com/donfelohke/Ikai) · [Gallery](https://github.com/donfelohke/Gallery)
