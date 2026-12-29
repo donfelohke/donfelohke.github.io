@@ -74,3 +74,12 @@ Also verify EN/SW completeness and meaning; all anchor destinations; call/WhatsA
 The homepage's inline stylesheet has been extracted without changing its rule order into `assets/css/site.css`. The Pages workflow now stages that local stylesheet, and the source regression suite checks the local reference and staging step. This is a structural extraction, not a visual redesign or CSS cascade consolidation: the stylesheet still contains historical successive overrides and requires a separately reviewed selector/cascade refactor.
 
 This record does not claim a completed browser screenshot review, accessibility audit, production deployment or measured conversion improvement. Those must be evidenced before merge.
+
+
+## Implementation update · 29 December 2026
+
+The six subpages now use the same identity header, primary navigation, five-action floating dock and shared editorial CSS layer as the homepage. The implementation is source-committed on `main`.
+
+The homepage alone currently carries the EN/SW toggle and translated strings. Do not present the six English-only subpages as bilingual or add a non-functional language switch. Complete route-by-route Kiswahili translation and human language review as a separate release workstream.
+
+No rendered browser acceptance is claimed by this source update. The shared header, dock, route links, responsive fit, safe-area clearance, anchor positioning, keyboard focus and contrast still require browser verification on all seven routes.
