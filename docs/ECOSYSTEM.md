@@ -25,8 +25,8 @@ The three practices are distinct. FELOH connects them without becoming a fourth 
 |---|---|---|
 | [donfelohke.github.io](https://github.com/donfelohke/donfelohke.github.io) | Primary public front door | FELOH platform |
 | [donfelohke](https://github.com/donfelohke) | Founder profile / secondary discovery | FELOH |
-| [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) | Loc-care enterprise and commercial authority | GRACE |
-| [WARENA](https://github.com/donfelohke/WARENA-Digital) | Systems engineering and infrastructure | GRIT |
+| [`NAKEBUSEN-The-Black-Pearl`](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) | Loc-care enterprise and commercial authority | GRACE |
+| [`WARENA-Digital`](https://github.com/donfelohke/WARENA-Digital) | Systems engineering and infrastructure | GRIT |
 | [GENJE](https://github.com/donfelohke/GENJE-Digital-Natives) | Creative and embodied expression | GLORY |
 | [FELOH Corpus (`Black-Afrika`)](https://github.com/donfelohke/Black-Afrika) | Shared identity and governance | Corpus |
 | [IKAI](https://github.com/donfelohke/IKAI-Reflective-Computing) | Reflective-computing research | Research |
