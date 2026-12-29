@@ -13,10 +13,10 @@ The 23 November research snapshot listed ten source repositories: eight @donfelo
 
 1. [donfelohke.github.io](https://github.com/donfelohke/donfelohke.github.io) — public website and publication controls.
 2. [Black-Afrika](https://github.com/donfelohke/Black-Afrika) — shared canon, governance, evidence and provenance.
-3. [`WARENA-Digital`](https://github.com/donfelohke/WARENA-Digital) — CAPABILITY systems engineering and infrastructure research.
+3. [`WARENA-Digital`](https://github.com/donfelohke/WARENA-Digital-Digital) — CAPABILITY systems engineering and infrastructure research.
 4. [`GENJE-Digital-Natives`](https://github.com/donfelohke/GENJE-Digital-Natives) — EXPRESSION creative and embodied practice.
 5. [`IKAI-Reflective-Computing`](https://github.com/donfelohke/IKAI-Reflective-Computing) — MIRROR reflective-computing research.
-6. [`NAKEBUSEN-The-Black-Pearl`](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) — ROOT loc-care practice and sole commercial interface.
+6. [`NAKEBUSEN-The-Black-Pearl`](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl-The-Black-Pearl) — ROOT loc-care practice and sole commercial interface.
 7. [Gallery](https://github.com/donfelohke/Gallery) — supporting asset provenance, rights, consent and approval.
 8. [donfelohke](https://github.com/donfelohke/donfelohke) — public profile and portfolio navigation.
 9. [dwl-guile](https://github.com/engstrand-config/dwl-guile) — external fork of djpohly/dwl; not FELOH-owned.
@@ -43,7 +43,7 @@ FELOH Corpus remains the shared constitutional source of record. Gallery and the
 
 ## Publication-fact correction
 
-The NAKEBUSEN repository's [service catalogue](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl/blob/main/docs/service-catalogue.md) and README are the current service-price authority:
+The NAKEBUSEN repository's [service catalogue](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl-The-Black-Pearl/blob/main/docs/service-catalogue.md) and README are the current service-price authority:
 
 - Retouch & Styling — **KES 700**.
 - Sisterlocs Retie — **KES 1,500**.
