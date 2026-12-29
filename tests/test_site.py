@@ -96,6 +96,10 @@ class SiteTests(unittest.TestCase):
         self.assertIn("https://maps.app.goo.gl/iPBc4XQnNwXvuC2w8?g_st=ac", HTML)
         self.assertNotIn("F743+R35", HTML)
         self.assertIn("Explore selected work", HTML)
+        self.assertIn('id="feloh-orientation"', HTML)
+        self.assertLess(HTML.index('id="feloh-orientation"'), HTML.index('id="nakebusen"'))
+        for phrase in ("One authorship. Five specialist domains.", "Research and knowledge preservation", "Engineering and technology", "Creative expression", "Research and experimentation", "Commercial and cultural expression", "Understand FELOH", "Explore the practices", "View selected work"):
+            self.assertIn(phrase, HTML)
         self.assertIn("not loc-care client examples", HTML)
         self.assertIn("No device qualification or deployment is claimed", HTML)
         self.assertIn("Not a released product", HTML)
@@ -124,7 +128,7 @@ class SiteTests(unittest.TestCase):
                        "BEAUTY × TECH × CREATIVE"):
             source = HTML + (ROOT / "docs" / "FELOH-EYE-CANDY-COPY-DOCTRINE-2026-12-23.md").read_text(encoding="utf-8")
             self.assertIn(phrase, source)
-        self.assertIn("NAKEBUSEN | Loc Care in Eldoret", HTML)
+        self.assertIn("FELOH · NAKEBUSEN | Loc Care &amp; Independent Work", HTML)
         self.assertNotIn("99.4%", HTML)
         self.assertNotIn("4,200+", HTML)
 
