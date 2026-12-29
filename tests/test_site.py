@@ -50,12 +50,16 @@ class SiteTests(unittest.TestCase):
         positions = [HTML.index('id="' + anchor + '"') for anchor in order]
         self.assertEqual(positions, sorted(positions))
         for phrase in ("Beautiful Roots.", "Considered loc care, rooted in skill, individuality and respect.",
-                       "Enquire on WhatsApp", "Call NAKEBUSEN", "Plan your visit", "View services &amp; prices",
+                       "Enquire on WhatsApp", "Call NAKEBUSEN", "View services &amp; prices",
                        "Project portfolio", "Support independent work",
                        "An enquiry does not confirm an appointment.",
                        "Your appointment is confirmed directly by NAKEBUSEN.",
                        "proceed only with your approval"):
             self.assertIn(phrase, HTML)
+        visit = (ROOT / "visit.html").read_text(encoding="utf-8")
+        self.assertIn("Start with a conversation.", visit)
+        self.assertIn("Location", visit)
+        self.assertIn('href="visit.html"', HTML)
 
     def test_service_prices_and_routes(self):
         for anchor, price in (("service-retouch", "KES 700"),
