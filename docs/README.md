@@ -1,5 +1,10 @@
 # Website Documentation Index
 
+## Shared copy research · 29 December 2026
+
+- [FELOH Copy Research Master Bibliography](https://github.com/donfelohke/Black-Afrika/blob/9be8c3bb6064761247d45154b88652ed540436f8/research/FELOH-COPY-RESEARCH-MASTER-BIBLIOGRAPHY-2026-12-29.md) — shared annotated source library, research methods, evidence standards and project-specific copy-research routing. This index remains authoritative for this repository's specialist documentation.
+
+
 This index routes contributors to the current public-platform architecture, approved commercial facts, editorial controls, implementation and release checks. It is a navigation layer, not a second source of truth.
 
 ## Selected research and systems programmes · 24 December 2026
@@ -15,11 +20,14 @@ This index routes contributors to the current public-platform architecture, appr
 
 These are research and proposal records, not public service offers or claims of released products. Specialist repositories remain authoritative.
 
-## Communication doctrine and local application · 27 December 2026
+## Communication, design and production · 29 December 2026
 
-- [FELOH Communication & Design Doctrine](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-COMMUNICATION-AND-DESIGN-DOCTRINE-2026-12-27.md) — shared framework for Designcopy, Techcopy, Webcopy, Adcopy, Brandcopy and Creative copy; Technical Communication, UX Microcopy and Research Communication remain cross-cutting modes; content/audience/voice, outcome → mechanism → evidence, maturity, accessibility and quality gates. Owner-directed working standard; formal Corpus ratification pending.
-- [Public Website Communication Doctrine Application](COMMUNICATION-DOCTRINE-APPLICATION-2026-12-27.md) — applies the shared standard to the text-first website, dual audience journeys, accessibility, language coverage, commercial boundaries and release verification.
-- [FELOH Eye-Candy Copy & Editorial System](FELOH-EYE-CANDY-COPY-DOCTRINE-2026-12-23.md) and [Page-by-Page Editorial & Conversion Blueprint](FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md) remain website-specific implementation references. The doctrine does not replace page-level acceptance or live deployment evidence.
+- [FELOH — SHOW, DON'T TELL Communication, Brand & Creative Production System](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SHOW-DONT-TELL-COMMUNICATION-SYSTEM-2026-12-29.md) — current six-discipline production standard.
+- [Website-specific SHOW, DON'T TELL application](SHOW-DONT-TELL-APPLICATION-2026-12-29.md) — audience journeys, service conversion, portfolio discovery and channel boundaries.
+- [Website Design System & Integration Record](FELOH-WEBSITE-DESIGN-SYSTEM-AND-INTEGRATION-2026-12-29.md) — design intent, interface hierarchy, image-free constraints and validation matrix.
+- [Portfolio Integration Architecture](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-PORTFOLIO-INTEGRATION-ARCHITECTURE-2026-12-29.md) — ownership, audience routing and source-of-truth boundaries.
+- [Historical 27 December Communication & Design Doctrine](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-COMMUNICATION-AND-DESIGN-DOCTRINE-2026-12-27.md) — preserved historical source; the 29 December system is the current production extension.
+
 ## Portfolio ownership and authority · 21 December 2026
 
 The verified @donfelohke portfolio contains **eight owned repositories**. The two Guile projects under `engstrand-config` are external technical references, not owned repositories. The ten-source research scope means eight owned repositories plus two external references. Shared identity and cross-project governance belong to the FELOH Corpus; each specialist repository remains authoritative for its own work. **ONLY NAKEBUSEN TRANSACTS commercially.** See the [repository ownership and dependency audit](https://github.com/donfelohke/Black-Afrika/blob/main/docs/REPOSITORY-OWNERSHIP-AND-DEPENDENCY-AUDIT-2026-12-21.md).
@@ -28,7 +36,7 @@ The verified @donfelohke portfolio contains **eight owned repositories**. The tw
 ## Editorial system
 
 - [FELOH Eye-Candy Copy & Editorial System](FELOH-EYE-CANDY-COPY-DOCTRINE-2026-12-23.md) — active repository-wide standard for Beauty × Tech × Creative, Show Don't Tell, microcopy, proof discipline and historical-document boundaries.
-- [Proposed Designcopy, Techcopy, Webcopy & Adcopy Playbook](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-DESIGNCOPY-TECHCOPY-WEBCOPY-ADCOPY-PLAYBOOK-2026-12-24.md) — shared rules for functional eyecandy, evidence-led technical communication, web journeys and campaign copy; proposed; non-binding until separately ratified.
+- [FELOH SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SHOW-DONT-TELL-COMMUNICATION-SYSTEM-2026-12-29.md) — current owner-directed shared production standard for six copy disciplines and cross-cutting research. The 24 December playbook remains historical source lineage, not the current governing document.
 - [FELOH Page-by-Page Editorial & Conversion Blueprint](FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md) — section-level copy architecture, conversion hierarchy, project proof requirements and acceptance gates.
 
 ## Current public-platform authority
@@ -102,8 +110,3 @@ The verified @donfelohke portfolio contains **eight owned repositories**. The tw
 ## FELOH master architecture baseline · 26 December 2026
 
 - [FELOH 347-Question Architecture Consolidation](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-347-QUESTION-CONSOLIDATION-2026-12-26.md) — shared discovery baseline for FELOH identity and domain boundaries, research scope, technical foundations, sovereignty, evidence, ethics, rights and the GitHub transformation sequence. This is a working architecture and discovery consolidation, not a ratified charter or proof of implementation. Each repository remains authoritative for its specialist work.
-
-
-## SHOW, DON'T TELL — current website specification · 29 December 2026
-
-- [Designcopy, Webcopy & Conversion Research](FELOH-DESIGNCOPY-WEBCOPY-AND-CONVERSION-RESEARCH-2026-12-29.md) — owner-approved homepage hierarchy, NAKEBUSEN customer journey, WARENA/GENJE commercial boundary, copy disciplines, evidence maturity and acceptance checklist.
