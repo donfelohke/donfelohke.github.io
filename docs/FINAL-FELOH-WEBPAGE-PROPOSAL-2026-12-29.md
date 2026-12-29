@@ -23,7 +23,8 @@ The customer path must be immediately visible. The wider portfolio must be disco
 - **GRIT · WARENA:** systems engineering, infrastructure and libre-first computing.
 - **GLORY · GENJE:** Genge-rooted creative expression across CODE · SOUND · MOVEMENT · EXPERIENCE.
 - **IKAI:** reflective-computing research and integration studies; work in progress, not a released product.
-- **Black-Afrika / FELOH Corpus:** African research, shared terminology, evidence, governance and cross-project knowledge navigation.
+- **Black-Afrika:** Afrika research, recovery, preservation and documentation — Research & Knowledge Preservation.
+- **FELOH Corpus:** shared identity, terminology, evidence, governance and cross-project knowledge navigation; canonical governance documentation is housed in Black-Afrika.
 - **Gallery:** rights, consent, attribution, provenance and channel-specific publication governance; not a practice domain or public asset CDN.
 - **Public website:** presentation and discovery layer. Specialist repositories remain authoritative for their own facts and maturity.
 
@@ -101,7 +102,8 @@ Use three clear editorial sections:
 
 Follow with supporting roles:
 - **IKAI — INTEGRATION / RESEARCH**
-- **Black-Afrika / FELOH Corpus — KNOWLEDGE / GOVERNANCE**
+- **Black-Afrika — RESEARCH & KNOWLEDGE PRESERVATION**
+- **FELOH Corpus — SHARED GOVERNANCE & KNOWLEDGE COORDINATION**
 - **Gallery — ASSET GOVERNANCE**
 
 Every section must link to its specialist repository. Avoid describing all practices as services offered for hire.
@@ -232,7 +234,8 @@ Do not claim WCAG conformance until the implemented pages have been tested again
 | WARENA engineering claims and maturity | WARENA repository |
 | GENJE creative work, authorship and provenance | GENJE repository, with Gallery approval for assets |
 | IKAI research status and participant safeguards | IKAI repository |
-| Shared identity, terminology, evidence and research governance | Black-Afrika / FELOH Corpus |
+| Afrika research, recovery, preservation and documentation | Black-Afrika |
+| Shared identity, terminology, evidence and research governance | FELOH Corpus (governance framework housed in Black-Afrika) |
 | Asset rights, consent and publication clearance | Gallery |
 | Public presentation and navigation | This website repository |
 | Founder profile and authored portfolio orientation | `donfelohke` repository |
