@@ -1,7 +1,7 @@
 # AI-Assisted Changes and Website Source Provenance
 
 **Status:** Proposed contributor policy  
-**Canonical policy:** [FELOH Corpus — AI-Assisted Development and Source Integrity](https://github.com/donfelohke/feloh-corpus/blob/main/AI-ASSISTED-DEVELOPMENT.md)
+**Canonical policy:** [FELOH Corpus — AI-Assisted Development and Source Integrity](https://github.com/donfelohke/Black-Afrika/blob/main/AI-ASSISTED-DEVELOPMENT.md)
 
 This repository applies the canonical policy to static website code, public copy, accessibility, metadata, tests and build/deployment workflows.
 
