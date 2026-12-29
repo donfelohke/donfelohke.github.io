@@ -8,6 +8,8 @@
 **Identity boundary:** The public presentation layer; specialist repositories remain authoritative for their own facts.
 <!-- End canonical repository identity -->
 
+Cross-repository naming and link authority: [Canonical Repository Identity & Reference Policy](https://github.com/donfelohke/Black-Afrika/blob/main/docs/REPOSITORY-IDENTITY-AND-CANONICAL-REFERENCE-POLICY-2026-12-29.md).
+
 **Public address:** [donfelohke.github.io](https://donfelohke.github.io/)  
 **Identity:** F3L0H 🇰🇪 · [@donfelohke](https://github.com/donfelohke) · #HisGenjeness  
 **Public role:** Primary public front door for the FELOH ecosystem.
