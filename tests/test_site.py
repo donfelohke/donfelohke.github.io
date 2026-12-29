@@ -51,7 +51,7 @@ class SiteTests(unittest.TestCase):
         self.assertEqual(positions, sorted(positions))
         for phrase in ("Beautiful Roots.", "Considered loc care, rooted in skill, individuality and respect.",
                        "Enquire on WhatsApp", "Call NAKEBUSEN", "Plan your visit", "View services &amp; prices",
-                       "Project portfolio", "Independent work &amp; collaboration",
+                       "Project portfolio", "Support independent work",
                        "An enquiry does not confirm an appointment.",
                        "Your appointment is confirmed directly by NAKEBUSEN.",
                        "proceed only with your approval"):
@@ -117,7 +117,7 @@ class SiteTests(unittest.TestCase):
         for phrase in ("Specialist loc care in Eldoret", "Retouch & Styling", "Three distinct services.",
                        "Work. Evidence. Records.", "Systems with purpose.",
                        "Sound. Movement. Live code.", "Open the source.",
-                       "Explore or discuss the work.",
+                       "Support the work. Keep transactions distinct.",
                        "BEAUTY × TECH × CREATIVE"):
             source = HTML + (ROOT / "docs" / "FELOH-EYE-CANDY-COPY-DOCTRINE-2026-12-23.md").read_text(encoding="utf-8")
             self.assertIn(phrase, source)
