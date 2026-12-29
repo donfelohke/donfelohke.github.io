@@ -70,7 +70,7 @@ Independent-work correspondence is non-financial. Do not solicit or accept indep
 
 ## 7. Service-source precedence
 
-The [NAKEBUSEN enterprise service catalogue](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/service-catalogue.md) is the controlling source for current service names, prices and scope. This website repository mirrors the approved public facts and copy. Resolve discrepancies against the enterprise source before publication.
+The [NAKEBUSEN enterprise service catalogue](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl/blob/main/docs/service-catalogue.md) is the controlling source for current service names, prices and scope. This website repository mirrors the approved public facts and copy. Resolve discrepancies against the enterprise source before publication.
 
 ## 8. Change control
 

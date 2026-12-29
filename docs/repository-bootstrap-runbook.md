@@ -31,11 +31,11 @@ Use [GitHub New repository](https://github.com/new) for each repository below. C
 
 | Repository | Visibility starting point | Purpose |
 |---|---|---|
-| `feloh-corpus` | Public only for approved canonical/public documents; otherwise private until reviewed | FELOH canon, glossary, document versions, governance, contributor onboarding and succession |
-| `warena` | Public for reproducible, non-sensitive code/config; secrets and host-specific data excluded | GNU/Linux/RDE integration, hardware profiles, networking, backup/recovery and reproducible deployment |
+| `Black-Afrika` | Public only for approved canonical/public documents; otherwise private until reviewed | FELOH canon, glossary, document versions, governance, contributor onboarding and succession |
+| `WARENA-Digital` | Public for reproducible, non-sensitive code/config; secrets and host-specific data excluded | GNU/Linux/RDE integration, hardware profiles, networking, backup/recovery and reproducible deployment |
 | `ikai` | Private during early research; publish only reviewed prototypes and safety documentation | Reflexive Compute research, privacy model, non-diagnostic interactions and evaluation |
-| `genje` | Public for publishable performance code/compositions; review rights in recordings and samples | AfroTech, Genge, live coding, movement/choreohacking, workshops and reproducible show setups |
-| `nakebusen` | Private for internal operations; publish only approved assets and public service information | Locs business, approved public service catalogue, booking procedure and brand assets |
+| `GENJE-Digital-Natives` | Public for publishable performance code/compositions; review rights in recordings and samples | AfroTech, Genge, live coding, movement/choreohacking, workshops and reproducible show setups |
+| `NAKEBUSEN-The-Black-Pearl` | Private for internal operations; publish only approved assets and public service information | Locs business, approved public service catalogue, booking procedure and brand assets |
 
 Visibility is a deliberate owner decision, not a permanent rule. Do not put private customer data or credentials in any repository, even if private.
 
@@ -63,7 +63,7 @@ Do not fork everything listed in research notes. Before a fork:
 7. Add tests for the patch and upstream a generally useful fix when appropriate.
 8. Record the fork URL, upstream URL, branch, licence, patch purpose, sync date and owner.
 
-Research notes: the GitHub Guix mirror is obsolete in favour of the project's current official host; RDE's GitHub copy points to a SourceHut upstream; TidalCycles directs development to Codeberg. Verify those canonical locations before any fork. SuperCollider, Hydra and restic should be forked only if a specific maintained code change is required. Configurations, compositions and deployment recipes usually belong in `warena` or `genje`, not in upstream forks.
+Research notes: the GitHub Guix mirror is obsolete in favour of the project's current official host; RDE's GitHub copy points to a SourceHut upstream; TidalCycles directs development to Codeberg. Verify those canonical locations before any fork. SuperCollider, Hydra and restic should be forked only if a specific maintained code change is required. Configurations, compositions and deployment recipes usually belong in `WARENA-Digital` or `GENJE-Digital-Natives`, not in upstream forks.
 
 ## Phase D — Permission and security verification
 
@@ -87,7 +87,7 @@ Update this table only with observed results. “Not verified” means exactly t
 | Pages deployment on latest known commit | Passed | [workflow run](https://github.com/donfelohke/donfelohke.github.io/actions/runs/40061128061) |
 | Live site content and mobile review | Not verified | Open the published site in a browser |
 | Branch protection / required checks | Not verified | Owner/admin review in Settings |
-| `feloh-corpus`, `warena`, `ikai`, `genje`, `nakebusen` | Not verified as created | Create/check each through GitHub UI |
+| `Black-Afrika`, `WARENA-Digital`, `ikai`, `GENJE-Digital-Natives`, `NAKEBUSEN-The-Black-Pearl` | Not verified as created | Create/check each through GitHub UI |
 | Upstream forks | Not created by this workflow | Fork only after Phase C review |
 | App permissions across all repositories | Not verified | Review installed-app settings and test scoped access |
 

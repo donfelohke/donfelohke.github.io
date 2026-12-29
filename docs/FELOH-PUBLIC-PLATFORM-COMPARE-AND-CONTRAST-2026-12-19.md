@@ -74,9 +74,9 @@ The page does not need a floating dock to feel complete. It is an editorial serv
 | Public record | Specialist authority | Public maturity | Restraint retained |
 |---|---|---|---|
 | The Land Before Kenya | [FELOH Corpus](https://github.com/donfelohke/Black-Afrika/blob/main/docs/THE-LAND-BEFORE-KENYA-MASTER-SYNTHESIS-2026-12-11.md) | Research / working framework | Not a completed or singular history |
-| WARENA XR & Spatial Computing | [WARENA](https://github.com/donfelohke/WARENA/blob/main/docs/research/WARENA-XR-SPATIAL-COMPUTING-AND-RSI-UPDATE-2026-12-14.md) | Research / architecture update | No device qualification, benchmark or deployment claimed |
-| GENJE Movement Notation & Interoperability | [GENJE](https://github.com/donfelohke/Genje/blob/main/docs/GENJE-MOVEMENT-NOTATION-AND-INTEROPERABILITY-VALIDATION-2026-11-24.md) | Research / proposed validation | No parser, converter, notation corpus or round-trip benchmark claimed |
-| IKAI Mirror M1 | [IKAI](https://github.com/donfelohke/Ikai/blob/main/docs/IKAI-MIRROR-M1-ENGINEERING-VALIDATION-2026-11-18.md) | Research / proposed engineering plan | No hardware selected, assembled or qualified |
+| WARENA XR & Spatial Computing | [WARENA](https://github.com/donfelohke/WARENA-Digital/blob/main/docs/research/WARENA-XR-SPATIAL-COMPUTING-AND-RSI-UPDATE-2026-12-14.md) | Research / architecture update | No device qualification, benchmark or deployment claimed |
+| GENJE Movement Notation & Interoperability | [GENJE](https://github.com/donfelohke/GENJE-Digital-Natives/blob/main/docs/GENJE-MOVEMENT-NOTATION-AND-INTEROPERABILITY-VALIDATION-2026-11-24.md) | Research / proposed validation | No parser, converter, notation corpus or round-trip benchmark claimed |
+| IKAI Mirror M1 | [IKAI](https://github.com/donfelohke/IKAI-Reflective-Computing/blob/main/docs/IKAI-MIRROR-M1-ENGINEERING-VALIDATION-2026-11-18.md) | Research / proposed engineering plan | No hardware selected, assembled or qualified |
 
 These are selected examples, not the complete research portfolio. Specialist repositories remain authoritative. A public summary must not elevate the maturity claim beyond its source.
 

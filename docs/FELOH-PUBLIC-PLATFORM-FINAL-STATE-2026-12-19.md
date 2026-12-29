@@ -57,7 +57,7 @@ The homepage identifies the ten-repository inventory:
 - `NAKEBUSEN` — loc-care enterprise.
 - `WARENA` — engineering and infrastructure.
 - `Genje` — creative practice.
-- `feloh-corpus` — shared governance and evidence.
+- `Black-Afrika` — shared governance and evidence.
 - `Ikai` — reflective-computing research.
 - `Gallery` — asset governance.
 - `dwl-guile` — supporting WARENA engineering.

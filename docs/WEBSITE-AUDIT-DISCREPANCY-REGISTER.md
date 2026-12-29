@@ -48,7 +48,7 @@ This branch changes source and documentation only. It does not establish a verif
 
 ## 5. Source precedence
 
-1. [NAKEBUSEN enterprise service catalogue](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/service-catalogue.md) — service names, fixed prices and scope.
+1. [NAKEBUSEN enterprise service catalogue](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl/blob/main/docs/service-catalogue.md) — service names, fixed prices and scope.
 2. [Public Facts Register](PUBLIC-FACTS-REGISTER.md) — public claims and evidence classes.
 3. [WEBCOPY](WEBCOPY.md) — approved page language.
 4. [Brand Canon](BRAND-CANON.md) and [Brand Manual](BRAND-MANUAL.md) — identity and design.
