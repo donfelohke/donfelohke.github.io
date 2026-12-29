@@ -101,6 +101,7 @@ class PublicPageContracts(unittest.TestCase):
         self.assertIn(".research-page .hero{", css)
         self.assertIn("display:block", css)
         self.assertIn(".research-page .triad", css)
+        self.assertIn(".research-page>.wrap{overflow-x:clip}", css)
 
     def test_pages_workflow_stages_every_referenced_stylesheet(self):
         workflow = (ROOT / ".github/workflows/pages.yml").read_text(encoding="utf-8")
