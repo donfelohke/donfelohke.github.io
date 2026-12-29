@@ -14,11 +14,16 @@
 :root{color-scheme:dark;--bg:#080a08;--panel:#111612;--ink:#f0ebdd;--muted:#c9c4b7;--line:rgba(201,185,156,.2);--jade:#a5b19b;--gold:#c9b99c;--serif:Georgia,"Iowan Old Style",serif;--sans:Inter,"Helvetica Neue",Arial,system-ui,sans-serif;--mono:"SFMono-Regular",Consolas,monospace;--width:74rem}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:2rem}body{margin:0;background:radial-gradient(ellipse at 82% 0%,rgba(132,145,129,.13),transparent 36rem),linear-gradient(180deg,#080a08,#111512 55%,#080a08);color:var(--ink);font:400 1rem/1.7 var(--sans)}a{color:inherit;text-underline-offset:.22em}a:focus-visible{outline:3px solid var(--gold);outline-offset:4px}.wrap{width:min(calc(100% - 2.5rem),var(--width));margin:auto}.top{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.1rem 0;border-bottom:1px solid var(--line)}.brand{font:700 .8rem var(--mono);letter-spacing:.13em;text-decoration:none}.top nav{display:flex;flex-wrap:wrap;gap:.6rem 1.2rem}.top nav a,.back{color:var(--muted);font-size:.82rem}.hero{padding:clamp(4rem,10vw,8rem) 0 4rem}.eyebrow{color:var(--jade);font:700 .68rem var(--mono);letter-spacing:.16em;text-transform:uppercase}.hero h1{max-width:12ch;margin:.8rem 0 1rem;font:400 clamp(3.4rem,9vw,7.2rem)/.98 var(--serif);letter-spacing:-.055em}.lead{max-width:49rem;color:var(--muted);font-size:clamp(1.05rem,2vw,1.25rem)}.triad{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:2.5rem 0}.triad article{padding:1.15rem 0;border-top:1px solid var(--gold)}.triad h2{margin:0 0 .4rem;font:400 clamp(1.35rem,3vw,2rem) var(--serif)}.triad p{margin:0;color:var(--muted);font-size:.88rem}.section{padding:3.5rem 0;border-top:1px solid var(--line)}.section h2{margin:.35rem 0 .65rem;font:400 clamp(2.2rem,5vw,3.8rem)/1.05 var(--serif);letter-spacing:-.04em}.intro{max-width:50rem;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 2rem;margin-top:1.5rem}.item{padding:1.35rem 0;border-top:1px solid var(--line)}.status{color:var(--jade);font:700 .62rem var(--mono);letter-spacing:.12em;text-transform:uppercase}.item h3{margin:.45rem 0;font-size:1.08rem}.item p{margin:0 0 .65rem;color:var(--muted);font-size:.9rem}.item a{font-size:.85rem;font-weight:700}.method{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem;margin-top:1.5rem}.method article{padding:1.2rem;background:rgba(17,22,18,.72);border:1px solid var(--line);border-radius:.9rem}.method h3{margin:0 0 .5rem;font-size:1rem}.method p,.method li{color:var(--muted);font-size:.88rem}.method ul{padding-left:1.2rem;margin:.5rem 0}.note{padding:1rem 1.2rem;border-left:2px solid var(--gold);color:var(--muted);font-size:.88rem}.footer{padding:2rem 0 3rem;border-top:1px solid var(--line);color:var(--muted);font: .7rem/1.7 var(--mono);letter-spacing:.08em}.footer a{color:var(--ink)}@media(max-width:42rem){.triad,.grid,.method{grid-template-columns:1fr}.top{align-items:flex-start;flex-direction:column}.hero{padding-top:4rem}}
 </style>
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/multipage-2026-12-29.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <div class="wrap">
-<header class="top"><a class="brand" href="index.html">FELOH / F3L0H</a><nav aria-label="Research navigation"><a href="#programmes">Programmes</a><a href="#disciplines">Disciplines</a><a href="#records">Records</a><a href="#infrastructure">Knowledge infrastructure</a><a href="#status">Research status</a><a href="#method">Method</a><a href="index.html">Main site</a></nav></header>
-<main>
+<header class="top"><a class="brand" href="index.html">FELOH / F3L0H</a><span class="power-badge">ROOTED · SOVEREIGN · OPEN</span></header><nav class="site-nav" aria-label="Primary navigation">
+<a href="index.html">Home</a><a href="about.html">About</a><a href="nakebusen.html">NAKEBUSEN</a><a href="practices.html">Practices</a><a href="work.html">Work</a><a href="research.html" aria-current="page">Research</a><a href="visit.html">Visit &amp; contact</a>
+</nav>
+<main id="main">
 <section class="hero">
 <p class="eyebrow">Independent research · Evidence · Systems · African-centred</p>
 <h1>Research is a practice of making claims answerable.</h1>
@@ -62,7 +67,7 @@
 <p class="eyebrow">How the work is organised</p><h2>One knowledge system. Specialist authority.</h2>
 <p class="intro">FELOH is a federated body of work, not one repository pretending to contain every discipline. Shared context is connected; specialist records remain authoritative where the work is actually maintained.</p>
 <div class="method">
-<article><h3>FELOH Corpus · shared knowledge and governance</h3><p>Research navigation, institutional proposals, cross-project doctrine, evidence standards, source registers, claim registers and portfolio-level provenance.</p><p><a href="https://github.com/donfelohke/feloh-corpus">Open FELOH Corpus ↗</a></p></article>
+<article><h3>FELOH Corpus · shared knowledge and governance</h3><p>Research navigation, institutional proposals, cross-project doctrine, evidence standards, source registers, claim registers and portfolio-level provenance.</p><p><a href="https://github.com/donfelohke/Black-Afrika">Open FELOH Corpus ↗</a></p></article>
 <article><h3>Specialist repositories · domain records</h3><p>WARENA maintains engineering and systems work; IKAI maintains reflective-computing research; GENJE maintains creative practice; NAKEBUSEN maintains its commercial service record.</p><p><a href="https://github.com/donfelohke">Inspect the repository ecosystem ↗</a></p></article>
 <article><h3>Source and claim provenance</h3><p>Research records should connect each material claim to a dated source, distinguish primary from secondary material, retain canonical URLs and record redirects, duplicates, access dates and unresolved gaps.</p></article>
 <article><h3>Research record structure</h3><p>Question → scope → method → source register → evidence-to-claim map → synthesis → limitations → open questions → review history. A repository title alone is not evidence of completion.</p></article>
@@ -80,6 +85,27 @@
 <article class="item"><span class="status">06 · Finding</span><h3>Established finding</h3><p>A bounded conclusion is supported by sufficient evidence and review for its stated context. It is not universal or immune to revision.</p></article>
 </div>
 </section>
+<section class="section" id="outputs">
+<p class="eyebrow">What research produces</p><h2>Records that can be examined.</h2>
+<p class="intro">Research is published in forms appropriate to the question and evidence available. A polished page is not a substitute for a traceable research record.</p>
+<div class="grid">
+<article class="item"><span class="status">Synthesis</span><h3>Research notes and working papers</h3><p>Bounded arguments with citations, counter-evidence, limitations and open questions.</p></article>
+<article class="item"><span class="status">Source infrastructure</span><h3>Bibliographies and annotated source maps</h3><p>Discoverable source records with dates, provenance, access notes and coverage gaps.</p></article>
+<article class="item"><span class="status">Technical inquiry</span><h3>Specifications and experiments</h3><p>Reproducible methods, explicit assumptions, test records and qualified results.</p></article>
+<article class="item"><span class="status">Practice-based inquiry</span><h3>Case studies and field observations</h3><p>Contextual accounts that distinguish observation, participant attribution, interpretation and inference.</p></article>
+</div>
+</section>
+<section class="section" id="contribute">
+<p class="eyebrow">Participation and contribution</p><h2>Bring sources. Strengthen the record.</h2>
+<p class="intro">Contributions should improve the quality, coverage or interpretability of a defined record. Suggestions are not treated as verified evidence until reviewed.</p>
+<div class="method">
+<article><h3>Propose a question</h3><p>State the question, its relevance, scope and the programme it belongs to.</p></article>
+<article><h3>Submit evidence</h3><p>Provide the source, author or issuing body, publication date, stable URL or archive reference, relevant passage and context.</p></article>
+<article><h3>Declare limitations</h3><p>Identify uncertainty, conflicts of interest, translation issues, missing perspectives and counter-evidence.</p></article>
+<article><h3>Review before adoption</h3><p>Research records retain authorship and review history. No contribution is silently treated as endorsement or accepted fact.</p></article>
+</div>
+<p class="note" style="margin-top:1.5rem">Research contact and collaboration routes are described in the <a href="visit.html">FELOH public contact page</a>; technical contributions should begin in the relevant specialist repository.</p>
+</section>
 <section class="section" id="method">
 <p class="eyebrow">Research method and claim discipline</p><h2>Evidence before certainty.</h2>
 <p class="intro">A research title or repository path does not establish that a question has been answered. Each record should make its scope, method, source base, claim maturity and unresolved questions inspectable.</p>
@@ -92,7 +118,7 @@
 <p class="note" style="margin-top:1.5rem">Institutional status: FELOH Corpus governance documents describe a proposed institutional framework under review, not a ratified institution or statutory incorporation. Specialist records retain their own authority and status.</p>
 </section>
 </main>
-<footer class="footer"><p>FELOH · ROOTED · SOVEREIGN · OPEN</p><p><a href="https://github.com/donfelohke/feloh-corpus">FELOH Corpus</a> · <a href="https://github.com/donfelohke">GitHub ecosystem</a> · <a href="index.html">Main site</a></p><p>Research records are versioned at source. Verify dates, citations, scope and limitations before reuse.</p></footer>
+<footer class="footer"><p>FELOH · ROOTED · SOVEREIGN · OPEN</p><p><a href="https://github.com/donfelohke/Black-Afrika">FELOH Corpus</a> · <a href="https://github.com/donfelohke">GitHub ecosystem</a> · <a href="index.html">Main site</a></p><p>Research records are versioned at source. Verify dates, citations, scope and limitations before reuse.</p></footer>
 </div>
 </body>
 </html>

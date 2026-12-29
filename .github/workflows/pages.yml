@@ -39,11 +39,11 @@ jobs:
       - name: Stage approved public files
         run: |
           mkdir -p _site
-          cp index.html _site/index.html
-          cp research.html _site/research.html
+          cp *.html _site/
           mkdir -p _site/assets/css
           cp assets/css/site.css _site/assets/css/site.css
           cp assets/css/designcopy-2026-12-29.css _site/assets/css/designcopy-2026-12-29.css
+          cp assets/css/multipage-2026-12-29.css _site/assets/css/multipage-2026-12-29.css
           for file in robots.txt sitemap.xml CNAME .nojekyll; do
             if [ -f "$file" ]; then cp "$file" _site/; fi
           done
