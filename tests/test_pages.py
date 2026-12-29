@@ -143,7 +143,7 @@ class PublicPageContracts(unittest.TestCase):
         source = (ROOT / "404.html").read_text(encoding="utf-8")
         parser = AuditParser()
         parser.feed(source)
-        self.assertIn('name="robots" content="noindex"', source)
+        self.assertRegex(source, r'<meta name="robots" content="noindex(?:,\\s*follow)?">')
         self.assertEqual(parser.main_count, 1)
         self.assertEqual(parser.h1_count, 1)
         self.assertGreaterEqual(len(parser.hrefs), 1)
