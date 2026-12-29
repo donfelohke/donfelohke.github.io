@@ -130,7 +130,7 @@ class PublicPageContracts(unittest.TestCase):
 
     def test_homepage_repository_directory_has_kiswahili_translations(self):
         source = (ROOT / "index.html").read_text(encoding="utf-8")
-        entries = re.findall(r'<article class="source-entry">([\\s\\S]*?)</article>', source)
+        entries = re.findall(r'<article class="source-entry">([\s\S]*?)</article>', source)
         self.assertEqual(len(entries), 9)
         for index, entry in enumerate(entries):
             with self.subTest(entry=index):
