@@ -345,13 +345,11 @@ footer{padding:2rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px so
   white-space:nowrap;text-decoration:none;font-size:.74rem;font-weight:700;line-height:1.15;
   backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);transition:transform .18s ease,background .18s ease,border-color .18s ease
 }
-.action-dock svg{display:none}
-.action-dock>a.dock-wa svg{display:block}
 .action-dock .dock-links a:hover,.action-dock .dock-links a:focus-visible{background:var(--surface-raised);border-color:var(--jade);transform:translateY(-2px)}
 .action-dock>a.dock-wa{width:50px;min-width:50px;padding:.5rem;background:#1f9d58;color:#fff;border-color:rgba(255,255,255,.2)}
 .action-dock>a.dock-wa:hover{background:#16864a;transform:translateY(-2px)}
-.action-dock>a.dock-wa svg{display:block;width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-.action-dock>a.dock-wa span{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.action-dock>a.dock-wa .wa-mark{display:inline-grid;place-items:center;width:23px;height:23px;font-size:1.25rem;line-height:1;color:#fff}
+.action-dock>a.dock-wa span:not(.wa-mark){position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 .action-dock a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 body{padding-bottom:5rem}
 html{scroll-padding-bottom:5rem}
