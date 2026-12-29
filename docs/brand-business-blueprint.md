@@ -1,5 +1,8 @@
 > **Supersession note — 27 November 2026:** This 25 October proposal is retained as historical planning material. Its earlier parent-enterprise hierarchy, service-first homepage direction and “starting price” language are not current policy. The current architecture is FELOH as human author; GRACE → NAKEBUSEN, GRIT → WARENA, GLORY → GENJE / GENJENESS; IKAI is reflective-computing research; FELOH Corpus is governance and provenance. **ONLY NAKEBUSEN TRANSACTS.** Current published loc-care pricing is Retouch & Styling — KES 700; Sisterlocs Retie — KES 1,500; Artificial Locs Installation — KES 3,500, each fixed for its listed scope. See the [current identity clarification](https://github.com/donfelohke/Black-Afrika/blob/main/docs/IDENTITY-CANONICAL-CLARIFICATION-2026-11-26.md) and the [NAKEBUSEN service catalogue](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl/blob/main/docs/service-catalogue.md). Historical proposal content below is retained for provenance, not current operating instruction.
 
+> **Identity supersession — 29 December 2026:** Use **F3L0H** as the single public founder identity. **@donfelohke** is the account handle; **#HisGenjeness** is the expressive signature. Older founder names and lockups below are historical only and must not be reused in current public copy. See the [FELOH Identity Consolidation standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-IDENTITY-CONSOLIDATION-2026-12-29.md).
+
+
 # Brand, Website, Client and Operations Blueprint
 
 **Status:** Proposed implementation blueprint  
