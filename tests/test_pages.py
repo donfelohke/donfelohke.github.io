@@ -127,5 +127,32 @@ class PublicPageContracts(unittest.TestCase):
             self.assertIn(f"https://donfelohke.github.io/{route}", sitemap)
         self.assertNotIn("/404.html", sitemap)
 
+
+    def test_homepage_repository_directory_has_kiswahili_translations(self):
+        source = (ROOT / "index.html").read_text(encoding="utf-8")
+        entries = re.findall(r'<article class="source-entry">([\\s\\S]*?)</article>', source)
+        self.assertEqual(len(entries), 9)
+        for index, entry in enumerate(entries):
+            with self.subTest(entry=index):
+                self.assertRegex(entry, r'<strong[^>]*data-sw="')
+                self.assertRegex(entry, r'<p[^>]*data-sw="')
+                for anchor in re.findall(r'<a\\b[^>]*>', entry):
+                    self.assertRegex(anchor, r'data-sw="')
+
+    def test_custom_404_page_has_accessible_structure(self):
+        source = (ROOT / "404.html").read_text(encoding="utf-8")
+        parser = AuditParser()
+        parser.feed(source)
+        self.assertIn('name="robots" content="noindex"', source)
+        self.assertEqual(parser.main_count, 1)
+        self.assertEqual(parser.h1_count, 1)
+        self.assertGreaterEqual(len(parser.hrefs), 1)
+        for href in parser.hrefs:
+            if href.startswith(("https://", "http://", "mailto:", "tel:")) or href.startswith("#"):
+                continue
+            path = href.split("#", 1)[0].split("?", 1)[0]
+            if path:
+                self.assertTrue((ROOT / path).exists(), f"Broken 404 link: {href}")
+
 if __name__ == "__main__":
     unittest.main()
