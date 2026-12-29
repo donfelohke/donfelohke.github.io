@@ -63,13 +63,20 @@ A passing source test is not a human browser review; a merged change is not evid
 
 ## Default-branch reconciliation · 29 December 2026
 
-The multi-page structure is present on `main`. Do not describe this implementation as branch-only or undeployed. The current implementation is not yet fully conformant with the intended shared experience:
+The multi-page structure is present on `main`. Do not describe this implementation as branch-only or undeployed. The current implementation is closer to the intended shared experience after the 29 December reconciliation, but remains incomplete in these areas:
 
-- All seven pages contain the shared route navigation, but their header identity/action layouts are not yet consistent. The homepage has the full NAKEBUSEN / call / language / WARENA / F3L0H header; subpages retain an older generic FELOH header.
-- The EN/SW toggle and translated content currently exist on the homepage only. The other six pages are English-only; portfolio-wide bilingual parity is not complete.
-- The five-action floating dock is present on the homepage but not consistently implemented across the subpages.
+- All seven pages now use the shared NAKEBUSEN / call / WARENA / F3L0H identity header and the same primary route navigation.
+- The EN/SW toggle and translated content currently exist on the homepage only. The other six pages remain English-only; portfolio-wide bilingual parity is not complete.
+- The five-action floating dock (Home, Services, Visit, Work, WhatsApp) is now implemented across all seven pages.
 - The homepage's inline SVG artwork conflicted with the text-only asset policy. The inline SVGs and unused website mark asset have now been removed.
 - Multiple historical CSS layers remain. Their active use and cascade must be mapped before consolidation; do not delete files solely because their names appear historical.
 - A successful Pages artifact or static test does not replace real-browser testing at narrow mobile, tablet and desktop widths, keyboard/focus, zoom, reduced motion, translation, anchor offsets and CTA destinations.
 
 These are explicit release gaps, not reasons to describe the seven-page implementation as absent. Track final acceptance in website issue #187 and the shared portfolio audit in FELOH Corpus issue #229.
+
+
+### Shared shell implementation update · 29 December 2026
+
+The shared identity header and five-action dock have now been applied to `about.html`, `nakebusen.html`, `practices.html`, `work.html`, `research.html` and `visit.html`. All six pages now load the shared editorial design layer in addition to the site and multi-page stylesheets. The homepage remains the reference implementation for the EN/SW control and translated content.
+
+The shared shell change is source-committed. It is not yet a browser-verified result; check the fixed header, page navigation, dock clearance, focus states and anchor offsets on every route.
