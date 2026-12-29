@@ -1,3 +1,4 @@
+- [FELOH Ecosystem Reconciliation Audit — 29 December 2026](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-ECOSYSTEM-RECONCILIATION-AUDIT-2026-12-29.md) — cross-repository identity, website source, bilingual parity and release-gate status.
 # Website Documentation Index
 
 ## Current reconciliation
