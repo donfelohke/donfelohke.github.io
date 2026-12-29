@@ -1,90 +1,75 @@
-> **SUPERSEDED 12 DECEMBER 2026:** Historical technical-service copy. WARENA technical capability is not a NAKEBUSEN public service path. Do not reuse the old DIGITAL offer language. See the current [Brand Canon](BRAND-CANON.md) and [Site Architecture](SITE-ARCHITECTURE.md).
+# FELOH Public Platform — Technical Copy Standard
 
-> **Current constitutional alignment — 2026-11-21:** NAKEBUSEN DIGITAL is a NAKEBUSEN customer-service path; WARENA is the distinct CAPABILITY domain that supplies technical capability. WARENA is not a NAKEBUSEN sub-brand or parent. All commercial enquiries, agreements and transactions remain through NAKEBUSEN. See the [F3L0H Sovereign Master Corpus](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SOVEREIGN-MASTER-CORPUS-2026-11-20.md) and [Public Facts Register](PUBLIC-FACTS-REGISTER.md). The M1 copy below is retained as a historical messaging baseline; its former parent/brand framing is superseded.
+**Updated:** 29 December 2026  
+**Status:** Current technical messaging standard for the public website  
+**Authority:** [FELOH Ecosystem Copy, Design & Technical Alignment](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-ECOSYSTEM-COPY-DESIGN-AND-TECHNICAL-ALIGNMENT-2026-12-29.md). Specialist repositories remain authoritative for implementation details and evidence.
 
-# NAKEBUSEN DIGITAL — Technical Copy
+> **Supersession notice:** The former NAKEBUSEN DIGITAL / WARENA service copy below this document's prior version is historical and must not be reused as current public offer language. WARENA is the GRIT engineering practice; NAKEBUSEN is the sole commercial transaction interface. This file now governs technical explanation on the FELOH public platform.
 
-**Document ID:** WS-TC-01  
-**Version:** M1 · 30 October 2026  
-**Status:** Approved technical messaging baseline  
-**Commercial interface:** NAKEBUSEN · **Technical capability:** WARENA
+## 1. Technical identity
 
-## 1. Positioning
+**WARENA — Warena Advanced Reproducible Extensible Networked Artefacts** — is the GRIT systems-engineering and infrastructure practice. Its technical communication should make systems inspectable, reproducible where verified, extensible, interoperable, maintainable and controllable by their users.
 
-**Practical computing. Sovereign systems.**
+**NAKEBUSEN is the only commercial interface.** The public website must not present WARENA, IKAI or GENJE as independent checkout destinations or unverified service offers.
 
-NAKEBUSEN DIGITAL provides practical computing and infrastructure services under the WARENA technical identity.
+## 2. Technical copy structure
 
-The work should help people and organisations understand, maintain and adapt their systems, including in environments where connectivity is unreliable.
+Every substantive technical explanation should answer:
 
-Do not claim that a system is secure, sovereign, reproducible or fully local-first merely because it uses open-source software. Claims must match the actual design and verification evidence.
+1. **Purpose:** What problem or research question is addressed?
+2. **Mechanism:** What components, interfaces, protocols or methods are involved?
+3. **Environment:** Which hardware, software versions, configuration and assumptions apply?
+4. **Evidence:** What source, implementation, test, measurement or release supports the statement?
+5. **Boundary:** What is not implemented, tested, supported or known?
+6. **Next action:** Where can a reader inspect, reproduce, contribute or ask a non-commercial question?
 
-## 2. Public capability areas
+Prefer concrete nouns, versioned references, commands with prerequisites, diagrams that explain actual boundaries and direct links to source records. Avoid adjectives that imply qualification without evidence.
 
-1. **GNU/Linux** — installation, administration and troubleshooting.
-2. **Workstations** — diagnostics, recovery and system maintenance.
-3. **Networks** — Wi-Fi, LAN and router configuration.
-4. **Infrastructure** — small-office servers and shared services.
-5. **Learning spaces** — laboratory, classroom and cybercafé systems.
-6. **Local-first** — offline-capable environments where appropriate.
-7. **Development** — reproducible toolchains and systems engineering practice.
+## 3. WARENA technical language
 
-These are scoped capability areas. Verify availability, hardware support, feasibility, location and schedule before accepting an engagement.
+- Guix-first; Nix interoperability where technically justified.
+- Libre software and upstream reuse; do not recreate functioning wheels without a documented reason.
+- Local-first and offline-capable only where the exact workflow has been tested.
+- Reproducibility only where source revisions, inputs, environment and verification method are recorded.
+- Security statements must identify threat model, scope, configuration and residual risk.
+- Distinguish research, evaluation, design, implementation, test, qualification, deployment and operation.
+- Do not claim universal performance, guaranteed uptime, complete sovereignty, enterprise capacity or support availability without specific evidence.
 
-## 3. Enquiry and delivery
+The WARENA repository owns technical architecture, source, runbooks, tests, qualification records and engineering claims.
 
-Ask the customer for:
+## 4. IKAI research language
 
-- Existing setup and environment.
-- Problem and desired outcome.
-- Location and timeline.
-- Hardware and software constraints.
-- Budget and support expectations.
-- Connectivity, offline and multi-user requirements.
+IKAI researches mirror-computers, optical systems, embedded computing, computer vision and human-centred environments at the intersection of NAKEBUSEN human practice and WARENA technical capability.
 
-Before work begins, agree scope, deliverables, assumptions, exclusions, price and support terms. An enquiry is not an accepted project.
+Use **A mirror, not a judge.** Human authority remains primary. Do not imply face identification, biometric identity matching, beauty scoring, emotion inference, diagnosis, ranking, covert profiling or autonomous judgement. Mark research and proposed architectures as such. IKAI is not a released product or commercial service.
 
-## 4. Technical principles
+## 5. GENJE creative-technical language
 
-- Human authority and explicit consent.
-- Local-first where it provides a practical benefit.
-- Reproducibility supported by evidence.
-- Maintainability and understandable operations.
-- Interoperability and open standards.
-- Security by design, without unsupported guarantees.
-- Observability and documented handover.
-- Clear separation between design, implementation, testing and verification.
+Describe actual code, sound, instruments, scores, movement practices, notation, timelines, choreography and audiovisual processes. Name formats and interoperability assumptions precisely. Distinguish research protocols and proposed representations from implemented tools, validated parsers, performances and released works. Preserve attribution, cultural specificity and asset rights.
 
-## 5. GNU/Linux and Guix language
+## 6. NAKEBUSEN service technical facts
 
-Distinguish a distribution release from a channel commit. Distinguish a configuration from a successful build, a successful build from a tested deployment, and a tested deployment from a verified reproducible result.
+The website may state only the approved service names, prices, inclusions, operating location and customer safeguards in the NAKEBUSEN source repository. An enquiry is not a booking. Additional scope requires prior agreement. Payment instructions must include recipient and amount verification. Do not imply technical capability is bundled into loc-care services.
 
-Do not claim reproducibility without recording the source revision, build inputs, environment and verification method.
+## 7. Public-site implementation constraints
 
-## 6. IKAI Mirror
+- Static HTML/CSS with only necessary local JavaScript.
+- No frameworks, remote fonts, CDN, analytics, tracking or external runtime dependencies.
+- No photos, illustrations, SVG artwork, fabricated gallery or embedded media under the current text-first website constraint.
+- Respect semantic HTML, keyboard operation, visible focus, contrast, responsive reflow, reduced motion, safe areas and touch targets.
+- Do not claim accessibility conformance without a documented audit.
+- EN/SW switching is currently homepage-only; the six subpages remain English-only pending translation and review.
 
-IKAI is research into reflective, local-first computing.
+## 8. Maturity labels
 
-Principles:
+Use the shared vocabulary: CONCEPT · PROPOSED · RESEARCH · PROTOTYPE · IMPLEMENTED · TESTED · VERIFIED · RELEASED · DEPLOYED/LIVE · RETIRED. Each claim must be linked to evidence of the same scope. A test passing does not establish a broader capability than it exercises.
 
-- Human Remains Author.
-- Mirror ≠ Judge.
-- Local First.
+## 9. Source authority
 
-Conceptual modes include MIRROR, AWARE, REFLECT, PRACTICE, GENJE and SYSTEM. These are not claims of implemented features. Mark maturity accurately: Concept, Proposed, Prototype, Implemented, Tested, Verified, Released or Retired.
+- [WARENA-Digital](https://github.com/donfelohke/WARENA-Digital) — engineering source and evidence.
+- [IKAI-Reflective-Computing](https://github.com/donfelohke/IKAI-Reflective-Computing) — reflective-computing research.
+- [GENJE-Digital-Natives](https://github.com/donfelohke/GENJE-Digital-Natives) — creative-technical practice.
+- [NAKEBUSEN-The-Black-Pearl](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) — service facts and commercial operations.
+- [Black-Afrika](https://github.com/donfelohke/Black-Afrika) — shared doctrine, terminology and provenance.
 
-IKAI is not a released commercial product and must not have a purchase or checkout CTA.
-
-## 7. Forbidden claims
-
-- Guaranteed uptime without contract evidence.
-- Security guarantees beyond demonstrated practice.
-- Reproducibility without a repeatable verification record.
-- Enterprise-scale capacity without evidence.
-- Client names or case studies without permission.
-- IKAI as a shipped product.
-- WARENA as an independent commercial checkout brand.
-
-## 8. Related documents
-
-SERVICE-CATALOG.md · PUBLIC-FACTS-REGISTER.md · WEBCOPY.md · BRAND-CANON.md.
+**ONLY NAKEBUSEN TRANSACTS.**
