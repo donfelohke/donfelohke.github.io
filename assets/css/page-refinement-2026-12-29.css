@@ -69,18 +69,6 @@ main{isolation:isolate}
 
 /* Keep the fixed identity header and page navigation in separate visual bands. */
 .site-nav{margin-top:6.5rem}
-@media(max-width:47.99rem){
-  .site-nav{
-    margin-top:5.5rem;
-    flex-wrap:nowrap;
-    justify-content:flex-start;
-    overflow-x:auto;
-    overscroll-behavior-x:contain;
-    scrollbar-width:thin;
-    scroll-snap-type:x proximity;
-  }
-  .site-nav a{flex:0 0 auto;scroll-snap-align:start}
-}
 
 /* Reserve a keyboard-scroll clearance zone above the fixed mobile action dock. */
 html{scroll-padding-bottom:7rem}
@@ -102,4 +90,51 @@ html{scroll-padding-bottom:7rem}
 @media(max-width:42rem){
   .research-page .triad,.research-page .grid,.research-page .method{grid-template-columns:1fr}
   .research-page .hero{padding-top:4rem}
+}
+
+
+/* Site navigation: discovery destinations are separate from the persistent action dock. */
+.site-nav{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:.35rem;
+  overflow:visible;
+}
+.site-nav a{
+  min-height:44px;
+  padding:.65rem 1rem;
+  white-space:nowrap;
+}
+.site-nav a[aria-current="page"]{
+  text-decoration:underline;
+  text-decoration-color:var(--gold);
+  text-underline-offset:.35em;
+}
+@media(max-width:47.99rem){
+  .site-nav{
+    width:calc(100% - 1rem);
+    margin-top:5.5rem;
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:.25rem;
+    justify-content:initial;
+    overflow:visible;
+    overscroll-behavior:initial;
+    scroll-snap-type:none;
+  }
+  .site-nav a{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    min-width:0;
+    width:100%;
+    min-height:44px;
+    padding-inline:.3rem;
+    font-size:.72rem;
+    text-align:center;
+    white-space:nowrap;
+    scroll-snap-align:none;
+  }
 }
