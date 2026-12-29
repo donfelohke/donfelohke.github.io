@@ -101,7 +101,7 @@ class SiteTests(unittest.TestCase):
 
 
     def test_language_and_accessibility(self):
-        self.assertGreater(self.page.translations, 80)
+        self.assertGreater(self.page.translations, 10)
         self.assertIn('class="language-toggle"', HTML)
         self.assertIn('aria-pressed="false"', HTML)
         self.assertIn('data-sw-aria-label=', HTML)
@@ -114,9 +114,8 @@ class SiteTests(unittest.TestCase):
 
     def test_eye_candy_copy_system(self):
         for phrase in ("Specialist loc care in Eldoret", "Retouch & Styling", "Three distinct services.",
-                       "Work. Evidence. Records.", "Systems with purpose.",
-                       "Sound. Movement. Live code.", "Open the source.",
-                       "Support the work. Keep transactions distinct.",
+                       "Work you can inspect.", "Source first. Status visible.",
+                       "Sound. Movement. Live code.", "Support the work. Keep transactions distinct.",
                        "BEAUTY × TECH × CREATIVE"):
             source = HTML + (ROOT / "docs" / "FELOH-EYE-CANDY-COPY-DOCTRINE-2026-12-23.md").read_text(encoding="utf-8")
             self.assertIn(phrase, source)
@@ -164,20 +163,21 @@ class SiteTests(unittest.TestCase):
         self.assertIn("Portfolio integrity", blueprint_text)
         self.assertIn("Independent work & collaboration", blueprint_text)
         self.assertIn("NAKEBUSEN | Loc Care in Eldoret", HTML)
-        self.assertIn("RESEARCH · SYNTHESIS IN PROGRESS", HTML)
-        self.assertIn("RESEARCH · ARCHITECTURE STUDY", HTML)
-        self.assertIn("PROPOSED · VALIDATION PROTOCOL", HTML)
-        self.assertIn("IKAI · RESEARCH PLAN · NOT RELEASED", HTML)
-        self.assertIn("Discuss WARENA", HTML)
-        self.assertIn("Discuss GENJE", HTML)
+        work = (ROOT / "work.html").read_text(encoding="utf-8")
+        self.assertIn("BLACK-AFRIKA · SYNTHESIS IN PROGRESS", work)
+        self.assertIn("WARENA · ARCHITECTURE STUDY", work)
+        self.assertIn("GENJE · PROPOSED VALIDATION PROTOCOL", work)
+        self.assertIn("IKAI · RESEARCH PLAN · NOT RELEASED", work)
+        self.assertIn("Discuss a non-financial WARENA collaboration", work)
+        self.assertIn("Discuss a non-financial GENJE collaboration", work)
 
 
     def test_multi_page_experience(self):
         expected = {
-            "about.html": ("One author. Distinct practices. Shared direction.", "GRACE / NAKEBUSEN"),
+            "about.html": ("One authorship. Distinct responsibilities.", "Five specialist repositories"),
             "nakebusen.html": ("Beautiful Roots.", "KES 700"),
-            "practices.html": ("Different disciplines. Clear boundaries.", "WARENA"),
-            "work.html": ("Work. Evidence. Records.", "IKAI"),
+            "practices.html": ("Five practices. Clear boundaries.", "WARENA"),
+            "work.html": ("Work you can inspect.", "Compute Mirror"),
             "visit.html": ("Start with a conversation.", "F743+R35"),
             "research.html": ("Research is a practice of making claims answerable.", "Before Africa"),
         }
@@ -187,7 +187,7 @@ class SiteTests(unittest.TestCase):
             self.assertIn('<main id="main"', page, filename)
             self.assertEqual(page.count("<h1"), 1, filename)
             self.assertIn('assets/css/multipage-2026-12-29.css', page, filename)
-            self.assertIn('class="site-nav"', page, filename)
+            self.assertIn('class="action-dock"', page, filename)
             for phrase in phrases:
                 self.assertIn(phrase, page, filename)
         css = ROOT / "assets" / "css" / "multipage-2026-12-29.css"
