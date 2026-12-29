@@ -39,3 +39,12 @@ Separate source validation, browser validation and deployment evidence. A passin
 - [Website acceptance checklist](WEBSITE-ACCEPTANCE-CHECKLIST.md)
 - [Final website proposal](FINAL-FELOH-WEBPAGE-PROPOSAL-2026-12-29.md)
 - [Seven-route reconciliation matrix](FELOH-WEBSITE-PAGE-AND-ECOSYSTEM-RECONCILIATION-2026-12-29.md)
+
+## Canonical GitHub discovery metadata
+
+**Canonical repository slug:** `donfelohke.github.io` (retain this exact slug; project identity is a display identity, not a replacement repository name).  
+**GitHub About description (canonical):** Static, text-first public platform for FELOH, its distinct practices, research and the NAKEBUSEN customer journey.  
+**Recommended homepage:** https://donfelohke.github.io/  
+**Recommended GitHub topics:** `github-pages` · `static-site` · `html` · `css` · `accessibility` · `portfolio` · `editorial-design` · `kenya`
+
+These values are the repository's discovery metadata baseline. The description and topics must be applied in GitHub repository Settings → General; recording them here does not itself change those settings. Keep this block aligned with the canonical metadata standard in [FELOH Corpus](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-REPOSITORY-METADATA-STANDARD-2026-12-29.md). The public website is the shared homepage and discovery front door; this repository remains authoritative for the specialist scope defined above.
