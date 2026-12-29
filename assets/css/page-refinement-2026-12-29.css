@@ -103,3 +103,5 @@ html{scroll-padding-bottom:7rem}
   .research-page .triad,.research-page .grid,.research-page .method{grid-template-columns:1fr}
   .research-page .hero{padding-top:4rem}
 }
+
+.research-page>.wrap{overflow-x:clip}
