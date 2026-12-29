@@ -118,9 +118,9 @@ The NAKEBUSEN service catalogue in the enterprise repository is the controlling 
 - [Final-state record](docs/FELOH-PUBLIC-PLATFORM-FINAL-STATE-2026-12-19.md).
 - [Current quality review](docs/FELOH-PUBLIC-PLATFORM-QUALITY-REVIEW-AND-REDESIGN-2026-12-19.md).
 - [NAKEBUSEN enterprise](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl).
-- [WARENA](https://github.com/donfelohke/WARENA-Digital).
-- [GENJE](https://github.com/donfelohke/GENJE-Digital-Natives).
-- [FELOH Corpus](https://github.com/donfelohke/Black-Afrika).
+- [`WARENA-Digital`](https://github.com/donfelohke/WARENA-Digital).
+- [`GENJE-Digital-Natives`](https://github.com/donfelohke/GENJE-Digital-Natives).
+- [`Black-Afrika` — FELOH Corpus](https://github.com/donfelohke/Black-Afrika).
 - [GitHub profile](https://github.com/donfelohke).
 
 The website is the primary public front door. GitHub remains the source-code and developer-discovery environment. FELOH Corpus governs shared identity and cross-project relationships; specialist repositories retain authority over their own subject matter.
