@@ -21,18 +21,20 @@ The three practices are distinct. FELOH connects them without becoming a fourth 
 
 ## Eight-repository owned portfolio
 
-| Repository | Role | Practice / domain |
+| Exact repository slug | Project identity | Authoritative responsibility |
 |---|---|---|
-| [donfelohke.github.io](https://github.com/donfelohke/donfelohke.github.io) | Primary public front door | FELOH platform |
-| [donfelohke](https://github.com/donfelohke) | Founder profile / secondary discovery | FELOH |
-| [`NAKEBUSEN-The-Black-Pearl`](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) | Loc-care enterprise and commercial authority | GRACE |
-| [`WARENA-Digital`](https://github.com/donfelohke/WARENA-Digital) | Systems engineering and infrastructure | GRIT |
-| [GENJE](https://github.com/donfelohke/GENJE-Digital-Natives) | Creative and embodied expression | GLORY |
-| [Black-Afrika / FELOH Corpus](https://github.com/donfelohke/Black-Afrika) | Afrika research, recovery and documentation; shared identity, evidence and governance | Research / Corpus |
-| [IKAI](https://github.com/donfelohke/IKAI-Reflective-Computing) | Reflective-computing research | Research |
-| [Gallery](https://github.com/donfelohke/Gallery) | Asset governance and publication approval | Governance |
+| [`donfelohke`](https://github.com/donfelohke/donfelohke) | F3L0H | Founder profile, authorship and portfolio orientation |
+| [`donfelohke.github.io`](https://github.com/donfelohke/donfelohke.github.io) | FELOH Public Platform | Seven-page public website, discovery and audience routing |
+| [`Black-Afrika`](https://github.com/donfelohke/Black-Afrika) | Black-Afrika / FELOH Corpus | Afrika research, recovery and documentation; shared identity, evidence, terminology and governance |
+| [`NAKEBUSEN-The-Black-Pearl`](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) | NAKEBUSEN — The Black Pearl | Loc-care enterprise, customer operations and sole commercial transaction interface |
+| [`WARENA-Digital`](https://github.com/donfelohke/WARENA-Digital) | WARENA | Libre-first systems engineering, infrastructure and reproducibility |
+| [`GENJE-Digital-Natives`](https://github.com/donfelohke/GENJE-Digital-Natives) | GENJE | Genge-rooted digital arts, sound, livecoding, movement and creative research |
+| [`IKAI-Reflective-Computing`](https://github.com/donfelohke/IKAI-Reflective-Computing) | IKAI | Reflective-computing research; work in progress, not a released product |
+| [`Gallery`](https://github.com/donfelohke/Gallery) | Gallery | Creative-asset rights, consent, attribution, provenance and publication governance |
 
 This is the authenticated eight-repository @donfelohke portfolio inventory as checked on 29 December 2026. Repository presence does not imply release maturity. Each specialist repository remains authoritative for its own details.
+
+The repository slugs in the first column are exact GitHub destinations, not display-name suggestions. The canonical About descriptions and topic sets are maintained verbatim in the [29 December metadata standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-REPOSITORY-METADATA-STANDARD-2026-12-29.md); do not paraphrase them in repository settings. Project identities in the second column are human-readable names and do not replace the slugs.
 
 ## External engineering references
 
