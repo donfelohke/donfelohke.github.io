@@ -24,4 +24,4 @@ Use LIVE / PROTOTYPE / RESEARCH / PROPOSED / UNKNOWN status labels as appropriat
 
 ## Shared references
 
-[Corpus](https://github.com/donfelohke/Black-Afrika) · [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) · [WARENA](https://github.com/donfelohke/WARENA-Digital) · [GENJE](https://github.com/donfelohke/GENJE-Digital-Natives) · [IKAI](https://github.com/donfelohke/IKAI-Reflective-Computing) · [Gallery](https://github.com/donfelohke/Gallery)
+[Corpus](https://github.com/donfelohke/Black-Afrika) · [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl-The-Black-Pearl) · [WARENA](https://github.com/donfelohke/WARENA-Digital-Digital) · [GENJE](https://github.com/donfelohke/GENJE-Digital-Natives) · [IKAI](https://github.com/donfelohke/IKAI-Reflective-Computing) · [Gallery](https://github.com/donfelohke/Gallery)
