@@ -49,9 +49,9 @@ class SiteTests(unittest.TestCase):
         order = ["home", "nakebusen", "visit", "work", "github"]
         positions = [HTML.index('id="' + anchor + '"') for anchor in order]
         self.assertEqual(positions, sorted(positions))
-        for phrase in ("Beautiful Roots.", "Considered loc care, rooted in skill, individuality and respect.",
-                       "Enquire on WhatsApp", "Call NAKEBUSEN", "View services &amp; prices",
-                       "Project portfolio", "Support independent work",
+        for phrase in ("Beautiful Roots.", "Considered care for established locs, Sisterlocs and new artificial loc installations.",
+                       "Retouch. Retie. Install.", "Enquire on WhatsApp", "Call NAKEBUSEN", "View services &amp; prices",
+                       "Explore selected work", "Support independent work",
                        "An enquiry does not confirm an appointment.",
                        "Your appointment is confirmed directly by NAKEBUSEN.",
                        "proceed only with your approval"):
@@ -69,14 +69,10 @@ class SiteTests(unittest.TestCase):
             self.assertEqual(HTML.count('<span class="price">' + price + '</span>'), 1)
         self.assertTrue(any(h.startswith("https://wa.me/254719635415") for h in self.page.hrefs))
         self.assertIn("tel:+254719635415", self.page.hrefs)
-        self.assertIn("F743+R35", HTML)
+        self.assertNotIn("F743+R35", HTML)
+        self.assertIn("Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu County, Kenya.", HTML)
+        self.assertIn("Get directions", HTML)
         self.assertIn("https://maps.app.goo.gl/iPBc4XQnNwXvuC2w8?g_st=ac", HTML)
-        self.assertIn("Eldoret", HTML)
-        self.assertIn("F743+R35 · MALEL", HTML)
-        self.assertIn("Eldoret–Kapsabet / Kisumu Road (C39)", HTML)
-        self.assertIn("King's Square Apartments", HTML)
-        self.assertIn("BECALYNE Hardware", HTML)
-        self.assertIn("Rift Valley Feed and Care", HTML)
         self.assertIn("home visit", HTML.lower())
         self.assertIn("materials included", HTML)
         self.assertIn("NAKEBUSEN does not offer braiding", HTML)
@@ -98,12 +94,15 @@ class SiteTests(unittest.TestCase):
         self.assertIn("3511456", HTML)
         self.assertNotIn("Buy Goods", HTML)
         self.assertIn("https://maps.app.goo.gl/iPBc4XQnNwXvuC2w8?g_st=ac", HTML)
-        self.assertIn("F743+R35", HTML)
+        self.assertNotIn("F743+R35", HTML)
+        self.assertIn("Explore selected work", HTML)
         self.assertIn("not loc-care client examples", HTML)
         self.assertIn("No device qualification or deployment is claimed", HTML)
         self.assertIn("Not a released product", HTML)
+        practices = (ROOT / "practices.html").read_text(encoding="utf-8")
+        work = (ROOT / "work.html").read_text(encoding="utf-8")
         for repo in ("WARENA-Digital", "GENJE-Digital-Natives", "Black-Afrika", "NAKEBUSEN-The-Black-Pearl", "IKAI-Reflective-Computing"):
-            self.assertTrue(any("github.com/donfelohke/" + repo in h for h in self.page.hrefs))
+            self.assertIn(repo, practices + work)
 
     def test_language_and_accessibility(self):
         self.assertGreater(self.page.translations, 80)
@@ -179,11 +178,11 @@ class SiteTests(unittest.TestCase):
 
     def test_multi_page_experience(self):
         expected = {
-            "about.html": ("One author. Distinct practices. Shared direction.", "GRACE / NAKEBUSEN"),
+            "about.html": ("One authorship. Five distinct bodies of work.", "GRACE / NAKEBUSEN"),
             "nakebusen.html": ("Beautiful Roots.", "KES 700"),
             "practices.html": ("Different disciplines. Clear boundaries.", "WARENA"),
             "work.html": ("Work. Evidence. Records.", "IKAI"),
-            "visit.html": ("Start with a conversation.", "F743+R35"),
+            "visit.html": ("Start with a conversation.", "Eldoret · Kisumu Road"),
             "research.html": ("Research is a practice of making claims answerable.", "Before Africa"),
         }
         for filename, phrases in expected.items():
@@ -229,7 +228,8 @@ class SiteTests(unittest.TestCase):
             if filename != "index.html":
                 self.assertNotIn('property="og:locale:alternate"', page, filename)
         practices = (ROOT / "practices.html").read_text(encoding="utf-8")
-        self.assertIn("Three practices across care, engineering and creative expression", practices)
+        self.assertIn("Five FELOH repositories with distinct responsibilities", practices)
+        self.assertNotIn("Three practices across care, engineering and creative expression", practices)
         self.assertNotIn("Four distinct practices", practices)
 
     def test_all_pages_preserve_canonical_ecosystem_and_image_free_boundary(self):
