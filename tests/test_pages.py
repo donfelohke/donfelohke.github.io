@@ -110,6 +110,7 @@ class PublicPageContracts(unittest.TestCase):
         self.assertIn("flex-wrap:nowrap", css)
         self.assertIn("overflow-x:auto", css)
         self.assertIn("scroll-snap-type:x proximity", css)
+        self.assertIn("scroll-padding-bottom:7rem", css)
 
     def test_sitemap_lists_all_public_routes_not_404(self):
         sitemap = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
