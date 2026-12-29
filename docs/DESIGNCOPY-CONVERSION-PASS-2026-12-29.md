@@ -2,7 +2,7 @@
 
 **Repository:** `donfelohke/donfelohke.github.io`  
 **Scope:** Homepage hero, first-screen conversion hierarchy, quick navigation, floating dock and search/social descriptions.  
-**Status:** Proposed in pull request; not a production release until merged and Pages deployment succeeds.
+**Status:** Source-level copy contract; the current homepage source contains the specified hero hierarchy. Rendered visual QA and fresh deployment verification remain separate release gates.
 
 ## Governing copy
 
@@ -41,3 +41,10 @@ The previous two-line H1 and three competing hero buttons are removed. Telephone
 ## Release boundary
 
 This change does not alter service scope, payment instructions, business location, telephone, email, repository identities or the FELOH commercial boundary. Only NAKEBUSEN transacts. The PR must be reviewed and merged before the live page changes.
+
+
+## Ecosystem alignment addendum · 29 December 2026
+
+The current cross-project authority is the [FELOH Ecosystem Copy, Design & Technical Alignment](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-ECOSYSTEM-COPY-DESIGN-AND-TECHNICAL-ALIGNMENT-2026-12-29.md). The homepage remains NAKEBUSEN-led because the first user task is a local loc-care enquiry; FELOH portfolio discovery is secondary, not absent.
+
+Do not rewrite the hero into a generic founder slogan. Keep **Beautiful Roots.** as the H1; keep the service proposition, Eldoret location, exact prices and direct enquiry visible; keep the seven-page ecosystem discoverable through navigation and supporting sections. The website is text-first and image-free. The EN/SW toggle is homepage-only pending complete subpage translation. No rendered visual or accessibility conformance claim is made by this source-level update.
