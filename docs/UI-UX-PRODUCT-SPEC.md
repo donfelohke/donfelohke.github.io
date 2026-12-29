@@ -1,4 +1,4 @@
-# Don Feloh — FELOH Ecosystem UI/UX Product Specification
+# F3L0H — FELOH Ecosystem UI/UX Product Specification
 
 **Document ID:** NB-UX-01  
 **Version:** 1.3 · 27 November 2026  
@@ -9,7 +9,7 @@
 
 ## 1. Product intent
 
-The public website is the human-author home of Don Feloh and the front door to the connected FELOH practice architecture. It introduces enterprise, systems engineering, reflective-computing research and creative expression without collapsing them into one product or commercial offer.
+The public website is the human-author home of F3L0H and the front door to the connected FELOH practice architecture. It introduces enterprise, systems engineering, reflective-computing research and creative expression without collapsing them into one product or commercial offer.
 
 The page must make the whole body of work understandable while keeping NAKEBUSEN's loc-care offer, published prices and direct enquiry path clear. NAKEBUSEN remains the primary enterprise and sole transaction interface. WARENA is technical capability; IKAI is research / work in progress; GENJE is creative practice; FELOH Corpus is shared governance and provenance.
 
@@ -17,7 +17,7 @@ The page must make the whole body of work understandable while keeping NAKEBUSEN
 
 ## 2. Brand and commercial hierarchy
 
-- **Don Feloh / FELOH** is the human author, founder and creative/technical decision-maker.
+- **F3L0H / FELOH** is the human author, founder and creative/technical decision-maker.
 - **GRACE → NAKEBUSEN** is the primary enterprise: beauty, heritage, loc care, craft and grounded commercial activity. It is the only transaction interface.
 - **GRIT → WARENA** is systems engineering, GNU/Linux, infrastructure, reproducibility and technical enablement; it is not a separate checkout.
 - **GLORY → GENJE / GENJENESS** is creative expression through Genge-rooted sound, livecoding, music, movement and choreography.
@@ -45,7 +45,7 @@ Needs to understand the relationship between NAKEBUSEN, WARENA and the founder, 
 
 Retain the existing lightweight single-page architecture and section anchors:
 
-1. **Top / Hero** — Don Feloh masthead, GRACE · GRIT · GLORY, umbrella positioning and clear practice summary.
+1. **Top / Hero** — F3L0H masthead, GRACE · GRIT · GLORY, umbrella positioning and clear practice summary.
 2. **NAKEBUSEN · LOCS** — service scope, exact published prices and direct enquiry actions.
 3. **WARENA / DIGITAL** — practical technical capability, assessment-to-quote workflow and source links.
 4. **About / IKAI / GENJE / FELOH Corpus** — human authorship, reflective-computing research, creative practice and shared knowledge governance.
@@ -100,7 +100,7 @@ The first viewport must answer, without requiring deep scrolling:
 
 Recommended content order:
 
-1. Don Feloh masthead with **GRACE · GRIT · GLORY**.
+1. F3L0H masthead with **GRACE · GRIT · GLORY**.
 2. Umbrella headline: **Beautiful roots. Sovereign systems.**
 3. Concise statement introducing one human author and connected practices.
 4. Practice summary that distinguishes NAKEBUSEN, WARENA, IKAI and GENJE.
@@ -292,7 +292,7 @@ The experience is ready for release when:
 
 ## Master identity hero — 2026-11-23
 
-Lead with DON FELOH / @donfelohke, GRACE · GRIT · GLORY, and **GENJE ZA WARENA | NAKEBUSEN**. Keep the hero balanced while the customer-facing commercial path remains NAKEBUSEN LOCS. WARENA is technical capability; GENJE is embodied creative practice; IKAI is research. Preserve native HTML/CSS, bilingual content, accessibility and the three-item mobile dock. This addendum supersedes older first-viewport copy that placed the NAKEBUSEN-only headline ahead of the master identity.
+Lead with F3L0H / @donfelohke, GRACE · GRIT · GLORY, and **GENJE ZA WARENA | NAKEBUSEN**. Keep the hero balanced while the customer-facing commercial path remains NAKEBUSEN LOCS. WARENA is technical capability; GENJE is embodied creative practice; IKAI is research. Preserve native HTML/CSS, bilingual content, accessibility and the three-item mobile dock. This addendum supersedes older first-viewport copy that placed the NAKEBUSEN-only headline ahead of the master identity.
 
 
 ## Current implementation direction — 27 November 2026
