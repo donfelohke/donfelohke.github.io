@@ -103,6 +103,14 @@ class PublicPageContracts(unittest.TestCase):
         self.assertIn("test -s _site/assets/css/research-atlas-2026-12-29.css", workflow)
         self.assertTrue((ROOT / "404.html").exists())
 
+    def test_primary_navigation_has_fixed_header_clearance_and_mobile_scroll(self):
+        css = (ROOT / "assets/css/page-refinement-2026-12-29.css").read_text(encoding="utf-8")
+        self.assertIn(".site-nav{margin-top:6.5rem}", css)
+        self.assertIn("margin-top:5.5rem", css)
+        self.assertIn("flex-wrap:nowrap", css)
+        self.assertIn("overflow-x:auto", css)
+        self.assertIn("scroll-snap-type:x proximity", css)
+
     def test_sitemap_lists_all_public_routes_not_404(self):
         sitemap = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
         for route in sorted(ROUTES - {"index.html"}):
