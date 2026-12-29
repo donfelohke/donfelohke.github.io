@@ -7,7 +7,7 @@
 
 ## 1. Strategic decision
 
-**Cross-repository authority:** apply the [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) alongside this site-specific implementation blueprint. The proposed [Designcopy, Techcopy, Webcopy & Adcopy Playbook](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-DESIGNCOPY-TECHCOPY-WEBCOPY-ADCOPY-PLAYBOOK-2026-12-24.md) adds shared production guidance; proposed; non-binding until separately ratified.
+**Cross-repository authority:** apply the [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md) alongside this site-specific implementation blueprint. The proposed [Designcopy, Techcopy, Webcopy & Adcopy Playbook](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-DESIGNCOPY-TECHCOPY-WEBCOPY-ADCOPY-PLAYBOOK-2026-12-24.md) adds shared production guidance; proposed; non-binding until separately ratified.
 
 The site has two connected jobs, in priority order:
 
