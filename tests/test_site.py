@@ -139,8 +139,8 @@ class SiteTests(unittest.TestCase):
 
     def test_pages_build(self):
         workflow = (ROOT / ".github" / "workflows" / "pages.yml").read_text(encoding="utf-8")
-        self.assertIn("cp index.html _site/index.html", workflow)
-        self.assertIn("cp research.html _site/research.html", workflow)
+        self.assertIn("cp *.html _site/", workflow)
+        self.assertIn("cp assets/css/multipage-2026-12-29.css _site/assets/css/multipage-2026-12-29.css", workflow)
         self.assertTrue((ROOT / "research.html").is_file())
         research = (ROOT / "research.html").read_text(encoding="utf-8")
         self.assertIn("Research Atlas · FELOH", research)
@@ -149,6 +149,8 @@ class SiteTests(unittest.TestCase):
         self.assertIn("Becoming Africa", research)
         sitemap = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
         self.assertIn("https://donfelohke.github.io/research.html", sitemap)
+        for page in ("about", "nakebusen", "practices", "work", "visit"):
+            self.assertIn("https://donfelohke.github.io/" + page + ".html", sitemap)
 
     def test_page_by_page_editorial_blueprint(self):
         blueprint = ROOT / "docs" / "FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md"
@@ -164,6 +166,35 @@ class SiteTests(unittest.TestCase):
         self.assertIn("IKAI · RESEARCH PLAN · NOT RELEASED", HTML)
         self.assertIn("Discuss WARENA", HTML)
         self.assertIn("Discuss GENJE", HTML)
+
+
+    def test_multi_page_experience(self):
+        expected = {
+            "about.html": ("One author. Distinct practices. Shared direction.", "Grace · NAKEBUSEN"),
+            "nakebusen.html": ("Beautiful Roots.", "KES 700"),
+            "practices.html": ("Different disciplines. Clear boundaries.", "WARENA"),
+            "work.html": ("Work. Evidence. Records.", "IKAI"),
+            "visit.html": ("Start with a conversation.", "F743+R35"),
+            "research.html": ("Research is a practice of making claims answerable.", "Before Africa"),
+        }
+        for filename, phrases in expected.items():
+            page = (ROOT / filename).read_text(encoding="utf-8")
+            self.assertIn('<html lang="en-KE">', page, filename)
+            self.assertIn('<main id="main"', page, filename)
+            self.assertEqual(page.count("<h1"), 1, filename)
+            self.assertIn('assets/css/multipage-2026-12-29.css', page, filename)
+            self.assertIn('class="site-nav"', page, filename)
+            for phrase in phrases:
+                self.assertIn(phrase, page, filename)
+        css = ROOT / "assets" / "css" / "multipage-2026-12-29.css"
+        self.assertTrue(css.is_file())
+        self.assertNotIn("@import", css.read_text(encoding="utf-8"))
+        workflow = (ROOT / ".github" / "workflows" / "pages.yml").read_text(encoding="utf-8")
+        self.assertIn("cp *.html _site/", workflow)
+        self.assertIn("cp assets/css/multipage-2026-12-29.css", workflow)
+        for page in ("about.html", "nakebusen.html", "practices.html", "work.html", "visit.html"):
+            content = (ROOT / page).read_text(encoding="utf-8")
+            self.assertIn('aria-current="page"', content, page)
 
 if __name__ == "__main__":
     unittest.main()
