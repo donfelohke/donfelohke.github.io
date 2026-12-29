@@ -291,3 +291,33 @@ Do not mass-rewrite specialist repositories from this presentation repository. W
 **ROOTED · SOVEREIGN · OPEN.**  
 **Beautiful Roots. Sovereign Systems.**  
 **GENJE ZA WARENA.**
+
+
+---
+
+## 29 December 2026 — Owner-approved SHOW, DON'T TELL addendum
+
+**Authority:** [FELOH SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md) and [Website Designcopy, Webcopy & Conversion Research](FELOH-DESIGNCOPY-WEBCOPY-AND-CONVERSION-RESEARCH-2026-12-29.md).
+
+### Active copy and commercial boundary
+
+- NAKEBUSEN is the only commercial customer journey and transaction interface.
+- WARENA's public section describes GNU/Linux, Guix-first systems engineering, reproducibility, local/offline-first infrastructure, recovery and user-owned configurations. It does not present a menu of purchasable packages.
+- GENJE's public section describes Genge-rooted sound, Benga and electronic music research, livecoding, choreography, movement and creative technology.
+- WARENA and GENJE email routes are for non-financial correspondence only. No public rate card, availability claim or automated payment route is implied.
+- IKAI remains research / work in progress. No prototype, calibrated pipeline or released product is claimed.
+- The FELOH Corpus remains the shared source of record; institutional ratification is not implied.
+
+### Current communication sequence
+
+**Audience → outcome → mechanism → evidence → boundary → next action.**
+
+Apply Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy and Creativecopy. Researchcopy remains the cross-cutting evidence mode: sources, method, confidence, uncertainty, limitations and open questions must support public research claims.
+
+### Current acceptance additions
+
+- [ ] WARENA and GENJE cannot be mistaken for separate commercial storefronts.
+- [ ] Correspondence routes are clearly non-financial.
+- [ ] All GitHub destinations use canonical repository slugs.
+- [ ] Research/proposal/implementation/deployment states remain distinct.
+- [ ] EN/SW labels remain semantically aligned after copy changes.
