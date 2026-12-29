@@ -40,8 +40,8 @@ HOOK (hero) → LINE (services → approach → process → FAQ/trust → visit/
 | Telephone | `tel:+254719635415` | Secondary contact |
 | Email | `mailto:mela9ine@proton.me` | Secondary contact |
 | Maps | Owner-supplied `https://maps.app.goo.gl/wAYL1wGaq2jzgAtz7?g_st=ac` | Orientation only; shop entrance not verified |
-| WARENA | `https://github.com/donfelohke/WARENA` | Extended identity / engineering |
-| GENJE | `https://github.com/donfelohke/Genje` | Extended identity / creative practice |
+| WARENA | `https://github.com/donfelohke/WARENA-Digital` | Extended identity / engineering |
+| GENJE | `https://github.com/donfelohke/GENJE-Digital-Natives` | Extended identity / creative practice |
 | FELOH Corpus | Canonical Beauty × Movement architecture document | Extended ecosystem context |
 | X | `https://x.com/donfelohke` | Founder social profile |
 | GitHub | `https://github.com/donfelohke` | Founder code/profile |
