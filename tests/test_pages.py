@@ -108,14 +108,14 @@ class PublicPageContracts(unittest.TestCase):
         expected_actions = ["Home", "Services", "Visit", "Work", "WhatsApp"]
         for route in sorted(ROUTES):
             source = (ROOT / route).read_text(encoding="utf-8")
-            nav = re.search(r'<nav class="site-nav"[^>]*>([\\s\\S]*?)</nav>', source)
-            dock = re.search(r'<nav class="action-dock"[^>]*>([\\s\\S]*?)</nav>', source)
+            nav = re.search(r'<nav class="site-nav"[^>]*>([\s\S]*?)</nav>', source)
+            dock = re.search(r'<nav class="action-dock"[^>]*>([\s\S]*?)</nav>', source)
             self.assertIsNotNone(nav, route)
             self.assertIsNotNone(dock, route)
-            nav_links = re.findall(r'<a\\b[^>]*href="([^"]+)"[^>]*>([\\s\\S]*?)</a>', nav.group(1))
+            nav_links = re.findall(r'<a\b[^>]*href="([^"]+)"[^>]*>([\s\S]*?)</a>', nav.group(1))
             nav_labels = [re.sub(r"<[^>]+>", "", label).replace("&amp;", "&").strip()
                           for _, label in nav_links]
-            dock_labels = re.findall(r'<span(?:\\s+data-sw="[^"]+")?>(Home|Services|Visit|Work|WhatsApp)</span>', dock.group(1))
+            dock_labels = re.findall(r'<span(?:\s+data-sw="[^"]+")?>(Home|Services|Visit|Work|WhatsApp)</span>', dock.group(1))
             with self.subTest(route=route):
                 self.assertEqual(nav_labels, expected_discovery)
                 self.assertEqual(dock_labels, expected_actions)
