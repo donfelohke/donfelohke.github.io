@@ -162,7 +162,7 @@ class PublicPageContracts(unittest.TestCase):
     def test_homepage_is_a_concise_nakebusen_front_door(self):
         source = (ROOT / "index.html").read_text(encoding="utf-8")
         self.assertIn("Beautiful Roots.", source)
-        self.assertIn("Services, prices &amp; details", source)
+        self.assertIn("Call NAKEBUSEN", source)
         self.assertNotIn('id="work"', source)
         self.assertNotIn('id="visit"', source)
         self.assertNotIn('class="source-entry"', source)
