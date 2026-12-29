@@ -131,7 +131,7 @@
 <a class="primary" href="https://github.com/donfelohke/WARENA">WARENA architecture</a>
 <a href="https://github.com/donfelohke/Ikai">IKAI mirror research</a>
 <a href="https://github.com/donfelohke/Genje">GENJE embodied practice</a>
-<a href="https://github.com/donfelohke/feloh-corpus">FELOH Corpus governance</a>
+<a href="https://github.com/donfelohke/Black-Afrika">FELOH Corpus governance</a>
 <a href="https://donfelohke.github.io/">NAKEBUSEN website</a>
 </div>
 </div></section>
