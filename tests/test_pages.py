@@ -1,5 +1,5 @@
-# SPDX-License-Identifier: GPL-3.0-only
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-only
 """Cross-page contracts for the FELOH static public website."""
 from html.parser import HTMLParser
 from pathlib import Path
