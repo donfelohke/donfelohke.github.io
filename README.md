@@ -8,6 +8,11 @@
 **Identity boundary:** The public presentation layer; specialist repositories remain authoritative for their own facts.
 <!-- End canonical repository identity -->
 
+## Research pathway · African Spiritual & Intellectual Inheritance
+
+The Research Atlas now points to the [African Spiritual & Intellectual Inheritance Programme](https://github.com/donfelohke/Black-Afrika/blob/main/programmes/african-spiritual-intellectual-inheritance/README.md) in Before Africa. The programme includes eight schools, a working curriculum, research and community-ethics protocol, and three pilot specifications. It is a developing learning and research programme, not an accredited qualification or completed course catalogue. Specialist repositories remain authoritative for their own work.
+
+
 ## Canonical identity baseline · 29 December 2026
 
 FELOH is an independently authored, African-centred body of work connecting research, engineering, creative practice, reflective experimentation, cultural knowledge and productive enterprise. It is not reducible to a conventional software portfolio, startup, commercial company, research institute or unrelated collection of repositories.
