@@ -96,3 +96,14 @@ The latest PR head passes all four GitHub Actions workflows:
 - Chromium desktop/mobile browser acceptance across all 13 routes.
 
 The new translation regression contract verifies that all 13 Kiswahili JSON drafts parse, remain marked `DRAFT`, carry the exact current Git blob SHA of their English source route, include the shared header/navigation keys and no longer contain the removed mobile-menu label. Browser acceptance confirms the native navigation remains visible, horizontally scrollable and keyboard reachable at the mobile viewport. This does not replace human Kiswahili editorial review or manual screen-reader testing.
+
+
+## Editorial, conversion and release-test work — 30 December 2026
+
+- Homepage now offers two explicit routes: FELOH work and NAKEBUSEN services/prices. A concise Eldoret price pathway exposes all three published prices before the proof and five-institution portfolio sections.
+- NAKEBUSEN Services now explains the enquiry-to-confirmation sequence and adds preferred-day/time prompts to service-specific WhatsApp enquiries. Prices, scope and payment safeguards remain explicit.
+- Visit now links to Services & prices and marks NAKEBUSEN as the active parent navigation item.
+- Work meta description is within the 155-character editorial target.
+- The full 13-route editorial and conversion review is recorded in `../docs/FLAGSHIP-EDITORIAL-AND-CONVERSION-AUDIT-2026-12-30.md`.
+- Manual TalkBack, NVDA and real-device procedures are recorded in `../docs/MANUAL-ACCESSIBILITY-AND-DEVICE-TEST-PLAN.md`. Manual execution is not yet evidenced.
+- The Kiswahili reviewer brief and per-route sign-off matrix are in `../translations/KISWAHILI-HUMAN-REVIEW-PACK.md`. No human editor sign-off has been recorded.
