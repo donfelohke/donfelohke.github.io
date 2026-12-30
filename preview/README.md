@@ -12,12 +12,15 @@ This directory contains a standalone redesign proposal. It is intentionally isol
 - `ikai.html` — research and experimentation
 - `nakebusen.html` — commercial loc-care practice
 - `about.html`, `work.html`, `research.html`, `contact.html`
-- `practices.html`, `visit.html` — preserved legacy route paths
+- `practices.html`, `visit.html` — preserved legacy route paths; `practices.html` presents the five institutions, not a competing taxonomy
 - `assets/site.css`, `assets/site.js` — shared presentation and navigation
 
 ## Boundaries
 
 - The root website and its existing URLs are not changed by this preview.
+- The five canonical institutions are Black-Afrika, WARENA-Digital, GENJE-Digital-Natives, IKAI-Reflective-Computing and NAKEBUSEN-The-Black-Pearl.
+- Grace / Grit / Glory is an expression triad (NAKEBUSEN / WARENA / GENJE), not an alternate institution list.
+- Gallery is a shared rights-and-provenance support layer, not a sixth institution.
 - Only NAKEBUSEN is a commercial transaction destination.
 - Repository links use the canonical repository names.
 - The design uses CSS and typography rather than images or external assets.
@@ -29,7 +32,7 @@ This directory contains a standalone redesign proposal. It is intentionally isol
 2. Verify all contact, map, WhatsApp and payment details with the owner.
 3. Validate all repository and page links. Static checks now cover all 13 preview HTML routes and local link targets. Five direct GitHub file links were fetched successfully, and canonical repository README records were confirmed for the six linked repositories.
 4. Run HTML/CSS checks and the Chromium desktop/mobile browser-acceptance workflow. This is not a substitute for Safari/Firefox or real-device testing.
-5. Complete manual keyboard and screen-reader testing, contrast review, reduced-motion and forced-colour checks. Automated contracts cover landmarks, focus styling, Escape handling, palette contrast and reduced-motion/forced-colour CSS. The Chromium workflow runs axe-core WCAG 2.0/2.1/2.2 A/AA and best-practice scans across all preview routes and uploads desktop/mobile screenshots.
+5. Complete manual keyboard and screen-reader testing, contrast review, reduced-motion and forced-colour checks. Automated contracts cover landmarks, focus styling, Escape handling, palette contrast and reduced-motion/forced-colour CSS. The Chromium workflow runs axe-core WCAG 2.0/2.1/2.2 A/AA and best-practice scans across all preview routes and uploads desktop/mobile screenshots. Automated scans do not establish full WCAG conformance; manual review is required.
 6. Review copy, SEO metadata, sitemap, canonical URLs and structured data. Preview includes WebSite and NAKEBUSEN-only HairSalon schema plus a candidate root sitemap and migration map.
 7. Obtain owner approval before moving the preview into the root website or changing GitHub Pages output.
 
