@@ -63,26 +63,26 @@ Created `translations/source-inventory.csv` with **988 source units across all 1
 | Visit | 60 |
 | **Total** | **988** |
 
-A first explicit mapping pass now links **670 / 988 source units** to existing dictionary entries; **246 / 988 remain UNMAPPED**. The 670 mapped rows are marked `MAPPED_DRAFT`, and their candidate values are copied directly from the relevant route dictionary. The pass covers shared navigation, header labels, metadata and selected accessible names, plus route-level headings, paragraphs and calls to action where the source-to-key relationship is clear.
+A first explicit mapping pass now links **696 / 988 source units** to existing dictionary entries; **220 / 988 remain UNMAPPED**. The 670 mapped rows are marked `MAPPED_DRAFT`, and their candidate values are copied directly from the relevant route dictionary. The pass covers shared navigation, header labels, metadata and selected accessible names, plus route-level headings, paragraphs and calls to action where the source-to-key relationship is clear.
 
 These are **structural draft mappings, not translation approvals**. They do not prove that the Kiswahili value accurately translates the full English source string. A repeated source fragment can appear in more than one context, and some brand/accessible names have no corresponding key. The candidate text remains unreviewed. `UNMAPPED` means no explicit source-unit-to-key link has yet been recorded; it does not mean the dictionary has no possible translation.
 
 | Route | Mapped draft | Locked terms | Unmapped |
 |---|---:|---:|
-| Home | 97 | 7 | 33 |
-| Ecosystem | 51 | 9 | 12 |
-| Practices (legacy) | 38 | 13 | 8 |
-| About | 39 | 3 | 15 |
-| Work | 64 | 3 | 33 |
-| Research | 55 | 3 | 45 |
-| Contact | 42 | 8 | 11 |
-| Black-Afrika | 47 | 3 | 14 |
-| WARENA | 43 | 3 | 24 |
-| GENJE | 48 | 3 | 8 |
-| IKAI | 43 | 3 | 18 |
-| NAKEBUSEN | 59 | 8 | 15 |
-| Visit | 44 | 6 | 10 |
-| **Total** | **670 mapped** | **72 locked** | **246 unmapped** |
+| Home | 99 | 7 | 31 |
+| Ecosystem | 53 | 9 | 10 |
+| Practices (legacy) | 40 | 13 | 6 |
+| About | 41 | 3 | 13 |
+| Work | 66 | 3 | 31 |
+| Research | 57 | 3 | 43 |
+| Contact | 44 | 8 | 9 |
+| Black-Afrika | 49 | 3 | 12 |
+| WARENA | 45 | 3 | 22 |
+| GENJE | 50 | 3 | 6 |
+| IKAI | 45 | 3 | 16 |
+| NAKEBUSEN | 61 | 8 | 13 |
+| Visit | 46 | 6 | 8 |
+| **Total** | **696 mapped** | **72 locked** | **220 unmapped** |
 
 A new regression test checks that every `MAPPED_DRAFT` row points to an existing key and exactly matches that dictionary value; every `LOCKED_TERM` row has no target key/candidate and includes a disposition note; every unmapped row has no target key or candidate; and all dictionaries remain `DRAFT`. This guards data integrity; it does not validate translation meaning or linguistic quality.
 
