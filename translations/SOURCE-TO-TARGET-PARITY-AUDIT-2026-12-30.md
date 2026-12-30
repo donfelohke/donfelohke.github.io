@@ -36,9 +36,9 @@ The following preliminary counts were extracted from the current HTML body and J
 | Black-Afrika | 49 | 9 | 6 | 54 | `056a06ffb21da60bfee9575ad08cef8657bdcec7` |
 | WARENA | 45 | 8 | 17 | 54 | `555118cfa39edb11d129da159f9a03e906911fb4` |
 | GENJE | 50 | 8 | 1 | 52 | `92d24eac1fcccf1beee5eaae6322e58ca804f84d` |
-| IKAI | 45 | 8 | 11 | 52 | `8cda4dd7dbe53d68e0ea59a393032ad25e8f5eff` |
-| NAKEBUSEN | 61 | 16 | 5 | 66 | `61c71383098197e0fb4142de6c8b522b1d071b1c` |
-| Visit | 46 | 8 | 6 | 50 | `5481e284713e478e44720604c1bd120a22c13e6d` |
+| IKAI | 45 | 8 | 11 | 52 | `be0820663e13c3a0bcc0eb76f8f2d0ca16719e62` |
+| NAKEBUSEN | 61 | 16 | 5 | 66 | `e73c5f4cdd59b132cdafdf275055145930e5f0a6` |
+| Visit | 46 | 8 | 6 | 50 | `ac2d0294355c73f0d93cd80cc0c188b9a203d713` |
 
 The source hashes above match the current route-register entries and each dictionary's `_meta.source_revision`. Re-run the hash check whenever English source HTML changes.
 
