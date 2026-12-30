@@ -5,11 +5,11 @@
     "status": "DRAFT",
     "source": "preview/visit.html",
     "review_required": true,
-    "high_risk_review": "Required for location, appointment and availability wording"
+    "high_risk_review": "Required for location, appointment and availability wording",
+    "source_revision": "29dee289124d5dc036afe6ea791091400fc1741e"
   },
   "skip": "Ruka hadi kwenye maudhui",
   "nav.primary": "Urambazaji mkuu",
-  "nav.menu": "Menyu",
   "nav.home": "Mwanzo",
   "nav.ecosystem": "Mfumo wa taasisi",
   "nav.work": "Kazi",
@@ -36,5 +36,17 @@
   "appointment.warning": "Ujumbe au malipo pekee haviweki miadi. Wateja wanaofika bila miadi huhudumiwa kulingana na upatikanaji. Huduma za nyumbani ni maulizo tu na hazijahakikishwa.",
   "contact.title": "Mawasiliano",
   "contact.service": "Kwa huduma na bei, tembelea NAKEBUSEN — The Black Pearl.",
-  "footer.note": "NAKEBUSEN pekee ndiyo hushughulikia miamala yake ya kibiashara."
+  "footer.note": "NAKEBUSEN pekee ndiyo hushughulikia miamala yake ya kibiashara.",
+  "nav.nakebusen": "NAKEBUSEN",
+  "header.call": "Piga simu",
+  "header.brand.name": "NAKEBUSEN",
+  "header.brand.descriptor": "The Black Pearl",
+  "header.language.current": "EN",
+  "header.language.pending": "SW · IN REVIEW",
+  "header.language.accessible": "Kiingereza kinatumika. Tafsiri ya Kiswahili inakaguliwa.",
+  "header.powered.label": "INAENDESHWA NA",
+  "header.powered.name": "WARENA",
+  "header.identity.name": "F3L0H",
+  "header.identity.handle": "@donfelohke",
+  "header.identity.tag": "#HisGenjeness"
 }
