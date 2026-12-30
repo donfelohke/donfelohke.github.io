@@ -104,21 +104,16 @@ class PublicPageContracts(unittest.TestCase):
         self.assertIn(".research-page .triad", css)
 
 
-    def test_footer_discovery_and_action_dock_are_consistent_across_routes(self):
-        expected_discovery = ["About", "Practices", "Research"]
+    def test_top_and_dock_are_the_only_primary_navigation(self):
         expected_actions = ["Home", "Services", "Visit", "Work", "WhatsApp"]
         for route in sorted(ROUTES):
             source = (ROOT / route).read_text(encoding="utf-8")
-            footer = re.search(r'<p class="[^"]*footer-nav[^"]*">(.*?)</p>', source)
             dock = re.search(r'<nav class="action-dock"[^>]*>(.*?)</nav>', source, re.S)
-            self.assertIsNotNone(footer, route)
-            self.assertIsNotNone(dock, route)
-            footer_links = re.findall(r'<a[^>]*href="([^"]+)"[^>]*>(.*?)</a>', footer.group(1))
-            footer_labels = [re.sub(r"<[^>]+>", "", label).strip() for _, label in footer_links]
-            dock_labels = re.findall(r'<span[^>]*>(Home|Services|Visit|Work|WhatsApp)</span>', dock.group(1))
             with self.subTest(route=route):
-                self.assertEqual(footer_labels, expected_discovery)
-                self.assertNotIn("Research Atlas", footer.group(1), "Research must have one footer destination.")
+                self.assertNotIn("footer-nav", source)
+                self.assertNotIn('<nav class="site-nav"', source)
+                self.assertIsNotNone(dock)
+                dock_labels = re.findall(r'<span[^>]*>(Home|Services|Visit|Work|WhatsApp)</span>', dock.group(1))
                 self.assertEqual(dock_labels, expected_actions)
                 self.assertEqual(source.count('aria-current="page"'), 1)
 
@@ -147,8 +142,7 @@ class PublicPageContracts(unittest.TestCase):
 
     def test_primary_navigation_has_fixed_header_clearance_and_mobile_grid(self):
         css = (ROOT / "assets/css/page-refinement-2026-12-29.css").read_text(encoding="utf-8")
-        self.assertIn(".site-nav{margin-top:6.5rem}", css)
-        self.assertIn("margin-top:5.5rem", css)
+        self.assertNotIn(".site-nav{margin-top:6.5rem}", css)
         self.assertIn("grid-template-columns:repeat(3,minmax(0,1fr))", css)
         self.assertIn("min-height:44px", css)
         self.assertIn("flex-wrap:wrap", css)
