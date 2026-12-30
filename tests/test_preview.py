@@ -169,12 +169,19 @@ class FlagshipPreviewContracts(unittest.TestCase):
         import json
         index = self.sources["index.html"]
         nakebusen = (PREVIEW / "nakebusen.html").read_text(encoding="utf-8")
-        self.assertIn('"@type": "WebSite"', index)
-        self.assertIn('"url": "https://donfelohke.github.io/preview/"', index)
-        self.assertIn('"@type": "HairSalon"', nakebusen)
-        self.assertIn('"telephone": "+254719635415"', nakebusen)
-        self.assertIn('"email": "mela9ine@proton.me"', nakebusen)
-        self.assertIn('"priceCurrency":"KES"', nakebusen)
+        website_json = re.search(r'<script type="application/ld\\+json">(.*?)</script>', index, re.S)
+        salon_json = re.search(r'<script type="application/ld\\+json">(.*?)</script>', nakebusen, re.S)
+        self.assertIsNotNone(website_json)
+        self.assertIsNotNone(salon_json)
+        website_data = json.loads(website_json.group(1))
+        salon_data = json.loads(salon_json.group(1))
+        self.assertEqual(website_data["@type"], "WebSite")
+        self.assertEqual(website_data["url"], "https://donfelohke.github.io/preview/")
+        self.assertEqual(salon_data["@type"], "HairSalon")
+        self.assertEqual(salon_data["telephone"], "+254719635415")
+        self.assertEqual(salon_data["email"], "mela9ine@proton.me")
+        self.assertEqual([offer["price"] for offer in salon_data["hasOfferCatalog"]["itemListElement"]], ["700", "1500", "3500"])
+        self.assertTrue(all(offer["priceCurrency"] == "KES" for offer in salon_data["hasOfferCatalog"]["itemListElement"]))
         for page in ("ecosystem.html", "about.html", "work.html", "research.html",
                      "contact.html", "black-afrika.html", "warena.html", "genje.html", "ikai.html"):
             with self.subTest(page=page):
