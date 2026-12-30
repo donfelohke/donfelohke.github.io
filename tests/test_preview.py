@@ -180,7 +180,7 @@ class FlagshipPreviewContracts(unittest.TestCase):
                 self.assertRegex(source, r'<a class="powered" href="warena.html".*?POWERED BY.*?WARENA')
                 self.assertRegex(source, r'<div class="identity".*?F3L0H.*?@donfelohke.*?#HisGenjeness')
                 self.assertNotIn('class="menu"', source)
-                self.assertIn('href="nakebusen.html">NAKEBUSEN</a>', source)
+                self.assertRegex(source, r'href="nakebusen.html"(?: aria-current="page")?>NAKEBUSEN</a>')
                 self.assertRegex(source, r'<html lang="en-KE">')
 
     def test_core_text_palette_meets_wcag_aa_normal_text_contrast(self):
