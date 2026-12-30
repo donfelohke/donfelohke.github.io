@@ -110,17 +110,17 @@ These are revision and structure controls. They do not compare each source text 
 
 1. **Partial source-to-key mapping only:** 709 rows have structural draft links, 140 are explicitly classified as locked terms and 139 remain unmapped. The mapped rows are not yet a complete, source-element-level rendering specification, and the Kiswahili has not been editor-verified.
 2. **First-pass extraction limits:** the inventory records visible text fragments, document title, selected metadata and explicit ARIA labels. It does not yet comprehensively inventory every link name, form/control name, image alternative, dynamically computed accessible name or other translatable attribute.
-3. **No runtime consumer:** the shared preview script is a native-navigation note, not a translation engine. The dictionaries are independent draft resources; no active language switch is implemented.
+3. **Partial runtime draft consumer:** `preview/assets/site.js` implements a preview-only EN/SW switch on all 13 routes. It loads the route dictionary and source inventory, applies mapped draft text/metadata/accessible-name entries, persists the selected preview language in local storage and displays an unapproved-draft notice. It deliberately does not claim full translation: unmapped units remain English, and the source-order selector hints are not stable DOM identifiers. The switch is a review aid, not production language parity.
 4. **Route-level keys are not proof of element coverage:** key counts and text-node counts are not directly comparable. They must not be presented as a completion percentage.
 5. **Human quality remains unverified:** grammar, idiom, register, terminology, meaning equivalence and customer comprehension have not been reviewed by a fluent Kenyan Kiswahili editor.
 6. **High-risk content needs dual review:** NAKEBUSEN service scope, prices, Eldoret location, availability, appointment confirmation, merchant identity, Till number and payment safeguards require editor and owner verification.
 
 ## 6. Required next implementation
 
-Build a maintained source inventory with one row per translatable source unit. At minimum record:
+Complete and harden the existing source inventory with one row per translatable source unit. Replace source-order selector hints with stable DOM identifiers or explicit key bindings, and extend the runtime renderer to every supported translatable attribute. At minimum maintain:
 
 - Route and source file.
-- Stable source selector or explicit source-unit identifier.
+- Stable DOM selector or explicit source-unit identifier that remains valid when unrelated markup is inserted.
 - Source attribute/type: visible text, document title, meta description, social metadata, accessible name, navigation label, link label or customer instruction.
 - Exact English source string.
 - Target dictionary key.
