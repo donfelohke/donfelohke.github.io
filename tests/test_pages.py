@@ -66,7 +66,7 @@ class PublicPageContracts(unittest.TestCase):
                     if href.startswith("#"):
                         self.assertIn(href[1:], parser.ids, f"{route}: missing target {href}")
 
-    def test_naKEBUSEN_public_service_and_location_truth(self):
+    def test_nakebusen_public_service_and_location_truth(self):
         home = (ROOT / "index.html").read_text(encoding="utf-8")
         services = (ROOT / "nakebusen.html").read_text(encoding="utf-8")
         visit = (ROOT / "visit.html").read_text(encoding="utf-8")
@@ -80,8 +80,6 @@ class PublicPageContracts(unittest.TestCase):
         self.assertIn("Malel · Eldoret–Kapsabet / Kisumu Road (C39)", home)
         self.assertIn("Destination: Malel · Eldoret–Kapsabet / Kisumu Road (C39)", services)
         self.assertIn("Destination: Malel · Eldoret–Kapsabet / Kisumu Road (C39)", visit)
-        self.assertIn("F743+R35", "https://maps.app.goo.gl/iPBc4XQnNwXvuC2w8?g_st=ac" if False else "F743+R35")
-
     def test_internal_page_links_resolve(self):
         for route in sorted(ROUTES):
             source = (ROOT / route).read_text(encoding="utf-8")
