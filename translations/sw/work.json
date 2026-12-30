@@ -55,11 +55,11 @@
   "nakebusen.status": "Hali: Taarifa za biashara inayofanya kazi zinatunzwa kando na rekodi za miradi ya utafiti na uhandisi.",
   "nakebusen.link": "Huduma, bei na taarifa za wateja",
   "reading.title": "Jinsi ya kusoma jalada hili",
-  "programme": "Programu / usanifu: mwelekeo na muundo wa utawala uliobainishwa, si uthibitisho wa utekelezaji.",
-  "research.item": "Utafiti: uchunguzi wenye vyanzo, mbinu na kutokuwa na uhakika; si lazima uwe mfano wa majaribio.",
-  "tool": "Zana iliyotekelezwa: msimbo upo; upeo wa majaribio na mipaka yake bado ni muhimu.",
-  "prototype": "Mfano wa majaribio: toleo maalumu limeendeshwa katika mazingira yaliyobainishwa na tabia yake kuonekana.",
-  "live": "Moja kwa moja: utendaji wa sasa umethibitishwa katika mazingira yaliyotajwa pamoja na njia ya kurejesha huduma.",
+  "programme": "Programu / usanifu:",
+  "research.item": "Utafiti:",
+  "tool": "Zana iliyotekelezwa:",
+  "prototype": "Mfano wa majaribio:",
+  "live": "Moja kwa moja:",
   "closing": "Sitageuza ramani ya utekelezaji kuwa dai la bidhaa, pendekezo kuwa ushirikiano, wala commit kuwa ushahidi wa kupelekwa kazini.",
   "footer": "Ninafanya kazi katika maarifa, teknolojia, utafiti na ujielezaji. Taasisi tofauti; majukumu yaliyo wazi. NAKEBUSEN pekee ndiyo hufanya miamala.",
   "nav.nakebusen": "NAKEBUSEN",
@@ -83,5 +83,10 @@
   "accessibility.headerTools": "Mawasiliano, lugha na uhandisi",
   "header.call.accessible": "Piga NAKEBUSEN kwa simu kupitia nambari +254 719 635 415",
   "accessibility.homeLink": "Fungua ukurasa wa mwanzo wa NAKEBUSEN — The Black Pearl",
-  "accessibility.whatsappLink": "Wasiliana na NAKEBUSEN kupitia WhatsApp"
+  "accessibility.whatsappLink": "Wasiliana na NAKEBUSEN kupitia WhatsApp",
+  "programme.body": "mwelekeo na muundo wa utawala uliobainishwa, si uthibitisho wa utekelezaji.",
+  "research.item.body": "uchunguzi wenye vyanzo, mbinu na kutokuwa na uhakika; si lazima uwe mfano wa majaribio.",
+  "tool.body": "msimbo upo; upeo wa majaribio na mipaka yake bado ni muhimu.",
+  "prototype.body": "toleo maalumu limeendeshwa katika mazingira yaliyobainishwa na tabia yake kuonekana.",
+  "live.body": "utendaji wa sasa umethibitishwa katika mazingira yaliyotajwa pamoja na njia ya kurejesha huduma."
 }
