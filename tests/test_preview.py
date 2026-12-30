@@ -427,6 +427,8 @@ class FlagshipPreviewContracts(unittest.TestCase):
             dictionaries[route["route"]] = json.loads(
                 dictionary_path.read_text(encoding="utf-8")
             )
+            self.assertEqual(dictionaries[route["route"]]["_meta"]["status"],
+                             "DRAFT")
 
         for unit in units:
             with self.subTest(unit=unit["unit_id"]):
@@ -442,6 +444,10 @@ class FlagshipPreviewContracts(unittest.TestCase):
                     self.assertTrue(unit["candidate_sw"].strip())
                     self.assertEqual(unit["candidate_sw"],
                                      dictionary[unit["target_key"]])
+                if unit["status"] == "LOCKED_TERM":
+                    self.assertFalse(unit["target_key"])
+                    self.assertFalse(unit["candidate_sw"])
+                    self.assertTrue(unit["notes"].strip())
                 if unit["status"] in {
                     "EDITOR_REVIEW", "APPROVED", "OWNER_REVIEW"
                 }:
