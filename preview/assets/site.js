@@ -45,10 +45,10 @@
     const button = document.createElement("button");
     button.type = "button";
     button.className = "language-toggle";
-    button.textContent = isSwahili ? "English" : "Kiswahili · draft preview";
+    button.textContent = isSwahili ? "English" : "Kiswahili";
     button.setAttribute("aria-label", isSwahili
-      ? "Return to the English version"
-      : "Preview the unapproved Kiswahili draft");
+      ? "Switch to English"
+      : "Switch to Kiswahili (draft preview)");
     button.setAttribute("aria-pressed", String(isSwahili));
     button.addEventListener("click", () => {
       try { localStorage.setItem(LANGUAGE_KEY, isSwahili ? "en" : "sw"); }
@@ -133,9 +133,12 @@
     let isSwahili = false;
     try { isSwahili = localStorage.getItem(LANGUAGE_KEY) === "sw"; }
     catch (_) { /* Default safely to English. */ }
-    addLanguageControl(isSwahili);
-    if (!isSwahili) return;
+    if (!isSwahili) {
+      addLanguageControl(false);
+      return;
+    }
 
+    let isSwahiliApplied = false;
     try {
       const [inventoryResponse, dictionaryResponse] = await Promise.all([
         fetch("../translations/source-inventory.csv", { cache: "no-cache" }),
@@ -150,10 +153,12 @@
       if (dictionary._meta?.status !== "DRAFT") {
         throw new Error("Unexpected translation approval state.");
       }
+      /* Apply source-order mappings before injecting the language control. */
       applyMetadata(dictionary);
       applyInventory(parseCSV(csv), route, dictionary);
       document.documentElement.lang = "sw-KE";
       showDraftNotice();
+      isSwahiliApplied = true;
       const status = document.querySelector(".language-status");
       if (status) status.setAttribute("aria-label", "Kiswahili draft preview is active; editorial approval is pending.");
     } catch (error) {
@@ -165,6 +170,7 @@
         status.appendChild(warning);
       }
     }
+    addLanguageControl(isSwahiliApplied);
   }
 
   if (document.readyState === "loading") {
