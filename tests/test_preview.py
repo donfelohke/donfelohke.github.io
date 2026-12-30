@@ -88,7 +88,7 @@ class FlagshipPreviewContracts(unittest.TestCase):
         self.assertIn("GENJE · CREATIVE PRACTICE", home)
         self.assertIn("Read the GENJE practice record", home)
         self.assertIn("Read the IKAI research record", home)
-        self.assertIn('href="nakebusen.html">NAKEBUSEN services &amp; prices', home)
+        self.assertIn('href="nakebusen.html">NAKEBUSEN · Services &amp; prices', home)
 
     def test_nakebusen_navigation_identifies_the_current_destination(self):
         page = self.sources["nakebusen.html"]
