@@ -86,6 +86,27 @@ class BrowserAcceptance(unittest.TestCase):
         self.assertIsNotNone(focused)
         page.close()
 
+
+    def test_axe_wcag_accessibility_scan_all_routes(self):
+        axe = ROOT / "node_modules" / "axe-core" / "axe.min.js"
+        self.assertTrue(axe.is_file(), "Pinned axe-core test dependency was not installed.")
+        for route in ROUTES:
+            with self.subTest(route=route):
+                page = self.browser.new_page(viewport={"width": 1365, "height": 900})
+                page.goto(f"http://127.0.0.1:8765/{route}", wait_until="networkidle")
+                page.add_script_tag(path=str(axe))
+                result = page.evaluate("""async () => {
+                    const report = await axe.run(document, {
+                        runOnly: { type: "tag", values: ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa", "best-practice"] }
+                    });
+                    return report.violations.map(v => ({
+                        id: v.id, impact: v.impact, help: v.help,
+                        nodes: v.nodes.map(n => ({ target: n.target, summary: n.failureSummary }))
+                    }));
+                }""")
+                self.assertEqual(result, [], f"axe-core violations: {result}")
+                page.close()
+
     def test_homepage_screenshots(self):
         output = ROOT / "artifacts"
         output.mkdir(exist_ok=True)
