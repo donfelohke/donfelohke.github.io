@@ -22,7 +22,7 @@ class BrowserAcceptance(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.server = subprocess.Popen(
-            [sys.executable, "-m", "http.server", "8765", "--directory", str(PREVIEW)],
+            [sys.executable, "-m", "http.server", "8765", "--directory", str(ROOT)],
             stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
         )
         for _ in range(50):
@@ -51,7 +51,7 @@ class BrowserAcceptance(unittest.TestCase):
                     page = self.browser.new_page(viewport=viewport)
                     errors = []
                     page.on("pageerror", lambda error: errors.append(str(error)))
-                    response = page.goto(f"http://127.0.0.1:8765/{route}", wait_until="networkidle")
+                    response = page.goto(f"http://127.0.0.1:8765/preview/{route}", wait_until="networkidle")
                     self.assertIsNotNone(response)
                     self.assertEqual(response.status, 200)
                     self.assertTrue(page.title().strip())
@@ -65,7 +65,7 @@ class BrowserAcceptance(unittest.TestCase):
 
     def test_mobile_navigation_is_visible_scrollable_and_keyboard_reachable(self):
         page = self.browser.new_page(viewport={"width": 390, "height": 844})
-        page.goto("http://127.0.0.1:8765/index.html", wait_until="networkidle")
+        page.goto("http://127.0.0.1:8765/preview/index.html", wait_until="networkidle")
         nav = page.get_by_role("navigation", name="Primary navigation")
         self.assertTrue(nav.is_visible())
         self.assertTrue(page.get_by_role("link", name="NAKEBUSEN", exact=True).is_visible())
@@ -75,6 +75,21 @@ class BrowserAcceptance(unittest.TestCase):
         self.assertEqual(page.get_by_role("button", name="Menu").count(), 0)
         first_link = nav.locator("a").first
         self.assertTrue(first_link.evaluate("(el) => { el.focus(); return document.activeElement === el; }"))
+        page.close()
+
+    def test_kiswahili_draft_preview_switch_loads_and_returns_to_english(self):
+        page = self.browser.new_page(viewport={"width": 390, "height": 844})
+        page.add_init_script("localStorage.setItem('feloh-language-preview', 'sw')")
+        page.goto("http://127.0.0.1:8765/preview/index.html", wait_until="networkidle")
+        self.assertEqual(page.locator("html").get_attribute("lang"), "sw-KE")
+        self.assertTrue(page.get_by_role("status").filter(has_text="Kiswahili draft preview").is_visible())
+        self.assertTrue(page.get_by_role("button", name="Return to the English version").is_visible())
+        self.assertEqual(page.title(), "F3L0H — Mizizi. Uhuru. Uwazi.")
+        self.assertIn("Ninahifadhi maarifa ya Kiafrika", page.locator(".hero .lead").inner_text())
+        page.get_by_role("button", name="Return to the English version").click()
+        page.wait_for_load_state("networkidle")
+        self.assertEqual(page.locator("html").get_attribute("lang"), "en-KE")
+        self.assertFalse(page.locator(".language-preview-note").count())
         page.close()
 
     def test_desktop_navigation_and_focus_indicator(self):
@@ -105,7 +120,7 @@ class BrowserAcceptance(unittest.TestCase):
 
     def test_nakebusen_booking_path_is_readable_and_actionable(self):
         page = self.browser.new_page(viewport={"width": 390, "height": 844})
-        page.goto("http://127.0.0.1:8765/nakebusen.html", wait_until="networkidle")
+        page.goto("http://127.0.0.1:8765/preview/nakebusen.html", wait_until="networkidle")
         self.assertTrue(page.get_by_role("heading", name="Services & published prices").is_visible())
         self.assertTrue(page.get_by_role("heading", name="Three steps. No assumed booking.").is_visible())
         self.assertGreaterEqual(page.get_by_role("link", name="Enquire about Retouch & Styling").count(), 1)
