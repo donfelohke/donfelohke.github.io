@@ -4,7 +4,8 @@
     "language": "sw-KE",
     "status": "DRAFT",
     "source": "preview/warena.html",
-    "review_required": true
+    "review_required": true,
+    "source_revision": "bb21441219de8101a4dd7dbb043192a584f8acac"
   },
   "skip": "Ruka hadi kwenye maudhui",
   "nav.home": "Mwanzo",
@@ -13,7 +14,6 @@
   "nav.research": "Utafiti",
   "nav.about": "Kuhusu",
   "nav.contact": "Mawasiliano",
-  "nav.menu": "Menyu",
   "nav.primary": "Urambazaji mkuu",
   "nav.quick": "Urambazaji wa haraka",
   "nav.services": "Huduma",
@@ -40,5 +40,17 @@
   "repo": "Fungua WARENA-Digital",
   "boundary.title": "Mipaka",
   "boundary.body": "WARENA huwezesha maeneo mengine ya FELOH lakini haimiliki hitimisho lao la utafiti, haki za ubunifu au mahusiano ya wateja. Si mfumo mwingine wa kupokea malipo. NAKEBUSEN pekee ndiyo hufanya miamala.",
-  "footer": "Ninafanya kazi katika maarifa, teknolojia, utafiti na ujielezaji. Taasisi tofauti; majukumu yaliyo wazi. NAKEBUSEN pekee ndiyo hufanya miamala."
+  "footer": "Ninafanya kazi katika maarifa, teknolojia, utafiti na ujielezaji. Taasisi tofauti; majukumu yaliyo wazi. NAKEBUSEN pekee ndiyo hufanya miamala.",
+  "nav.nakebusen": "NAKEBUSEN",
+  "header.call": "Piga simu",
+  "header.brand.name": "NAKEBUSEN",
+  "header.brand.descriptor": "The Black Pearl",
+  "header.language.current": "EN",
+  "header.language.pending": "SW · IN REVIEW",
+  "header.language.accessible": "Kiingereza kinatumika. Tafsiri ya Kiswahili inakaguliwa.",
+  "header.powered.label": "INAENDESHWA NA",
+  "header.powered.name": "WARENA",
+  "header.identity.name": "F3L0H",
+  "header.identity.handle": "@donfelohke",
+  "header.identity.tag": "#HisGenjeness"
 }
