@@ -2,6 +2,9 @@
 """Release-gate contracts for the isolated FELOH flagship preview."""
 from html.parser import HTMLParser
 from pathlib import Path
+import csv
+import hashlib
+import json
 import re
 import unittest
 from urllib.parse import urlsplit
@@ -266,6 +269,35 @@ class FlagshipPreviewContracts(unittest.TestCase):
         self.assertIn("Malel", visit)
         self.assertIn("iPBc4XQnNwXvuC2w8", visit)
         self.assertIn("+254719635415", visit)
+
+    def test_all_translation_drafts_track_current_source_and_shared_header(self):
+        register_path = ROOT / "translations" / "route-register.csv"
+        with register_path.open(encoding="utf-8", newline="") as handle:
+            routes = list(csv.DictReader(handle))
+        self.assertEqual(len(routes), 13)
+        shared_keys = {
+            "nav.nakebusen", "header.call", "header.brand.name",
+            "header.brand.descriptor", "header.language.current",
+            "header.language.pending", "header.language.accessible",
+            "header.powered.label", "header.powered.name",
+            "header.identity.name", "header.identity.handle",
+            "header.identity.tag",
+        }
+        for route in routes:
+            with self.subTest(route=route["route"]):
+                source_path = ROOT / route["source_file"]
+                translation_path = ROOT / route["translation_file"]
+                raw = source_path.read_bytes()
+                git_blob = hashlib.sha1(
+                    f"blob {len(raw)}\\0".encode("utf-8") + raw
+                ).hexdigest()
+                self.assertEqual(route["status"], "DRAFT")
+                self.assertEqual(route["source_revision"], git_blob)
+                data = json.loads(translation_path.read_text(encoding="utf-8"))
+                self.assertEqual(data["_meta"]["status"], "DRAFT")
+                self.assertEqual(data["_meta"]["source_revision"], git_blob)
+                self.assertTrue(shared_keys.issubset(data.keys()))
+                self.assertNotIn("nav.menu", data)
 
     def test_preview_does_not_claim_a_translation_control_it_does_not_have(self):
         for page, source in self.sources.items():
