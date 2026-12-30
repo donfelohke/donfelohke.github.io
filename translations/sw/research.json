@@ -5,7 +5,10 @@
     "status": "DRAFT",
     "source": "preview/research.html",
     "review_required": true,
-    "source_revision": "69dfabc184881e9805f249795ae13a743a0ba8bc"
+    "source_revision": "69dfabc184881e9805f249795ae13a743a0ba8bc",
+    "parity_audit": "IN_PROGRESS",
+    "editor": "PENDING_FLUENT_KISWAHILI_REVIEW",
+    "owner_signoff": "PENDING"
   },
   "skip": "Ruka hadi kwenye maudhui",
   "nav.home": "Mwanzo",
@@ -57,11 +60,19 @@
   "header.brand.name": "NAKEBUSEN",
   "header.brand.descriptor": "The Black Pearl",
   "header.language.current": "EN",
-  "header.language.pending": "SW · IN REVIEW",
+  "header.language.pending": "SW · INAKAGULIWA",
   "header.language.accessible": "Kiingereza kinatumika. Tafsiri ya Kiswahili inakaguliwa.",
   "header.powered.label": "INAENDESHWA NA",
   "header.powered.name": "WARENA",
   "header.identity.name": "F3L0H",
   "header.identity.handle": "@donfelohke",
-  "header.identity.tag": "#HisGenjeness"
+  "header.identity.tag": "#HisGenjeness",
+  "meta.title": "Utafiti — Maswali na Ushahidi · F3L0H",
+  "meta.description": "Programu za utafiti za FELOH, maswali, viwango vya ushahidi na mbinu katika maarifa ya Kiafrika, anga za kiraia, kompyuta na mifumo tafakuri.",
+  "meta.ogTitle": "Utafiti — Maswali na Ushahidi · F3L0H",
+  "meta.ogDescription": "Programu za utafiti za FELOH, maswali, viwango vya ushahidi na mbinu katika maarifa ya Kiafrika, anga za kiraia, kompyuta na mifumo tafakuri.",
+  "meta.twitterTitle": "Utafiti — Maswali na Ushahidi · F3L0H",
+  "meta.twitterDescription": "Programu za utafiti za FELOH, maswali, viwango vya ushahidi na mbinu katika maarifa ya Kiafrika, anga za kiraia, kompyuta na mifumo tafakuri.",
+  "accessibility.headerTools": "Mawasiliano, lugha na uhandisi",
+  "header.call.accessible": "Piga NAKEBUSEN kwa simu kupitia nambari +254 719 635 415"
 }
