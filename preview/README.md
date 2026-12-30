@@ -26,7 +26,7 @@ This directory contains a standalone redesign proposal. It is intentionally isol
 
 1. Complete and editorially review the Kiswahili translation. The unfinished language toggle has been removed so the interface does not falsely imply that translated content exists.
 2. Verify all contact, map, WhatsApp and payment details with the owner.
-3. Validate all repository and page links. A static relative-link check across the 11 HTML pages currently finds no missing local targets; external links and rendered destinations still require browser verification.
+3. Validate all repository and page links. A static relative-link check across the 11 HTML pages found no missing local targets. Five direct GitHub file links were fetched successfully, and canonical repository README records were confirmed for the six linked repositories.
 4. Run HTML/CSS checks and test on current desktop and mobile browsers.
 5. Test keyboard navigation, screen-reader labels, contrast, reduced motion and forced-colour modes.
 6. Review copy, SEO metadata, sitemap, canonical URLs and structured data.
@@ -38,6 +38,7 @@ This directory contains a standalone redesign proposal. It is intentionally isol
 - Rebuilt Work as a status-aware portfolio, including African knowledge programmes, the civilian aerospace programme, the WARENA MAVERIK auditor, IKAI research and GENJE creative-practice boundaries.
 - Rebuilt Research as a programme atlas with temporal framing, research questions, current status and evidence discipline.
 - Deepened the Black-Afrika, WARENA, GENJE and IKAI pages using their canonical repository mandates and documented boundaries.
+- Clarified professional collaboration routes separately from NAKEBUSEN customer enquiries.
 - Added page-specific canonical, Open Graph and description metadata across the preview.
 - Added homepage social metadata and a canonical preview URL.
 - Preserved explicit project-status caveats rather than implying prototypes or deployments exist.
