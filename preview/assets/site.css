@@ -123,3 +123,110 @@
 .booking-panel>p{max-width:760px}
 @media(max-width:900px){.quickpath-inner{grid-template-columns:1fr 1fr}.quickpath-actions{grid-column:1/-1;flex-direction:row;align-items:center;flex-wrap:wrap}}
 @media(max-width:560px){.quickpath-inner{grid-template-columns:1fr;gap:18px}.quickpath-actions{grid-column:auto;flex-direction:column;align-items:flex-start}.quickpath-prices>div{font-size:13px}.booking-panel{margin:36px 0 28px}}
+
+
+/* Homepage polish: stronger hierarchy, tactile service pricing and quieter editorial rhythm. */
+.hero{
+  position:relative;
+  isolation:isolate;
+  background:
+    radial-gradient(ellipse at 78% 8%,rgba(161,141,109,.18),transparent 38%),
+    linear-gradient(115deg,#11110f 0%,#171613 54%,#101010 100%);
+}
+.hero:after{
+  content:"";
+  position:absolute;
+  z-index:-1;
+  top:clamp(28px,5vw,64px);
+  right:var(--pad);
+  width:min(22vw,250px);
+  aspect-ratio:1;
+  border:1px solid rgba(216,199,165,.13);
+  border-radius:50%;
+  box-shadow:0 0 0 22px rgba(216,199,165,.025),0 0 0 48px rgba(216,199,165,.018);
+  pointer-events:none;
+}
+.hero .eyebrow{color:#c4ad83}
+.hero .lead{max-width:680px;color:#d0cbc0}
+.hero .actions{gap:10px}
+.hero .button{min-height:50px;padding-inline:22px}
+.hero .button.secondary{border-color:#696253}
+.hero-meta{justify-content:space-between;gap:12px 24px}
+.commercial-quickpath{
+  background:linear-gradient(100deg,#191815,#151513 72%);
+  border-bottom-color:#514a3d;
+}
+.quickpath-inner{grid-template-columns:minmax(220px,1.05fr) minmax(360px,1.55fr) auto;gap:clamp(18px,3vw,34px)}
+.quickpath-inner>div:first-child{align-self:start}
+.quickpath-prices{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.quickpath-prices>div{
+  min-height:84px;
+  flex-direction:column;
+  justify-content:space-between;
+  gap:10px;
+  padding:13px 12px;
+  border:1px solid #48443b;
+  border-radius:9px;
+  background:rgba(255,255,255,.025);
+}
+.quickpath-prices span{font-size:12px;line-height:1.4}
+.quickpath-prices strong{font-size:13px}
+.quickpath-actions{gap:10px}
+.quickpath-actions .button{min-height:46px;padding-inline:16px}
+.proof-section{background:linear-gradient(180deg,#121210 0%,#101010 100%)}
+.proof-grid{gap:clamp(16px,2.4vw,28px)}
+.proof-item{
+  min-height:275px;
+  padding:22px 16px 20px 0;
+  border-top:1px solid #9c8969;
+}
+.proof-item h3{max-width:250px}
+.proof-item p:not(.eyebrow){line-height:1.65}
+.proof-item a{text-decoration-thickness:1px;text-underline-offset:4px}
+.institution-row{transition:background-color .18s ease,padding .18s ease}
+.institution-row:hover{padding-inline:12px}
+.institution-row:focus-visible{outline-offset:4px}
+.philosophy-section .statement{max-width:590px}
+.commercial-panel{
+  border-radius:12px;
+  border-color:#5a5142;
+  background:
+    radial-gradient(ellipse at 100% 0%,rgba(216,199,165,.09),transparent 48%),
+    linear-gradient(135deg,#1c1b17,#151513);
+}
+.dock{
+  background:rgba(25,25,23,.94);
+  backdrop-filter:blur(18px);
+  -webkit-backdrop-filter:blur(18px);
+  border-color:rgba(216,199,165,.34);
+}
+.dock a{min-height:40px;display:inline-flex;align-items:center;justify-content:center}
+@media(max-width:900px){
+  .quickpath-inner{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)}
+  .quickpath-actions{grid-column:1/-1;flex-direction:row;align-items:center}
+  .proof-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .proof-item{min-height:245px}
+}
+@media(max-width:560px){
+  .hero{padding-top:72px}
+  .hero:after{width:112px;top:24px;right:18px;opacity:.55}
+  .hero h1{font-size:clamp(48px,13vw,68px);max-width:100%}
+  .hero .lead{font-size:18px}
+  .hero-meta{display:grid;grid-template-columns:1fr 1fr;gap:12px;font-size:9px}
+  .quickpath-inner{grid-template-columns:1fr;gap:17px}
+  .quickpath-prices{grid-template-columns:1fr;gap:7px}
+  .quickpath-prices>div{min-height:0;flex-direction:row;align-items:center;padding:12px 13px}
+  .quickpath-actions{grid-column:auto;align-items:stretch}
+  .quickpath-actions .button{width:100%}
+  .proof-grid{grid-template-columns:1fr;gap:0}
+  .proof-item{min-height:0;padding:21px 0}
+  .proof-item h3{max-width:none}
+  .institution-row:hover{padding-inline:4px}
+  .commercial-panel{border-radius:8px}
+}
+@media(hover:none){
+  .institution-row:hover{background:transparent}
+}
+@media(prefers-reduced-motion:reduce){
+  .institution-row{transition:none}
+}
