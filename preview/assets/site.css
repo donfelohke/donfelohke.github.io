@@ -100,3 +100,26 @@
  .language-pending{letter-spacing:0}
  .nav{gap:16px}
 }
+
+/* Homepage conversion path: commercial clarity without displacing the FELOH portfolio. */
+.hero-route-note{max-width:650px;margin:18px 0 0;color:var(--muted);font-size:13px;line-height:1.55}
+.commercial-quickpath{padding:28px 0;background:#171614;border-bottom:1px solid var(--line)}
+.quickpath-inner{display:grid;grid-template-columns:1.1fr 1.5fr auto;gap:24px;align-items:center}
+.quickpath-inner .eyebrow{margin:0 0 8px;font-size:10px}
+.quickpath-inner h2{margin:0;font:400 clamp(24px,3vw,34px)/1.08 var(--serif)}
+.quickpath-inner p:not(.eyebrow){margin:8px 0 0;color:var(--muted);font-size:13px;max-width:340px}
+.quickpath-prices{display:grid;grid-template-columns:1fr;gap:7px}
+.quickpath-prices>div{display:flex;justify-content:space-between;gap:14px;border-bottom:1px solid var(--line);padding:0 0 6px;font-size:12px}
+.quickpath-prices span{color:var(--muted)}
+.quickpath-prices strong{font:12px var(--mono);color:var(--pearl);white-space:nowrap}
+.quickpath-actions{display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.quickpath-actions .button{white-space:nowrap}
+.quickpath-actions>a:not(.button){font-size:12px}
+.booking-panel{margin:48px 0 36px;padding:26px 0;border-top:1px solid var(--pearl);border-bottom:1px solid var(--line);max-width:820px}
+.booking-panel .eyebrow{margin:0 0 12px}
+.booking-panel h2{margin:0 0 14px}
+.booking-panel ol{padding-left:22px}
+.booking-panel li{padding:5px 0;color:var(--muted)}
+.booking-panel>p{max-width:760px}
+@media(max-width:900px){.quickpath-inner{grid-template-columns:1fr 1fr}.quickpath-actions{grid-column:1/-1;flex-direction:row;align-items:center;flex-wrap:wrap}}
+@media(max-width:560px){.quickpath-inner{grid-template-columns:1fr;gap:18px}.quickpath-actions{grid-column:auto;flex-direction:column;align-items:flex-start}.quickpath-prices>div{font-size:13px}.booking-panel{margin:36px 0 28px}}
