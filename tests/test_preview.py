@@ -180,7 +180,7 @@ class FlagshipPreviewContracts(unittest.TestCase):
                 self.assertIn('<nav class="dock" aria-label="Quick navigation">', source)
                 self.assertIn('href="tel:+254719635415"', source)
                 self.assertIn('<div class="language-status"', source)
-                self.assertIn("SW · IN REVIEW", source)
+                self.assertIn("SW · DRAFT", source)
                 self.assertIn('<a class="powered" href="warena.html">', source)
                 self.assertIn("POWERED BY", source)
                 self.assertIn("<strong>WARENA</strong>", source)
