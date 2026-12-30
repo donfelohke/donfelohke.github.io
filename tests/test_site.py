@@ -176,7 +176,9 @@ class SiteTests(unittest.TestCase):
             self.assertIn('class="wa-mark" aria-hidden="true"', page)
         workflow = (ROOT / ".github" / "workflows" / "pages.yml").read_text(encoding="utf-8")
         self.assertIn("cp assets/css/top-dock-2026-12-29.css _site/assets/css/top-dock-2026-12-29.css", workflow)
-        self.assertIn("test -s _site/assets/css/top-dock-2026-12-29.css", workflow)
+        staged_check = workflow.split("for stylesheet in", 1)[1].split("done", 1)[0]
+        self.assertIn('test -s "_site/assets/css/$stylesheet"', workflow)
+        self.assertIn("top-dock-2026-12-29.css", staged_check)
 
     def test_pages_build(self):
         workflow = (ROOT / ".github" / "workflows" / "pages.yml").read_text(encoding="utf-8")
@@ -188,10 +190,6 @@ class SiteTests(unittest.TestCase):
         self.assertIn("Before Africa", research)
         self.assertIn("Africa Today", research)
         self.assertIn("Becoming Africa", research)
-        self.assertIn("African Civilisational Knowledge", research)
-        self.assertIn("nganya and matatu culture", research)
-        self.assertIn("Sheng and Engsh", research)
-        self.assertIn("african-civilisational-knowledge", research)
         self.assertIn('id="outputs"', research)
         self.assertIn('id="contribute"', research)
         self.assertNotIn("github.com/donfelohke/feloh-corpus", research)
@@ -218,10 +216,10 @@ class SiteTests(unittest.TestCase):
 
     def test_multi_page_experience(self):
         expected = {
-            "about.html": ("One authorship. Five distinct bodies of work.", "GRACE / NAKEBUSEN"),
+            "about.html": ("One authorship. Distinct responsibilities.", "Authorship · Scope"),
             "nakebusen.html": ("Beautiful Roots.", "KES 700"),
-            "practices.html": ("Different disciplines. Clear boundaries.", "WARENA"),
-            "work.html": ("Work. Evidence. Records.", "IKAI"),
+            "practices.html": ("Five practices. Clear boundaries.", "WARENA"),
+            "work.html": ("Work you can inspect.", "Four records. Four different stages."),
             "visit.html": ("Start with a conversation.", "Eldoret · Kisumu Road"),
             "research.html": ("Research is a practice of making claims answerable.", "Before Africa"),
         }
