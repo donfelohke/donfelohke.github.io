@@ -85,10 +85,8 @@ class FlagshipPreviewContracts(unittest.TestCase):
                 self.assertRegex(source, r'<meta property="og:title" content="[^"]+">')
                 canonical = re.search(r'<link rel="canonical" href="([^"]+)"', source)
                 self.assertIsNotNone(canonical)
-                self.assertEqual(
-                    canonical.group(1),
-                    f"https://donfelohke.github.io/preview/{page}",
-                )
+                expected = "https://donfelohke.github.io/preview/" if page == "index.html" else f"https://donfelohke.github.io/preview/{page}"
+                self.assertEqual(canonical.group(1), expected)
 
     def test_all_local_links_and_assets_resolve_inside_preview(self):
         for page, parser in self.parsers.items():
