@@ -26,15 +26,15 @@ The following preliminary counts were extracted from the current HTML body and J
 
 | Route | Source text nodes | Unique text fragments | Body aria-labels | Dictionary keys (excluding _meta) | Source SHA |
 |---|---:|---:|---:|---:|---|
-| Home | 99 | 22 | 16 | 103 | `fa017da1bc25baa5eff3612e3d948246d9f0f42d` |
-| Ecosystem | 53 | 16 | 3 | 54 | `873b28f79c13ddb63b7256f6b79d190bc95ae5b6` |
-| Practices (legacy) | 40 | 17 | 2 | 42 | `ef3ffcac31ac81262581ce20a263bd19cd2757c4` |
-| About | 41 | 5 | 11 | 45 | `23ac5928684365b2217750c56323b748f80aa67a` |
-| Work | 66 | 5 | 29 | 72 | `a669e738203827678c4bf97ec84b003953229477` |
-| Research | 57 | 6 | 40 | 65 | `00d9c2daf49bc48ef37ce5efd7562208d962fdc9` |
-| Contact | 44 | 9 | 8 | 48 | `6daf8b9eefdd39c6c844b1fb50e138313a0d2231` |
-| Black-Afrika | 49 | 9 | 6 | 54 | `9ff71ea63d9edca5913610ecc99e129f7fc107d4` |
-| WARENA | 45 | 8 | 17 | 54 | `8c5aeee8610c6b587d291150c1582f6e75ba6182` |
+| Home | 99 | 22 | 16 | 103 | `1d5ab798324b4eb65034c35667bee1695fb94707` |
+| Ecosystem | 53 | 16 | 3 | 54 | `ce1c8945c6cd5ad8bd6c9e70f79a4f471bf6e7cf` |
+| Practices (legacy) | 40 | 17 | 2 | 42 | `8382b12aff5326357c5d65a5a133d2213793668d` |
+| About | 41 | 5 | 11 | 45 | `aab84e0a23887237de59ad6367159a587f3fc739` |
+| Work | 66 | 5 | 29 | 72 | `3d34ef5b7326da237bf0a84933192be0075fc113` |
+| Research | 57 | 6 | 40 | 65 | `fbbf11f145e8b6f9cf435999d4e4445a94752474` |
+| Contact | 44 | 9 | 8 | 48 | `5ff17df929fb17fdc781104a27c9b9f9285d5919` |
+| Black-Afrika | 49 | 9 | 6 | 54 | `056a06ffb21da60bfee9575ad08cef8657bdcec7` |
+| WARENA | 45 | 8 | 17 | 54 | `555118cfa39edb11d129da159f9a03e906911fb4` |
 | GENJE | 50 | 8 | 1 | 52 | `92d24eac1fcccf1beee5eaae6322e58ca804f84d` |
 | IKAI | 45 | 8 | 11 | 52 | `8cda4dd7dbe53d68e0ea59a393032ad25e8f5eff` |
 | NAKEBUSEN | 61 | 16 | 5 | 66 | `61c71383098197e0fb4142de6c8b522b1d071b1c` |
