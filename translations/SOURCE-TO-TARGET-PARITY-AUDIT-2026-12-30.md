@@ -1,0 +1,114 @@
+# English–Kiswahili Source-to-Target Parity Audit
+
+**Audit date:** 30 December 2026  
+**Branch:** `feat/feloh-flagship-preview`  
+**Scope:** All 13 preview routes, route dictionaries, route register, glossary, shared interface strings and translation publication controls.  
+**Result:** Source-revision integrity passes. Full source-to-target parity is **NOT YET DEMONSTRATED**. All translations remain drafts.
+
+## 1. Executive result
+
+| Control | Result | Meaning |
+|---|---:|---|
+| Route coverage | 13 / 13 | Every preview route has a Kiswahili JSON dictionary and route-register row. |
+| Source revision integrity | 13 / 13 | Each dictionary and route-register source SHA matches the current English HTML Git blob SHA. |
+| Shared metadata/accessibility keys | 13 / 13 | All dictionaries contain the eight required shared keys checked by the existing test. |
+| Draft-state controls | 13 / 13 | All route dictionaries remain `DRAFT`; editor and owner approval remain pending. |
+| Source-string-to-target-key mapping | 0 / 13 routes evidenced | No maintained selector/key inventory demonstrates which source element each dictionary key translates. |
+| Human editorial review | 0 / 13 routes complete | No fluent Kenyan Kiswahili review or owner sign-off is recorded. |
+| Runtime language implementation | Not implemented | Dictionaries are maintained separately; the preview language indicator is informational, not a working switch. |
+| Publication readiness | BLOCKED | Do not enable Kiswahili routes, a language switch or `hreflang`. |
+
+The existing test suite correctly protects source revisions, route coverage, shared keys, draft state and canonical glossary terms. Those controls are valuable, but they do not prove that every English source string has a corresponding target entry.
+
+## 2. Route inventory
+
+The following preliminary counts were extracted from the current HTML body and JSON dictionaries. “Text nodes” are source-level text fragments containing letters; repeated fragments are counted separately. These counts are an inventory aid, **not a parity percentage**: one dictionary key may intentionally cover multiple HTML fragments, and dictionaries also contain metadata and shared-interface keys.
+
+| Route | Source text nodes | Unique text fragments | Body aria-labels | Dictionary keys (excluding _meta) | Source SHA |
+|---|---:|---:|---:|---:|---|
+| Home | 118 | 112 | 8 | 103 | `7b1ab525c4daaa51280af75f0775024d9185af31` |
+| Ecosystem | 56 | 53 | 7 | 54 | `18c0da8aa0350503bf919e6b3708ee3593d4812d` |
+| Practices (legacy) | 43 | 40 | 7 | 42 | `15470363f750bbc95ba1863da33997f35a68da1b` |
+| About | 46 | 43 | 7 | 45 | `e34a6fec1d1bbb4d2f8d85ed7a83b19198f7e52d` |
+| Work | 89 | 81 | 7 | 72 | `bb36a9fa9596049d0a1ecab6876f2ce9c739cb8f` |
+| Research | 92 | 85 | 7 | 65 | `69dfabc184881e9805f249795ae13a743a0ba8bc` |
+| Contact | 50 | 46 | 7 | 48 | `a2369957895c44502465677ad6e694cc40b8d7c8` |
+| Black-Afrika | 53 | 50 | 7 | 54 | `cf95cf91ca27374fbe7fae08fc551d5367466f28` |
+| WARENA | 59 | 56 | 7 | 54 | `bb21441219de8101a4dd7dbb043192a584f8acac` |
+| GENJE | 48 | 45 | 7 | 52 | `ec63e26ec90bcf84f8779a363cb1175b799f73f6` |
+| IKAI | 53 | 50 | 7 | 52 | `705e6ed829aa1ccb448e276759bf751bc35a83cd` |
+| NAKEBUSEN | 70 | 65 | 7 | 66 | `4b20007fadaae3d454440c14a287759de0ad213f` |
+| Visit | 48 | 44 | 7 | 50 | `0bceea5db159156b39e11d947a6d46a68e01ed42` |
+
+The source hashes above match the current route-register entries and each dictionary's `_meta.source_revision`. Re-run the hash check whenever English source HTML changes.
+
+## 3. What is covered by existing automated checks
+
+The current `tests/test_preview.py` translation checks establish that:
+
+- Exactly 13 route-register rows exist.
+- Each route-register source SHA equals the Git blob SHA of its English HTML file.
+- Each dictionary's source SHA equals the same current source SHA.
+- Every route and dictionary remains in `DRAFT`.
+- All dictionaries contain the shared navigation, header, identity, metadata and accessibility key set.
+- Metadata title and description candidates meet the configured length limits.
+- The glossary contains unique terms and protects canonical names, service labels, payment labels and place names.
+- `Warna` is not accepted as a WARENA term.
+- The commercial boundary remains a draft-review-required term.
+
+These are revision and structure controls. They do not compare each source text node, metadata attribute or accessible name with a specific target key and approved target value.
+
+## 4. Confirmed parity gaps
+
+1. **No source-to-key mapping:** there is no maintained inventory connecting a source selector or attribute to a dictionary key. This prevents a deterministic missing-key report for every visible element.
+2. **No exhaustive extraction register:** visible body text, document title, description, Open Graph/Twitter metadata, navigation labels, link names and ARIA labels are not recorded as individually accountable source units.
+3. **No runtime consumer:** the shared preview script is a native-navigation note, not a translation engine. The dictionaries are independent draft resources; no active language switch is implemented.
+4. **Route-level keys are not proof of element coverage:** key counts and text-node counts are not directly comparable. They must not be presented as a completion percentage.
+5. **Human quality remains unverified:** grammar, idiom, register, terminology, meaning equivalence and customer comprehension have not been reviewed by a fluent Kenyan Kiswahili editor.
+6. **High-risk content needs dual review:** NAKEBUSEN service scope, prices, Eldoret location, availability, appointment confirmation, merchant identity, Till number and payment safeguards require editor and owner verification.
+
+## 5. Required next implementation
+
+Build a maintained source inventory with one row per translatable source unit. At minimum record:
+
+- Route and source file.
+- Stable source selector or explicit source-unit identifier.
+- Source attribute/type: visible text, document title, meta description, social metadata, accessible name, navigation label, link label or customer instruction.
+- Exact English source string.
+- Target dictionary key.
+- Candidate Kiswahili string or an explicit locked-term / not-applicable reason.
+- Status: `MAPPED_DRAFT`, `LOCKED_TERM`, `MISSING_TARGET`, `EDITOR_REVIEW`, `APPROVED` or `OWNER_REVIEW`.
+- Reviewer, review date and notes where applicable.
+
+Then add deterministic validation that fails on:
+- A translatable source unit with no target key.
+- A target key referenced by the inventory but absent from the route dictionary.
+- An empty target value.
+- A source string changed without an inventory/dictionary update.
+- A missing or stale route source revision.
+- A missing metadata or accessible-name unit.
+- A changed protected service, price, merchant, Till, phone or appointment safeguard.
+
+Do not silently classify an English sentence as a locked term. Lock only proper names, approved brand signatures, service labels, identifiers and other explicitly approved terminology.
+
+## 6. Editorial and release gates
+
+| Gate | Current state | Required evidence |
+|---|---|---|
+| Source revision integrity | PASS | Automated SHA comparison |
+| Route dictionary presence | PASS | 13 route files and register rows |
+| Shared key structure | PASS | Automated key assertions |
+| Full source inventory and mapping | NOT COMPLETE | Source-unit register with deterministic mapping |
+| Missing/empty target validation | NOT COMPLETE | Automated tests over the inventory and dictionaries |
+| Fluent Kenyan Kiswahili review | PENDING | Named reviewer, route-by-route decisions and review date |
+| WARENA technical terminology review | PENDING | Technical editor sign-off |
+| NAKEBUSEN high-risk review | PENDING | Editor and owner verification of commercial instructions |
+| Owner terminology/sign-off | PENDING | Recorded owner approval |
+| Runtime language switch and translated rendering | NOT IMPLEMENTED | Separate implementation and browser acceptance after approval |
+| Kiswahili metadata and `hreflang` publication | BLOCKED | All preceding gates passed |
+
+## 7. Release decision
+
+**Do not publish Kiswahili yet.** Keep English as the authoritative preview language and retain the current informational “SW · IN REVIEW” indicator. Do not add `lang="sw-KE"` routes, alternate-language links or a functioning switch until source mapping, editor review, owner approval and browser acceptance are complete.
+
+This audit records what has been verified and what remains unproven. It does not certify translation completeness or linguistic quality.
