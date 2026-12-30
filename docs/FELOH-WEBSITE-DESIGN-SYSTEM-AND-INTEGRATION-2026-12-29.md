@@ -92,3 +92,44 @@ The cross-repository editorial and technical authority is the [FELOH Ecosystem C
 The seven routes have distinct jobs: Home (NAKEBUSEN enquiry and portfolio preview), About (founder and shared identity), NAKEBUSEN (services/prices/safeguards), Practices (domain boundaries), Work (source-linked portfolio), Research (programme and evidence navigation), Visit (Eldoret contact and arrival). Do not turn the homepage into an ecosystem-only landing page or let the customer path be obscured by founder narrative.
 
 **Current implementation facts:** the EN/SW switch is implemented on the homepage only; six subpages remain English-only. The site remains text-first and image-free. Header and dock requirements are design targets, not evidence of complete subpage parity. CSS consolidation and rendered browser QA remain outstanding. Do not claim WCAG conformance or a fully bilingual seven-page release without evidence.
+
+
+## Cross-surface harmonisation audit · 30 December 2026
+
+### Authority reconciliation
+
+The NAKEBUSEN enterprise [service catalogue](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl/blob/main/docs/service-catalogue.md) is the controlling source for public service scope. It supersedes older wording in historical brand records and derivative website copy. The homepage and dedicated NAKEBUSEN page must state that braiding is not offered; nail care remains a private/on-demand enquiry and is not a public headline offer or published price. The three approved loc-care services and fixed prices remain unchanged.
+
+### Shared visual system and stylesheet contract
+
+All seven public routes use one shared visual system: near-black AMOLED canvas; warm ivory text; restrained jade, gold and clay accents; editorial serif display typography; system sans reading typography; monospace technical metadata; responsive spacing; and restrained glass surfaces with opaque fallbacks.
+
+The shared stylesheet order is intentional and must remain consistent across the seven routes:
+
+1. `site.css` — foundational tokens, global typography, layout and base components.
+2. `designcopy-2026-12-29.css` — homepage editorial and conversion composition.
+3. `multipage-2026-12-29.css` — shared secondary-page rhythm and components.
+4. `page-refinement-2026-12-29.css` — cross-page refinements and responsive/fallback corrections.
+5. `pro-visual-finish-2026-12-29.css` — restrained visual finishing layer.
+6. `top-dock-2026-12-29.css` — shared fixed identity header and five-action dock.
+
+The Research Atlas additionally loads `research-atlas-2026-12-29.css`, whose selectors must remain scoped to `.research-page`. The Pages workflow must stage every stylesheet referenced by a published route. Do not add another override layer to solve a local defect: first identify the owning component and correct its authoritative rule. A full selector/cascade consolidation remains a separate reviewed refactor; do not delete historical stylesheets before mapping dependencies and comparing rendered output.
+
+### Public-to-specialist truth contract
+
+- Website summaries are derivative publication copy, not operational authorities.
+- NAKEBUSEN service facts, prices, scope, customer safeguards and payment wording come from the NAKEBUSEN enterprise repository.
+- WARENA, GENJE and IKAI claims link to their specialist evidence and preserve maturity labels.
+- Black-Afrika / FELOH Corpus governs shared identity, terminology, evidence and cross-project doctrine.
+- Gallery governs asset provenance, rights, consent, attribution and publication approval.
+- **ONLY NAKEBUSEN TRANSACTS commercially.** No other repository or practice becomes a payment, booking or checkout route.
+
+### Technical integrity controls
+
+The static Pages pipeline must validate source before packaging, stage all seven HTML files and every referenced local stylesheet, and deploy only from `main`. Automated tests should cover service-fact invariants, route and stylesheet parity, sitemap membership, local-link resolution and artifact completeness. The homepage's EN/SW toggle is the only currently implemented language switch; the six subpages remain English-only until translation and human review are complete.
+
+### Release evidence
+
+Record these as distinct gates: source review; automated test result; Pages artifact contents; deployment run and deployed commit; fresh public URL response; real-browser review at 320, 375, 768, 1024 and 1440 CSS pixels; keyboard and TalkBack operation; focus and contrast; 200% zoom; reduced motion/transparency; safe-area and dock obstruction; and human Kiswahili review. A green CI run, merged PR or successful deployment alone does not certify the rendered site or WCAG conformance.
+
+**Current audit disposition:** The website already has a shared six-layer stylesheet stack and a common header/dock across its seven routes. The immediate factual defect is stale braiding copy on the homepage and NAKEBUSEN page; the related regression test encoded the same stale claim. This tranche corrects that source-of-truth mismatch and strengthens artifact-integrity checks. It does not claim visual browser acceptance, complete bilingual parity or a completed CSS cascade consolidation.
