@@ -54,3 +54,8 @@ The Research Atlas already contains lifecycle stages, evidence classes and contr
 This document records the formal requirement. Implementation proceeds under the Corpus architecture and implementation register. Human review remains required before any claim of completion.
 
 **FELOH · ROOTED · SOVEREIGN · OPEN**
+
+
+## New subject pathway integration · 30 December 2026
+
+The [Sales, Copywriting & Industrial Design Public Pathway Integration](FELOH-SALES-COPYWRITING-INDUSTRIAL-DESIGN-PUBLIC-PATHWAY-INTEGRATION-2026-12-30.md) defines four additional text-first entry points for Sales & Commercial Development, Copywriting & Creative Communication, Japanese Industrial & Iconic Design, and Product & Market Research. Add them to work.html#pathways only after the specialist source PRs merge and canonical main-branch links resolve. Existing Work-page PRs must be reconciled first; no parallel edits or branch URLs as permanent links.
