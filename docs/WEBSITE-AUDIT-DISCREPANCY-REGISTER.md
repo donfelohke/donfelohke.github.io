@@ -111,12 +111,12 @@ The current-source competitive audit is recorded in [FELOH Website Competitive A
 
 ### Confirmed source corrections on main before this branch
 - `index.html` and `nakebusen.html` still stated that braiding was available on demand, contradicting the controlling NAKEBUSEN service catalogue.
-- `index.html`, `nakebusen.html` and `visit.html` described the destination as “Beside King's Square”. The controlling catalogue identifies F743+R35 · Malel as the owner-supplied destination anchor and treats King's Square only as an orientation name, not a verified entrance.
+- `index.html`, `nakebusen.html` and `visit.html` described the destination as “Beside King's Square”. The controlling catalogue identifies Malel as the public destination description, with the owner-supplied map pin behind the directions link and treats King's Square only as an orientation name, not a verified entrance.
 - The homepage's three approved service prices already matched the canonical service catalogue; no price changes were required.
 
 ### Changes proposed in the competitive-audit branch
 - Removed the unsupported braiding offer from `index.html` and `nakebusen.html`; aligned the homepage Kiswahili string and regression assertions.
-- Replaced the King's Square destination claim on `index.html`, `nakebusen.html` and `visit.html` with F743+R35 · Malel · Eldoret–Kapsabet / Kisumu Road (C39), with human-readable Kiswahili homepage copy.
+- Replaced the King's Square destination claim on `index.html`, `nakebusen.html` and `visit.html` with Malel · Eldoret–Kapsabet / Kisumu Road (C39), using the owner-supplied map link as the destination anchor, with human-readable Kiswahili homepage copy.
 - Kept the exact entrance and opening hours explicitly unverified; nearby landmarks are orientation references only.
 - Added the competitive audit to this documentation index.
 
