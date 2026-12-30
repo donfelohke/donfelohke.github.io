@@ -673,3 +673,15 @@ body{line-height:1.72}
 @media(prefers-reduced-motion:reduce){
  .nav a:after{transition:none}
 }
+
+
+/* Keyboard and route-context navigation. */
+.skip-link{position:fixed;z-index:1000;top:10px;left:10px;transform:translateY(-160%);padding:12px 16px;border:1px solid var(--pearl);border-radius:6px;background:#171715;color:#fff;font-weight:700;text-decoration:none}
+.skip-link:focus{transform:translateY(0);outline:3px solid var(--pearl);outline-offset:3px}
+.nav a:focus-visible,.dock a:focus-visible,.brand:focus-visible{outline:2px solid var(--pearl);outline-offset:5px;border-radius:3px}
+.nav{overscroll-behavior-inline:contain;scroll-padding-inline:18px}
+@media(max-width:900px){
+ .nav{mask-image:linear-gradient(to right,#000 0%,#000 88%,transparent 100%);padding-right:24px}
+ .nav:focus-within{mask-image:none}
+}
+@media(prefers-reduced-motion:reduce){.skip-link{transition:none}}
