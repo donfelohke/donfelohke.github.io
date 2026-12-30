@@ -12,6 +12,7 @@ This directory contains a standalone redesign proposal. It is intentionally isol
 - `ikai.html` — research and experimentation
 - `nakebusen.html` — commercial loc-care practice
 - `about.html`, `work.html`, `research.html`, `contact.html`
+- `practices.html`, `visit.html` — preserved legacy route paths
 - `assets/site.css`, `assets/site.js` — shared presentation and navigation
 
 ## Boundaries
@@ -26,10 +27,10 @@ This directory contains a standalone redesign proposal. It is intentionally isol
 
 1. Complete and editorially review the Kiswahili translation. The unfinished language toggle has been removed so the interface does not falsely imply that translated content exists.
 2. Verify all contact, map, WhatsApp and payment details with the owner.
-3. Validate all repository and page links. A static relative-link check across the 11 HTML pages found no missing local targets. Five direct GitHub file links were fetched successfully, and canonical repository README records were confirmed for the six linked repositories.
-4. Run HTML/CSS checks and test on current desktop and mobile browsers.
-5. Test keyboard navigation, screen-reader labels, contrast, reduced motion and forced-colour modes.
-6. Review copy, SEO metadata, sitemap, canonical URLs and structured data.
+3. Validate all repository and page links. Static checks now cover all 13 preview HTML routes and local link targets. Five direct GitHub file links were fetched successfully, and canonical repository README records were confirmed for the six linked repositories.
+4. Run HTML/CSS checks and the Chromium desktop/mobile browser-acceptance workflow. This is not a substitute for Safari/Firefox or real-device testing.
+5. Complete manual keyboard and screen-reader testing, contrast review, reduced-motion and forced-colour checks. Automated contracts cover landmarks, focus styling, Escape handling, palette contrast and reduced-motion/forced-colour CSS.
+6. Review copy, SEO metadata, sitemap, canonical URLs and structured data. Preview includes WebSite and NAKEBUSEN-only HairSalon schema plus a candidate root sitemap and migration map.
 7. Obtain owner approval before moving the preview into the root website or changing GitHub Pages output.
 
 ## Refinements in this review pass
@@ -47,3 +48,14 @@ This directory contains a standalone redesign proposal. It is intentionally isol
 - Removed the non-functional language switch pending complete EN/SW parity.
 
 These changes improve structure and content, but do not close browser, accessibility, bilingual, external-link, sitemap or owner-verification release gates. The preview canonical URLs intentionally point to the isolated `/preview/` path; they must be revised during any approved root-site migration.
+
+
+## Release-gate work added
+
+- Preserved `practices.html` and `visit.html` in the preview so existing public routes have real content rather than becoming 404s.
+- Reconciled NAKEBUSEN contact and business details against the current root-site source: phone/WhatsApp, email, owner-supplied map pin, Malel / Eldoret–Kapsabet / Kisumu Road (C39) locality wording, three prices, Buy Goods Till and merchant.
+- Kept the exact shop entrance, opening hours and immediate availability explicitly unverified.
+- Added WebSite structured data to the FELOH homepage and HairSalon structured data only to NAKEBUSEN, without invented street address, opening hours, ratings or coordinates.
+- Added a candidate root sitemap and a route-by-route migration map. Neither is published to production.
+- Added dependency-free accessibility and contrast contracts and a Chromium desktop/mobile browser-acceptance workflow.
+- Added a Kiswahili editorial brief. The preview remains English-only until every route is translated and a fluent human editor signs off. No non-functional language toggle or false `hreflang` is exposed.
