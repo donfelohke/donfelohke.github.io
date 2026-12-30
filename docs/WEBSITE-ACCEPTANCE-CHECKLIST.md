@@ -1,6 +1,6 @@
 # NAKEBUSEN — Website Acceptance Checklist
 
-**Version:** 1.1 · 12 December 2026  
+**Version:** 1.2 · 30 December 2026  
 **Release type:** Static public information and enquiry site.
 
 ## 1. Brand and facts
@@ -62,7 +62,7 @@
 - [ ] Defects, reviewer and unresolved risks are recorded.
 - [ ] Do not claim production deployment or verified entrance without evidence.
 
-## 8. Subject and knowledge-page acceptance · 30 December 2026
+## 7. Subject and knowledge-page acceptance · 30 December 2026
 
 For every substantive educational, research or explanatory page, check applicability against the [FELOH Subject Design & Knowledge Progression Standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SUBJECT-DESIGN-AND-KNOWLEDGE-PROGRESSION-STANDARD-2026-12-30.md):
 
