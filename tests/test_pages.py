@@ -58,7 +58,8 @@ class PublicPageContracts(unittest.TestCase):
                 self.assertIn('class="skip" href="#main"', source)
                 self.assertEqual(parser.main_count, 1)
                 self.assertEqual(parser.h1_count, 1)
-                self.assertEqual(parser.current_pages, 1)
+                expected_current = 1 if route in {"index.html", "nakebusen.html", "visit.html", "work.html"} else 0
+                self.assertEqual(parser.current_pages, expected_current)
                 self.assertEqual(len(parser.ids), len(set(parser.ids)))
                 self.assertEqual(parser.images, 0, "Public pages remain image-free.")
                 self.assertNotIn("F743+R35", source, "Technical map identifiers stay out of visible page copy.")
@@ -115,7 +116,8 @@ class PublicPageContracts(unittest.TestCase):
                 self.assertIsNotNone(dock)
                 dock_labels = re.findall(r'<span[^>]*>(Home|Services|Visit|Work|WhatsApp)</span>', dock.group(1))
                 self.assertEqual(dock_labels, expected_actions)
-                self.assertEqual(source.count('aria-current="page"'), 1)
+                expected_current = 1 if route in {"index.html", "nakebusen.html", "visit.html", "work.html"} else 0
+                self.assertEqual(source.count('aria-current="page"'), expected_current)
 
     def test_research_page_uses_the_shared_document_shell(self):
         source = (ROOT / "research.html").read_text(encoding="utf-8")
@@ -141,14 +143,15 @@ class PublicPageContracts(unittest.TestCase):
         self.assertTrue((ROOT / "404.html").exists())
 
     def test_primary_navigation_has_fixed_header_clearance_and_mobile_grid(self):
-        css = (ROOT / "assets/css/page-refinement-2026-12-29.css").read_text(encoding="utf-8")
-        self.assertNotIn(".site-nav{margin-top:6.5rem}", css)
-        self.assertIn("grid-template-columns:repeat(3,minmax(0,1fr))", css)
-        self.assertIn("min-height:44px", css)
-        self.assertIn("flex-wrap:wrap", css)
-        self.assertNotIn("overflow-x:auto", css)
-        self.assertNotIn("scroll-snap-type:x proximity", css)
-        self.assertIn("scroll-padding-bottom:7rem", css)
+        css = (ROOT / "assets/css/top-dock-2026-12-29.css").read_text(encoding="utf-8")
+        self.assertIn("bottom:max(.55rem,env(safe-area-inset-bottom,0px))", css)
+        self.assertIn("body{padding-bottom:6rem}", css)
+        self.assertIn("scroll-padding-top:7rem;scroll-padding-bottom:6rem", css)
+        self.assertIn("min-height:48px", css)
+        self.assertIn("@media(max-width:40rem)", css)
+        for route in ROUTES:
+            source = (ROOT / route).read_text(encoding="utf-8")
+            self.assertNotIn('<nav class="site-nav"', source, route)
 
     def test_sitemap_lists_all_public_routes_not_404(self):
         sitemap = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
