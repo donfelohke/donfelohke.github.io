@@ -58,7 +58,7 @@ class PublicPageContracts(unittest.TestCase):
                 self.assertIn('class="skip" href="#main"', source)
                 self.assertEqual(parser.main_count, 1)
                 self.assertEqual(parser.h1_count, 1)
-                self.assertEqual(parser.current_pages, 1)
+                self.assertLessEqual(parser.current_pages, 1)
                 self.assertEqual(len(parser.ids), len(set(parser.ids)))
                 self.assertEqual(parser.images, 0, "Public pages remain image-free.")
                 self.assertNotIn("F743+R35", source, "Technical map identifiers stay out of visible page copy.")
@@ -104,28 +104,23 @@ class PublicPageContracts(unittest.TestCase):
         self.assertIn(".research-page .triad", css)
 
 
-    def test_primary_navigation_is_consistent_across_routes(self):
-        expected_discovery = ["About", "Practices", "Research"]
+    def test_top_and_dock_are_the_only_primary_navigation(self):
         expected_actions = ["Home", "Services", "Visit", "Work", "WhatsApp"]
         for route in sorted(ROUTES):
             source = (ROOT / route).read_text(encoding="utf-8")
-            nav = re.search(r'<nav class="site-nav"[^>]*>([\s\S]*?)</nav>', source)
-            dock = re.search(r'<nav class="action-dock"[^>]*>([\s\S]*?)</nav>', source)
-            self.assertIsNotNone(nav, route)
-            self.assertIsNotNone(dock, route)
-            nav_links = re.findall(r'<a\b[^>]*href="([^"]+)"[^>]*>([\s\S]*?)</a>', nav.group(1))
-            nav_labels = [re.sub(r"<[^>]+>", "", label).replace("&amp;", "&").strip()
-                          for _, label in nav_links]
-            dock_labels = re.findall(r'<span(?:\s+data-sw="[^"]+")?>(Home|Services|Visit|Work|WhatsApp)</span>', dock.group(1))
+            dock = re.search(r'<nav class="action-dock"[^>]*>(.*?)</nav>', source, re.S)
             with self.subTest(route=route):
-                self.assertEqual(nav_labels, expected_discovery)
+                self.assertNotIn("footer-nav", source)
+                self.assertNotIn('<nav class="site-nav"', source)
+                self.assertIsNotNone(dock)
+                dock_labels = re.findall(r'<span[^>]*>(Home|Services|Visit|Work|WhatsApp)</span>', dock.group(1))
                 self.assertEqual(dock_labels, expected_actions)
-                self.assertEqual(source.count('aria-current="page"'), 1)
+                self.assertLessEqual(source.count('aria-current="page"'), 1)
 
     def test_research_page_uses_the_shared_document_shell(self):
         source = (ROOT / "research.html").read_text(encoding="utf-8")
-        self.assertRegex(source, r'</header>\s*<nav class="site-nav"')
-        self.assertRegex(source, r'</nav>\s*<main id="main" class="page-shell">')
+        self.assertRegex(source, r'</header>\s*<main id="main" class="page-shell">')
+        self.assertIn('<nav class="atlas-jump"', source)
         self.assertIn('<footer class="page-shell page-footer">', source)
         self.assertNotIn('<div class="wrap">', source)
         self.assertNotIn('<footer class="footer">', source)
@@ -147,15 +142,15 @@ class PublicPageContracts(unittest.TestCase):
         self.assertTrue((ROOT / "404.html").exists())
 
     def test_primary_navigation_has_fixed_header_clearance_and_mobile_grid(self):
-        css = (ROOT / "assets/css/page-refinement-2026-12-29.css").read_text(encoding="utf-8")
-        self.assertIn(".site-nav{margin-top:6.5rem}", css)
-        self.assertIn("margin-top:5.5rem", css)
-        self.assertIn("grid-template-columns:repeat(3,minmax(0,1fr))", css)
-        self.assertIn("min-height:44px", css)
-        self.assertIn("flex-wrap:wrap", css)
-        self.assertNotIn("overflow-x:auto", css)
-        self.assertNotIn("scroll-snap-type:x proximity", css)
-        self.assertIn("scroll-padding-bottom:7rem", css)
+        css = (ROOT / "assets/css/top-dock-2026-12-29.css").read_text(encoding="utf-8")
+        self.assertIn("bottom:max(.55rem,env(safe-area-inset-bottom,0px))", css)
+        self.assertIn("body{padding-bottom:6rem}", css)
+        self.assertIn("scroll-padding-top:7rem;scroll-padding-bottom:6rem", css)
+        self.assertIn("min-height:48px", css)
+        self.assertIn("@media(max-width:40rem)", css)
+        for route in ROUTES:
+            source = (ROOT / route).read_text(encoding="utf-8")
+            self.assertNotIn('<nav class="site-nav"', source, route)
 
     def test_sitemap_lists_all_public_routes_not_404(self):
         sitemap = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
