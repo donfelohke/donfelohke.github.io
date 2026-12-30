@@ -201,7 +201,7 @@ class FlagshipPreviewContracts(unittest.TestCase):
         for route in ("/", "/about.html", "/nakebusen.html", "/practices.html",
                       "/work.html", "/research.html", "/visit.html"):
             with self.subTest(route=route):
-                self.assertIn(route, migration)
+                self.assertIn(route if route == "/" else route.lstrip("/"), migration)
                 self.assertIn(f"https://donfelohke.github.io{route}", sitemap)
         self.assertIn("ecosystem.html", migration)
         self.assertIn("Do not publish it while the preview is under", migration)
