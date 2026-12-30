@@ -41,3 +41,9 @@
 .content ul{padding-left:22px}
 .content li{padding:3px 0}
 @media(max-width:760px){.research-columns{grid-template-columns:1fr;gap:18px}.work-record h3{font-size:28px}}
+
+.contact-route{max-width:820px;padding:12px 0 30px}
+.contact-route h2{font:400 clamp(32px,4vw,46px)/1.1 var(--serif);margin:0 0 14px}
+.contact-route p:not(.eyebrow){color:var(--muted);max-width:680px}
+.contact-route ul{margin:18px 0 24px;padding-left:20px}
+.contact-route li{color:var(--muted);padding:3px 0}
