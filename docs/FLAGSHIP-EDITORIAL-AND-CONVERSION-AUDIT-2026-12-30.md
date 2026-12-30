@@ -148,3 +148,17 @@ The source review does not certify natural Kiswahili, customer comprehension, sc
 ### Acceptance boundary
 
 This pass is a design/content refinement on the isolated preview branch. It does not authorise merge, root-site replacement, production sitemap publication or deployment. Browser, accessibility, bilingual, business-owner and migration gates remain independent.
+
+
+
+## Homepage composition pass — 30 December 2026
+
+### Change
+
+The desktop homepage hero now uses a two-column editorial composition: the core proposition occupies the primary column; the supporting explanation, portfolio/services pathways and appointment boundary occupy the secondary column. The orientation markers remain a full-width close to the hero. Tablet and mobile layouts retain a sequential single-column reading order.
+
+The quick-path price cards and five-institution navigation receive clearer interaction feedback. Reduced-motion preferences remain respected. No copy, route markup, translation source units, business data, production files, images, external fonts or tracking were added or changed.
+
+### Review question
+
+Does a first-time visitor identify the founder's work, the NAKEBUSEN commercial route and the evidence-led portfolio without mistaking the institutional architecture for one undifferentiated business? Verify through desktop and narrow-screen browser acceptance; visual polish alone is not acceptance evidence.
