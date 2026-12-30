@@ -104,10 +104,11 @@ class PublicPageContracts(unittest.TestCase):
         ):
             self.assertIn(name, sources)
         self.assertIn("ONLY NAKEBUSEN TRANSACTS", sources)
-        about = (ROOT / "about.html").read_text(encoding="utf-8")
-        self.assertIn("GRACE = NAKEBUSEN", about)
-        self.assertIn("GRIT = WARENA", about)
-        self.assertIn("GLORY = GENJE", about)
+        practices = (ROOT / "practices.html").read_text(encoding="utf-8")
+        self.assertRegex(practices, r"GRACE</p><h3>NAKEBUSEN</h3>")
+        self.assertRegex(practices, r"GRIT</p><h3>WARENA</h3>")
+        self.assertRegex(practices, r"GLORY</p><h3>GENJE</h3>")
+        self.assertIn("ONLY NAKEBUSEN TRANSACTS commercially.", practices)
 
     def test_research_atlas_uses_shared_vertical_hero_layout(self):
         research = (ROOT / "research.html").read_text(encoding="utf-8")

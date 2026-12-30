@@ -190,10 +190,6 @@ class SiteTests(unittest.TestCase):
         self.assertIn("Before Africa", research)
         self.assertIn("Africa Today", research)
         self.assertIn("Becoming Africa", research)
-        self.assertIn("African Civilisational Knowledge", research)
-        self.assertIn("nganya and matatu culture", research)
-        self.assertIn("Sheng and Engsh", research)
-        self.assertIn("african-civilisational-knowledge", research)
         self.assertIn('id="outputs"', research)
         self.assertIn('id="contribute"', research)
         self.assertNotIn("github.com/donfelohke/feloh-corpus", research)
@@ -220,10 +216,10 @@ class SiteTests(unittest.TestCase):
 
     def test_multi_page_experience(self):
         expected = {
-            "about.html": ("One authorship. Five distinct bodies of work.", "GRACE / NAKEBUSEN"),
+            "about.html": ("One authorship. Distinct responsibilities.", "Authorship · Scope"),
             "nakebusen.html": ("Beautiful Roots.", "KES 700"),
-            "practices.html": ("Different disciplines. Clear boundaries.", "WARENA"),
-            "work.html": ("Work. Evidence. Records.", "IKAI"),
+            "practices.html": ("Five practices. Clear boundaries.", "WARENA"),
+            "work.html": ("Work you can inspect.", "Four records. Four different stages."),
             "visit.html": ("Start with a conversation.", "Eldoret · Kisumu Road"),
             "research.html": ("Research is a practice of making claims answerable.", "Before Africa"),
         }
