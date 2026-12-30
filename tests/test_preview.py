@@ -131,6 +131,69 @@ class FlagshipPreviewContracts(unittest.TestCase):
         self.assertIn("FELIX LWOVA", self.sources["nakebusen.html"])
         self.assertIn("Payment does not confirm", self.sources["nakebusen.html"])
 
+
+    def test_keyboard_and_assistive_technology_contracts(self):
+        css = (PREVIEW / "assets/site.css").read_text(encoding="utf-8")
+        js = (PREVIEW / "assets/site.js").read_text(encoding="utf-8")
+        self.assertIn(":focus-visible", css)
+        self.assertIn("prefers-reduced-motion:reduce", css)
+        self.assertIn("forced-colors:active", css)
+        self.assertIn("event.key==='Escape'", js)
+        self.assertIn("aria-expanded", js)
+        for page, source in self.sources.items():
+            with self.subTest(page=page):
+                self.assertRegex(source, r'<main\\b[^>]*id="main"')
+                self.assertRegex(source, r'<a class="skip" href="#main">')
+                self.assertRegex(source, r'<button class="menu"[^>]*aria-expanded="false"[^>]*aria-controls="primary-nav"')
+                self.assertRegex(source, r'<nav class="nav"[^>]*aria-label="Primary navigation"')
+                self.assertRegex(source, r'<nav class="dock"[^>]*aria-label="Quick navigation"')
+                self.assertRegex(source, r'<html lang="en-KE">')
+
+    def test_core_text_palette_meets_wcag_aa_normal_text_contrast(self):
+        css = (PREVIEW / "assets/site.css").read_text(encoding="utf-8")
+        variables = dict(re.findall(r'--(bg|ink|muted|pearl|earth):(#(?:[0-9a-fA-F]{6}))', css))
+        self.assertEqual(set(variables), {"bg", "ink", "muted", "pearl", "earth"})
+        def luminance(hex_color):
+            channels = [int(hex_color[i:i+2], 16) / 255 for i in (1, 3, 5)]
+            linear = [v / 12.92 if v <= 0.04045 else ((v + 0.055) / 1.055) ** 2.4 for v in channels]
+            return sum(c * w for c, w in zip(linear, (0.2126, 0.7152, 0.0722)))
+        background = luminance(variables["bg"])
+        for name in ("ink", "muted", "pearl", "earth"):
+            foreground = luminance(variables[name])
+            lighter, darker = max(foreground, background), min(foreground, background)
+            ratio = (lighter + 0.05) / (darker + 0.05)
+            with self.subTest(color=name, contrast=ratio):
+                self.assertGreaterEqual(ratio, 4.5)
+
+    def test_structured_data_is_valid_and_commercial_schema_is_scoped(self):
+        import json
+        index = self.sources["index.html"]
+        nakebusen = (PREVIEW / "nakebusen.html").read_text(encoding="utf-8")
+        self.assertIn('"@type": "WebSite"', index)
+        self.assertIn('"url": "https://donfelohke.github.io/preview/"', index)
+        self.assertIn('"@type": "HairSalon"', nakebusen)
+        self.assertIn('"telephone": "+254719635415"', nakebusen)
+        self.assertIn('"email": "mela9ine@proton.me"', nakebusen)
+        self.assertIn('"priceCurrency":"KES"', nakebusen)
+        for page in ("ecosystem.html", "about.html", "work.html", "research.html",
+                     "contact.html", "black-afrika.html", "warena.html", "genje.html", "ikai.html"):
+            with self.subTest(page=page):
+                self.assertNotIn('"@type": "HairSalon"', self.sources[page])
+
+    def test_business_details_match_verified_live_site_record(self):
+        nakebusen = (PREVIEW / "nakebusen.html").read_text(encoding="utf-8")
+        contact = self.sources["contact.html"]
+        self.assertIn("+254719635415", nakebusen)
+        self.assertIn("mela9ine@proton.me", contact)
+        self.assertIn("3511456", nakebusen)
+        self.assertIn("FELIX LWOVA", nakebusen)
+        self.assertIn("KES 700", nakebusen)
+        self.assertIn("KES 1,500", nakebusen)
+        self.assertIn("KES 3,500", nakebusen)
+        self.assertIn("Malel", nakebusen)
+        self.assertIn("iPBc4XQnNwXvuC2w8", nakebusen)
+        self.assertIn("not been independently verified", nakebusen)
+
     def test_preview_does_not_claim_a_translation_control_it_does_not_have(self):
         for page, source in self.sources.items():
             with self.subTest(page=page):
