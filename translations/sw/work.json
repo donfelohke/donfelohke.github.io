@@ -5,7 +5,10 @@
     "status": "DRAFT",
     "source": "preview/work.html",
     "review_required": true,
-    "source_revision": "c699ae3a35ce766384d0c946d0573af7dccf39a8"
+    "source_revision": "bb36a9fa9596049d0a1ecab6876f2ce9c739cb8f",
+    "parity_audit": "IN_PROGRESS",
+    "editor": "PENDING_FLUENT_KISWAHILI_REVIEW",
+    "owner_signoff": "PENDING"
   },
   "skip": "Ruka hadi kwenye maudhui",
   "nav.home": "Mwanzo",
@@ -64,11 +67,19 @@
   "header.brand.name": "NAKEBUSEN",
   "header.brand.descriptor": "The Black Pearl",
   "header.language.current": "EN",
-  "header.language.pending": "SW · IN REVIEW",
+  "header.language.pending": "SW · INAKAGULIWA",
   "header.language.accessible": "Kiingereza kinatumika. Tafsiri ya Kiswahili inakaguliwa.",
   "header.powered.label": "INAENDESHWA NA",
   "header.powered.name": "WARENA",
   "header.identity.name": "F3L0H",
   "header.identity.handle": "@donfelohke",
-  "header.identity.tag": "#HisGenjeness"
+  "header.identity.tag": "#HisGenjeness",
+  "meta.title": "Kazi Zilizochaguliwa — F3L0H",
+  "meta.description": "Kazi zilizochaguliwa za FELOH katika utafiti, uhandisi na ubunifu, zikiwa na hali ya miradi na rekodi za vyanzo zilizo wazi.",
+  "meta.ogTitle": "Kazi Zilizochaguliwa — F3L0H",
+  "meta.ogDescription": "Kazi zilizochaguliwa za FELOH katika utafiti, uhandisi na ubunifu, zikiwa na hali ya miradi na rekodi za vyanzo zilizo wazi.",
+  "meta.twitterTitle": "Kazi Zilizochaguliwa — F3L0H",
+  "meta.twitterDescription": "Kazi zilizochaguliwa za FELOH katika utafiti, uhandisi na ubunifu, zikiwa na hali ya miradi na rekodi za vyanzo zilizo wazi.",
+  "accessibility.headerTools": "Mawasiliano, lugha na uhandisi",
+  "header.call.accessible": "Piga NAKEBUSEN kwa simu kupitia nambari +254 719 635 415"
 }
