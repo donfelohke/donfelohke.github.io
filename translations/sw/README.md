@@ -1,9 +1,14 @@
-# Kiswahili route translations
+# Kiswahili route translation drafts
 
-This directory is reserved for reviewed route-level Kiswahili translations.
+This directory contains structured Kiswahili **drafts** for all 13 preview routes. Every route is marked `DRAFT` in `../route-register.csv`; none is publication-approved.
 
-Do not add a file as publication-ready until its route is recorded as `APPROVED` in `../route-register.csv` and has named translator/editor review and owner sign-off where required.
+Each JSON dictionary includes shared header, navigation and identity strings as well as route-specific content. The shared header currently displays English as active and Kiswahili as in editorial review. The language indicator is informational only; it is not a language switch.
 
-Use stable keys and preserve all URLs, phone numbers, service labels, prices, payment identifiers and canonical names. Include visible text, metadata, navigation, accessible labels and interaction messages. Do not leave untranslated strings hidden behind the language switch.
+Do not publish a route until:
+- its English source revision is current in the route register;
+- all visible copy, metadata, navigation, accessible names, forms and interaction messages have complete parity;
+- a fluent Kenyan Kiswahili editor has reviewed meaning, register, grammar, orthography and naturalness;
+- high-risk commercial details and safeguards have received owner/editor review;
+- the route is recorded as `APPROVED` with reviewer, review date and required owner sign-off.
 
-The route register currently marks all 13 routes `NOT_STARTED`. This is intentional: the glossary and governance system are being established before page translation begins.
+Preserve canonical names, URLs, phone numbers, service labels, prices, merchant details and payment identifiers exactly. Candidate translations are not approved merely because they appear in several files.
