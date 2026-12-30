@@ -85,3 +85,14 @@ Candidate Kiswahili equivalents are not represented as approved translations. Al
 - Updated desktop/mobile browser tests and static contracts for the new header, navigation and language-review state.
 
 This is a reviewable design refinement only. Production root files and publishing configuration remain untouched.
+
+
+## Validation after header and translation-register reconciliation
+
+The latest PR head passes all four GitHub Actions workflows:
+- Static site validation.
+- Site checks.
+- GitHub Pages build/validation (the PR workflow does not deploy production).
+- Chromium desktop/mobile browser acceptance across all 13 routes.
+
+The new translation regression contract verifies that all 13 Kiswahili JSON drafts parse, remain marked `DRAFT`, carry the exact current Git blob SHA of their English source route, include the shared header/navigation keys and no longer contain the removed mobile-menu label. Browser acceptance confirms the native navigation remains visible, horizontally scrollable and keyboard reachable at the mobile viewport. This does not replace human Kiswahili editorial review or manual screen-reader testing.
