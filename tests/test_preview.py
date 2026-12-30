@@ -142,7 +142,7 @@ class FlagshipPreviewContracts(unittest.TestCase):
         self.assertIn("aria-expanded", js)
         for page, source in self.sources.items():
             with self.subTest(page=page):
-                self.assertRegex(source, r'<main\\b[^>]*id="main"')
+                self.assertRegex(source, r'<main\b[^>]*id="main"')
                 self.assertRegex(source, r'<a class="skip" href="#main">')
                 self.assertRegex(source, r'<button class="menu"[^>]*aria-expanded="false"[^>]*aria-controls="primary-nav"')
                 self.assertRegex(source, r'<nav class="nav"[^>]*aria-label="Primary navigation"')
