@@ -300,6 +300,8 @@ class FlagshipPreviewContracts(unittest.TestCase):
                 self.assertEqual(data["_meta"]["status"], "DRAFT")
                 self.assertEqual(data["_meta"]["source_revision"], git_blob)
                 self.assertTrue(shared_keys.issubset(data.keys()))
+                self.assertLessEqual(len(data["meta.title"]), 60)
+                self.assertLessEqual(len(data["meta.description"]), 155)
                 self.assertNotIn("nav.menu", data)
                 self.assertEqual(data["_meta"]["parity_audit"], "IN_PROGRESS")
                 self.assertEqual(data["_meta"]["editor"], "PENDING_FLUENT_KISWAHILI_REVIEW")
