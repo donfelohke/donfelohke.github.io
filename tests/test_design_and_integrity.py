@@ -1,5 +1,5 @@
-# SPDX-License-Identifier: GPL-3.0-only
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-only
 """Cross-surface design and deployment integrity checks for the FELOH website."""
 from pathlib import Path
 import re
