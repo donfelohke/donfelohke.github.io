@@ -63,7 +63,7 @@ Created `translations/source-inventory.csv` with **988 source units across all 1
 | Visit | 60 |
 | **Total** | **988** |
 
-A first explicit mapping pass now links **670 / 988 source units** to existing dictionary entries; **246 / 988 remain UNMAPPED**. The 670 mapped rows are marked `MAPPED_DRAFT`, and their candidate values are copied directly from the relevant route dictionary. The pass covers shared navigation, common header labels, metadata and accessibility labels where the source role is unambiguous.
+A first explicit mapping pass now links **670 / 988 source units** to existing dictionary entries; **246 / 988 remain UNMAPPED**. The 670 mapped rows are marked `MAPPED_DRAFT`, and their candidate values are copied directly from the relevant route dictionary. The pass covers shared navigation, header labels, metadata and selected accessible names, plus route-level headings, paragraphs and calls to action where the source-to-key relationship is clear.
 
 These are **structural draft mappings, not translation approvals**. They do not prove that the Kiswahili value accurately translates the full English source string. A repeated source fragment can appear in more than one context, and some brand/accessible names have no corresponding key. The candidate text remains unreviewed. `UNMAPPED` means no explicit source-unit-to-key link has yet been recorded; it does not mean the dictionary has no possible translation.
 
