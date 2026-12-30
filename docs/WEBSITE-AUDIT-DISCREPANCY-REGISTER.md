@@ -127,4 +127,4 @@ The current-source competitive audit is recorded in [FELOH Website Competitive A
 - PR #414 remains a draft stacked on the now-merged navigation work and requires retargeting/revalidation.
 - PR #413 is explicitly superseded by #414; PR #404 is explicitly superseded by #412. Preserve both as historical review records.
 
-**Release boundary:** these source corrections and documentation changes require CI and rendered browser verification. They do not establish accessibility conformance, live deployment, exact shop entrance, customer outcomes or measured conversion gains.
+**Validation update:** site checks, static site validation and the GitHub Pages PR build/artifact upload passed on PR #421 head `b0ed333bad6922e621b136ef370d8032176dc720`. The Pages deploy job was skipped for the pull-request event. Rendered browser acceptance and production deployment remain outstanding. This does not establish accessibility conformance, exact shop entrance, customer outcomes or measured conversion gains.
