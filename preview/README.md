@@ -1,0 +1,33 @@
+# FELOH flagship website preview
+
+This directory contains a standalone redesign proposal. It is intentionally isolated from the existing root website so the current GitHub Pages site remains unchanged.
+
+## Preview entry point
+
+- `index.html` — homepage
+- `ecosystem.html` — institutional overview
+- `black-afrika.html` — FELOH Corpus / knowledge preservation
+- `warena.html` — engineering and technology
+- `genje.html` — creative expression
+- `ikai.html` — research and experimentation
+- `nakebusen.html` — commercial loc-care practice
+- `about.html`, `work.html`, `research.html`, `contact.html`
+- `assets/site.css`, `assets/site.js` — shared presentation and navigation
+
+## Boundaries
+
+- The root website and its existing URLs are not changed by this preview.
+- Only NAKEBUSEN is a commercial transaction destination.
+- Repository links use the canonical repository names.
+- The design uses CSS and typography rather than images or external assets.
+- Project descriptions are intentionally conservative; current status should be verified against source repositories before launch.
+
+## Release gates before replacement
+
+1. Complete and editorially review the Kiswahili translation; the current language control is a scaffold, not a finished translation.
+2. Verify all contact, map, WhatsApp and payment details with the owner.
+3. Validate all repository and page links.
+4. Run HTML/CSS checks and test on current desktop and mobile browsers.
+5. Test keyboard navigation, screen-reader labels, contrast, reduced motion and forced-colour modes.
+6. Review copy, SEO metadata, sitemap, canonical URLs and structured data.
+7. Obtain owner approval before moving the preview into the root website or changing GitHub Pages output.
