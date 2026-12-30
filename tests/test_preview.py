@@ -169,8 +169,8 @@ class FlagshipPreviewContracts(unittest.TestCase):
         import json
         index = self.sources["index.html"]
         nakebusen = (PREVIEW / "nakebusen.html").read_text(encoding="utf-8")
-        website_json = re.search(r'<script type="application/ld\\+json">(.*?)</script>', index, re.S)
-        salon_json = re.search(r'<script type="application/ld\\+json">(.*?)</script>', nakebusen, re.S)
+        website_json = re.search(r'<script type="application/ld\+json">(.*?)</script>', index, re.S)
+        salon_json = re.search(r'<script type="application/ld\+json">(.*?)</script>', nakebusen, re.S)
         self.assertIsNotNone(website_json)
         self.assertIsNotNone(salon_json)
         website_data = json.loads(website_json.group(1))
