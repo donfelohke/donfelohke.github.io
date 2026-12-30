@@ -38,3 +38,14 @@ The website may present a concise overview and link to the [authoritative progra
 - Validate HTML, internal links, accessibility and Pages deployment before release.
 
 No public-facing service, installation, vendor, site, cost or deployment claim is approved by this adoption note.
+
+
+## African Knowledge & Civilisation Programme · public discovery boundary
+
+The website may introduce the continental programme and link to the [authoritative Black-Afrika programme](https://github.com/donfelohke/Black-Afrika/tree/main/programmes/african-knowledge-and-civilisation). The programme source owns its curriculum, research doctrine, country and regional standards, and maturity records. The website is a concise discovery layer only.
+
+- Keep the public presentation text-first and consistent with the existing static-site architecture.
+- Do not duplicate the curriculum or represent programme architecture as completed research or course delivery.
+- No accreditation, legal incorporation, formal institutional partnership, funding or community mandate is implied.
+- No images, analytics, trackers, remote fonts, unnecessary scripts, payment routes or booking controls are required.
+- **ONLY NAKEBUSEN TRANSACTS commercially.** The continental programme is a research and education initiative, not a commercial checkout or service offer.
