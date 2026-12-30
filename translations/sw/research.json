@@ -4,7 +4,8 @@
     "language": "sw-KE",
     "status": "DRAFT",
     "source": "preview/research.html",
-    "review_required": true
+    "review_required": true,
+    "source_revision": "69dfabc184881e9805f249795ae13a743a0ba8bc"
   },
   "skip": "Ruka hadi kwenye maudhui",
   "nav.home": "Mwanzo",
@@ -13,7 +14,6 @@
   "nav.research": "Utafiti",
   "nav.about": "Kuhusu",
   "nav.contact": "Mawasiliano",
-  "nav.menu": "Menyu",
   "nav.primary": "Urambazaji mkuu",
   "nav.quick": "Urambazaji wa haraka",
   "nav.services": "Huduma",
@@ -51,5 +51,17 @@
   "distinction.title": "Utafiti si sawa na utoaji wa huduma",
   "distinction.body": "Hati ya kuanzisha programu si taasisi inayofanya kazi. Orodha ya vyanzo si utafiti uliokamilika. Usanifu si mfumo uliojaribiwa. Mfano wa majaribio si huduma iliyoidhinishwa au iliyowekwa kazini. Ninaweka tofauti hizi wazi kwenye rekodi za umma.",
   "closing": "Hakuna uvumi unaowasilishwa kama ukweli. Hakuna pendekezo linalowasilishwa kama utekelezaji. Hakuna maarifa ya jamii yanayochukuliwa kuwa mali isiyo na mwenyewe.",
-  "footer": "Ninafanya kazi katika maarifa, teknolojia, utafiti na ujielezaji. Taasisi tofauti; majukumu yaliyo wazi. NAKEBUSEN pekee ndiyo hufanya miamala."
+  "footer": "Ninafanya kazi katika maarifa, teknolojia, utafiti na ujielezaji. Taasisi tofauti; majukumu yaliyo wazi. NAKEBUSEN pekee ndiyo hufanya miamala.",
+  "nav.nakebusen": "NAKEBUSEN",
+  "header.call": "Piga simu",
+  "header.brand.name": "NAKEBUSEN",
+  "header.brand.descriptor": "The Black Pearl",
+  "header.language.current": "EN",
+  "header.language.pending": "SW · IN REVIEW",
+  "header.language.accessible": "Kiingereza kinatumika. Tafsiri ya Kiswahili inakaguliwa.",
+  "header.powered.label": "INAENDESHWA NA",
+  "header.powered.name": "WARENA",
+  "header.identity.name": "F3L0H",
+  "header.identity.handle": "@donfelohke",
+  "header.identity.tag": "#HisGenjeness"
 }
