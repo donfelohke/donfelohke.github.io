@@ -92,3 +92,8 @@ The cross-repository editorial and technical authority is the [FELOH Ecosystem C
 The seven routes have distinct jobs: Home (NAKEBUSEN enquiry and portfolio preview), About (founder and shared identity), NAKEBUSEN (services/prices/safeguards), Practices (domain boundaries), Work (source-linked portfolio), Research (programme and evidence navigation), Visit (Eldoret contact and arrival). Do not turn the homepage into an ecosystem-only landing page or let the customer path be obscured by founder narrative.
 
 **Current implementation facts:** the EN/SW switch is implemented on the homepage only; six subpages remain English-only. The site remains text-first and image-free. Header and dock requirements are design targets, not evidence of complete subpage parity. CSS consolidation and rendered browser QA remain outstanding. Do not claim WCAG conformance or a fully bilingual seven-page release without evidence.
+
+
+## 30 December 2026 — site integrity follow-up
+
+The stylesheet artifact check and cross-route static integrity tests are being carried forward after PR #421. This does not certify rendered browser accessibility or production deployment.
