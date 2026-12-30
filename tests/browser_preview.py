@@ -90,6 +90,28 @@ class BrowserAcceptance(unittest.TestCase):
         self.assertIsNotNone(focused)
         page.close()
 
+    def test_homepage_conversion_hierarchy_and_institutional_portfolio(self):
+        page = self.browser.new_page(viewport={"width": 390, "height": 844})
+        page.goto("http://127.0.0.1:8765/index.html", wait_until="networkidle")
+        self.assertTrue(page.get_by_role("link", name="Explore FELOH work").is_visible())
+        self.assertTrue(page.get_by_role("link", name="NAKEBUSEN · Services & prices").is_visible())
+        quickpath = page.locator(".commercial-quickpath")
+        self.assertTrue(quickpath.is_visible())
+        for price in ("KES 700", "KES 1,500", "KES 3,500"):
+            self.assertIn(price, quickpath.inner_text())
+        self.assertTrue(page.get_by_role("heading", name="Claims are easy. Records matter.").is_visible())
+        self.assertTrue(page.get_by_role("link", name="Black-Afrika").is_visible())
+        page.close()
+
+    def test_nakebusen_booking_path_is_readable_and_actionable(self):
+        page = self.browser.new_page(viewport={"width": 390, "height": 844})
+        page.goto("http://127.0.0.1:8765/nakebusen.html", wait_until="networkidle")
+        self.assertTrue(page.get_by_role("heading", name="Services & published prices").is_visible())
+        self.assertTrue(page.get_by_role("heading", name="Three steps. No assumed booking.").is_visible())
+        self.assertGreaterEqual(page.get_by_role("link", name="Enquire about Retouch & Styling").count(), 1)
+        self.assertIn("Payment alone does not confirm a booking.", page.locator("main").inner_text())
+        page.close()
+
     def test_axe_wcag_accessibility_scan_all_routes(self):
         axe = ROOT / "node_modules" / "axe-core" / "axe.min.js"
         self.assertTrue(axe.is_file(), "Pinned axe-core test dependency was not installed.")
