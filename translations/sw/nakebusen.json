@@ -5,11 +5,11 @@
     "status": "DRAFT",
     "source": "preview/nakebusen.html",
     "review_required": true,
-    "high_risk_review": "Required for service scope, location, appointment and payment instructions"
+    "high_risk_review": "Required for service scope, location, appointment and payment instructions",
+    "source_revision": "d13c6d3473e90439646acbe615afe120ddac0417"
   },
   "skip": "Ruka hadi kwenye maudhui",
   "nav.primary": "Urambazaji mkuu",
-  "nav.menu": "Menyu",
   "nav.home": "Mwanzo",
   "nav.ecosystem": "Mfumo wa taasisi",
   "nav.work": "Kazi",
@@ -41,5 +41,17 @@
   "payment.confirm": "NAKEBUSEN lazima ithibitishe miadi moja kwa moja. Msaada wa kazi huru ni tofauti na malipo ya huduma za NAKEBUSEN; usitumie Till hii kwa michango au malipo yasiyohusiana na huduma za NAKEBUSEN.",
   "payment.boundary": "NAKEBUSEN pekee ndiyo hufanya miamala ndani ya mfumo wa FELOH.",
   "repo": "Fungua hazina ya NAKEBUSEN",
-  "footer.note": "Ninafanya kazi katika maarifa, teknolojia, utafiti na ubunifu wa kujieleza. Taasisi tofauti; majukumu yaliyo wazi. NAKEBUSEN pekee ndiyo hufanya miamala."
+  "footer.note": "Ninafanya kazi katika maarifa, teknolojia, utafiti na ubunifu wa kujieleza. Taasisi tofauti; majukumu yaliyo wazi. NAKEBUSEN pekee ndiyo hufanya miamala.",
+  "nav.nakebusen": "NAKEBUSEN",
+  "header.call": "Piga simu",
+  "header.brand.name": "NAKEBUSEN",
+  "header.brand.descriptor": "The Black Pearl",
+  "header.language.current": "EN",
+  "header.language.pending": "SW · IN REVIEW",
+  "header.language.accessible": "Kiingereza kinatumika. Tafsiri ya Kiswahili inakaguliwa.",
+  "header.powered.label": "INAENDESHWA NA",
+  "header.powered.name": "WARENA",
+  "header.identity.name": "F3L0H",
+  "header.identity.handle": "@donfelohke",
+  "header.identity.tag": "#HisGenjeness"
 }
