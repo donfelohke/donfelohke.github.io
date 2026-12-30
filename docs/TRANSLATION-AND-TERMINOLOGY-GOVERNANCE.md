@@ -116,3 +116,5 @@ This is a structured metadata and shared-interface tranche, not proof that every
 - If an unchanged string is not an approved proper name, brand signature, technical identifier, service label, payment detail, language code or canonical label, leave it UNMAPPED until translated or explicitly adjudicated.
 - Do not create composite locked terms by inference. Add an exact glossary entry only when the combined string is a real canonical lockup, repository identifier or programme label; otherwise translate the surrounding descriptive words.
 - A locked term is a valid terminology disposition, not a translated sentence. Neither LOCKED_TERM nor MAPPED_DRAFT constitutes editorial approval or route parity sign-off.
+
+- When English markup splits one semantic block into multiple source text nodes, map each node to a translation of that exact fragment. Do not assign a whole-paragraph translation to a label node or leave the remaining body fragment in English. If a whole-element replacement is required, record an explicit group mapping and implement/test that group as one unit; never count duplicated full-paragraph replacements as separate coverage.
