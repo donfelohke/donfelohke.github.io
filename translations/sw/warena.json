@@ -5,7 +5,10 @@
     "status": "DRAFT",
     "source": "preview/warena.html",
     "review_required": true,
-    "source_revision": "bb21441219de8101a4dd7dbb043192a584f8acac"
+    "source_revision": "bb21441219de8101a4dd7dbb043192a584f8acac",
+    "parity_audit": "IN_PROGRESS",
+    "editor": "PENDING_FLUENT_KISWAHILI_REVIEW",
+    "owner_signoff": "PENDING"
   },
   "skip": "Ruka hadi kwenye maudhui",
   "nav.home": "Mwanzo",
@@ -46,11 +49,19 @@
   "header.brand.name": "NAKEBUSEN",
   "header.brand.descriptor": "The Black Pearl",
   "header.language.current": "EN",
-  "header.language.pending": "SW · IN REVIEW",
+  "header.language.pending": "SW · INAKAGULIWA",
   "header.language.accessible": "Kiingereza kinatumika. Tafsiri ya Kiswahili inakaguliwa.",
   "header.powered.label": "INAENDESHWA NA",
   "header.powered.name": "WARENA",
   "header.identity.name": "F3L0H",
   "header.identity.handle": "@donfelohke",
-  "header.identity.tag": "#HisGenjeness"
+  "header.identity.tag": "#HisGenjeness",
+  "meta.title": "WARENA — Uhandisi na Teknolojia",
+  "meta.description": "WARENA ni taasisi ya FELOH ya uhandisi na teknolojia inayoshughulikia mifumo inayoweza kujengwa upya, miundombinu ya kidijitali na uhuru wa kiteknolojia.",
+  "meta.ogTitle": "WARENA — Uhandisi na Teknolojia",
+  "meta.ogDescription": "WARENA ni taasisi ya FELOH ya uhandisi na teknolojia inayoshughulikia mifumo inayoweza kujengwa upya, miundombinu ya kidijitali na uhuru wa kiteknolojia.",
+  "meta.twitterTitle": "WARENA — Uhandisi na Teknolojia",
+  "meta.twitterDescription": "WARENA ni taasisi ya FELOH ya uhandisi na teknolojia inayoshughulikia mifumo inayoweza kujengwa upya, miundombinu ya kidijitali na uhuru wa kiteknolojia.",
+  "accessibility.headerTools": "Mawasiliano, lugha na uhandisi",
+  "header.call.accessible": "Piga NAKEBUSEN kwa simu kupitia nambari +254 719 635 415"
 }
