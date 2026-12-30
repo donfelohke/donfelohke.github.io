@@ -100,3 +100,10 @@ Automated tests can detect missing keys and inconsistent terms; they cannot cert
 All 13 preview routes have structured Kiswahili drafts. The route register pins each draft to the current English source blob revision. Shared header labels are represented in every route dictionary; obsolete mobile-menu labels have been removed. The dictionaries and glossary remain review-required drafts, not publication-ready translations.
 
 The preview header displays English as active and Kiswahili as in editorial review. This is a status indicator, not a language switch. Do not enable a switch or `hreflang` until the dictionaries are reconciled against all rendered content, a fluent editor signs off every route, and the owner approves the commercial and canonical terminology.
+
+
+## 10. Metadata and accessibility parity — 30 December 2026
+
+All 13 route dictionaries now include candidate Kiswahili values for page title, meta description, Open Graph title/description, Twitter title/description, shared header tools and the Call action's accessible name. The homepage and NAKEBUSEN/Visit dictionaries also include the revised conversion and booking-path copy.
+
+This is a structured metadata and shared-interface tranche, not proof that every visible source string has been reconciled. The route register records `parity_audit=IN_PROGRESS` in each dictionary until a complete source-to-target inventory has been checked. Every route remains `DRAFT`; a fluent editor and owner sign-off remain mandatory. The language status in the preview remains informational, not a switch.
