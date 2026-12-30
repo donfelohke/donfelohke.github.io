@@ -70,7 +70,7 @@ class BrowserAcceptance(unittest.TestCase):
         self.assertTrue(nav.is_visible())
         self.assertTrue(page.get_by_role("link", name="NAKEBUSEN", exact=True).is_visible())
         self.assertTrue(page.locator(".header-call").is_visible())
-        self.assertIn("SW · IN REVIEW", page.locator(".language-status").inner_text())
+        self.assertIn("SW · DRAFT", page.locator(".language-status").inner_text())
         self.assertEqual(nav.evaluate("(el) => getComputedStyle(el).overflowX"), "auto")
         self.assertEqual(page.get_by_role("button", name="Menu").count(), 0)
         first_link = nav.locator("a").first
