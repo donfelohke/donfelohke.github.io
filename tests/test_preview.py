@@ -353,8 +353,8 @@ class FlagshipPreviewContracts(unittest.TestCase):
         self.assertIn("KES 1,500", home)
         self.assertIn("Artificial Locs Installation", home)
         self.assertIn("KES 3,500", home)
-        self.assertLess(home.index('class="commercial-quickpath"'), home.index('class="proof-section"'))
-        self.assertLess(home.index('class="proof-section"'), home.index('class="institution-list"'))
+        self.assertLess(home.index('class="commercial-quickpath"'), home.index('class="section proof-section"'))
+        self.assertLess(home.index('class="section proof-section"'), home.index('class="institution-list"'))
         for institution in ("Black-Afrika", "WARENA-Digital", "GENJE-Digital-Natives",
                             "IKAI-Reflective-Computing", "NAKEBUSEN"):
             with self.subTest(institution=institution):
