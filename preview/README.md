@@ -125,3 +125,14 @@ The second visual pass strengthens the editorial reading hierarchy on the existi
 - Responsive layouts, the no-image/no-remote-asset policy and the existing bilingual draft warning are retained.
 
 This is a presentation refinement, not a claim that the remaining portfolio evidence, translation review or manual acceptance gates are complete.
+
+
+
+## Homepage composition pass — 30 December 2026
+
+- Rebalanced the desktop hero into a clear editorial sequence: proposition on the left; explanation and the two principal pathways on the right; orientation markers below.
+- Preserved the mobile-first stacked reading order and kept the NAKEBUSEN services/prices pathway directly after the hero.
+- Improved service-price card hover/focus feedback and made institutional-row navigation feedback more legible without adding motion for reduced-motion users.
+- Kept the homepage text, translation source units, route dictionaries, business facts and production root unchanged. This tranche is CSS-only.
+
+The purpose is to make the first screen easier to scan while keeping commercial conversion and the FELOH portfolio equally discoverable. Browser acceptance is required before treating the refinement as validated.
