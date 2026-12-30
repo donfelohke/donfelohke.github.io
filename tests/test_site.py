@@ -211,10 +211,10 @@ class SiteTests(unittest.TestCase):
 
     def test_multi_page_experience(self):
         expected = {
-            "about.html": ("One authorship. Five distinct bodies of work.", "GRACE / NAKEBUSEN"),
+            "about.html": ("One authorship. Distinct responsibilities.", "Authorship · Scope"),
             "nakebusen.html": ("Beautiful Roots.", "KES 700"),
-            "practices.html": ("Different disciplines. Clear boundaries.", "WARENA"),
-            "work.html": ("Work. Evidence. Records.", "IKAI"),
+            "practices.html": ("Five practices. Clear boundaries.", "WARENA"),
+            "work.html": ("Work you can inspect.", "Four records. Four different stages."),
             "visit.html": ("Start with a conversation.", "Eldoret · Kisumu Road"),
             "research.html": ("Research is a practice of making claims answerable.", "Before Africa"),
         }
