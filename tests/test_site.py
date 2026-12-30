@@ -1,5 +1,5 @@
-# SPDX-License-Identifier: GPL-3.0-only
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-only
 """Regression checks for the customer-first static homepage."""
 from html.parser import HTMLParser
 from pathlib import Path
