@@ -8,6 +8,14 @@
 **Identity boundary:** The public presentation layer; specialist repositories remain authoritative for their own facts.
 <!-- End canonical repository identity -->
 
+## Research pathway · African Civilisational Knowledge
+
+The Research Atlas introduces the African Civilisational Knowledge Programme: African memory and intellectual traditions; living folklore and multilingual cultures; nganya/matatu and urban creative economies; digital folklore; and African futurisms. The [canonical programme and staged curriculum](https://github.com/donfelohke/Black-Afrika/tree/main/programmes/african-civilisational-knowledge) live in Black-Afrika. Regional coverage, source-backed studies and course delivery remain in progress.
+
+[Public pathway scope and acceptance checks](docs/AFRICAN-CIVILISATIONAL-KNOWLEDGE-PUBLIC-PATHWAY-2026-12-30.md).
+
+
+
 ## Research pathway · African Spiritual & Intellectual Inheritance
 
 The Research Atlas now points to the [African Spiritual & Intellectual Inheritance Programme](https://github.com/donfelohke/Black-Afrika/blob/main/programmes/african-spiritual-intellectual-inheritance/README.md) in Before Africa. The programme includes eight schools, a working curriculum, research and community-ethics protocol, and three pilot specifications. It is a developing learning and research programme, not an accredited qualification or completed course catalogue. Specialist repositories remain authoritative for their own work.
