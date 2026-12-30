@@ -73,6 +73,7 @@ class FlagshipPreviewContracts(unittest.TestCase):
                 self.assertIn('class="skip" href="#main"', source)
                 self.assertIn('aria-label="Primary navigation"', source)
                 self.assertIn('aria-label="Quick navigation"', source)
+                self.assertRegex(source, r'<nav class="dock"[^>]*>.*?<a href="index.html"(?: aria-current="page")?>Home</a>.*?<a href="nakebusen.html"(?: aria-current="page")?>Services</a>.*?<a href="visit.html"(?: aria-current="page")?>Visit</a>.*?<a href="work.html"(?: aria-current="page")?>Work</a>.*?<a href="https://wa.me/254719635415" aria-label="WhatsApp NAKEBUSEN">WhatsApp</a></nav>')
                 self.assertEqual(len(parser.ids), len(set(parser.ids)),
                                  "IDs must be unique within each document.")
                 self.assertEqual(parser.tags.get("img", 0), 0,
