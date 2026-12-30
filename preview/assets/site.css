@@ -577,3 +577,41 @@ body{line-height:1.72}
 @media(prefers-reduced-motion:reduce){
   .quickpath-prices>div,.institution-row:after{transition:none}
 }
+
+
+/* Editorial homepage composition: stronger first-screen hierarchy, no new copy or assets. */
+.hero{padding:clamp(58px,8vw,104px) 0 clamp(42px,6vw,76px)}
+.hero-layout{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(260px,.75fr);column-gap:clamp(28px,6vw,88px);align-items:start}
+.hero-layout>.eyebrow{grid-column:1/-1;margin-bottom:clamp(24px,4vw,46px)}
+.hero-layout>h1{grid-column:1;grid-row:2;margin:0;max-width:760px;font-size:clamp(54px,7.3vw,92px);line-height:.98}
+.hero-layout>.lead{grid-column:2;grid-row:2;align-self:end;margin:0 0 8px;font-size:clamp(17px,1.65vw,20px);max-width:490px}
+.hero-layout>.actions{grid-column:2;grid-row:3;margin:20px 0 0}
+.hero-layout>.hero-route-note{grid-column:2;grid-row:4;margin:14px 0 0;max-width:480px}
+.hero-layout>.hero-meta{grid-column:1/-1;grid-row:5;margin-top:clamp(36px,5vw,58px)}
+.hero h1 em{display:inline-block}
+.commercial-quickpath{padding:32px 0}
+.quickpath-inner{grid-template-columns:minmax(220px,1fr) minmax(250px,1.1fr) auto;gap:clamp(18px,3vw,38px)}
+.quickpath-prices{gap:10px}
+.quickpath-prices>div{padding:0 0 9px;font-size:13px}
+.quickpath-prices strong{font-size:13px}
+.quickpath-actions .button{min-height:46px}
+@media(max-width:760px){
+ .hero{padding:58px 0 44px}
+ .hero-layout{grid-template-columns:1fr;gap:0}
+ .hero-layout>.eyebrow{grid-column:1;grid-row:auto;margin-bottom:24px}
+ .hero-layout>h1{grid-column:1;grid-row:auto;font-size:clamp(48px,12vw,76px);max-width:680px}
+ .hero-layout>.lead{grid-column:1;grid-row:auto;margin:20px 0 0;max-width:620px;font-size:18px}
+ .hero-layout>.actions{grid-column:1;grid-row:auto;margin-top:24px}
+ .hero-layout>.hero-route-note{grid-column:1;grid-row:auto;margin-top:12px}
+ .hero-layout>.hero-meta{grid-column:1;grid-row:auto;margin-top:34px;gap:12px 20px}
+ .quickpath-inner{grid-template-columns:1fr 1fr;align-items:start}
+ .quickpath-inner>div:first-child{grid-column:1/-1}
+ .quickpath-actions{grid-column:1/-1;flex-direction:row;align-items:center}
+}
+@media(max-width:520px){
+ .quickpath-inner{grid-template-columns:1fr}
+ .quickpath-inner>div:first-child,.quickpath-actions{grid-column:1}
+ .quickpath-actions{flex-direction:column;align-items:flex-start}
+ .hero-layout>h1{font-size:clamp(46px,12.5vw,64px)}
+ .hero-meta{font-size:10px}
+}
