@@ -127,6 +127,7 @@ class FlagshipPreviewContracts(unittest.TestCase):
         ):
             self.assertIn(repo, all_pages)
         self.assertIn("Only NAKEBUSEN transacts", all_pages)
+        self.assertIn("Grace = NAKEBUSEN", (PREVIEW / "MIGRATION-MAP.md").read_text(encoding="utf-8"))
         self.assertIn("3511456", self.sources["nakebusen.html"])
         self.assertIn("FELIX LWOVA", self.sources["nakebusen.html"])
         self.assertIn("Payment does not confirm", self.sources["nakebusen.html"])
@@ -218,8 +219,10 @@ class FlagshipPreviewContracts(unittest.TestCase):
     def test_legacy_compatibility_pages_have_real_content(self):
         practices = self.sources["practices.html"]
         visit = self.sources["visit.html"]
-        self.assertIn("Five practices.", practices)
+        self.assertIn("Five institutions.", practices)
         self.assertIn("Only NAKEBUSEN transacts", practices)
+        self.assertIn("legacy URL", practices)
+        self.assertIn("not a sixth institution", practices)
         self.assertIn("Malel", visit)
         self.assertIn("iPBc4XQnNwXvuC2w8", visit)
         self.assertIn("+254719635415", visit)
