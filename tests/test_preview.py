@@ -299,6 +299,42 @@ class FlagshipPreviewContracts(unittest.TestCase):
                 self.assertTrue(shared_keys.issubset(data.keys()))
                 self.assertNotIn("nav.menu", data)
 
+    def test_translation_glossary_preserves_locked_feloh_canon(self):
+        glossary_path = ROOT / "translations" / "glossary.en-sw.csv"
+        with glossary_path.open(encoding="utf-8", newline="") as handle:
+            terms = list(csv.DictReader(handle))
+        self.assertGreaterEqual(len(terms), 40)
+        names = [row["term_en"] for row in terms]
+        self.assertEqual(len(names), len(set(names)), "Glossary terms must be unique.")
+        by_name = {row["term_en"]: row for row in terms}
+        locked = {
+            "FELOH": "LOCKED_PROPER_NAME",
+            "F3L0H": "LOCKED_PROPER_NAME",
+            "NAKEBUSEN": "LOCKED_PROPER_NAME",
+            "WARENA": "LOCKED_PROPER_NAME",
+            "GENJE": "LOCKED_PROPER_NAME",
+            "GENJEness": "LOCKED_COINED_TERM",
+            "IKAI": "LOCKED_PROPER_NAME",
+            "Black-Afrika": "LOCKED_PROPER_NAME",
+            "Gallery": "LOCKED_PROPER_NAME",
+            "Retouch & Styling": "LOCKED_SERVICE_LABEL",
+            "Sisterlocs Retie": "LOCKED_SERVICE_LABEL",
+            "Artificial Locs Installation": "LOCKED_SERVICE_LABEL",
+            "Buy Goods": "LOCKED_PAYMENT_LABEL",
+            "Till": "LOCKED_PAYMENT_LABEL",
+            "FELIX LWOVA": "LOCKED_PAYMENT_DETAIL",
+            "Eldoret": "LOCKED_PLACE_NAME",
+            "Lodwar": "LOCKED_PLACE_NAME",
+        }
+        for term, status in locked.items():
+            with self.subTest(term=term):
+                self.assertIn(term, by_name)
+                self.assertEqual(by_name[term]["status"], status)
+        self.assertEqual(by_name["WARENA"]["term_sw_candidate"], "WARENA")
+        self.assertNotIn("Warna", names)
+        self.assertEqual(by_name["Only NAKEBUSEN transacts"]["status"], "DRAFT_REVIEW_REQUIRED")
+        self.assertIn("high-risk", by_name["Only NAKEBUSEN transacts"]["usage_rule"].lower())
+
     def test_preview_does_not_claim_a_translation_control_it_does_not_have(self):
         for page, source in self.sources.items():
             with self.subTest(page=page):
