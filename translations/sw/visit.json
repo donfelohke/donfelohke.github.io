@@ -6,7 +6,10 @@
     "source": "preview/visit.html",
     "review_required": true,
     "high_risk_review": "Required for location, appointment and availability wording",
-    "source_revision": "29dee289124d5dc036afe6ea791091400fc1741e"
+    "source_revision": "0bceea5db159156b39e11d947a6d46a68e01ed42",
+    "parity_audit": "IN_PROGRESS",
+    "editor": "PENDING_FLUENT_KISWAHILI_REVIEW",
+    "owner_signoff": "PENDING"
   },
   "skip": "Ruka hadi kwenye maudhui",
   "nav.primary": "Urambazaji mkuu",
@@ -42,11 +45,20 @@
   "header.brand.name": "NAKEBUSEN",
   "header.brand.descriptor": "The Black Pearl",
   "header.language.current": "EN",
-  "header.language.pending": "SW · IN REVIEW",
+  "header.language.pending": "SW · INAKAGULIWA",
   "header.language.accessible": "Kiingereza kinatumika. Tafsiri ya Kiswahili inakaguliwa.",
   "header.powered.label": "INAENDESHWA NA",
   "header.powered.name": "WARENA",
   "header.identity.name": "F3L0H",
   "header.identity.handle": "@donfelohke",
-  "header.identity.tag": "#HisGenjeness"
+  "header.identity.tag": "#HisGenjeness",
+  "meta.title": "Tembelea NAKEBUSEN — Eldoret",
+  "meta.description": "Tembelea NAKEBUSEN mjini Eldoret, Kenya. Hakiki alama ya ramani iliyotolewa na mmiliki, mawasiliano na masharti ya miadi kabla ya kusafiri.",
+  "meta.ogTitle": "Tembelea NAKEBUSEN — Eldoret",
+  "meta.ogDescription": "Tembelea NAKEBUSEN mjini Eldoret, Kenya. Hakiki alama ya ramani iliyotolewa na mmiliki, mawasiliano na masharti ya miadi kabla ya kusafiri.",
+  "meta.twitterTitle": "Tembelea NAKEBUSEN — Eldoret",
+  "meta.twitterDescription": "Tembelea NAKEBUSEN mjini Eldoret, Kenya. Hakiki alama ya ramani iliyotolewa na mmiliki, mawasiliano na masharti ya miadi kabla ya kusafiri.",
+  "accessibility.headerTools": "Mawasiliano, lugha na uhandisi",
+  "header.call.accessible": "Piga NAKEBUSEN kwa simu kupitia nambari +254 719 635 415",
+  "cta.services": "Huduma na bei ↗"
 }
