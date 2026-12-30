@@ -5,7 +5,10 @@
     "status": "DRAFT",
     "source": "preview/ikai.html",
     "review_required": true,
-    "source_revision": "705e6ed829aa1ccb448e276759bf751bc35a83cd"
+    "source_revision": "705e6ed829aa1ccb448e276759bf751bc35a83cd",
+    "parity_audit": "IN_PROGRESS",
+    "editor": "PENDING_FLUENT_KISWAHILI_REVIEW",
+    "owner_signoff": "PENDING"
   },
   "skip": "Ruka hadi kwenye maudhui",
   "nav.home": "Mwanzo",
@@ -44,11 +47,19 @@
   "header.brand.name": "NAKEBUSEN",
   "header.brand.descriptor": "The Black Pearl",
   "header.language.current": "EN",
-  "header.language.pending": "SW · IN REVIEW",
+  "header.language.pending": "SW · INAKAGULIWA",
   "header.language.accessible": "Kiingereza kinatumika. Tafsiri ya Kiswahili inakaguliwa.",
   "header.powered.label": "INAENDESHWA NA",
   "header.powered.name": "WARENA",
   "header.identity.name": "F3L0H",
   "header.identity.handle": "@donfelohke",
-  "header.identity.tag": "#HisGenjeness"
+  "header.identity.tag": "#HisGenjeness",
+  "meta.title": "IKAI — Utafiti na Majaribio",
+  "meta.description": "IKAI ni taasisi ya FELOH ya utafiti na majaribio katika kompyuta tafakuri, usanifu wa majaribio na mahusiano kati ya binadamu na mifumo.",
+  "meta.ogTitle": "IKAI — Utafiti na Majaribio",
+  "meta.ogDescription": "IKAI ni taasisi ya FELOH ya utafiti na majaribio katika kompyuta tafakuri, usanifu wa majaribio na mahusiano kati ya binadamu na mifumo.",
+  "meta.twitterTitle": "IKAI — Utafiti na Majaribio",
+  "meta.twitterDescription": "IKAI ni taasisi ya FELOH ya utafiti na majaribio katika kompyuta tafakuri, usanifu wa majaribio na mahusiano kati ya binadamu na mifumo.",
+  "accessibility.headerTools": "Mawasiliano, lugha na uhandisi",
+  "header.call.accessible": "Piga NAKEBUSEN kwa simu kupitia nambari +254 719 635 415"
 }
