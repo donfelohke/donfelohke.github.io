@@ -390,6 +390,49 @@ class FlagshipPreviewContracts(unittest.TestCase):
                 nav = re.search(r'<nav class="nav"[^>]*>(.*?)</nav>', source, re.S).group(1)
                 self.assertEqual(nav.count('aria-current="page"'), 1)
 
+    def test_source_inventory_is_route_complete_and_revision_pinned(self):
+        inventory_path = ROOT / "translations" / "source-inventory.csv"
+        with inventory_path.open(encoding="utf-8", newline="") as handle:
+            units = list(csv.DictReader(handle))
+        with (ROOT / "translations" / "route-register.csv").open(
+                encoding="utf-8", newline="") as handle:
+            routes = list(csv.DictReader(handle))
+
+        self.assertGreaterEqual(len(units), 900)
+        self.assertEqual({row["route"] for row in units},
+                         {row["route"] for row in routes})
+        allowed_types = {
+            "document_title", "meta_description", "og_title",
+            "og_description", "twitter_title", "twitter_description",
+            "visible_text", "accessible_name", "title_attribute",
+        }
+        allowed_statuses = {
+            "UNMAPPED", "MAPPED_DRAFT", "LOCKED_TERM", "MISSING_TARGET",
+            "EDITOR_REVIEW", "APPROVED", "OWNER_REVIEW",
+        }
+        for route in routes:
+            route_units = [row for row in units if row["route"] == route["route"]]
+            with self.subTest(route=route["route"]):
+                self.assertGreater(len(route_units), 0)
+                self.assertEqual({row["source_file"] for row in route_units},
+                                 {route["source_file"]})
+                self.assertEqual({row["source_revision"] for row in route_units},
+                                 {route["source_revision"]})
+                ids = [row["unit_id"] for row in route_units]
+                self.assertEqual(len(ids), len(set(ids)))
+
+        for unit in units:
+            with self.subTest(unit=unit["unit_id"]):
+                self.assertIn(unit["source_type"], allowed_types)
+                self.assertIn(unit["status"], allowed_statuses)
+                self.assertTrue(unit["source_text"].strip())
+                if unit["status"] == "UNMAPPED":
+                    self.assertFalse(unit["target_key"])
+                if unit["status"] in {
+                    "MAPPED_DRAFT", "EDITOR_REVIEW", "APPROVED", "OWNER_REVIEW"
+                }:
+                    self.assertTrue(unit["target_key"])
+
     def test_preview_does_not_claim_a_translation_control_it_does_not_have(self):
         for page, source in self.sources.items():
             with self.subTest(page=page):
