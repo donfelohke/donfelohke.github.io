@@ -152,7 +152,9 @@ class PublicPageContracts(unittest.TestCase):
             source = (ROOT / route).read_text(encoding="utf-8")
             for stylesheet in re.findall(r'href="(assets/css/[^"]+\.css)"', source):
                 self.assertIn(f"cp {stylesheet} _site/{stylesheet}", workflow)
-        self.assertIn("test -s _site/assets/css/research-atlas-2026-12-29.css", workflow)
+        staged_check = workflow.split("for stylesheet in", 1)[1].split("done", 1)[0]
+        self.assertIn('test -s "_site/assets/css/$stylesheet"', workflow)
+        self.assertIn("research-atlas-2026-12-29.css", staged_check)
         self.assertTrue((ROOT / "404.html").exists())
 
     def test_primary_navigation_has_fixed_header_clearance_and_mobile_grid(self):
