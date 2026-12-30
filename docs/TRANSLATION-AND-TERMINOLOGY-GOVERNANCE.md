@@ -10,7 +10,7 @@
 - `translations/glossary.en-sw.csv` — maintained bilingual termbase with definitions, usage rules and review status.
 - `translations/README.md` — workflow, file conventions and review protocol.
 - `docs/TRANSLATION-AND-TERMINOLOGY-GOVERNANCE.md` — this policy and decision record.
-- `translations/sw/` — route-level Kiswahili translation files, to be populated only after the glossary and source copy are reconciled.
+- `translations/sw/` — structured route-level Kiswahili drafts, including shared header and navigation labels; these remain unpublished until route parity and human review are approved.
 
 English source copy remains authoritative until a translation has been approved. Do not translate by independently rewriting each page.
 
@@ -93,3 +93,10 @@ Automated tests can detect missing keys and inconsistent terms; they cannot cert
 - The glossary is a living controlled vocabulary, not a claim that every candidate translation is authoritative.
 - Proper names and coined terminology remain unchanged.
 - Kiswahili copy will be added route by route only after terminology reconciliation and human review.
+
+
+## 9. Current implementation status — 30 December 2026
+
+All 13 preview routes have structured Kiswahili drafts. The route register pins each draft to the current English source blob revision. Shared header labels are represented in every route dictionary; obsolete mobile-menu labels have been removed. The dictionaries and glossary remain review-required drafts, not publication-ready translations.
+
+The preview header displays English as active and Kiswahili as in editorial review. This is a status indicator, not a language switch. Do not enable a switch or `hreflang` until the dictionaries are reconciled against all rendered content, a fluent editor signs off every route, and the owner approves the commercial and canonical terminology.
