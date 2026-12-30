@@ -8,7 +8,7 @@ The English–Kiswahili termbase and route dictionaries are maintained independe
 - `sw/README.md` defines publication and review requirements.
 - `KISWAHILI-HUMAN-REVIEW-PACK.md` is the reviewer brief, route-by-route sign-off matrix and high-risk terminology checklist.
 - `SOURCE-TO-TARGET-PARITY-AUDIT-2026-12-30.md` records verified source revisions, source inventory, confirmed parity gaps and release gates.
-- `source-inventory.csv` records 988 English source units across all 13 routes; 381 are structurally mapped to existing draft dictionary entries and 607 remain unmapped. Mappings are not editorial approvals.
+- `source-inventory.csv` records 988 English source units across all 13 routes; 670 are structurally mapped to existing draft dictionary entries, 72 are explicitly locked terms and 246 remain unmapped. Mappings are not editorial approvals.
 - `../docs/TRANSLATION-AND-TERMINOLOGY-GOVERNANCE.md` is the editorial authority.
 
 All 13 preview routes currently have `DRAFT` translations. English remains authoritative. No Kiswahili route is approved for publication, and no language switch or `hreflang` should be enabled until content parity, fluent human review and owner sign-off are complete.
