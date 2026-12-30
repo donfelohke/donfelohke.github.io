@@ -1,1 +1,174 @@
-/* Navigation is deliberately native: all primary routes remain visible and keyboard reachable. The mobile navigation row scrolls horizontally without a script-driven menu. */
+/* Native navigation plus an explicit, non-production Kiswahili draft preview.
+   Translation candidates remain unpublished until parity and human editorial approval. */
+(() => {
+  "use strict";
+
+  const LANGUAGE_KEY = "feloh-language-preview";
+  const routeByFile = {
+    "index.html": "home", "ecosystem.html": "ecosystem", "work.html": "work",
+    "research.html": "research", "about.html": "about", "contact.html": "contact",
+    "black-afrika.html": "black-afrika", "warena.html": "warena",
+    "genje.html": "genje", "ikai.html": "ikai", "nakebusen.html": "nakebusen",
+    "practices.html": "practices", "visit.html": "visit"
+  };
+
+  function parseCSV(input) {
+    const rows = [];
+    let row = [], field = "", quoted = false;
+    for (let i = 0; i < input.length; i += 1) {
+      const char = input[i];
+      if (quoted) {
+        if (char === '"' && input[i + 1] === '"') { field += '"'; i += 1; }
+        else if (char === '"') quoted = false;
+        else field += char;
+      } else if (char === '"') quoted = true;
+      else if (char === ",") { row.push(field); field = ""; }
+      else if (char === "\n") { row.push(field); rows.push(row); row = []; field = ""; }
+      else if (char !== "\r") field += char;
+    }
+    if (field || row.length) { row.push(field); rows.push(row); }
+    const headers = rows.shift() || [];
+    return rows.filter(item => item.length === headers.length).map(item =>
+      Object.fromEntries(headers.map((header, index) => [header, item[index]]))
+    );
+  }
+
+  function currentFile() {
+    const file = location.pathname.split("/").pop() || "index.html";
+    return routeByFile[file] ? file : "index.html";
+  }
+
+  function addLanguageControl(isSwahili) {
+    const status = document.querySelector(".language-status");
+    if (!status || status.querySelector(".language-toggle")) return;
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "language-toggle";
+    button.textContent = isSwahili ? "English" : "Kiswahili · draft preview";
+    button.setAttribute("aria-label", isSwahili
+      ? "Return to the English version"
+      : "Preview the unapproved Kiswahili draft");
+    button.setAttribute("aria-pressed", String(isSwahili));
+    button.addEventListener("click", () => {
+      try { localStorage.setItem(LANGUAGE_KEY, isSwahili ? "en" : "sw"); }
+      catch (_) { /* The preview still works for this page when storage is unavailable. */ }
+      location.reload();
+    });
+    status.appendChild(button);
+  }
+
+  function showDraftNotice() {
+    const main = document.querySelector("main");
+    if (!main || document.querySelector(".language-preview-note")) return;
+    const note = document.createElement("p");
+    note.className = "language-preview-note";
+    note.setAttribute("role", "status");
+    note.textContent = "Kiswahili draft preview — editorial review is pending. Some source text may remain in English. This is not the approved production translation.";
+    main.prepend(note);
+  }
+
+  function applyMetadata(dictionary) {
+    if (dictionary["meta.title"]) document.title = dictionary["meta.title"];
+    const fields = {
+      description: "meta.description",
+      "og:title": "meta.ogTitle",
+      "og:description": "meta.ogDescription",
+      "twitter:title": "meta.twitterTitle",
+      "twitter:description": "meta.twitterDescription"
+    };
+    Object.entries(fields).forEach(([name, key]) => {
+      const selector = name.startsWith("og:") || name.startsWith("twitter:")
+        ? `meta[property="${name}"], meta[name="${name}"]`
+        : `meta[name="${name}"]`;
+      const element = document.querySelector(selector);
+      if (element && dictionary[key]) element.setAttribute("content", dictionary[key]);
+    });
+  }
+
+  function applyInventory(rows, route, dictionary) {
+    const routeRows = rows.filter(row => row.route === route);
+    const textNodes = [];
+    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+    let node;
+    while ((node = walker.nextNode())) {
+      const parent = node.parentElement;
+      if (!parent || parent.closest("script, style, noscript, template")) continue;
+      if (node.nodeValue.trim()) textNodes.push(node);
+    }
+
+    routeRows.forEach(row => {
+      if (row.status !== "MAPPED_DRAFT" || !row.target_key) return;
+      const translated = dictionary[row.target_key];
+      if (typeof translated !== "string" || !translated) return;
+
+      if (row.source_type === "visible_text") {
+        const match = row.selector_hint.match(/body text node (\d+)/);
+        const target = match && textNodes[Number(match[1]) - 1];
+        if (target && target.nodeValue.trim() === row.source_text.trim()) {
+          const original = target.nodeValue;
+          const leading = original.match(/^\s*/)[0];
+          const trailing = original.match(/\s*$/)[0];
+          target.nodeValue = leading + translated + trailing;
+        }
+      } else if (row.source_type === "accessible_name") {
+        const match = row.selector_hint.match(/body aria-label (\d+)/);
+        const target = match && document.querySelectorAll("[aria-label]")[Number(match[1]) - 1];
+        if (target && target.getAttribute("aria-label") === row.source_text) {
+          target.setAttribute("aria-label", translated);
+        }
+      } else if (row.source_type === "title_attribute") {
+        const match = row.selector_hint.match(/body title (\d+)/);
+        const target = match && document.querySelectorAll("[title]")[Number(match[1]) - 1];
+        if (target && target.getAttribute("title") === row.source_text) {
+          target.setAttribute("title", translated);
+        }
+      }
+    });
+  }
+
+  async function init() {
+    const file = currentFile();
+    const route = routeByFile[file];
+    let isSwahili = false;
+    try { isSwahili = localStorage.getItem(LANGUAGE_KEY) === "sw"; }
+    catch (_) { /* Default safely to English. */ }
+    addLanguageControl(isSwahili);
+    if (!isSwahili) return;
+
+    try {
+      const [inventoryResponse, dictionaryResponse] = await Promise.all([
+        fetch("../translations/source-inventory.csv", { cache: "no-cache" }),
+        fetch(`../translations/sw/${route}.json`, { cache: "no-cache" })
+      ]);
+      if (!inventoryResponse.ok || !dictionaryResponse.ok) {
+        throw new Error("The draft translation resources could not be loaded.");
+      }
+      const [csv, dictionary] = await Promise.all([
+        inventoryResponse.text(), dictionaryResponse.json()
+      ]);
+      if (dictionary._meta?.status !== "DRAFT") {
+        throw new Error("Unexpected translation approval state.");
+      }
+      applyMetadata(dictionary);
+      applyInventory(parseCSV(csv), route, dictionary);
+      document.documentElement.lang = "sw-KE";
+      showDraftNotice();
+      const status = document.querySelector(".language-status");
+      if (status) status.setAttribute("aria-label", "Kiswahili draft preview is active; editorial approval is pending.");
+    } catch (error) {
+      const status = document.querySelector(".language-status");
+      if (status) {
+        const warning = document.createElement("span");
+        warning.className = "language-load-error";
+        warning.textContent = "Draft unavailable";
+        status.appendChild(warning);
+      }
+    }
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init, { once: true });
+  } else {
+    init();
+  }
+})();
