@@ -5,7 +5,10 @@
     "status": "DRAFT",
     "source": "preview/contact.html",
     "review_required": true,
-    "source_revision": "a2369957895c44502465677ad6e694cc40b8d7c8"
+    "source_revision": "a2369957895c44502465677ad6e694cc40b8d7c8",
+    "parity_audit": "IN_PROGRESS",
+    "editor": "PENDING_FLUENT_KISWAHILI_REVIEW",
+    "owner_signoff": "PENDING"
   },
   "skip": "Ruka hadi kwenye maudhui",
   "nav.home": "Mwanzo",
@@ -40,11 +43,19 @@
   "header.brand.name": "NAKEBUSEN",
   "header.brand.descriptor": "The Black Pearl",
   "header.language.current": "EN",
-  "header.language.pending": "SW · IN REVIEW",
+  "header.language.pending": "SW · INAKAGULIWA",
   "header.language.accessible": "Kiingereza kinatumika. Tafsiri ya Kiswahili inakaguliwa.",
   "header.powered.label": "INAENDESHWA NA",
   "header.powered.name": "WARENA",
   "header.identity.name": "F3L0H",
   "header.identity.handle": "@donfelohke",
-  "header.identity.tag": "#HisGenjeness"
+  "header.identity.tag": "#HisGenjeness",
+  "meta.title": "Mawasiliano na Ushirikiano — F3L0H",
+  "meta.description": "Wasiliana na F3L0H kuhusu kubadilishana utafiti, ushirikiano wa kiufundi, kazi za ubunifu na maulizo ya kitaaluma. NAKEBUSEN hushughulikia maulizo yake ya utunzaji wa loc.",
+  "meta.ogTitle": "Mawasiliano na Ushirikiano — F3L0H",
+  "meta.ogDescription": "Wasiliana na F3L0H kuhusu kubadilishana utafiti, ushirikiano wa kiufundi, kazi za ubunifu na maulizo ya kitaaluma. NAKEBUSEN hushughulikia maulizo yake ya utunzaji wa loc.",
+  "meta.twitterTitle": "Mawasiliano na Ushirikiano — F3L0H",
+  "meta.twitterDescription": "Wasiliana na F3L0H kuhusu kubadilishana utafiti, ushirikiano wa kiufundi, kazi za ubunifu na maulizo ya kitaaluma. NAKEBUSEN hushughulikia maulizo yake ya utunzaji wa loc.",
+  "accessibility.headerTools": "Mawasiliano, lugha na uhandisi",
+  "header.call.accessible": "Piga NAKEBUSEN kwa simu kupitia nambari +254 719 635 415"
 }
