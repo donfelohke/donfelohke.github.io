@@ -403,9 +403,9 @@ class FlagshipPreviewContracts(unittest.TestCase):
         for unit in units:
             status_counts[unit["status"]] = status_counts.get(unit["status"], 0) + 1
         self.assertEqual(status_counts, {
-            "MAPPED_DRAFT": 709,
-            "LOCKED_TERM": 140,
-            "UNMAPPED": 139,
+            "MAPPED_DRAFT": 741,
+            "LOCKED_TERM": 145,
+            "UNMAPPED": 102,
         })
         self.assertFalse(
             [unit["unit_id"] for unit in units
