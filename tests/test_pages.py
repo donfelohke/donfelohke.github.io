@@ -119,8 +119,8 @@ class PublicPageContracts(unittest.TestCase):
 
     def test_research_page_uses_the_shared_document_shell(self):
         source = (ROOT / "research.html").read_text(encoding="utf-8")
-        self.assertRegex(source, r'</header>\s*<nav class="site-nav"')
-        self.assertRegex(source, r'</nav>\s*<main id="main" class="page-shell">')
+        self.assertRegex(source, r'</header>\s*<main id="main" class="page-shell">')
+        self.assertIn('<nav class="atlas-jump"', source)
         self.assertIn('<footer class="page-shell page-footer">', source)
         self.assertNotIn('<div class="wrap">', source)
         self.assertNotIn('<footer class="footer">', source)
@@ -142,13 +142,15 @@ class PublicPageContracts(unittest.TestCase):
         self.assertTrue((ROOT / "404.html").exists())
 
     def test_primary_navigation_has_fixed_header_clearance_and_mobile_grid(self):
-        css = (ROOT / "assets/css/page-refinement-2026-12-29.css").read_text(encoding="utf-8")
-        self.assertIn("grid-template-columns:repeat(3,minmax(0,1fr))", css)
-        self.assertIn("min-height:44px", css)
-        self.assertIn("flex-wrap:wrap", css)
-        self.assertNotIn("overflow-x:auto", css)
-        self.assertNotIn("scroll-snap-type:x proximity", css)
-        self.assertIn("scroll-padding-bottom:7rem", css)
+        css = (ROOT / "assets/css/top-dock-2026-12-29.css").read_text(encoding="utf-8")
+        self.assertIn("bottom:max(.55rem,env(safe-area-inset-bottom,0px))", css)
+        self.assertIn("body{padding-bottom:6rem}", css)
+        self.assertIn("scroll-padding-top:7rem;scroll-padding-bottom:6rem", css)
+        self.assertIn("min-height:48px", css)
+        self.assertIn("@media(max-width:40rem)", css)
+        for route in ROUTES:
+            source = (ROOT / route).read_text(encoding="utf-8")
+            self.assertNotIn('<nav class="site-nav"', source, route)
 
     def test_sitemap_lists_all_public_routes_not_404(self):
         sitemap = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
