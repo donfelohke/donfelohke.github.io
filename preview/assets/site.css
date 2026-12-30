@@ -230,3 +230,82 @@
 @media(prefers-reduced-motion:reduce){
   .institution-row{transition:none}
 }
+
+
+/* Release-quality interaction and reading refinements — no copy or translation units added. */
+:root{
+  --reading:68ch;
+  --focus:#f3dfb7;
+}
+html{scroll-padding-top:132px}
+body{line-height:1.72}
+:where(a,button,[tabindex]):focus-visible{
+  outline:3px solid var(--focus);
+  outline-offset:4px;
+  border-radius:3px;
+}
+.skip{
+  left:12px;
+  top:12px;
+  transform:translateY(-160%);
+  border-radius:4px;
+  font-weight:700;
+}
+.skip:focus{left:12px;transform:translateY(0)}
+.hero-layout{max-width:1000px}
+.hero h1{max-width:900px;line-height:.99}
+.hero .lead{max-width:66ch}
+.hero-route-note{max-width:66ch}
+.section-head>div:last-child,
+.body-copy,
+.content p,
+.content li{max-width:var(--reading)}
+.proof-item p:not(.eyebrow){max-width:38ch}
+.proof-item{min-height:290px}
+.institution-row{min-height:76px}
+.institution-row small{line-height:1.55}
+.quickpath-prices>div{min-height:92px}
+.quickpath-prices span{max-width:18ch}
+.header-call{min-height:44px}
+.nav a{min-height:36px;display:inline-flex;align-items:center}
+.dock a{min-height:44px;padding-inline:14px}
+.site-footer{padding-bottom:max(112px,calc(env(safe-area-inset-bottom) + 96px))}
+@media(max-width:900px){
+  .quickpath-inner{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}
+  .quickpath-prices>div{min-height:78px}
+}
+@media(max-width:760px){
+  html{scroll-padding-top:156px}
+  .hero{padding-bottom:58px}
+  .hero-meta{line-height:1.6}
+  .proof-item{min-height:0}
+  .dock{gap:2px;padding:5px}
+  .dock a{min-width:54px;padding-inline:9px}
+}
+@media(max-width:420px){
+  .header-tools{min-width:0}
+  .language-status{min-width:0}
+  .language-pending{white-space:normal;max-width:76px;line-height:1.25}
+  .powered{min-width:54px}
+  .dock{max-width:calc(100% - 12px);width:max-content}
+  .dock a{min-width:0;padding-inline:8px;font-size:10px}
+  .hero h1{font-size:clamp(46px,12.5vw,58px)}
+}
+@media(max-width:340px){
+  .identity span:last-child{display:none}
+  .header-tools{gap:5px}
+  .header-call{padding-inline:7px}
+  .language-pending{max-width:62px;font-size:7px}
+  .powered span{font-size:7px}
+  .dock a{padding-inline:6px;font-size:9px}
+}
+@media(hover:hover) and (pointer:fine){
+  .institution-row:hover{padding-inline:12px}
+}
+@media(prefers-reduced-motion:reduce){
+  .institution-row{transition:none}
+}
+@media(forced-colors:active){
+  :where(a,button,[tabindex]):focus-visible{outline:3px solid Highlight}
+  .skip{border:1px solid ButtonText}
+}
