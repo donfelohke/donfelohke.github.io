@@ -41,3 +41,5 @@ FELIX LWOVA,FELIX LWOVA,"Merchant name to verify before payment","Preserve exact
 Eldoret,Eldoret,"Current operating town","Preserve proper place name","LOCKED_PLACE_NAME",""
 Lodwar,Lodwar,"Origin / heritage context, not current operating location","Preserve proper place name and distinguish from current operations","LOCKED_PLACE_NAME",""
 Kiswahili,Kiswahili,"Language name","Use Kiswahili consistently; do not alternate with Swahili in editorial labels","LOCKED_LANGUAGE_LABEL",""
+Call,Piga simu,"A direct telephone action in the shared header","Use as a concise customer-facing call-to-action; check naturalness and register","DRAFT_REVIEW_REQUIRED","Shared header label; verify with fluent Kenyan Kiswahili editor"
+Powered by,Inaendeshwa na,"Attribution of the engineering platform supporting the FELOH site","Translate the label naturally while preserving WARENA as a proper name","DRAFT_REVIEW_REQUIRED","Shared header attribution; verify technical meaning and idiom"
