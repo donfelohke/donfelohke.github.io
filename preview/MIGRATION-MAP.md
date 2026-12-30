@@ -9,10 +9,17 @@ This is a migration candidate only. The root website and the active Pages publis
 | `/` / `index.html` | Flagship homepage | Keep canonical root URL |
 | `about.html` | Flagship `about.html` | Preserve path |
 | `nakebusen.html` | Flagship `nakebusen.html` | Preserve path; commercial schema belongs here |
-| `practices.html` | Flagship `practices.html` compatibility page; detailed map at `ecosystem.html` | Preserve path and working content |
+| `practices.html` | Legacy URL alias presenting the five canonical institutions; detailed map at `ecosystem.html` | Preserve path; do not treat “practices” as a competing institutional taxonomy |
 | `work.html` | Flagship `work.html` | Preserve path |
 | `research.html` | Flagship `research.html` | Preserve path |
 | `visit.html` | Flagship `visit.html` | Preserve path and owner-supplied map destination |
+
+## Canonical identity rules
+
+- The five institutions are Black-Afrika, WARENA-Digital, GENJE-Digital-Natives, IKAI-Reflective-Computing and NAKEBUSEN-The-Black-Pearl.
+- Grace / Grit / Glory is a separate expression triad: Grace = NAKEBUSEN; Grit = WARENA; Glory = GENJE / GENJEness. It is not a list of institutions.
+- Gallery is a shared creative-asset rights and provenance layer, not a sixth institution.
+- Only NAKEBUSEN is a commercial transaction destination. WARENA is engineering capability; IKAI is research and experimentation; GENJE is creative expression; Black-Afrika is research and knowledge preservation.
 
 ## New routes
 
@@ -61,7 +68,7 @@ The exact shop entrance, opening hours and immediate availability are not indepe
 - Independent fluent Kiswahili editorial review and recorded approval.
 - Desktop and mobile browser acceptance with screenshots and issue log.
 - Keyboard-only and screen-reader testing with at least one real assistive technology.
-- Automated accessibility scan plus manual WCAG 2.2 AA review.
+- Automated accessibility scan plus manual WCAG 2.2 AA review. Do not claim conformance based on automated scans alone.
 - Re-check all external repository links and all business contact/payment details.
 - Validate sitemap XML, canonicals, structured data and every legacy route on the actual root deployment.
 - Owner approval of the final migration diff and Pages publishing workflow.
