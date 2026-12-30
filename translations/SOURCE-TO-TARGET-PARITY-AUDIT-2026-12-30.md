@@ -26,19 +26,19 @@ The following preliminary counts were extracted from the current HTML body and J
 
 | Route | Source text nodes | Unique text fragments | Body aria-labels | Dictionary keys (excluding _meta) | Source SHA |
 |---|---:|---:|---:|---:|---|
-| Home | 118 | 112 | 8 | 103 | `7b1ab525c4daaa51280af75f0775024d9185af31` |
-| Ecosystem | 56 | 53 | 7 | 54 | `18c0da8aa0350503bf919e6b3708ee3593d4812d` |
-| Practices (legacy) | 43 | 40 | 7 | 42 | `15470363f750bbc95ba1863da33997f35a68da1b` |
-| About | 46 | 43 | 7 | 45 | `e34a6fec1d1bbb4d2f8d85ed7a83b19198f7e52d` |
-| Work | 89 | 81 | 7 | 72 | `bb36a9fa9596049d0a1ecab6876f2ce9c739cb8f` |
-| Research | 92 | 85 | 7 | 65 | `69dfabc184881e9805f249795ae13a743a0ba8bc` |
-| Contact | 50 | 46 | 7 | 48 | `a2369957895c44502465677ad6e694cc40b8d7c8` |
-| Black-Afrika | 53 | 50 | 7 | 54 | `cf95cf91ca27374fbe7fae08fc551d5367466f28` |
-| WARENA | 59 | 56 | 7 | 54 | `bb21441219de8101a4dd7dbb043192a584f8acac` |
-| GENJE | 48 | 45 | 7 | 52 | `ec63e26ec90bcf84f8779a363cb1175b799f73f6` |
-| IKAI | 53 | 50 | 7 | 52 | `705e6ed829aa1ccb448e276759bf751bc35a83cd` |
-| NAKEBUSEN | 70 | 65 | 7 | 66 | `4b20007fadaae3d454440c14a287759de0ad213f` |
-| Visit | 48 | 44 | 7 | 50 | `0bceea5db159156b39e11d947a6d46a68e01ed42` |
+| Home | 99 | 22 | 16 | 103 | `7b1ab525c4daaa51280af75f0775024d9185af31` |
+| Ecosystem | 53 | 16 | 3 | 54 | `18c0da8aa0350503bf919e6b3708ee3593d4812d` |
+| Practices (legacy) | 40 | 17 | 2 | 42 | `15470363f750bbc95ba1863da33997f35a68da1b` |
+| About | 41 | 5 | 11 | 45 | `e34a6fec1d1bbb4d2f8d85ed7a83b19198f7e52d` |
+| Work | 66 | 5 | 29 | 72 | `bb36a9fa9596049d0a1ecab6876f2ce9c739cb8f` |
+| Research | 57 | 6 | 40 | 65 | `69dfabc184881e9805f249795ae13a743a0ba8bc` |
+| Contact | 44 | 9 | 8 | 48 | `a2369957895c44502465677ad6e694cc40b8d7c8` |
+| Black-Afrika | 49 | 9 | 6 | 54 | `cf95cf91ca27374fbe7fae08fc551d5367466f28` |
+| WARENA | 45 | 8 | 17 | 54 | `bb21441219de8101a4dd7dbb043192a584f8acac` |
+| GENJE | 50 | 8 | 1 | 52 | `ec63e26ec90bcf84f8779a363cb1175b799f73f6` |
+| IKAI | 45 | 8 | 11 | 52 | `705e6ed829aa1ccb448e276759bf751bc35a83cd` |
+| NAKEBUSEN | 61 | 16 | 5 | 66 | `4b20007fadaae3d454440c14a287759de0ad213f` |
+| Visit | 46 | 8 | 6 | 50 | `0bceea5db159156b39e11d947a6d46a68e01ed42` |
 
 The source hashes above match the current route-register entries and each dictionary's `_meta.source_revision`. Re-run the hash check whenever English source HTML changes.
 
@@ -63,7 +63,7 @@ Created `translations/source-inventory.csv` with **988 source units across all 1
 | Visit | 60 |
 | **Total** | **988** |
 
-A first explicit mapping pass now links **696 / 988 source units** to existing dictionary entries; **220 / 988 remain UNMAPPED**. The 670 mapped rows are marked `MAPPED_DRAFT`, and their candidate values are copied directly from the relevant route dictionary. The pass covers shared navigation, header labels, metadata and selected accessible names, plus route-level headings, paragraphs and calls to action where the source-to-key relationship is clear.
+A first explicit mapping pass now links **696 / 988 source units** to existing dictionary entries; **155 / 988 remain UNMAPPED**. The 670 mapped rows are marked `MAPPED_DRAFT`, and their candidate values are copied directly from the relevant route dictionary. The pass covers shared navigation, header labels, metadata and selected accessible names, plus route-level headings, paragraphs and calls to action where the source-to-key relationship is clear.
 
 These are **structural draft mappings, not translation approvals**. They do not prove that the Kiswahili value accurately translates the full English source string. A repeated source fragment can appear in more than one context, and some brand/accessible names have no corresponding key. The candidate text remains unreviewed. `UNMAPPED` means no explicit source-unit-to-key link has yet been recorded; it does not mean the dictionary has no possible translation.
 
@@ -82,7 +82,7 @@ These are **structural draft mappings, not translation approvals**. They do not 
 | IKAI | 45 | 3 | 16 |
 | NAKEBUSEN | 61 | 8 | 13 |
 | Visit | 46 | 6 | 8 |
-| **Total** | **696 mapped** | **72 locked** | **220 unmapped** |
+| **Total** | **696 mapped** | **137 locked** | **155 unmapped** |
 
 A new regression test checks that every `MAPPED_DRAFT` row points to an existing key and exactly matches that dictionary value; every `LOCKED_TERM` row has no target key/candidate and includes a disposition note; every unmapped row has no target key or candidate; and all dictionaries remain `DRAFT`. This guards data integrity; it does not validate translation meaning or linguistic quality.
 
