@@ -4,7 +4,8 @@
     "language": "sw-KE",
     "status": "DRAFT",
     "source": "preview/ikai.html",
-    "review_required": true
+    "review_required": true,
+    "source_revision": "705e6ed829aa1ccb448e276759bf751bc35a83cd"
   },
   "skip": "Ruka hadi kwenye maudhui",
   "nav.home": "Mwanzo",
@@ -13,7 +14,6 @@
   "nav.research": "Utafiti",
   "nav.about": "Kuhusu",
   "nav.contact": "Mawasiliano",
-  "nav.menu": "Menyu",
   "nav.primary": "Urambazaji mkuu",
   "nav.quick": "Urambazaji wa haraka",
   "nav.services": "Huduma",
@@ -38,5 +38,17 @@
   "protocol": "Soma itifaki ya utafiti",
   "name.title": "Jina na asili ya kitamaduni",
   "name.body": "Muktadha wa jina uliotolewa na mwanzilishi unaunganisha Akai (pamoja na tahajia zilizoripotiwa za Ikai / Ekai) na maana ya “nyumba” au “makazi ya familia”. Akai imehifadhiwa kama tafsiri iliyo wazi zaidi ya neno lenyewe; tahajia hizo hazichukuliwi kuwa zinaweza kubadilishana, na maelezo haya bado hayajathibitishwa na mapitio huru ya lugha au jamii.",
-  "footer": "Ninafanya kazi katika maarifa, teknolojia, utafiti na ujielezaji. Taasisi tofauti; majukumu yaliyo wazi. NAKEBUSEN pekee ndiyo hufanya miamala."
+  "footer": "Ninafanya kazi katika maarifa, teknolojia, utafiti na ujielezaji. Taasisi tofauti; majukumu yaliyo wazi. NAKEBUSEN pekee ndiyo hufanya miamala.",
+  "nav.nakebusen": "NAKEBUSEN",
+  "header.call": "Piga simu",
+  "header.brand.name": "NAKEBUSEN",
+  "header.brand.descriptor": "The Black Pearl",
+  "header.language.current": "EN",
+  "header.language.pending": "SW · IN REVIEW",
+  "header.language.accessible": "Kiingereza kinatumika. Tafsiri ya Kiswahili inakaguliwa.",
+  "header.powered.label": "INAENDESHWA NA",
+  "header.powered.name": "WARENA",
+  "header.identity.name": "F3L0H",
+  "header.identity.handle": "@donfelohke",
+  "header.identity.tag": "#HisGenjeness"
 }
