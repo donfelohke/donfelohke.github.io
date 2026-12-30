@@ -54,3 +54,14 @@ The website may introduce the continental programme and link to the [authoritati
 ## Evergreen publication rule
 
 Present the programme as a continuing body of research and learning, not a dated campaign or a claim of completed delivery. Its governing distinction is **TIMELESS IN KNOWLEDGE. CURRENT IN EVIDENCE. CONTINUOUS IN PRACTICE.** Link to the [canonical maintenance standard](https://github.com/donfelohke/Black-Afrika/blob/main/programmes/african-knowledge-and-civilisation/TIMELESS-KNOWLEDGE-AND-MAINTENANCE.md). Keep changing facts dated, preserve historical versions and avoid stale “latest/current” language without an as-of date. The website remains a concise discovery layer.
+
+
+## Kenya · Africa · World Research Programme
+
+The public website may introduce the [Kenya–Africa–World Research Programme](https://github.com/donfelohke/Black-Afrika/blob/main/docs/programmes/KENYA-AFRICA-WORLD-RESEARCH-PROGRAMME-2026-12-30.md) and link to its [delivery baseline and tranche register](https://github.com/donfelohke/Black-Afrika/blob/main/docs/research/KENYA-AFRICA-WORLD-DELIVERY-BASELINE-2026-12-30.md).
+
+- Black-Afrika remains the canonical research and evidence source; the website is a concise discovery layer.
+- Keep the distinction between programme architecture, registers designed, research underway, verified findings and published public editions.
+- Do not imply that CoK 2010 transcription, county/country dossiers, treaty or G2G inventories, AU/REC records, AU–G20 outcomes, CARICOM research or public learning editions are complete without record-level evidence.
+- Preserve the text-first, static-site architecture, accessibility, mobile usability and existing customer journey. No images, analytics, trackers, remote fonts, payment routes or booking controls are required.
+- **ONLY NAKEBUSEN TRANSACTS commercially.**
