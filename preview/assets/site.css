@@ -615,3 +615,73 @@ body{line-height:1.72}
  .hero-layout>h1{font-size:clamp(46px,12.5vw,64px)}
  .hero-meta{font-size:10px}
 }
+
+
+/* Final editorial layout pass — hierarchy, navigation clarity and small-screen fit. */
+.site-header{background:rgba(16,16,16,.94);border-bottom-color:rgba(216,199,165,.22)}
+.header-inner{display:grid;grid-template-columns:minmax(170px,1fr) auto minmax(170px,1fr);grid-template-areas:"brand tools identity" "nav nav nav";align-items:center;column-gap:clamp(14px,2.5vw,34px);row-gap:12px;padding-top:14px;padding-bottom:12px}
+.brand{grid-area:brand;width:max-content;max-width:100%}
+.header-tools{grid-area:tools;display:flex;align-items:center;justify-content:center;gap:clamp(10px,1.8vw,22px)}
+.identity{grid-area:identity;display:flex;flex-direction:column;align-items:flex-end;gap:1px;font:10px/1.35 var(--mono);letter-spacing:.035em;color:var(--muted);white-space:nowrap}
+.identity strong{font-size:17px;letter-spacing:.14em;color:var(--ink)}
+.nav{grid-area:nav;justify-content:center;gap:clamp(14px,2.2vw,28px);padding-top:10px;border-top:1px solid rgba(255,255,255,.07)}
+.nav a{padding:5px 0;position:relative}
+.nav a[aria-current=page]{color:var(--pearl)}
+.nav a[aria-current=page]:after{content:"";position:absolute;left:0;right:0;bottom:-11px;height:2px;background:var(--pearl)}
+.header-call,.powered,.language-status{display:flex;align-items:center;gap:7px;text-decoration:none}
+.header-call,.powered{font-size:12px;color:var(--ink)}
+.header-call .call-glyph{color:var(--pearl);font-size:17px}
+.powered{gap:6px}
+.powered span{font:9px var(--mono);letter-spacing:.1em;color:var(--muted)}
+.powered strong{font:12px var(--mono);letter-spacing:.08em;color:var(--pearl)}
+.language-status{font:10px var(--mono);gap:6px;white-space:nowrap}
+.language-current{color:var(--ink);font-weight:700}
+.language-pending{color:var(--earth)}
+.language-toggle{border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--ink);padding:5px 9px;font-size:11px;cursor:pointer}
+.language-toggle:hover{border-color:var(--pearl);color:var(--pearl)}
+.dock{backdrop-filter:blur(18px);background:rgba(25,25,23,.92);border-color:rgba(216,199,165,.42);box-shadow:0 14px 42px rgba(0,0,0,.48)}
+.dock a{min-width:62px;text-align:center;font-size:12px;letter-spacing:.01em}
+.dock a[aria-current=page]{background:rgba(216,199,165,.13);color:var(--pearl)}
+:focus-visible{outline-color:#f0d9ad}
+@media(max-width:900px){
+ .header-inner{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"brand identity" "tools tools" "nav nav";row-gap:10px}
+ .header-tools{justify-content:flex-start;flex-wrap:wrap}
+ .identity{align-self:center}
+ .nav{justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap;white-space:nowrap;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+ .nav a{flex:0 0 auto}
+}
+@media(max-width:520px){
+ .header-inner{padding-top:10px;padding-bottom:9px;column-gap:10px}
+ .brand strong{font-size:22px}
+ .brand small{font-size:9px}
+ .brand span{font-size:11px}
+ .identity{font-size:9px}
+ .identity strong{font-size:15px}
+ .header-tools{gap:9px 14px}
+ .language-status{flex-wrap:wrap}
+ .language-pending{display:inline;font-size:9px;letter-spacing:.04em;padding:3px 6px;border:1px solid var(--line);border-radius:999px;color:var(--earth)}
+ .nav{gap:18px;padding-top:8px}
+ .nav a[aria-current=page]:after{bottom:-9px}
+ .dock{gap:2px;padding:5px;border-radius:13px}
+ .dock a{min-width:0;padding:9px 11px;font-size:11px}
+}
+@media(max-width:380px){
+ .header-call span:last-child{display:none}
+ .powered span{display:none}
+ .dock a{padding:9px 9px}
+}
+@media(prefers-reduced-motion:reduce){
+ .nav a:after{transition:none}
+}
+
+
+/* Keyboard and route-context navigation. */
+.skip-link{position:fixed;z-index:1000;top:10px;left:10px;transform:translateY(-160%);padding:12px 16px;border:1px solid var(--pearl);border-radius:6px;background:#171715;color:#fff;font-weight:700;text-decoration:none}
+.skip-link:focus{transform:translateY(0);outline:3px solid var(--pearl);outline-offset:3px}
+.nav a:focus-visible,.dock a:focus-visible,.brand:focus-visible{outline:2px solid var(--pearl);outline-offset:5px;border-radius:3px}
+.nav{overscroll-behavior-inline:contain;scroll-padding-inline:18px}
+@media(max-width:900px){
+ .nav{mask-image:linear-gradient(to right,#000 0%,#000 88%,transparent 100%);padding-right:24px}
+ .nav:focus-within{mask-image:none}
+}
+@media(prefers-reduced-motion:reduce){.skip-link{transition:none}}

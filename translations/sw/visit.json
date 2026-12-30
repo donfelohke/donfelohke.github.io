@@ -6,7 +6,7 @@
     "source": "preview/visit.html",
     "review_required": true,
     "high_risk_review": "Required for location, appointment and availability wording",
-    "source_revision": "ac2d0294355c73f0d93cd80cc0c188b9a203d713",
+    "source_revision": "194f4e8c61b85ebedfa9532bc010341f10fe8ff5",
     "parity_audit": "IN_PROGRESS",
     "editor": "PENDING_FLUENT_KISWAHILI_REVIEW",
     "owner_signoff": "PENDING"

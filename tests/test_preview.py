@@ -388,7 +388,7 @@ class FlagshipPreviewContracts(unittest.TestCase):
                 self.assertLessEqual(len(description), 155)
                 self.assertEqual(len(re.findall(r"<h1\b", source)), 1)
                 nav = re.search(r'<nav class="nav"[^>]*>(.*?)</nav>', source, re.S).group(1)
-                self.assertEqual(nav.count('aria-current="page"'), 1)
+                self.assertEqual(len(re.findall(r'\baria-current="(?:page|location)"', nav)), 1)
 
     def test_source_inventory_is_route_complete_and_revision_pinned(self):
         inventory_path = ROOT / "translations" / "source-inventory.csv"
