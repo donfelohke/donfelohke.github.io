@@ -1,5 +1,6 @@
-/* Native navigation plus an explicit, non-production Kiswahili draft preview.
-   Translation candidates remain unpublished until parity and human editorial approval. */
+/* Native navigation remains visible, scrollable and keyboard reachable. This adds an
+   explicit, non-production Kiswahili draft preview; candidates remain unpublished
+   until parity and human editorial approval. */
 (() => {
   "use strict";
 
