@@ -5,7 +5,10 @@
     "status": "DRAFT",
     "source": "preview/black-afrika.html",
     "review_required": true,
-    "source_revision": "cf95cf91ca27374fbe7fae08fc551d5367466f28"
+    "source_revision": "cf95cf91ca27374fbe7fae08fc551d5367466f28",
+    "parity_audit": "IN_PROGRESS",
+    "editor": "PENDING_FLUENT_KISWAHILI_REVIEW",
+    "owner_signoff": "PENDING"
   },
   "skip": "Ruka hadi kwenye maudhui",
   "nav.home": "Mwanzo",
@@ -46,11 +49,19 @@
   "header.brand.name": "NAKEBUSEN",
   "header.brand.descriptor": "The Black Pearl",
   "header.language.current": "EN",
-  "header.language.pending": "SW · IN REVIEW",
+  "header.language.pending": "SW · INAKAGULIWA",
   "header.language.accessible": "Kiingereza kinatumika. Tafsiri ya Kiswahili inakaguliwa.",
   "header.powered.label": "INAENDESHWA NA",
   "header.powered.name": "WARENA",
   "header.identity.name": "F3L0H",
   "header.identity.handle": "@donfelohke",
-  "header.identity.tag": "#HisGenjeness"
+  "header.identity.tag": "#HisGenjeness",
+  "meta.title": "Black-Afrika — FELOH Corpus",
+  "meta.description": "Black-Afrika ni taasisi ya FELOH ya utafiti na uhifadhi wa maarifa, inayohifadhi rekodi za utawala za FELOH Corpus na programu za utafiti wa Kiafrika.",
+  "meta.ogTitle": "Black-Afrika — FELOH Corpus",
+  "meta.ogDescription": "Black-Afrika ni taasisi ya FELOH ya utafiti na uhifadhi wa maarifa, inayohifadhi rekodi za utawala za FELOH Corpus na programu za utafiti wa Kiafrika.",
+  "meta.twitterTitle": "Black-Afrika — FELOH Corpus",
+  "meta.twitterDescription": "Black-Afrika ni taasisi ya FELOH ya utafiti na uhifadhi wa maarifa, inayohifadhi rekodi za utawala za FELOH Corpus na programu za utafiti wa Kiafrika.",
+  "accessibility.headerTools": "Mawasiliano, lugha na uhandisi",
+  "header.call.accessible": "Piga NAKEBUSEN kwa simu kupitia nambari +254 719 635 415"
 }
