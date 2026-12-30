@@ -63,11 +63,32 @@ Created `translations/source-inventory.csv` with **988 source units across all 1
 | Visit | 60 |
 | **Total** | **988** |
 
-All 988 rows currently have status `UNMAPPED`, with blank `target_key` and `candidate_sw`. This is intentional: no source unit has been automatically declared translated or matched based on similar wording. **UNMAPPED does not mean the dictionary contains no possible translation; it means no explicit, reviewable source-unit-to-key link has yet been recorded.**
+A first explicit mapping pass now links **381 / 988 source units** to existing dictionary entries; **607 / 988 remain UNMAPPED**. The 381 mapped rows are marked `MAPPED_DRAFT`, and their candidate values are copied directly from the relevant route dictionary. The pass covers shared navigation, common header labels, metadata and accessibility labels where the source role is unambiguous.
+
+These are **structural draft mappings, not translation approvals**. They do not prove that the Kiswahili value accurately translates the full English source string. A repeated source fragment can appear in more than one context, and some brand/accessible names have no corresponding key. The candidate text remains unreviewed. `UNMAPPED` means no explicit source-unit-to-key link has yet been recorded; it does not mean the dictionary has no possible translation.
+
+| Route | Mapped draft | Unmapped |
+|---|---:|---:|
+| Home | 31 | 106 |
+| Ecosystem | 31 | 41 |
+| Practices (legacy) | 28 | 31 |
+| About | 30 | 27 |
+| Work | 30 | 70 |
+| Research | 30 | 73 |
+| Contact | 30 | 31 |
+| Black-Afrika | 28 | 36 |
+| WARENA | 28 | 42 |
+| GENJE | 28 | 31 |
+| IKAI | 28 | 36 |
+| NAKEBUSEN | 29 | 53 |
+| Visit | 30 | 30 |
+| **Total** | **381** | **607** |
+
+A new regression test checks that every `MAPPED_DRAFT` row points to an existing key and exactly matches that dictionary value. It also checks that unmapped rows have no target key or candidate value. This guards data integrity; it does not validate translation meaning or linguistic quality.
 
 The selector hints are source-order positions, not stable CSS selectors. Before runtime integration, replace or supplement them with stable element identifiers / translation keys. The extraction is a first-pass inventory and must be checked for any additional non-text attributes or computed accessible names that require separate treatment.
 
-A new static test validates route coverage, source revision pinning, unique unit IDs, non-empty source text and allowed mapping states. It does not mark any unit as translated.
+A new static test validates route coverage, source revision pinning, unique unit IDs, non-empty source text, allowed mapping states and exact dictionary-key/value integrity for each mapped draft row. It does not mark any translation as editor-approved.
 
 ## 4. What is covered by existing automated checks
 
@@ -87,8 +108,8 @@ These are revision and structure controls. They do not compare each source text 
 
 ## 5. Confirmed parity gaps
 
-1. **No source-to-key mapping:** there is no maintained inventory connecting a source selector or attribute to a dictionary key. This prevents a deterministic missing-key report for every visible element.
-2. **No exhaustive extraction register:** visible body text, document title, description, Open Graph/Twitter metadata, navigation labels, link names and ARIA labels are not recorded as individually accountable source units.
+1. **Partial source-to-key mapping only:** 381 rows have structural draft links, while 607 remain unmapped. The mapped rows do not yet have source-meaning equivalence verified by an editor.
+2. **First-pass extraction limits:** the inventory records visible text fragments, document title, selected metadata and explicit ARIA labels. It does not yet comprehensively inventory every link name, form/control name, image alternative, dynamically computed accessible name or other translatable attribute.
 3. **No runtime consumer:** the shared preview script is a native-navigation note, not a translation engine. The dictionaries are independent draft resources; no active language switch is implemented.
 4. **Route-level keys are not proof of element coverage:** key counts and text-node counts are not directly comparable. They must not be presented as a completion percentage.
 5. **Human quality remains unverified:** grammar, idiom, register, terminology, meaning equivalence and customer comprehension have not been reviewed by a fluent Kenyan Kiswahili editor.
