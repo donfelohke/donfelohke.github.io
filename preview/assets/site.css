@@ -659,7 +659,7 @@ body{line-height:1.72}
  .identity strong{font-size:15px}
  .header-tools{gap:9px 14px}
  .language-status{flex-wrap:wrap}
- .language-pending{display:none}
+ .language-pending{display:inline;font-size:9px;letter-spacing:.04em;padding:3px 6px;border:1px solid var(--line);border-radius:999px;color:var(--earth)}
  .nav{gap:18px;padding-top:8px}
  .nav a[aria-current=page]:after{bottom:-9px}
  .dock{gap:2px;padding:5px;border-radius:13px}
