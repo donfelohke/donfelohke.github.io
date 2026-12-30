@@ -167,15 +167,20 @@ class FlagshipPreviewContracts(unittest.TestCase):
         self.assertIn(":focus-visible", css)
         self.assertIn("prefers-reduced-motion:reduce", css)
         self.assertIn("forced-colors:active", css)
-        self.assertIn("event.key==='Escape'", js)
-        self.assertIn("aria-expanded", js)
+        self.assertIn("overflow-x:auto", css)
+        self.assertIn("keyboard reachable", js)
         for page, source in self.sources.items():
             with self.subTest(page=page):
-                self.assertRegex(source, r'<main\b[^>]*id="main"')
+                self.assertRegex(source, r'<main\\b[^>]*id="main"')
                 self.assertRegex(source, r'<a class="skip" href="#main">')
-                self.assertRegex(source, r'<button class="menu"[^>]*aria-expanded="false"[^>]*aria-controls="primary-nav"')
                 self.assertRegex(source, r'<nav class="nav"[^>]*aria-label="Primary navigation"')
                 self.assertRegex(source, r'<nav class="dock"[^>]*aria-label="Quick navigation"')
+                self.assertRegex(source, r'<a class="header-call" href="tel:\\+254719635415"')
+                self.assertRegex(source, r'<div class="language-status"[^>]*>.*?EN.*?SW · IN REVIEW')
+                self.assertRegex(source, r'<a class="powered" href="warena.html".*?POWERED BY.*?WARENA')
+                self.assertRegex(source, r'<div class="identity".*?F3L0H.*?@donfelohke.*?#HisGenjeness')
+                self.assertNotIn('class="menu"', source)
+                self.assertIn('href="nakebusen.html">NAKEBUSEN</a>', source)
                 self.assertRegex(source, r'<html lang="en-KE">')
 
     def test_core_text_palette_meets_wcag_aa_normal_text_contrast(self):
