@@ -4,7 +4,8 @@
     "language": "sw-KE",
     "status": "DRAFT",
     "source": "preview/black-afrika.html",
-    "review_required": true
+    "review_required": true,
+    "source_revision": "cf95cf91ca27374fbe7fae08fc551d5367466f28"
   },
   "skip": "Ruka hadi kwenye maudhui",
   "nav.home": "Mwanzo",
@@ -13,7 +14,6 @@
   "nav.research": "Utafiti",
   "nav.about": "Kuhusu",
   "nav.contact": "Mawasiliano",
-  "nav.menu": "Menyu",
   "nav.primary": "Urambazaji mkuu",
   "nav.quick": "Urambazaji wa haraka",
   "nav.services": "Huduma",
@@ -40,5 +40,17 @@
   "status.title": "Hali ya taasisi",
   "status.body": "Miundo ya programu na baadhi ya misingi ya utafiti imechapishwa; utafiti mpana, maeneo ya kikanda, tafiti zenye vyanzo na uthibitishaji wa jamii bado ni kazi ya hatua kwa hatua. Mapendekezo ya utawala wa FELOH Corpus hayawasilishwi kama taasisi za kisheria zilizoridhiwa.",
   "repo": "Fungua hazina ya Black-Afrika",
-  "footer": "Ninafanya kazi katika maarifa, teknolojia, utafiti na ujielezaji. Taasisi tofauti; majukumu yaliyo wazi. NAKEBUSEN pekee ndiyo hufanya miamala."
+  "footer": "Ninafanya kazi katika maarifa, teknolojia, utafiti na ujielezaji. Taasisi tofauti; majukumu yaliyo wazi. NAKEBUSEN pekee ndiyo hufanya miamala.",
+  "nav.nakebusen": "NAKEBUSEN",
+  "header.call": "Piga simu",
+  "header.brand.name": "NAKEBUSEN",
+  "header.brand.descriptor": "The Black Pearl",
+  "header.language.current": "EN",
+  "header.language.pending": "SW · IN REVIEW",
+  "header.language.accessible": "Kiingereza kinatumika. Tafsiri ya Kiswahili inakaguliwa.",
+  "header.powered.label": "INAENDESHWA NA",
+  "header.powered.name": "WARENA",
+  "header.identity.name": "F3L0H",
+  "header.identity.handle": "@donfelohke",
+  "header.identity.tag": "#HisGenjeness"
 }
