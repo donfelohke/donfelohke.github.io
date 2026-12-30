@@ -49,3 +49,8 @@ The website may introduce the continental programme and link to the [authoritati
 - No accreditation, legal incorporation, formal institutional partnership, funding or community mandate is implied.
 - No images, analytics, trackers, remote fonts, unnecessary scripts, payment routes or booking controls are required.
 - **ONLY NAKEBUSEN TRANSACTS commercially.** The continental programme is a research and education initiative, not a commercial checkout or service offer.
+
+
+## Evergreen publication rule
+
+Present the programme as a continuing body of research and learning, not a dated campaign or a claim of completed delivery. Its governing distinction is **TIMELESS IN KNOWLEDGE. CURRENT IN EVIDENCE. CONTINUOUS IN PRACTICE.** Link to the [canonical maintenance standard](https://github.com/donfelohke/Black-Afrika/blob/main/programmes/african-knowledge-and-civilisation/TIMELESS-KNOWLEDGE-AND-MAINTENANCE.md). Keep changing facts dated, preserve historical versions and avoid stale “latest/current” language without an as-of date. The website remains a concise discovery layer.
