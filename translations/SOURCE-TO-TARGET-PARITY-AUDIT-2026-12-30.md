@@ -42,7 +42,34 @@ The following preliminary counts were extracted from the current HTML body and J
 
 The source hashes above match the current route-register entries and each dictionary's `_meta.source_revision`. Re-run the hash check whenever English source HTML changes.
 
-## 3. What is covered by existing automated checks
+## 3. First-pass source inventory
+
+Created `translations/source-inventory.csv` with **988 source units across all 13 routes**. It records document titles, available meta/social descriptions, body text fragments and explicit `aria-label` values. Each row carries the exact source blob SHA and a route-scoped source-order identifier.
+
+| Route | Inventory rows |
+|---|---:|
+| Home | 137 |
+| Ecosystem | 72 |
+| Practices (legacy) | 59 |
+| About | 57 |
+| Work | 100 |
+| Research | 103 |
+| Contact | 61 |
+| Black-Afrika | 64 |
+| WARENA | 70 |
+| GENJE | 59 |
+| IKAI | 64 |
+| NAKEBUSEN | 82 |
+| Visit | 60 |
+| **Total** | **988** |
+
+All 988 rows currently have status `UNMAPPED`, with blank `target_key` and `candidate_sw`. This is intentional: no source unit has been automatically declared translated or matched based on similar wording. **UNMAPPED does not mean the dictionary contains no possible translation; it means no explicit, reviewable source-unit-to-key link has yet been recorded.**
+
+The selector hints are source-order positions, not stable CSS selectors. Before runtime integration, replace or supplement them with stable element identifiers / translation keys. The extraction is a first-pass inventory and must be checked for any additional non-text attributes or computed accessible names that require separate treatment.
+
+A new static test validates route coverage, source revision pinning, unique unit IDs, non-empty source text and allowed mapping states. It does not mark any unit as translated.
+
+## 4. What is covered by existing automated checks
 
 The current `tests/test_preview.py` translation checks establish that:
 
@@ -58,7 +85,7 @@ The current `tests/test_preview.py` translation checks establish that:
 
 These are revision and structure controls. They do not compare each source text node, metadata attribute or accessible name with a specific target key and approved target value.
 
-## 4. Confirmed parity gaps
+## 5. Confirmed parity gaps
 
 1. **No source-to-key mapping:** there is no maintained inventory connecting a source selector or attribute to a dictionary key. This prevents a deterministic missing-key report for every visible element.
 2. **No exhaustive extraction register:** visible body text, document title, description, Open Graph/Twitter metadata, navigation labels, link names and ARIA labels are not recorded as individually accountable source units.
@@ -67,7 +94,7 @@ These are revision and structure controls. They do not compare each source text 
 5. **Human quality remains unverified:** grammar, idiom, register, terminology, meaning equivalence and customer comprehension have not been reviewed by a fluent Kenyan Kiswahili editor.
 6. **High-risk content needs dual review:** NAKEBUSEN service scope, prices, Eldoret location, availability, appointment confirmation, merchant identity, Till number and payment safeguards require editor and owner verification.
 
-## 5. Required next implementation
+## 6. Required next implementation
 
 Build a maintained source inventory with one row per translatable source unit. At minimum record:
 
@@ -91,7 +118,7 @@ Then add deterministic validation that fails on:
 
 Do not silently classify an English sentence as a locked term. Lock only proper names, approved brand signatures, service labels, identifiers and other explicitly approved terminology.
 
-## 6. Editorial and release gates
+## 7. Editorial and release gates
 
 | Gate | Current state | Required evidence |
 |---|---|---|
@@ -107,7 +134,7 @@ Do not silently classify an English sentence as a locked term. Lock only proper 
 | Runtime language switch and translated rendering | NOT IMPLEMENTED | Separate implementation and browser acceptance after approval |
 | Kiswahili metadata and `hreflang` publication | BLOCKED | All preceding gates passed |
 
-## 7. Release decision
+## 8. Release decision
 
 **Do not publish Kiswahili yet.** Keep English as the authoritative preview language and retain the current informational “SW · IN REVIEW” indicator. Do not add `lang="sw-KE"` routes, alternate-language links or a functioning switch until source mapping, editor review, owner approval and browser acceptance are complete.
 
