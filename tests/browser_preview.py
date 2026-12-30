@@ -79,14 +79,15 @@ class BrowserAcceptance(unittest.TestCase):
 
     def test_kiswahili_draft_preview_switch_loads_and_returns_to_english(self):
         page = self.browser.new_page(viewport={"width": 390, "height": 844})
-        page.add_init_script("localStorage.setItem('feloh-language-preview', 'sw')")
         page.goto("http://127.0.0.1:8765/preview/index.html", wait_until="networkidle")
+        page.evaluate("localStorage.setItem('feloh-language-preview', 'sw')")
+        page.reload(wait_until="networkidle")
         self.assertEqual(page.locator("html").get_attribute("lang"), "sw-KE")
         self.assertTrue(page.get_by_role("status").filter(has_text="Kiswahili draft preview").is_visible())
-        self.assertTrue(page.get_by_role("button", name="Return to the English version").is_visible())
+        self.assertTrue(page.get_by_role("button", name="Switch to English").is_visible())
         self.assertEqual(page.title(), "F3L0H — Mizizi. Uhuru. Uwazi.")
         self.assertIn("Ninahifadhi maarifa ya Kiafrika", page.locator(".hero .lead").inner_text())
-        page.get_by_role("button", name="Return to the English version").click()
+        page.get_by_role("button", name="Switch to English").click()
         page.wait_for_load_state("networkidle")
         self.assertEqual(page.locator("html").get_attribute("lang"), "en-KE")
         self.assertFalse(page.locator(".language-preview-note").count())
@@ -94,7 +95,7 @@ class BrowserAcceptance(unittest.TestCase):
 
     def test_desktop_navigation_and_focus_indicator(self):
         page = self.browser.new_page(viewport={"width": 1365, "height": 900})
-        page.goto("http://127.0.0.1:8765/index.html", wait_until="networkidle")
+        page.goto("http://127.0.0.1:8765/preview/index.html", wait_until="networkidle")
         self.assertTrue(page.get_by_role("navigation", name="Primary navigation").is_visible())
         self.assertTrue(page.locator(".header-call").is_visible())
         self.assertTrue(page.locator(".powered").is_visible())
@@ -107,7 +108,7 @@ class BrowserAcceptance(unittest.TestCase):
 
     def test_homepage_conversion_hierarchy_and_institutional_portfolio(self):
         page = self.browser.new_page(viewport={"width": 390, "height": 844})
-        page.goto("http://127.0.0.1:8765/index.html", wait_until="networkidle")
+        page.goto("http://127.0.0.1:8765/preview/index.html", wait_until="networkidle")
         self.assertTrue(page.get_by_role("link", name="Explore FELOH work").is_visible())
         self.assertTrue(page.get_by_role("link", name="NAKEBUSEN · Services & prices").is_visible())
         quickpath = page.locator(".commercial-quickpath")
@@ -133,7 +134,7 @@ class BrowserAcceptance(unittest.TestCase):
         for route in ROUTES:
             with self.subTest(route=route):
                 page = self.browser.new_page(viewport={"width": 1365, "height": 900})
-                page.goto(f"http://127.0.0.1:8765/{route}", wait_until="networkidle")
+                page.goto(f"http://127.0.0.1:8765/preview/{route}", wait_until="networkidle")
                 page.add_script_tag(path=str(axe))
                 result = page.evaluate("""async () => {
                     const report = await axe.run(document, {
@@ -155,7 +156,7 @@ class BrowserAcceptance(unittest.TestCase):
             ("preview-mobile-home.png", {"width": 390, "height": 844}),
         ):
             page = self.browser.new_page(viewport=viewport, device_scale_factor=1)
-            page.goto("http://127.0.0.1:8765/index.html", wait_until="networkidle")
+            page.goto("http://127.0.0.1:8765/preview/index.html", wait_until="networkidle")
             page.screenshot(path=str(output / name), full_page=True)
             page.close()
 
