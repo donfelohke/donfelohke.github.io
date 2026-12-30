@@ -41,11 +41,13 @@ class DesignAndIntegrityContracts(unittest.TestCase):
 
     def test_pages_artifact_contains_every_published_stylesheet(self):
         workflow = (ROOT / ".github/workflows/pages.yml").read_text(encoding="utf-8")
+        staged_check = workflow.split("for stylesheet in", 1)[1].split("done", 1)[0]
+        self.assertIn('test -s "_site/assets/css/$stylesheet"', workflow)
         for stylesheet in (*SHARED_STYLESHEETS, RESEARCH_STYLESHEET):
             filename = Path(stylesheet).name
             with self.subTest(stylesheet=filename):
                 self.assertIn(f"cp {stylesheet} _site/{stylesheet}", workflow)
-                self.assertIn(f'test -s "_site/assets/css/{filename}"', workflow)
+                self.assertIn(filename, staged_check)
 
     def test_public_service_copy_follows_naakebusen_service_authority(self):
         for route in ("index.html", "nakebusen.html"):
