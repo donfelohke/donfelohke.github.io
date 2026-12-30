@@ -55,7 +55,7 @@ The current root website records:
 - Professional email: mela9ine@proton.me.
 - NAKEBUSEN destination: Malel · Eldoret–Kapsabet / Kisumu Road (C39), Eldoret Town, Uasin Gishu County, Kenya.
 - Owner-supplied map pin: https://maps.app.goo.gl/iPBc4XQnNwXvuC2w8?g_st=ac.
-- Buy Goods merchant: FELIX LWOVA; Till 3511456.
+- Approved M-PESA payment details: merchant FELIX LWOVA; Till number 3511456. Do not use “Buy Goods” in customer-facing copy.
 - Retouch & Styling: KES 700.
 - Sisterlocs Retie: KES 1,500.
 - Artificial Locs Installation: KES 3,500; mid-back length, required materials included.
