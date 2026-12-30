@@ -15,8 +15,8 @@
 | Draft-state controls | 13 / 13 | All route dictionaries remain `DRAFT`; editor and owner approval remain pending. |
 | Source-string-to-target-key mapping | 0 / 13 routes fully complete | A source-unit inventory exists, but 139 units remain unmapped; mappings are drafts, source-order hints are not stable selectors, and full attribute coverage is not demonstrated. |
 | Human editorial review | 0 / 13 routes complete | No fluent Kenyan Kiswahili review or owner sign-off is recorded. |
-| Runtime language implementation | Not implemented | Dictionaries are maintained separately; the preview language indicator is informational, not a working switch. |
-| Publication readiness | BLOCKED | Do not enable Kiswahili routes, a language switch or `hreflang`. |
+| Runtime language implementation | Preview-only toggle implemented on 13 / 13 routes | A persistent EN/SW draft-preview toggle loads route dictionaries and marks Kiswahili as draft; this does not authorize production publication. |
+| Publication readiness | BLOCKED | Do not publish Kiswahili as approved production content or enable production `hreflang` until parity, fluent editorial review and owner sign-off pass. The preview-only draft toggle is enabled for testing. |
 
 The existing test suite correctly protects source revisions, route coverage, shared keys, draft state and canonical glossary terms. Those controls are valuable, but they do not prove that every English source string has a corresponding target entry.
 
@@ -26,19 +26,19 @@ The following preliminary counts were extracted from the current HTML body and J
 
 | Route | Source text nodes | Unique text fragments | Body aria-labels | Dictionary keys (excluding _meta) | Source SHA |
 |---|---:|---:|---:|---:|---|
-| Home | 99 | 22 | 16 | 103 | `7b1ab525c4daaa51280af75f0775024d9185af31` |
-| Ecosystem | 53 | 16 | 3 | 54 | `18c0da8aa0350503bf919e6b3708ee3593d4812d` |
-| Practices (legacy) | 40 | 17 | 2 | 42 | `15470363f750bbc95ba1863da33997f35a68da1b` |
-| About | 41 | 5 | 11 | 45 | `e34a6fec1d1bbb4d2f8d85ed7a83b19198f7e52d` |
-| Work | 66 | 5 | 29 | 72 | `bb36a9fa9596049d0a1ecab6876f2ce9c739cb8f` |
-| Research | 57 | 6 | 40 | 65 | `69dfabc184881e9805f249795ae13a743a0ba8bc` |
-| Contact | 44 | 9 | 8 | 48 | `a2369957895c44502465677ad6e694cc40b8d7c8` |
-| Black-Afrika | 49 | 9 | 6 | 54 | `cf95cf91ca27374fbe7fae08fc551d5367466f28` |
-| WARENA | 45 | 8 | 17 | 54 | `bb21441219de8101a4dd7dbb043192a584f8acac` |
-| GENJE | 50 | 8 | 1 | 52 | `ec63e26ec90bcf84f8779a363cb1175b799f73f6` |
-| IKAI | 45 | 8 | 11 | 52 | `705e6ed829aa1ccb448e276759bf751bc35a83cd` |
-| NAKEBUSEN | 61 | 16 | 5 | 66 | `4b20007fadaae3d454440c14a287759de0ad213f` |
-| Visit | 46 | 8 | 6 | 50 | `0bceea5db159156b39e11d947a6d46a68e01ed42` |
+| Home | 99 | 22 | 16 | 103 | `fa017da1bc25baa5eff3612e3d948246d9f0f42d` |
+| Ecosystem | 53 | 16 | 3 | 54 | `873b28f79c13ddb63b7256f6b79d190bc95ae5b6` |
+| Practices (legacy) | 40 | 17 | 2 | 42 | `ef3ffcac31ac81262581ce20a263bd19cd2757c4` |
+| About | 41 | 5 | 11 | 45 | `23ac5928684365b2217750c56323b748f80aa67a` |
+| Work | 66 | 5 | 29 | 72 | `a669e738203827678c4bf97ec84b003953229477` |
+| Research | 57 | 6 | 40 | 65 | `00d9c2daf49bc48ef37ce5efd7562208d962fdc9` |
+| Contact | 44 | 9 | 8 | 48 | `6daf8b9eefdd39c6c844b1fb50e138313a0d2231` |
+| Black-Afrika | 49 | 9 | 6 | 54 | `9ff71ea63d9edca5913610ecc99e129f7fc107d4` |
+| WARENA | 45 | 8 | 17 | 54 | `8c5aeee8610c6b587d291150c1582f6e75ba6182` |
+| GENJE | 50 | 8 | 1 | 52 | `92d24eac1fcccf1beee5eaae6322e58ca804f84d` |
+| IKAI | 45 | 8 | 11 | 52 | `8cda4dd7dbe53d68e0ea59a393032ad25e8f5eff` |
+| NAKEBUSEN | 61 | 16 | 5 | 66 | `61c71383098197e0fb4142de6c8b522b1d071b1c` |
+| Visit | 46 | 8 | 6 | 50 | `5481e284713e478e44720604c1bd120a22c13e6d` |
 
 The source hashes above match the current route-register entries and each dictionary's `_meta.source_revision`. Re-run the hash check whenever English source HTML changes.
 
