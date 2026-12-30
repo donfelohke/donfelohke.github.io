@@ -7,6 +7,9 @@
 
 ## 1. Executive result
 
+> **Count reconciliation required:** The current GitHub branch snapshot in `translations/source-inventory.csv` records 139 `UNMAPPED` rows. The latest owner release-gate instruction states that **155 source units remain unmapped**. The 16-unit difference has not been reconciled in the branch. Do not report 139 as the current release-gate count, do not force-map units to make the totals agree, and do not mark bilingual parity complete until each affected source unit is reconciled against the English source and route dictionary.
+
+
 | Control | Result | Meaning |
 |---|---:|---|
 | Route coverage | 13 / 13 | Every preview route has a Kiswahili JSON dictionary and route-register row. |
