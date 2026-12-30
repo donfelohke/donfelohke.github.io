@@ -73,4 +73,4 @@ A maintained English–Kiswahili translation foundation now exists:
 - `translations/route-register.csv` tracks all 13 preview routes and their translation/review status.
 - `translations/README.md` and `translations/sw/README.md` define maintenance and publication rules.
 
-Candidate Kiswahili equivalents are not represented as approved translations. The route register deliberately remains `NOT_STARTED` until route-level translation begins under this glossary. The public preview remains English-only; no language toggle or `hreflang` is exposed prematurely.
+Candidate Kiswahili equivalents are not represented as approved translations. The first three priority routes now have translation drafts: Home, NAKEBUSEN and Visit. Their register status is `DRAFT`, not approved. Ten remaining routes are `NOT_STARTED`. All three drafts require fluent human editorial review; NAKEBUSEN and Visit additionally require careful owner review of customer, location and appointment safeguards. The public preview remains English-only; no language toggle or `hreflang` is exposed prematurely.
