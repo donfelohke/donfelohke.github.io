@@ -121,8 +121,11 @@
 
       if (row.source_type === "visible_text") {
         const match = row.selector_hint.match(/body text node (\d+)/);
-        const target = match && textNodes[Number(match[1]) - 1];
-        if (target && target.nodeValue.trim() === row.source_text.trim()) {
+        const indexed = match && textNodes[Number(match[1]) - 1];
+        const target = indexed && indexed.nodeValue.trim() === row.source_text.trim()
+          ? indexed
+          : textNodes.find(candidate => candidate.nodeValue.trim() === row.source_text.trim());
+        if (target) {
           const original = target.nodeValue;
           const leading = original.match(/^\s*/)[0];
           const trailing = original.match(/\s*$/)[0];
@@ -131,8 +134,11 @@
       } else if (row.source_type === "accessible_name") {
         const match = row.selector_hint.match(/body aria-label (\d+)/);
         const labelled = Array.from(document.querySelectorAll("[aria-label]")).filter(element => !element.matches(".language-toggle"));
-        const target = match && labelled[Number(match[1]) - 1];
-        if (target && target.getAttribute("aria-label") === row.source_text) {
+        const indexed = match && labelled[Number(match[1]) - 1];
+        const target = indexed && indexed.getAttribute("aria-label") === row.source_text
+          ? indexed
+          : labelled.find(candidate => candidate.getAttribute("aria-label") === row.source_text);
+        if (target) {
           target.setAttribute("aria-label", translated);
         }
       } else if (row.source_type === "title_attribute") {
