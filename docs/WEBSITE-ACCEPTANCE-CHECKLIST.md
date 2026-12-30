@@ -1,6 +1,6 @@
 # NAKEBUSEN — Website Acceptance Checklist
 
-**Version:** 1.1 · 12 December 2026  
+**Version:** 1.2 · 30 December 2026  
 **Release type:** Static public information and enquiry site.
 
 ## 1. Brand and facts
@@ -61,3 +61,19 @@
 - [ ] Image publication consent is recorded.
 - [ ] Defects, reviewer and unresolved risks are recorded.
 - [ ] Do not claim production deployment or verified entrance without evidence.
+
+## 7. Subject and knowledge-page acceptance · 30 December 2026
+
+For every substantive educational, research or explanatory page, check applicability against the [FELOH Subject Design & Knowledge Progression Standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SUBJECT-DESIGN-AND-KNOWLEDGE-PROGRESSION-STANDARD-2026-12-30.md):
+
+- [ ] Concepts and key distinctions are explained at the intended audience level.
+- [ ] Materials and primary references are linked with provenance where relevant.
+- [ ] Tools, methods or instruments are identified accurately; versions/status are not invented.
+- [ ] A meaningful practice, worked example or next action is available where applicable.
+- [ ] Assessment/evidence or explicit limitations are visible.
+- [ ] Real-world application, audience, constraints and risks are explained.
+- [ ] Further references and a next learning route are provided.
+- [ ] Research/prototype/proposal/released status is accurate and linked to the specialist source.
+- [ ] English/Kiswahili parity, accessibility, link integrity and rendered mobile behaviour are checked before release.
+
+This checklist applies to subject pages, not every conversion page, legal notice or navigation component. Keep the customer journey distinct from a learning journey. WARENA, GENJE and IKAI are not alternate checkout destinations; **ONLY NAKEBUSEN TRANSACTS.** See the [portfolio application audit](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SUBJECT-DESIGN-PORTFOLIO-APPLICATION-AND-COMPLETENESS-AUDIT-2026-12-30.md).
