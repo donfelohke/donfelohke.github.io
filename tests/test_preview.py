@@ -79,6 +79,21 @@ class FlagshipPreviewContracts(unittest.TestCase):
                 self.assertEqual(parser.tags.get("img", 0), 0,
                                  "The public website is intentionally image-free.")
 
+    def test_homepage_has_unique_triad_and_four_institutional_proof_records(self):
+        home = self.sources["index.html"]
+        self.assertEqual(home.count("Three expressions.<br><em>One coherent canon.</em>"), 1)
+        self.assertIn("GENJE · CREATIVE PRACTICE", home)
+        self.assertIn("Read the GENJE practice record", home)
+        self.assertIn("Read the IKAI research record", home)
+        self.assertIn('href="nakebusen.html">NAKEBUSEN services &amp; prices', home)
+
+    def test_nakebusen_navigation_identifies_the_current_destination(self):
+        page = self.sources["nakebusen.html"]
+        nav = re.search(r'<nav class="nav"[^>]*>(.*?)</nav>', page, re.S).group(1)
+        dock = re.search(r'<nav class="dock"[^>]*>(.*?)</nav>', page, re.S).group(1)
+        self.assertNotRegex(nav, r'<a href="ecosystem.html"[^>]*aria-current="page"')
+        self.assertRegex(dock, r'<a href="nakebusen.html"[^>]*aria-current="page"')
+
     def test_preview_metadata_is_complete_and_stays_in_preview_namespace(self):
         for page, source in self.sources.items():
             with self.subTest(page=page):
