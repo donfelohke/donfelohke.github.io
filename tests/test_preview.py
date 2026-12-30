@@ -398,7 +398,20 @@ class FlagshipPreviewContracts(unittest.TestCase):
                 encoding="utf-8", newline="") as handle:
             routes = list(csv.DictReader(handle))
 
-        self.assertGreaterEqual(len(units), 900)
+        self.assertEqual(len(units), 988)
+        status_counts = {}
+        for unit in units:
+            status_counts[unit["status"]] = status_counts.get(unit["status"], 0) + 1
+        self.assertEqual(status_counts, {
+            "MAPPED_DRAFT": 709,
+            "LOCKED_TERM": 140,
+            "UNMAPPED": 139,
+        })
+        self.assertFalse(
+            [unit["unit_id"] for unit in units
+             if unit["route"] == "home" and unit["status"] == "UNMAPPED"],
+            "Homepage source inventory must have no unmapped units.",
+        )
         self.assertEqual({row["route"] for row in units},
                          {row["route"] for row in routes})
         allowed_types = {
