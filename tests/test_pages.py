@@ -91,10 +91,25 @@ class PublicPageContracts(unittest.TestCase):
         ):
             self.assertIn(name, sources)
         self.assertIn("ONLY NAKEBUSEN TRANSACTS", sources)
-        about = (ROOT / "about.html").read_text(encoding="utf-8")
-        self.assertIn("GRACE = NAKEBUSEN", about)
-        self.assertIn("GRIT = WARENA", about)
-        self.assertIn("GLORY = GENJE", about)
+        practices = (ROOT / "practices.html").read_text(encoding="utf-8")
+        self.assertRegex(practices, r"GRACE</p><h3>NAKEBUSEN</h3>")
+        self.assertRegex(practices, r"GRIT</p><h3>WARENA</h3>")
+        self.assertRegex(practices, r"GLORY</p><h3>GENJE</h3>")
+        self.assertIn("ONLY NAKEBUSEN TRANSACTS commercially.", practices)
+
+    def test_work_page_shows_source_linked_records_and_maturity(self):
+        work = (ROOT / "work.html").read_text(encoding="utf-8")
+        for phrase in (
+            "The Land Before Kenya", "XR &amp; Spatial Computing",
+            "Movement Notation &amp; Interoperability", "Compute Mirror",
+            "SYNTHESIS IN PROGRESS", "ARCHITECTURE STUDY",
+            "PROPOSED VALIDATION PROTOCOL", "RESEARCH PLAN · NOT RELEASED",
+        ):
+            self.assertIn(phrase, work)
+        self.assertIn("No device qualification or deployment is claimed.", work)
+        self.assertIn("No completed parser or benchmark is claimed.", work)
+        self.assertIn("No assembled prototype or calibrated pipeline is claimed.", work)
+        self.assertIn("ONLY NAKEBUSEN TRANSACTS commercially.", work)
 
     def test_research_atlas_uses_shared_vertical_hero_layout(self):
         research = (ROOT / "research.html").read_text(encoding="utf-8")
