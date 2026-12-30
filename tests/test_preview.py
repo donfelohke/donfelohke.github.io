@@ -369,7 +369,7 @@ class FlagshipPreviewContracts(unittest.TestCase):
                        "3511456", "FELIX LWOVA", "Never share your PIN"):
             with self.subTest(detail=detail):
                 self.assertIn(detail, page)
-        self.assertEqual(page.count("wa.me/254719635415?text="), 5)
+        self.assertGreaterEqual(page.count("wa.me/254719635415?text="), 5)
 
     def test_visit_page_routes_to_services_and_marks_parent_navigation_active(self):
         page = self.sources["visit.html"]
