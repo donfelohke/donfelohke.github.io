@@ -5,7 +5,10 @@
     "status": "DRAFT",
     "source": "preview/practices.html",
     "review_required": true,
-    "source_revision": "15470363f750bbc95ba1863da33997f35a68da1b"
+    "source_revision": "15470363f750bbc95ba1863da33997f35a68da1b",
+    "parity_audit": "IN_PROGRESS",
+    "editor": "PENDING_FLUENT_KISWAHILI_REVIEW",
+    "owner_signoff": "PENDING"
   },
   "skip": "Ruka hadi kwenye maudhui",
   "nav.home": "Mwanzo",
@@ -34,11 +37,19 @@
   "header.brand.name": "NAKEBUSEN",
   "header.brand.descriptor": "The Black Pearl",
   "header.language.current": "EN",
-  "header.language.pending": "SW · IN REVIEW",
+  "header.language.pending": "SW · INAKAGULIWA",
   "header.language.accessible": "Kiingereza kinatumika. Tafsiri ya Kiswahili inakaguliwa.",
   "header.powered.label": "INAENDESHWA NA",
   "header.powered.name": "WARENA",
   "header.identity.name": "F3L0H",
   "header.identity.handle": "@donfelohke",
-  "header.identity.tag": "#HisGenjeness"
+  "header.identity.tag": "#HisGenjeness",
+  "meta.title": "Taasisi — FELOH",
+  "meta.description": "Taasisi tano za FELOH na majukumu yake tofauti. Ukurasa huu unahifadhi njia ya zamani ya practices.html.",
+  "meta.ogTitle": "Taasisi — FELOH",
+  "meta.ogDescription": "Taasisi tano za FELOH na majukumu yake tofauti. Ukurasa huu unahifadhi njia ya zamani ya practices.html.",
+  "meta.twitterTitle": "Taasisi — FELOH",
+  "meta.twitterDescription": "Taasisi tano za FELOH na majukumu yake tofauti. Ukurasa huu unahifadhi njia ya zamani ya practices.html.",
+  "accessibility.headerTools": "Mawasiliano, lugha na uhandisi",
+  "header.call.accessible": "Piga NAKEBUSEN kwa simu kupitia nambari +254 719 635 415"
 }
