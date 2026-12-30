@@ -421,6 +421,13 @@ class FlagshipPreviewContracts(unittest.TestCase):
                 ids = [row["unit_id"] for row in route_units]
                 self.assertEqual(len(ids), len(set(ids)))
 
+        dictionaries = {}
+        for route in routes:
+            dictionary_path = ROOT / route["translation_file"]
+            dictionaries[route["route"]] = json.loads(
+                dictionary_path.read_text(encoding="utf-8")
+            )
+
         for unit in units:
             with self.subTest(unit=unit["unit_id"]):
                 self.assertIn(unit["source_type"], allowed_types)
@@ -428,8 +435,15 @@ class FlagshipPreviewContracts(unittest.TestCase):
                 self.assertTrue(unit["source_text"].strip())
                 if unit["status"] == "UNMAPPED":
                     self.assertFalse(unit["target_key"])
+                    self.assertFalse(unit["candidate_sw"])
+                if unit["status"] == "MAPPED_DRAFT":
+                    dictionary = dictionaries[unit["route"]]
+                    self.assertIn(unit["target_key"], dictionary)
+                    self.assertTrue(unit["candidate_sw"].strip())
+                    self.assertEqual(unit["candidate_sw"],
+                                     dictionary[unit["target_key"]])
                 if unit["status"] in {
-                    "MAPPED_DRAFT", "EDITOR_REVIEW", "APPROVED", "OWNER_REVIEW"
+                    "EDITOR_REVIEW", "APPROVED", "OWNER_REVIEW"
                 }:
                     self.assertTrue(unit["target_key"])
 
