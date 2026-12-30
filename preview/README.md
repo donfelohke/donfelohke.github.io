@@ -28,7 +28,7 @@ This directory contains a standalone redesign proposal. It is intentionally isol
 
 ## Release gates before replacement
 
-1. Maintain the translation system first: consult `docs/TRANSLATION-AND-TERMINOLOGY-GOVERNANCE.md`, `translations/glossary.en-sw.csv` and `translations/route-register.csv`. Translate the 13 routes only after terminology reconciliation; obtain fluent human editorial review and owner sign-off for brand and high-risk customer copy. The unfinished language toggle remains removed until complete approved parity exists.
+1. Maintain the translation system first: consult `docs/TRANSLATION-AND-TERMINOLOGY-GOVERNANCE.md`, `translations/glossary.en-sw.csv` and `translations/route-register.csv`. Translate the 13 routes only after terminology reconciliation; obtain fluent human editorial review and owner sign-off for brand and high-risk customer copy. A persistent EN/Kiswahili draft-preview toggle is available on all 13 routes. It applies mapped draft entries only, identifies Kiswahili as draft and does not represent production approval or full parity.
 2. Verify all contact, map, WhatsApp and payment details with the owner.
 3. Validate all repository and page links. Static checks now cover all 13 preview HTML routes and local link targets. Five direct GitHub file links were fetched successfully, and canonical repository README records were confirmed for the six linked repositories.
 4. Run HTML/CSS checks and the Chromium desktop/mobile browser-acceptance workflow. This is not a substitute for Safari/Firefox or real-device testing.
@@ -48,7 +48,7 @@ This directory contains a standalone redesign proposal. It is intentionally isol
 - Preserved explicit project-status caveats rather than implying prototypes or deployments exist.
 - Expanded NAKEBUSEN payment guidance with the Till and merchant verification safeguards already published on the current live site.
 - Replaced the mobile hamburger with an always-visible, horizontally scrollable native navigation row; primary routes remain keyboard reachable without JavaScript.
-- Removed the non-functional language switch pending complete EN/SW parity.
+- Added a persistent EN/Kiswahili draft-preview toggle across all 13 routes. It applies mapped draft inventory entries before injecting controls, preserves the selected language across routes and clearly identifies unapproved Kiswahili.
 
 These changes improve structure and content, but do not close browser, accessibility, bilingual, external-link, sitemap or owner-verification release gates. The preview canonical URLs intentionally point to the isolated `/preview/` path; they must be revised during any approved root-site migration.
 
