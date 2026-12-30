@@ -23,3 +23,18 @@ The website may introduce the programme and link to its research and engineering
 Preserve the existing GPL-3.0 LICENSE for covered original software and website source. It does not license third-party assets, personal data or trademarks. Apply file-level attribution and licence metadata where appropriate; do not claim REUSE compliance until verified. Validate HTML, links, accessibility, scripts and deployment workflow before release. A successful source commit is not proof of a successful Pages deployment or current live-site state.
 
 **Commercial boundary:** The website's customer journey remains NAKEBUSEN's; programme research must not create another payment or booking route.
+
+
+## Programme-wide alignment · 30 December 2026
+
+The website may present a concise overview and link to the [authoritative programme](https://github.com/donfelohke/Black-Afrika/tree/main/programmes/energy-data-self-determination). It must not become a second technical or policy source of truth.
+
+- Label the work as a programme/research framework until implementation evidence supports a stronger status.
+- Keep the 48-hour autonomy statement tied to measured critical loads and stated assumptions.
+- Do not imply Flower guarantees privacy or that nuclear deployment is approved.
+- Link legal and technical claims to their authoritative sources.
+- Preserve the static, accessible, mobile-first site architecture; no images, trackers, analytics or unapproved external scripts are required.
+- Do not add customer data collection, booking or payment routes. **ONLY NAKEBUSEN TRANSACTS commercially.**
+- Validate HTML, internal links, accessibility and Pages deployment before release.
+
+No public-facing service, installation, vendor, site, cost or deployment claim is approved by this adoption note.
