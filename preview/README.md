@@ -28,7 +28,7 @@ This directory contains a standalone redesign proposal. It is intentionally isol
 
 ## Release gates before replacement
 
-1. Complete and editorially review the Kiswahili translation. The unfinished language toggle has been removed so the interface does not falsely imply that translated content exists.
+1. Maintain the translation system first: consult `docs/TRANSLATION-AND-TERMINOLOGY-GOVERNANCE.md`, `translations/glossary.en-sw.csv` and `translations/route-register.csv`. Translate the 13 routes only after terminology reconciliation; obtain fluent human editorial review and owner sign-off for brand and high-risk customer copy. The unfinished language toggle remains removed until complete approved parity exists.
 2. Verify all contact, map, WhatsApp and payment details with the owner.
 3. Validate all repository and page links. Static checks now cover all 13 preview HTML routes and local link targets. Five direct GitHub file links were fetched successfully, and canonical repository README records were confirmed for the six linked repositories.
 4. Run HTML/CSS checks and the Chromium desktop/mobile browser-acceptance workflow. This is not a substitute for Safari/Firefox or real-device testing.
@@ -62,3 +62,15 @@ These changes improve structure and content, but do not close browser, accessibi
 - Added a candidate root sitemap and a route-by-route migration map. Neither is published to production.
 - Added dependency-free accessibility and contrast contracts and a Chromium desktop/mobile browser-acceptance workflow.
 - Added a Kiswahili editorial brief. The preview remains English-only until every route is translated and a fluent human editor signs off. No non-functional language toggle or false `hreflang` is exposed.
+
+
+## Translation system established — 30 December 2026
+
+A maintained English–Kiswahili translation foundation now exists:
+
+- `docs/TRANSLATION-AND-TERMINOLOGY-GOVERNANCE.md` defines terminology rules, editorial voice, status values, translation workflow, review responsibilities and release gates.
+- `translations/glossary.en-sw.csv` is the controlled termbase with English terms, candidate Kiswahili equivalents, definitions, usage rules and explicit review statuses.
+- `translations/route-register.csv` tracks all 13 preview routes and their translation/review status.
+- `translations/README.md` and `translations/sw/README.md` define maintenance and publication rules.
+
+Candidate Kiswahili equivalents are not represented as approved translations. The route register deliberately remains `NOT_STARTED` until route-level translation begins under this glossary. The public preview remains English-only; no language toggle or `hreflang` is exposed prematurely.
