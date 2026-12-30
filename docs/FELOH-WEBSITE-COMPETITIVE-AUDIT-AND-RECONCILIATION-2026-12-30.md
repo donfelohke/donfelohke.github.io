@@ -62,10 +62,10 @@ The homepage's three public prices match the catalogue. Do not change the prices
 
 | Route | Observed source copy | Controlling authority | Required correction |
 |---|---|---|---|
-| `nakebusen.html` | Says braiding is available on demand | Service catalogue says braiding is not offered | Remove the offer; do not replace it with another unapproved service. |
-| `nakebusen.html` | Uses “Beside King's Square” as the destination description | Service catalogue identifies F743+R35, Malel, as the owner-supplied destination anchor; King's Square is only an orientation name and is not confirmed as the exact pin | Lead with F743+R35 · Malel · Eldoret–Kapsabet / Kisumu Road (C39); label the exact entrance unverified. |
+| `index.html` and `nakebusen.html` | Say braiding is available on demand | Service catalogue says braiding is not offered | Remove the offer; do not replace it with another unapproved service. |
+| `index.html`, `nakebusen.html` and `visit.html` | Use “Beside King's Square” as the destination description | Service catalogue identifies F743+R35, Malel, as the owner-supplied destination anchor; King's Square is only an orientation name and is not confirmed as the exact pin | Lead with F743+R35 · Malel · Eldoret–Kapsabet / Kisumu Road (C39); label the exact entrance unverified. |
 | `visit.html` | Uses “Beside King's Square” as the destination description | Same location authority | Use the owner-supplied destination anchor and distinguish orientation landmarks from the entrance. |
-| `index.html` | Three approved services and fixed prices are present | Service catalogue | Preserve; recheck after every service-copy change. |
+| `index.html` | Three approved services and fixed prices are present, but braiding and destination copy were stale | Service catalogue | Preserve the three prices; correct braiding and destination wording; update bilingual strings and regression tests. |
 
 No claim is made here that the homepage still advertises braiding. The confirmed braiding discrepancy is on the dedicated NAKEBUSEN page.
 
@@ -100,8 +100,8 @@ The current NAKEBUSEN payment record identifies merchant **FELIX LWOVA** and Til
 ## 5. Prioritised implementation
 
 ### P0 — Factual integrity
-- [x] Remove the unsupported braiding offer from the dedicated NAKEBUSEN page.
-- [x] Replace “Beside King's Square” as the destination claim on NAKEBUSEN and Visit pages.
+- [x] Remove the unsupported braiding offer from the homepage and dedicated NAKEBUSEN page.
+- [x] Replace “Beside King's Square” as the destination claim on Home, NAKEBUSEN and Visit pages.
 - [x] Publish the owner-supplied F743+R35 · Malel destination anchor with entrance uncertainty stated.
 - [ ] Run repository regression tests and inspect the rendered pages.
 - [ ] Reconcile the public facts register with the canonical service and location records.
