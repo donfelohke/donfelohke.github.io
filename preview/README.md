@@ -61,7 +61,7 @@ These changes improve structure and content, but do not close browser, accessibi
 - Added WebSite structured data to the FELOH homepage and HairSalon structured data only to NAKEBUSEN, without invented street address, opening hours, ratings or coordinates.
 - Added a candidate root sitemap and a route-by-route migration map. Neither is published to production.
 - Added dependency-free accessibility and contrast contracts and a Chromium desktop/mobile browser-acceptance workflow.
-- Added a Kiswahili editorial brief. The preview remains English-only until every route is translated and a fluent human editor signs off. No non-functional language toggle or false `hreflang` is exposed.
+- Added a Kiswahili editorial brief. A preview-only EN/Kiswahili draft switch is now available on all 13 routes; it loads the route dictionary and applies only explicitly mapped draft entries. Unmapped source text may remain English, and the interface labels the Kiswahili state as unapproved. This is a review aid, not complete bilingual parity or production approval. No production `hreflang` is exposed.
 
 
 ## Translation system established — 30 December 2026
@@ -73,7 +73,7 @@ A maintained English–Kiswahili translation foundation now exists:
 - `translations/route-register.csv` tracks all 13 preview routes and their translation/review status.
 - `translations/README.md` and `translations/sw/README.md` define maintenance and publication rules.
 
-Candidate Kiswahili equivalents are not represented as approved translations. All 13 preview routes now have structured Kiswahili translation drafts, each pinned to its exact English source revision in the route register. Every route remains `DRAFT`, not approved. All drafts require fluent human editorial review; NAKEBUSEN and Visit additionally require careful owner review of customer, location, appointment and payment safeguards. The public preview remains English-only; no language toggle or `hreflang` is exposed until complete parity and editorial sign-off. The public preview remains English-only; no language toggle or `hreflang` is exposed prematurely.
+Candidate Kiswahili equivalents are not represented as approved translations. All 13 preview routes have structured Kiswahili drafts pinned to their exact English source revisions. Every route remains `DRAFT`, not approved. The preview-only EN/SW switch loads these drafts and applies only source units explicitly mapped to dictionary keys; unmapped source units remain in English. The interface labels Kiswahili as a draft and warns that some source text may remain English. This controlled preview does not establish complete parity, human editorial approval or production readiness. All routes require fluent Kenyan Kiswahili editorial review; NAKEBUSEN and Visit additionally require owner review of service, location, appointment and payment safeguards. Production `hreflang` remains disabled until parity, editorial review and owner sign-off pass.
 
 
 ## Header and navigation refinement — 30 December 2026
