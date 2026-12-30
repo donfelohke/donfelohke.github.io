@@ -309,3 +309,39 @@ body{line-height:1.72}
   :where(a,button,[tabindex]):focus-visible{outline:3px solid Highlight}
   .skip{border:1px solid ButtonText}
 }
+
+
+/* Explicit language-preview control; candidate translations are not production-approved. */
+.language-status { flex-wrap: wrap; align-items: center; }
+.language-toggle {
+  appearance: none;
+  border: 1px solid var(--line, rgba(255,255,255,.22));
+  border-radius: 999px;
+  background: rgba(255,255,255,.06);
+  color: inherit;
+  font: inherit;
+  font-size: .72rem;
+  line-height: 1.2;
+  padding: .55rem .75rem;
+  min-height: 40px;
+  cursor: pointer;
+}
+.language-toggle:hover { background: rgba(255,255,255,.12); }
+.language-toggle:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+.language-preview-note {
+  margin: 0;
+  padding: .7rem max(1rem, env(safe-area-inset-left));
+  background: #302713;
+  color: #fff4d4;
+  font-size: .82rem;
+  line-height: 1.5;
+  text-align: center;
+}
+.language-load-error { font-size: .7rem; color: #ffd0c8; }
+@media (max-width: 560px) {
+  .language-status { gap: .4rem; }
+  .language-toggle { font-size: .68rem; padding: .5rem .6rem; }
+}
