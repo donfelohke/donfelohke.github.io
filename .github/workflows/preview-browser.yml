@@ -1,0 +1,38 @@
+name: Flagship browser acceptance
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "preview/**"
+      - "tests/browser_preview.py"
+      - ".github/workflows/preview-browser.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  chromium-acceptance:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Install pinned browser test dependency
+        run: python -m pip install playwright==1.56.0
+      - name: Install Chromium
+        run: python -m playwright install --with-deps chromium
+      - name: Run desktop and mobile acceptance tests
+        run: python tests/browser_preview.py
+      - name: Upload acceptance screenshots
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: feloh-preview-browser-screenshots
+          path: artifacts/*.png
+          if-no-files-found: warn
