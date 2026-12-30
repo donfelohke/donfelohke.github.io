@@ -164,7 +164,7 @@ Do not silently classify an English sentence as a locked term. Lock only proper 
 This audit records what has been verified and what remains unproven. It does not certify translation completeness or linguistic quality.
 
 
-## 4. False-coverage and lock-term reconciliation — 30 December 2026
+## 9. False-coverage and lock-term reconciliation — 30 December 2026
 
 ### Why the owner’s 155-unit gap differed from the raw UNMAPPED count
 
