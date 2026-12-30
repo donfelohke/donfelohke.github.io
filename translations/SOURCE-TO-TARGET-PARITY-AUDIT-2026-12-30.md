@@ -63,28 +63,28 @@ Created `translations/source-inventory.csv` with **988 source units across all 1
 | Visit | 60 |
 | **Total** | **988** |
 
-A first explicit mapping pass now links **381 / 988 source units** to existing dictionary entries; **607 / 988 remain UNMAPPED**. The 381 mapped rows are marked `MAPPED_DRAFT`, and their candidate values are copied directly from the relevant route dictionary. The pass covers shared navigation, common header labels, metadata and accessibility labels where the source role is unambiguous.
+A first explicit mapping pass now links **670 / 988 source units** to existing dictionary entries; **246 / 988 remain UNMAPPED**. The 670 mapped rows are marked `MAPPED_DRAFT`, and their candidate values are copied directly from the relevant route dictionary. The pass covers shared navigation, common header labels, metadata and accessibility labels where the source role is unambiguous.
 
 These are **structural draft mappings, not translation approvals**. They do not prove that the Kiswahili value accurately translates the full English source string. A repeated source fragment can appear in more than one context, and some brand/accessible names have no corresponding key. The candidate text remains unreviewed. `UNMAPPED` means no explicit source-unit-to-key link has yet been recorded; it does not mean the dictionary has no possible translation.
 
-| Route | Mapped draft | Unmapped |
+| Route | Mapped draft | Locked terms | Unmapped |
 |---|---:|---:|
-| Home | 31 | 106 |
-| Ecosystem | 31 | 41 |
-| Practices (legacy) | 28 | 31 |
-| About | 30 | 27 |
-| Work | 30 | 70 |
-| Research | 30 | 73 |
-| Contact | 30 | 31 |
-| Black-Afrika | 28 | 36 |
-| WARENA | 28 | 42 |
-| GENJE | 28 | 31 |
-| IKAI | 28 | 36 |
-| NAKEBUSEN | 29 | 53 |
-| Visit | 30 | 30 |
-| **Total** | **381** | **607** |
+| Home | 97 | 7 locked | 33 |
+| Ecosystem | 51 | 9 locked | 12 |
+| Practices (legacy) | 38 | 13 locked | 8 |
+| About | 39 | 3 locked | 15 |
+| Work | 64 | 3 locked | 33 |
+| Research | 55 | 3 locked | 45 |
+| Contact | 42 | 8 locked | 11 |
+| Black-Afrika | 47 | 3 locked | 14 |
+| WARENA | 43 | 3 locked | 24 |
+| GENJE | 48 | 3 locked | 8 |
+| IKAI | 43 | 3 locked | 18 |
+| NAKEBUSEN | 59 | 8 locked | 15 |
+| Visit | 44 | 6 locked | 10 |
+| **Total** | **670 mapped** | **72 locked** | **246 unmapped** |
 
-A new regression test checks that every `MAPPED_DRAFT` row points to an existing key and exactly matches that dictionary value. It also checks that unmapped rows have no target key or candidate value. This guards data integrity; it does not validate translation meaning or linguistic quality.
+A new regression test checks that every `MAPPED_DRAFT` row points to an existing key and exactly matches that dictionary value; every `LOCKED_TERM` row has no target key/candidate and includes a disposition note; every unmapped row has no target key or candidate; and all dictionaries remain `DRAFT`. This guards data integrity; it does not validate translation meaning or linguistic quality.
 
 The selector hints are source-order positions, not stable CSS selectors. Before runtime integration, replace or supplement them with stable element identifiers / translation keys. The extraction is a first-pass inventory and must be checked for any additional non-text attributes or computed accessible names that require separate treatment.
 
@@ -108,7 +108,7 @@ These are revision and structure controls. They do not compare each source text 
 
 ## 5. Confirmed parity gaps
 
-1. **Partial source-to-key mapping only:** 381 rows have structural draft links, while 607 remain unmapped. The mapped rows do not yet have source-meaning equivalence verified by an editor.
+1. **Partial source-to-key mapping only:** 670 rows have structural draft links, 72 are explicitly classified as locked terms and 246 remain unmapped. The mapped rows are not yet a complete, source-element-level rendering specification, and the Kiswahili has not been editor-verified.
 2. **First-pass extraction limits:** the inventory records visible text fragments, document title, selected metadata and explicit ARIA labels. It does not yet comprehensively inventory every link name, form/control name, image alternative, dynamically computed accessible name or other translatable attribute.
 3. **No runtime consumer:** the shared preview script is a native-navigation note, not a translation engine. The dictionaries are independent draft resources; no active language switch is implemented.
 4. **Route-level keys are not proof of element coverage:** key counts and text-node counts are not directly comparable. They must not be presented as a completion percentage.
