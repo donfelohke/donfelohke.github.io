@@ -110,7 +110,7 @@
     let node;
     while ((node = walker.nextNode())) {
       const parent = node.parentElement;
-      if (!parent || parent.closest("script, style, noscript, template")) continue;
+      if (!parent || parent.closest("script, style, noscript, template, .language-toggle")) continue;
       if (node.nodeValue.trim()) textNodes.push(node);
     }
 
@@ -130,7 +130,8 @@
         }
       } else if (row.source_type === "accessible_name") {
         const match = row.selector_hint.match(/body aria-label (\d+)/);
-        const target = match && document.querySelectorAll("[aria-label]")[Number(match[1]) - 1];
+        const labelled = Array.from(document.querySelectorAll("[aria-label]")).filter(element => !element.matches(".language-toggle"));
+        const target = match && labelled[Number(match[1]) - 1];
         if (target && target.getAttribute("aria-label") === row.source_text) {
           target.setAttribute("aria-label", translated);
         }
