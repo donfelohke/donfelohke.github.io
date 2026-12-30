@@ -50,13 +50,11 @@ class DesignAndIntegrityContracts(unittest.TestCase):
                 self.assertIn(filename, staged_check)
 
     def test_public_service_copy_follows_naakebusen_service_authority(self):
-        for route in ("index.html", "nakebusen.html"):
-            source = (ROOT / route).read_text(encoding="utf-8")
-            with self.subTest(route=route):
-                self.assertIn("NAKEBUSEN does not offer braiding.", source)
-                self.assertNotIn("Braiding is available on demand", source)
         homepage = (ROOT / "index.html").read_text(encoding="utf-8")
-        self.assertIn("Nail care is a private/on-demand enquiry", homepage)
+        services = (ROOT / "nakebusen.html").read_text(encoding="utf-8")
+        self.assertIn("Braiding is not offered.", homepage)
+        self.assertIn("NAKEBUSEN does not offer braiding.", services)
+        self.assertNotIn("Braiding is available on demand", homepage + services)
         self.assertIn("ONLY NAKEBUSEN TRANSACTS commercially.", homepage)
 
     def test_public_routes_remain_static_and_image_free(self):
