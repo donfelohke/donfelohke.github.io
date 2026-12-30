@@ -94,6 +94,18 @@ class FlagshipPreviewContracts(unittest.TestCase):
         self.assertNotRegex(nav, r'<a href="ecosystem.html"[^>]*aria-current="page"')
         self.assertRegex(dock, r'<a href="nakebusen.html"[^>]*aria-current="page"')
 
+    def test_dock_marks_current_route_on_primary_destinations(self):
+        expected = {
+            "index.html": "index.html", "nakebusen.html": "nakebusen.html",
+            "visit.html": "visit.html", "work.html": "work.html",
+        }
+        for page, source in self.sources.items():
+            dock = re.search(r'<nav class="dock"[^>]*>(.*?)</nav>', source, re.S).group(1)
+            for href in expected.values():
+                with self.subTest(page=page, href=href):
+                    marked = bool(re.search(rf'<a href="{re.escape(href)}"[^>]*aria-current="page"', dock))
+                    self.assertEqual(marked, expected.get(page) == href)
+
     def test_preview_metadata_is_complete_and_stays_in_preview_namespace(self):
         for page, source in self.sources.items():
             with self.subTest(page=page):
