@@ -4,7 +4,8 @@
     "language": "sw-KE",
     "status": "DRAFT",
     "source": "preview/index.html",
-    "review_required": true
+    "review_required": true,
+    "source_revision": "11787eff821061a096aff573095532ceab6a8985"
   },
   "skip": "Ruka hadi kwenye maudhui",
   "nav.home": "Mwanzo",
@@ -13,7 +14,6 @@
   "nav.research": "Utafiti",
   "nav.about": "Kuhusu",
   "nav.contact": "Mawasiliano",
-  "nav.menu": "Menyu",
   "nav.primary": "Urambazaji mkuu",
   "nav.quick": "Urambazaji wa haraka",
   "nav.services": "Huduma",
@@ -77,5 +77,17 @@
   "engage.body": "Kwa majadiliano ya utafiti, ushirikiano wa kiufundi, kazi za ubunifu au maulizo ya kitaaluma, anza kwa kueleza lengo na taasisi husika. Kwa utunzaji wa loc, wasiliana na NAKEBUSEN moja kwa moja.",
   "engage.contact": "Mawasiliano na ushirikiano",
   "engage.github": "Fungua GitHub",
-  "footer.note": "Ninafanya kazi katika maarifa, teknolojia, utafiti na ubunifu wa kujieleza. Taasisi tofauti; majukumu yaliyo wazi. NAKEBUSEN pekee ndiyo hufanya miamala."
+  "footer.note": "Ninafanya kazi katika maarifa, teknolojia, utafiti na ubunifu wa kujieleza. Taasisi tofauti; majukumu yaliyo wazi. NAKEBUSEN pekee ndiyo hufanya miamala.",
+  "nav.nakebusen": "NAKEBUSEN",
+  "header.call": "Piga simu",
+  "header.brand.name": "NAKEBUSEN",
+  "header.brand.descriptor": "The Black Pearl",
+  "header.language.current": "EN",
+  "header.language.pending": "SW · IN REVIEW",
+  "header.language.accessible": "Kiingereza kinatumika. Tafsiri ya Kiswahili inakaguliwa.",
+  "header.powered.label": "INAENDESHWA NA",
+  "header.powered.name": "WARENA",
+  "header.identity.name": "F3L0H",
+  "header.identity.handle": "@donfelohke",
+  "header.identity.tag": "#HisGenjeness"
 }
