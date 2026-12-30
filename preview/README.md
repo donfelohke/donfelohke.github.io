@@ -24,10 +24,21 @@ This directory contains a standalone redesign proposal. It is intentionally isol
 
 ## Release gates before replacement
 
-1. Complete and editorially review the Kiswahili translation; the current language control is a scaffold, not a finished translation.
+1. Complete and editorially review the Kiswahili translation. The unfinished language toggle has been removed so the interface does not falsely imply that translated content exists.
 2. Verify all contact, map, WhatsApp and payment details with the owner.
 3. Validate all repository and page links.
 4. Run HTML/CSS checks and test on current desktop and mobile browsers.
 5. Test keyboard navigation, screen-reader labels, contrast, reduced motion and forced-colour modes.
 6. Review copy, SEO metadata, sitemap, canonical URLs and structured data.
 7. Obtain owner approval before moving the preview into the root website or changing GitHub Pages output.
+
+## Refinements in this review pass
+
+- Reworked the homepage around a clearer first-person proposition, evidence-led selected work, the five institutional mandates and a distinct NAKEBUSEN commercial pathway.
+- Added homepage social metadata and a canonical preview URL.
+- Preserved explicit project-status caveats rather than implying prototypes or deployments exist.
+- Expanded NAKEBUSEN payment guidance with the Till and merchant verification safeguards already published on the current live site.
+- Improved mobile navigation close behaviour and Escape-key handling.
+- Removed the non-functional language switch pending complete EN/SW parity.
+
+These changes improve structure and content, but do not close browser, accessibility, full SEO, bilingual or owner-verification release gates.
