@@ -93,6 +93,22 @@ class BrowserAcceptance(unittest.TestCase):
         self.assertFalse(page.locator(".language-preview-note").count())
         page.close()
 
+    def test_language_toggle_is_available_on_all_thirteen_routes(self):
+        page = self.browser.new_page(viewport={"width": 390, "height": 844})
+        for route in ROUTES:
+            with self.subTest(route=route):
+                page.goto(f"http://127.0.0.1:8765/preview/{route}", wait_until="networkidle")
+                switch = page.get_by_role("button", name="Switch to Kiswahili (draft preview)")
+                self.assertTrue(switch.is_visible(), f"Missing Kiswahili toggle on {route}")
+                page.evaluate("localStorage.setItem('feloh-language-preview', 'sw')")
+                page.reload(wait_until="networkidle")
+                self.assertEqual(page.locator("html").get_attribute("lang"), "sw-KE")
+                self.assertTrue(page.get_by_role("button", name="Switch to English").is_visible())
+                page.evaluate("localStorage.setItem('feloh-language-preview', 'en')")
+                page.reload(wait_until="networkidle")
+                self.assertEqual(page.locator("html").get_attribute("lang"), "en-KE")
+        page.close()
+
     def test_desktop_navigation_and_focus_indicator(self):
         page = self.browser.new_page(viewport={"width": 1365, "height": 900})
         page.goto("http://127.0.0.1:8765/preview/index.html", wait_until="networkidle")
