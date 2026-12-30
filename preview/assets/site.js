@@ -41,7 +41,18 @@
 
   function addLanguageControl(isSwahili) {
     const status = document.querySelector(".language-status");
-    if (!status || status.querySelector(".language-toggle")) return;
+    if (!status) return;
+    const current = status.querySelector(".language-current");
+    const pending = status.querySelector(".language-pending");
+    if (current) {
+      current.textContent = isSwahili ? "SW" : "EN";
+      current.setAttribute("aria-current", "true");
+    }
+    if (pending) pending.textContent = "SW · DRAFT";
+    status.setAttribute("aria-label", isSwahili
+      ? "Kiswahili draft preview active; editorial approval pending."
+      : "English active. Kiswahili draft preview available.");
+    if (status.querySelector(".language-toggle")) return;
     const button = document.createElement("button");
     button.type = "button";
     button.className = "language-toggle";
