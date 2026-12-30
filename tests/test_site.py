@@ -51,7 +51,7 @@ class SiteTests(unittest.TestCase):
         self.assertEqual(positions, sorted(positions))
         for phrase in ("Beautiful Roots.", "Considered care for established locs, Sisterlocs and new artificial loc installations.",
                        "Retouch. Retie. Install.", "Enquire on WhatsApp", "Call NAKEBUSEN", "View services &amp; prices",
-                       "Explore selected work", "Support independent work",
+                       "Explore selected work", "Independent-work collaboration",
                        "An enquiry does not confirm an appointment.",
                        "Your appointment is confirmed directly by NAKEBUSEN.",
                        "Any work outside a listed scope must be discussed and approved before proceeding."):
@@ -113,6 +113,18 @@ class SiteTests(unittest.TestCase):
         for repo in ("WARENA-Digital", "GENJE-Digital-Natives", "Black-Afrika", "NAKEBUSEN-The-Black-Pearl", "IKAI-Reflective-Computing"):
             self.assertIn(repo, practices + work)
 
+    def test_independent_work_is_non_financial(self):
+        for name in ("index.html", "work.html"):
+            page = (ROOT / name).read_text(encoding="utf-8")
+            self.assertIn("Independent-work correspondence is non-financial.", page)
+            self.assertIn("does not solicit or accept donations, contributions or payments", page)
+            self.assertIn("ONLY NAKEBUSEN TRANSACTS commercially.", page)
+            self.assertNotIn("payment destination is still being verified", page)
+            self.assertNotIn("Voluntary support for independent work", page)
+            self.assertNotIn("Discuss independent-work support", page)
+        homepage = (ROOT / "index.html").read_text(encoding="utf-8")
+        self.assertIn('data-sw="Mawasiliano kuhusu kazi huru si ya kifedha.', homepage)
+
     def test_language_and_accessibility(self):
         self.assertGreater(self.page.translations, 80)
         self.assertIn('class="language-toggle"', HTML)
@@ -131,7 +143,7 @@ class SiteTests(unittest.TestCase):
         for phrase in ("Three clearly priced loc-care services in Eldoret", "Retouch & Styling", "Three distinct services.",
                        "Work. Evidence. Records.", "Systems with purpose.",
                        "Sound. Movement. Live code.", "Open the source.",
-                       "Support the work. Keep transactions distinct.",
+                       "Independent work. Non-financial collaboration.",
                        "BEAUTY × TECH × CREATIVE"):
             source = HTML + (ROOT / "docs" / "FELOH-EYE-CANDY-COPY-DOCTRINE-2026-12-23.md").read_text(encoding="utf-8")
             self.assertIn(phrase, source)
