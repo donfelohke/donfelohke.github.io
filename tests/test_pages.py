@@ -104,27 +104,20 @@ class PublicPageContracts(unittest.TestCase):
         self.assertIn(".research-page .triad", css)
 
 
-    def test_primary_navigation_is_consistent_across_routes(self):
-        expected_discovery = ["About", "Practices", "Research"]
+    def test_top_and_dock_are_the_only_primary_navigation(self):
         expected_actions = ["Home", "Services", "Visit", "Work", "WhatsApp"]
         for route in sorted(ROUTES):
             source = (ROOT / route).read_text(encoding="utf-8")
-            nav = re.search(r'<nav class="site-nav"[^>]*>([\s\S]*?)</nav>', source)
             dock = re.search(r'<nav class="action-dock"[^>]*>([\s\S]*?)</nav>', source)
-            self.assertIsNotNone(nav, route)
-            self.assertIsNotNone(dock, route)
-            nav_links = re.findall(r'<a\b[^>]*href="([^"]+)"[^>]*>([\s\S]*?)</a>', nav.group(1))
-            nav_labels = [re.sub(r"<[^>]+>", "", label).replace("&amp;", "&").strip()
-                          for _, label in nav_links]
-            dock_labels = re.findall(r'<span(?:\s+data-sw="[^"]+")?>(Home|Services|Visit|Work|WhatsApp)</span>', dock.group(1))
             with self.subTest(route=route):
-                self.assertEqual(nav_labels, expected_discovery)
+                self.assertNotIn('<nav class="site-nav"', source)
+                self.assertIsNotNone(dock)
+                dock_labels = re.findall(r'<span(?:\s+data-sw="[^"]+")?>(Home|Services|Visit|Work|WhatsApp)</span>', dock.group(1))
                 self.assertEqual(dock_labels, expected_actions)
                 self.assertEqual(source.count('aria-current="page"'), 1)
 
     def test_research_page_uses_the_shared_document_shell(self):
         source = (ROOT / "research.html").read_text(encoding="utf-8")
-        self.assertRegex(source, r'</header>\s*<nav class="site-nav"')
         self.assertRegex(source, r'</nav>\s*<main id="main" class="page-shell">')
         self.assertIn('<footer class="page-shell page-footer">', source)
         self.assertNotIn('<div class="wrap">', source)
@@ -148,8 +141,7 @@ class PublicPageContracts(unittest.TestCase):
 
     def test_primary_navigation_has_fixed_header_clearance_and_mobile_grid(self):
         css = (ROOT / "assets/css/page-refinement-2026-12-29.css").read_text(encoding="utf-8")
-        self.assertIn(".site-nav{margin-top:6.5rem}", css)
-        self.assertIn("margin-top:5.5rem", css)
+        self.assertNotIn(".site-nav{margin-top:6.5rem}", css)
         self.assertIn("grid-template-columns:repeat(3,minmax(0,1fr))", css)
         self.assertIn("min-height:44px", css)
         self.assertIn("flex-wrap:wrap", css)
