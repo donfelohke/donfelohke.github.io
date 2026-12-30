@@ -289,7 +289,7 @@ class FlagshipPreviewContracts(unittest.TestCase):
                 translation_path = ROOT / route["translation_file"]
                 raw = source_path.read_bytes()
                 git_blob = hashlib.sha1(
-                    f"blob {len(raw)}\\0".encode("utf-8") + raw
+                    f"blob {len(raw)}\0".encode("utf-8") + raw
                 ).hexdigest()
                 self.assertEqual(route["status"], "DRAFT")
                 self.assertEqual(route["source_revision"], git_blob)
