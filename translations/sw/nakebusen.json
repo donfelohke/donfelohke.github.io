@@ -76,5 +76,7 @@
   "booking.three": "Subiri uthibitisho wa moja kwa moja kutoka NAKEBUSEN kabla ya kusafiri.",
   "booking.warning": "Kuuliza si kuweka miadi. Malipo pekee hayathibitishi miadi. Wateja wanaofika bila miadi hutegemea upatikanaji; huduma za nyumbani ni maulizo tu na hazijahakikishwa.",
   "booking.whatsapp": "Uliza kupitia WhatsApp ↗",
-  "booking.call": "Piga NAKEBUSEN"
+  "booking.call": "Piga NAKEBUSEN",
+  "accessibility.homeLink": "Fungua ukurasa wa mwanzo wa NAKEBUSEN — The Black Pearl",
+  "accessibility.whatsappLink": "Wasiliana na NAKEBUSEN kupitia WhatsApp"
 }
