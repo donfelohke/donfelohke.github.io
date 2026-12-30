@@ -54,7 +54,7 @@ class SiteTests(unittest.TestCase):
                        "Explore selected work", "Support independent work",
                        "An enquiry does not confirm an appointment.",
                        "Your appointment is confirmed directly by NAKEBUSEN.",
-                       "proceed only with your approval"):
+                       "Any work outside a listed scope must be discussed and approved before proceeding."):
             self.assertIn(phrase, HTML)
         visit = (ROOT / "visit.html").read_text(encoding="utf-8")
         self.assertIn("Start with a conversation.", visit)
