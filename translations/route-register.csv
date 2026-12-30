@@ -1,5 +1,5 @@
 route,source_file,translation_file,status,source_revision,translator,editor,owner_signoff,notes
-home,preview/index.html,translations/sw/index.json,DRAFT,e7951798ef88245f7a162cbdc5967d383e438330,ChatGPT draft,Pending fluent Kiswahili editor,Pending owner sign-off,Visible-copy draft; metadata and all accessibility strings still require parity audit"Translate visible copy, metadata, links and accessible labels"
+home,preview/index.html,translations/sw/index.json,DRAFT,e7951798ef88245f7a162cbdc5967d383e438330,ChatGPT draft,Pending fluent Kiswahili editor,Pending owner sign-off,"Visible-copy draft; metadata and all accessibility strings still require parity audit"
 ecosystem,preview/ecosystem.html,translations/sw/ecosystem.json,NOT_STARTED,,,,,"Five institutions, triad and Gallery distinction"
 practices-legacy,preview/practices.html,translations/sw/practices.json,NOT_STARTED,,,,,"Legacy route; preserve alias purpose and institutional canon"
 about,preview/about.html,translations/sw/about.json,NOT_STARTED,,,,,"First-person founder voice"
@@ -10,5 +10,5 @@ black-afrika,preview/black-afrika.html,translations/sw/black-afrika.json,NOT_STA
 warena,preview/warena.html,translations/sw/warena.json,NOT_STARTED,,,,,"Technical terms; WARENA acronym remains unchanged"
 genje,preview/genje.html,translations/sw/genje.json,NOT_STARTED,,,,,"Creative expression and coined terminology"
 ikai,preview/ikai.html,translations/sw/ikai.json,NOT_STARTED,,,,,"Research and experimentation; preserve IKAI"
-nakebusen,preview/nakebusen.html,translations/sw/nakebusen.json,DRAFT,cf310ea3bad910c2d3e89e5e3d3ccfb3453eebf6,ChatGPT draft,Pending fluent Kiswahili editor,Pending owner sign-off,High-risk customer wording requires human validation; service labels and prices preserved"High-risk customer copy: service scope, prices, appointment and payment safeguards"
-visit,preview/visit.html,translations/sw/visit.json,DRAFT,f91e578aa74c0e73d52676495ffd159aa1d875b9,ChatGPT draft,Pending fluent Kiswahili editor,Pending owner sign-off,Location and appointment wording requires human validation"Eldoret location, directions and unverified details"
+nakebusen,preview/nakebusen.html,translations/sw/nakebusen.json,DRAFT,cf310ea3bad910c2d3e89e5e3d3ccfb3453eebf6,ChatGPT draft,Pending fluent Kiswahili editor,Pending owner sign-off,"High-risk customer wording requires human validation; service labels and prices preserved"
+visit,preview/visit.html,translations/sw/visit.json,DRAFT,f91e578aa74c0e73d52676495ffd159aa1d875b9,ChatGPT draft,Pending fluent Kiswahili editor,Pending owner sign-off,"Location and appointment wording requires human validation"
