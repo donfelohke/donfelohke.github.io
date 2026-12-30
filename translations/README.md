@@ -1,23 +1,13 @@
-# Translation resources
+# Translation system
 
-This directory maintains the FELOH English–Kiswahili translation system.
+The English–Kiswahili termbase and route dictionaries are maintained independently from published HTML.
 
-## Files
+- `glossary.en-sw.csv` is the controlled bilingual termbase.
+- `route-register.csv` tracks source revisions, translation status, translator, editor and owner sign-off.
+- `sw/*.json` contains structured route-level Kiswahili drafts, including shared header and navigation labels.
+- `sw/README.md` defines publication and review requirements.
+- `../docs/TRANSLATION-AND-TERMINOLOGY-GOVERNANCE.md` is the editorial authority.
 
-- `glossary.en-sw.csv` — controlled bilingual termbase. Each candidate has a definition, usage rule and status.
-- `sw/` — approved route-level Kiswahili files will live here after editorial review.
+All 13 preview routes currently have `DRAFT` translations. English remains authoritative. No Kiswahili route is approved for publication, and no language switch or `hreflang` should be enabled until content parity, fluent human review and owner sign-off are complete.
 
-## Current state
-
-The termbase is seeded. Candidate Kiswahili equivalents are explicitly marked `DRAFT_REVIEW_REQUIRED`; they are not approved public copy. Locked names, service labels, payment labels and place names must remain exact.
-
-Read [Translation and Terminology Governance](../docs/TRANSLATION-AND-TERMINOLOGY-GOVERNANCE.md) before translating or editing the termbase.
-
-## Change control
-
-- Add a new term before using it repeatedly in page copy.
-- Update the definition and usage rule when a term changes.
-- Never silently overwrite a reviewed term; record the decision and rationale.
-- Keep proper nouns, service names, prices, payment identifiers and technical acronyms stable.
-- A fluent Kiswahili editor must approve candidate equivalents in context.
-- Do not publish partial route translations or expose a language toggle until parity and review gates are complete.
+When source HTML changes, update its source revision in the route register and reconcile the matching JSON dictionary before considering translation parity.
