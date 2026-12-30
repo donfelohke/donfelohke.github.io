@@ -50,13 +50,17 @@ FELOH is the connecting authorship and governance identity. The five canonical r
 
 ## Current release state
 
-The homepage and its documentation are maintained on `main` through reviewed pull requests. The current source includes seven HTML routes, a shared identity/navigation system, the NAKEBUSEN service journey, visible M-PESA merchant/Till details, payment safeguards, research and project routes, and non-financial independent-work collaboration. The superseded payment route is retained only as a redacted historical record in [Independent Works — Superseded Payment Route](docs/INDEPENDENT-WORKS-PAYMENTS-AND-SUPPORT-2026-12-21.md).
+The production root retains the existing seven-route experience and its current customer safeguards. A separate **13-route flagship redesign preview** is now maintained under [`preview/`](preview/README.md), with its own shared CSS/JavaScript, route-specific metadata, translation governance, draft Kiswahili dictionaries and browser-acceptance workflow. The preview is isolated: it does not replace root files or change the GitHub Pages publishing output.
+
+All 13 preview route dictionaries remain **DRAFT**. Mapped Kiswahili entries are a review aid; unmapped English source units remain visible. Fluent Kenyan Kiswahili editorial review, complete semantic parity, owner approval, manual accessibility/device acceptance, final SEO/migration review and release-gate sign-off remain outstanding. **Bilingual = TRUE is a production requirement, not a claim that the preview is already bilingual or approved.**
+
+The superseded independent-work payment route is retained only as a redacted historical record in [Independent Works — Superseded Payment Route](docs/INDEPENDENT-WORKS-PAYMENTS-AND-SUPPORT-2026-12-21.md).
 
 **Deployment status must be checked against the latest successful GitHub Pages run and a fresh public-site fetch.** A source merge alone is not proof that the live URL has updated.
 
 ## Editorial model
 
-The seven-page platform serves two parallel journeys:
+The production seven-route experience serves two parallel journeys:
 
 - **Customer journey:** discover → enquire → agree scope and price → direct human appointment confirmation.
 - **Discovery journey:** FELOH and worldview → distinct practices → ideas and selected research records → repository directory → ecosystem → participation.
