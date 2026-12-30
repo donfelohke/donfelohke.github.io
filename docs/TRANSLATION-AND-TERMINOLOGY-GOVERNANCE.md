@@ -107,3 +107,12 @@ The preview header displays English as active and Kiswahili as in editorial revi
 All 13 route dictionaries now include candidate Kiswahili values for page title, meta description, Open Graph title/description, Twitter title/description, shared header tools and the Call action's accessible name. The homepage and NAKEBUSEN/Visit dictionaries also include the revised conversion and booking-path copy.
 
 This is a structured metadata and shared-interface tranche, not proof that every visible source string has been reconciled. The route register records `parity_audit=IN_PROGRESS` in each dictionary until a complete source-to-target inventory has been checked. Every route remains `DRAFT`; a fluent editor and owner sign-off remain mandatory. The language status in the preview remains informational, not a switch.
+
+
+## 9. Coverage integrity and locked-term disposition
+
+- Never classify a source unit as MAPPED_DRAFT when its candidate is merely copied unchanged from English. Identical English/Kiswahili strings are not translation coverage.
+- An unchanged source unit may be classified LOCKED_TERM only when the exact source string has an explicit glossary entry with a locked status and a preservation rule. Record the exact term in the inventory note; clear target_key and candidate_sw.
+- If an unchanged string is not an approved proper name, brand signature, technical identifier, service label, payment detail, language code or canonical label, leave it UNMAPPED until translated or explicitly adjudicated.
+- Do not create composite locked terms by inference. Add an exact glossary entry only when the combined string is a real canonical lockup, repository identifier or programme label; otherwise translate the surrounding descriptive words.
+- A locked term is a valid terminology disposition, not a translated sentence. Neither LOCKED_TERM nor MAPPED_DRAFT constitutes editorial approval or route parity sign-off.
