@@ -74,3 +74,14 @@ A maintained English–Kiswahili translation foundation now exists:
 - `translations/README.md` and `translations/sw/README.md` define maintenance and publication rules.
 
 Candidate Kiswahili equivalents are not represented as approved translations. All 13 preview routes now have structured Kiswahili translation drafts, each pinned to its exact English source revision in the route register. Every route remains `DRAFT`, not approved. All drafts require fluent human editorial review; NAKEBUSEN and Visit additionally require careful owner review of customer, location, appointment and payment safeguards. The public preview remains English-only; no language toggle or `hreflang` is exposed until complete parity and editorial sign-off. The public preview remains English-only; no language toggle or `hreflang` is exposed prematurely.
+
+
+## Header and navigation refinement — 30 December 2026
+
+- Replaced the generic F3L0H header lockup with the approved three-zone identity: Grace · Grit · Glory / NAKEBUSEN — The Black Pearl; Call, English/Kiswahili review status and Powered by WARENA; F3L0H, @donfelohke and #HisGenjeness.
+- Added a direct NAKEBUSEN call action and a dedicated NAKEBUSEN route in the primary navigation.
+- Replaced the mobile hamburger with an always-visible, horizontally scrollable native navigation row. All primary destinations remain visible to keyboard and assistive-technology users without JavaScript.
+- The language indicator states EN active and SW in review. It is deliberately informational, not a language switch; the Kiswahili dictionaries remain drafts pending parity and human editorial sign-off.
+- Updated desktop/mobile browser tests and static contracts for the new header, navigation and language-review state.
+
+This is a reviewable design refinement only. Production root files and publishing configuration remain untouched.
