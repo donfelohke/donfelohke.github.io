@@ -66,6 +66,20 @@ class PublicPageContracts(unittest.TestCase):
                     if href.startswith("#"):
                         self.assertIn(href[1:], parser.ids, f"{route}: missing target {href}")
 
+    def test_nakebusen_public_service_and_location_truth(self):
+        home = (ROOT / "index.html").read_text(encoding="utf-8")
+        services = (ROOT / "nakebusen.html").read_text(encoding="utf-8")
+        visit = (ROOT / "visit.html").read_text(encoding="utf-8")
+        for route, source in (("index.html", home), ("nakebusen.html", services), ("visit.html", visit)):
+            with self.subTest(route=route):
+                self.assertNotIn("F743+R35", source, "Keep technical plus codes out of visible page copy.")
+                self.assertNotIn("Beside King's Square", source, "Do not describe an orientation landmark as the entrance.")
+        self.assertIn("Braiding is not offered.", home)
+        self.assertIn("NAKEBUSEN does not offer braiding.", services)
+        self.assertNotIn("Braiding is available on demand", home + services)
+        self.assertIn("Malel · Eldoret–Kapsabet / Kisumu Road (C39)", home)
+        self.assertIn("Destination: Malel · Eldoret–Kapsabet / Kisumu Road (C39)", services)
+        self.assertIn("Destination: Malel · Eldoret–Kapsabet / Kisumu Road (C39)", visit)
     def test_internal_page_links_resolve(self):
         for route in sorted(ROUTES):
             source = (ROOT / route).read_text(encoding="utf-8")

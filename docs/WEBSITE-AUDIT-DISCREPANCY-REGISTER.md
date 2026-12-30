@@ -103,3 +103,28 @@ A source commit, successful static checks or a successful Pages workflow is not 
 | Founder identity and account discovery | `donfelohke` | Secondary discovery surface; links to the public site and specialist work |
 
 This map is an integration contract, not proof that every link, workflow or document has already been reconciled. The eight-repository file-level evidence matrix remains tracked in [Black-Afrika issue #229](https://github.com/donfelohke/Black-Afrika/issues/229).
+
+
+## 7. 30 December 2026 — competitive audit and live-source corrections
+
+The current-source competitive audit is recorded in [FELOH Website Competitive Audit & Reconciliation](FELOH-WEBSITE-COMPETITIVE-AUDIT-AND-RECONCILIATION-2026-12-30.md).
+
+### Confirmed source corrections on main before this branch
+- `index.html` and `nakebusen.html` still stated that braiding was available on demand, contradicting the controlling NAKEBUSEN service catalogue.
+- `index.html`, `nakebusen.html` and `visit.html` described the destination as “Beside King's Square”. The controlling catalogue identifies Malel as the public destination description, with the owner-supplied map pin behind the directions link and treats King's Square only as an orientation name, not a verified entrance.
+- The homepage's three approved service prices already matched the canonical service catalogue; no price changes were required.
+
+### Changes proposed in the competitive-audit branch
+- Removed the unsupported braiding offer from `index.html` and `nakebusen.html`; aligned the homepage Kiswahili string and regression assertions.
+- Replaced the King's Square destination claim on `index.html`, `nakebusen.html` and `visit.html` with Malel · Eldoret–Kapsabet / Kisumu Road (C39), using the owner-supplied map link as the destination anchor, with human-readable Kiswahili homepage copy.
+- Kept the exact entrance and opening hours explicitly unverified; nearby landmarks are orientation references only.
+- Added the competitive audit to this documentation index.
+
+### Pull-request reconciliation
+- PR #412 (sole header + floating dock navigation) and PR #420 (Research Atlas knowledge-freedom entry) are merged and form part of current main.
+- PR #418 remains open and requires rebase/update against current main plus full diff review; do not merge based solely on its earlier CI evidence.
+- PR #419 remains open as a learning-pathway specification; specialist learning materials must precede public implementation claims.
+- PR #414 remains a draft stacked on the now-merged navigation work and requires retargeting/revalidation.
+- PR #413 is explicitly superseded by #414; PR #404 is explicitly superseded by #412. Preserve both as historical review records.
+
+**Validation update:** site checks, static site validation and the GitHub Pages PR build/artifact upload passed on PR #421 head `b0ed333bad6922e621b136ef370d8032176dc720`. The Pages deploy job was skipped for the pull-request event. Rendered browser acceptance and production deployment remain outstanding. This does not establish accessibility conformance, exact shop entrance, customer outcomes or measured conversion gains.

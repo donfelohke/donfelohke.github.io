@@ -54,7 +54,7 @@ class SiteTests(unittest.TestCase):
                        "Explore selected work", "Support independent work",
                        "An enquiry does not confirm an appointment.",
                        "Your appointment is confirmed directly by NAKEBUSEN.",
-                       "proceed only with your approval"):
+                       "Any work outside a listed scope must be discussed and approved before proceeding."):
             self.assertIn(phrase, HTML)
         visit = (ROOT / "visit.html").read_text(encoding="utf-8")
         self.assertIn("Start with a conversation.", visit)
@@ -70,13 +70,16 @@ class SiteTests(unittest.TestCase):
         self.assertTrue(any(h.startswith("https://wa.me/254719635415") for h in self.page.hrefs))
         self.assertIn("tel:+254719635415", self.page.hrefs)
         self.assertNotIn("F743+R35", HTML)
-        self.assertIn("Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu County, Kenya.", HTML)
+        self.assertIn("Malel · Eldoret–Kapsabet / Kisumu Road (C39)", HTML)
+        self.assertNotIn("Beside King's Square", HTML)
         self.assertIn("Get directions", HTML)
         self.assertIn("https://maps.app.goo.gl/iPBc4XQnNwXvuC2w8?g_st=ac", HTML)
         self.assertIn("home visit", HTML.lower())
         self.assertIn("materials included", HTML)
-        self.assertIn("Braiding is available on demand; ask us to confirm availability and scope.", HTML)
-        self.assertIn("Huduma ya kusuka nywele hupatikana kwa maombi; tuwasiliane ili kuthibitisha upatikanaji na wigo.", HTML)
+        self.assertIn("Braiding is not offered.", HTML)
+        self.assertNotIn("Braiding is available on demand", HTML)
+        self.assertIn("Huduma ya kusuka haipatikani.", HTML)
+        self.assertNotIn("Huduma ya kusuka nywele hupatikana kwa maombi", HTML)
         self.assertNotIn("NAKEBUSEN does not offer braiding", HTML)
 
     def test_navigation_and_portfolio(self):
@@ -95,7 +98,7 @@ class SiteTests(unittest.TestCase):
         self.assertIn("3511456", HTML)
         self.assertNotIn("Buy Goods", HTML)
         self.assertIn("https://maps.app.goo.gl/iPBc4XQnNwXvuC2w8?g_st=ac", HTML)
-        self.assertNotIn("F743+R35", HTML)
+        self.assertIn("Malel · Eldoret–Kapsabet / Kisumu Road (C39)", HTML)
         self.assertIn("Explore selected work", HTML)
         self.assertIn('id="feloh-orientation"', HTML)
         self.assertGreater(HTML.index('id="feloh-orientation"'), HTML.index('id="nakebusen"'))
