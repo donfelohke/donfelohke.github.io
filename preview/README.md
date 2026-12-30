@@ -107,3 +107,21 @@ The new translation regression contract verifies that all 13 Kiswahili JSON draf
 - The full 13-route editorial and conversion review is recorded in `../docs/FLAGSHIP-EDITORIAL-AND-CONVERSION-AUDIT-2026-12-30.md`.
 - Manual TalkBack, NVDA and real-device procedures are recorded in `../docs/MANUAL-ACCESSIBILITY-AND-DEVICE-TEST-PLAN.md`. Manual execution is not yet evidenced.
 - The Kiswahili reviewer brief and per-route sign-off matrix are in `../translations/KISWAHILI-HUMAN-REVIEW-PACK.md`. No human editor sign-off has been recorded.
+
+
+## Benchmark-led design pass — 30 December 2026
+
+The design is informed by three different reference classes rather than copied from one brand:
+
+- **Global beauty groups (L’Oréal):** borrow disciplined brand architecture, clear division-level navigation and consistent presentation. Do not imitate campaign-heavy imagery or enterprise scale.
+- **Specialist service businesses:** make service scope, published prices, location, enquiry and appointment confirmation easy to understand before contact.
+- **Independent professional portfolios:** make selected work inspectable through source records, contribution, status, limitations and outcomes. Do not substitute repository links or ambition statements for case studies.
+
+The second visual pass strengthens the editorial reading hierarchy on the existing routes:
+- Work records now have a clearer evidence/status treatment and a restrained left-edge editorial marker.
+- Institutional rows use a stronger typographic hierarchy between institution name, mandate and repository path.
+- NAKEBUSEN service prices and appointment steps receive clearer visual separation without introducing invented claims or extra transaction paths.
+- Long-form page headings, paragraphs and callouts receive consistent measure and reading rhythm.
+- Responsive layouts, the no-image/no-remote-asset policy and the existing bilingual draft warning are retained.
+
+This is a presentation refinement, not a claim that the remaining portfolio evidence, translation review or manual acceptance gates are complete.
