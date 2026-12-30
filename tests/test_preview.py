@@ -384,7 +384,7 @@ class FlagshipPreviewContracts(unittest.TestCase):
                 description = re.search(r'<meta name="description" content="([^"]*)"', source).group(1)
                 self.assertLessEqual(len(title), 60)
                 self.assertLessEqual(len(description), 155)
-                self.assertEqual(len(re.findall(r"<h1\\b", source)), 1)
+                self.assertEqual(len(re.findall(r"<h1\b", source)), 1)
                 nav = re.search(r'<nav class="nav"[^>]*>(.*?)</nav>', source, re.S).group(1)
                 self.assertEqual(nav.count('aria-current="page"'), 1)
 
