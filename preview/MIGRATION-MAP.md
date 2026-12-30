@@ -41,7 +41,7 @@ This is a migration candidate only. The root website and the active Pages publis
 - Do not place commercial LocalBusiness schema on Black-Afrika, WARENA, GENJE, IKAI or the general FELOH pages.
 - When root migration is approved, update structured-data URLs in the same commit as canonical metadata.
 
-## Owner-verified source of truth used for this preview
+## Existing root-site source of truth used for this preview
 
 The current root website records:
 - Phone / WhatsApp: +254 719 635 415.
