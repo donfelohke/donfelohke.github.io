@@ -52,21 +52,27 @@
     status.setAttribute("aria-label", isSwahili
       ? "Kiswahili draft preview active; editorial approval pending."
       : "English active. Kiswahili draft preview available.");
-    if (status.querySelector(".language-toggle")) return;
-    const button = document.createElement("button");
-    button.type = "button";
-    button.className = "language-toggle";
+    let button = status.querySelector(".language-toggle");
+    if (!button) {
+      button = document.createElement("button");
+      button.type = "button";
+      button.className = "language-toggle";
+      status.appendChild(button);
+    }
     button.textContent = isSwahili ? "English" : "Kiswahili";
     button.setAttribute("aria-label", isSwahili
       ? "Switch to English"
       : "Switch to Kiswahili (draft preview)");
     button.setAttribute("aria-pressed", String(isSwahili));
-    button.addEventListener("click", () => {
-      try { localStorage.setItem(LANGUAGE_KEY, isSwahili ? "en" : "sw"); }
-      catch (_) { /* The preview still works for this page when storage is unavailable. */ }
-      location.reload();
-    });
-    status.appendChild(button);
+    if (button.dataset.bound !== "true") {
+      button.addEventListener("click", () => {
+        const active = document.documentElement.lang === "sw-KE";
+        try { localStorage.setItem(LANGUAGE_KEY, active ? "en" : "sw"); }
+        catch (_) { /* Storage may be unavailable in private browsing. */ }
+        location.reload();
+      });
+      button.dataset.bound = "true";
+    }
   }
 
   function showDraftNotice() {
@@ -144,16 +150,14 @@
     let isSwahili = false;
     try { isSwahili = localStorage.getItem(LANGUAGE_KEY) === "sw"; }
     catch (_) { /* Default safely to English. */ }
-    if (!isSwahili) {
-      addLanguageControl(false);
-      return;
-    }
+    addLanguageControl(false);
+    if (!isSwahili) return;
 
     let isSwahiliApplied = false;
     try {
       const [inventoryResponse, dictionaryResponse] = await Promise.all([
         fetch("../translations/source-inventory.csv", { cache: "no-cache" }),
-        fetch(`../translations/sw/${route}.json`, { cache: "no-cache" })
+        fetch(`../translations/sw/${file === "index.html" ? "index" : route}.json`, { cache: "no-cache" })
       ]);
       if (!inventoryResponse.ok || !dictionaryResponse.ok) {
         throw new Error("The draft translation resources could not be loaded.");
@@ -173,6 +177,7 @@
       const status = document.querySelector(".language-status");
       if (status) status.setAttribute("aria-label", "Kiswahili draft preview is active; editorial approval is pending.");
     } catch (error) {
+      document.documentElement.lang = "en-KE";
       const status = document.querySelector(".language-status");
       if (status) {
         const warning = document.createElement("span");
