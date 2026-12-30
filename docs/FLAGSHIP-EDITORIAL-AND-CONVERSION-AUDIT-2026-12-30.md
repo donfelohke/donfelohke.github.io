@@ -1,0 +1,99 @@
+# FELOH Flagship — Editorial, Conversion & Route Audit
+
+**Review date:** 30 December 2026  
+**Scope:** 13 HTML preview routes, shared header/navigation, conversion path, commercial journey, metadata and translation hand-off.  
+**Review type:** Source and implementation review. Browser acceptance is automated; this is not a substitute for manual user testing.
+
+## Executive assessment
+
+The flagship has a coherent editorial premise: one founder-authored public gateway, five institutions with distinct mandates, evidence-led work records and one commercial operator. The site should not become a salon landing page with an institutional portfolio bolted on, nor a portfolio that hides the customer path.
+
+The conversion model is therefore dual-path:
+- **FELOH portfolio:** selected work, research and institutional mandates remain visible and easy to explore.
+- **NAKEBUSEN customer path:** service and price discovery, direct enquiry, owner confirmation, then travel/payment only after scope is agreed.
+
+The homepage now gives both paths explicit entry points and places published NAKEBUSEN prices immediately after the hero. The institutional proof and five-institution architecture remain directly below that pathway.
+
+## Cross-route editorial rules
+
+1. Keep founder-authored narrative in first person: I preserve, I build, I research, I create, I operate.
+2. Describe the institutions in their own institutional voice; do not turn the founder's About page into a third-person biography.
+3. Keep the five canonical institutions distinct:
+   - Black-Afrika — Research & Knowledge Preservation.
+   - WARENA-Digital — Engineering & Technology.
+   - GENJE-Digital-Natives — Creative Expression.
+   - IKAI-Reflective-Computing — Research & Experimentation.
+   - NAKEBUSEN-The-Black-Pearl — Commercial & Cultural Expression.
+4. Gallery is a shared rights/provenance support layer, not a sixth institution.
+5. Grace = NAKEBUSEN; Grit = WARENA; Glory = GENJE/GENJEness. This expression triad does not replace the five institutional mandates.
+6. Only NAKEBUSEN transacts. No other institution is a payment destination.
+7. Preserve distinctions between research, proposal, programme architecture, implemented tool, prototype and live operation.
+8. Do not invent opening hours, entrance details, availability, guaranteed walk-ins or home visits.
+9. Keep English as the source language until Kiswahili route parity, human review and owner approval are complete.
+
+## Route-by-route review
+
+| Route | Primary job | Review finding and direction | Status |
+|---|---|---|---|
+| `index.html` | Public gateway and choice of pathway | Retain the proposition “I preserve what matters. I build what comes next.” Keep the FELOH work CTA and add a direct NAKEBUSEN services/prices path. The new price strip makes all three published prices visible without removing the proof cards or five-institution list. | Updated |
+| `ecosystem.html` | Explain institutional architecture | Five mandates and repository links are clear. Keep Gallery explicitly in a supporting role. Maintain the “only NAKEBUSEN transacts” boundary near the institutional list. | Editorially sound |
+| `practices.html` | Preserve legacy URL continuity | Keep this as a concise compatibility page that points visitors to the canonical Ecosystem page. Do not duplicate the full institution descriptions or create a competing taxonomy. | Editorially sound |
+| `about.html` | Founder orientation and principles | First-person voice, ROOTED · SOVEREIGN · OPEN, and Grace/Grit/Glory are distinct. Keep the first-person narrative; avoid repeating the same institutional explanations already given on Ecosystem. | Editorially sound |
+| `work.html` | Demonstrate work with evidence | The page is deliberately status-rich. Preserve limitations beside claims, and keep programme architecture separate from implemented tools and deployed capabilities. Search description shortened to within the 155-character target. | Updated |
+| `research.html` | Explain research questions, methods and standards | Strong programme hierarchy and uncertainty discipline. Maintain the four research domains and evidence rules; use subheads and short paragraphs rather than compressing the research into marketing claims. | Editorially sound |
+| `contact.html` | Route professional and commercial enquiries | Preserve separate F3L0H institutional/professional and NAKEBUSEN commercial paths. Keep enquiry/appointment/payment safeguards close to the NAKEBUSEN actions. | Editorially sound |
+| `black-afrika.html` | Research and knowledge-preservation mandate | Preserve Before Africa · Africa Today · Becoming Africa, evidence standards and the distinction between governance proposals and ratified legal institutions. | Editorially sound |
+| `warena.html` | Engineering and technology mandate | Preserve local-first, reproducible, repairable and libre-first principles. Keep implementation evidence and explicit limits visible; do not imply an operating service or hardware deployment. | Editorially sound |
+| `genje.html` | Creative-expression mandate | Preserve GENJE ZA WARENA and distinguish creative authorship from technical responsibility. Rights, consent, provenance and publication approval remain explicit. | Editorially sound |
+| `ikai.html` | Research and experimentation mandate | Preserve human agency, privacy, data minimisation and experiment-specific evidence. Keep the Akai/Ikai/Ekai founder-provided linguistic note explicitly unverified. | Editorially sound |
+| `nakebusen.html` | Service selection, pricing and enquiry | All three service names and published prices remain visible. The page now explains the three-step enquiry/confirmation journey, preferred timing prompt, extra-work approval and the distinction between payment and booking. Payment safeguards remain intact. | Updated |
+| `visit.html` | Help a customer plan arrival and confirm a visit | Keep Eldoret location caveats, owner-supplied map pin and no-invented-hours policy. The page now links back to services/prices and marks NAKEBUSEN as the active parent navigation item. | Updated |
+
+## Homepage conversion hierarchy
+
+1. **Hero:** preserve the institutional proposition and a concise description of the work.
+2. **Two clear routes:** “Explore FELOH work” and “NAKEBUSEN · Services & prices”.
+3. **Commercial quick path:** three published prices, Eldoret context, enquiry and confirmation language.
+4. **Proof:** four selected work records with explicit project status and source links.
+5. **Institutional architecture:** all five institutions, each with its own mandate.
+6. **Orientation and expression triad:** keep the founder's principles and Grace/Grit/Glory distinction.
+7. **Commercial detail and engagement:** full NAKEBUSEN details and professional collaboration routes remain available.
+
+The commercial quick path must not displace the four proof records or the five-institution architecture. It is an additional route, not a replacement for the portfolio.
+
+## NAKEBUSEN conversion and appointment sequence
+
+1. Visitor sees the service names and KES prices before contacting the business.
+2. Visitor selects the relevant service and uses the prefilled WhatsApp enquiry or calls.
+3. Visitor provides a preferred day/time; suitability, scope, timing and total are agreed directly.
+4. Any extra work requires prior approval.
+5. NAKEBUSEN directly confirms the appointment. An enquiry is not an appointment.
+6. Payment is handled only after scope and total are agreed. Verify Buy Goods merchant FELIX LWOVA and Till 3511456 before authorising. Payment does not confirm the appointment.
+7. Visitor uses the owner-supplied map pin and confirms the final arrival cue before travelling.
+
+Published prices remain:
+- Retouch & Styling — KES 700.
+- Sisterlocs Retie — KES 1,500.
+- Artificial Locs Installation — KES 3,500; mid-back length, required materials included.
+
+## Automated editorial and structure checks
+
+- Exactly one H1 on each of the 13 routes.
+- One active primary-navigation item per route.
+- Title tags at or below 60 characters.
+- Meta descriptions at or below 155 characters.
+- All 13 route dictionaries are tracked against the exact English source blob revision.
+- Five institutional names, Gallery's support-layer role and the commercial boundary are protected by glossary regression tests.
+- The route register retains all 13 routes and their editor/owner approval state.
+
+## Remaining human review
+
+The source review does not certify natural Kiswahili, customer comprehension, screen-reader usability or physical-device behaviour. These remain explicit release gates:
+- Fluent Kenyan Kiswahili editor: review every visible string, metadata field, accessible name, service/payment instruction and glossary term.
+- Owner: approve brand terminology, service scope, location wording, prices, merchant/Till and appointment safeguards.
+- Manual TalkBack test on a real Android device.
+- Manual NVDA test on Windows with Firefox and Chromium-based browser.
+- Real-device layout, touch, zoom, orientation and safe-area checks.
+- Record device/browser/AT versions, date, tester, result and defects before marking a gate passed.
+
+**Release rule:** No language toggle, Kiswahili publication, PR merge or production deployment is implied by this audit. The preview remains isolated until all required gates are evidenced.
