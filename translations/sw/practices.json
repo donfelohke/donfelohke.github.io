@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "route": "practices-legacy",
+    "language": "sw-KE",
+    "status": "DRAFT",
+    "source": "preview/practices.html",
+    "review_required": true
+  },
+  "skip": "Ruka hadi kwenye maudhui",
+  "nav.home": "Mwanzo",
+  "nav.ecosystem": "Mfumo wa taasisi",
+  "nav.work": "Kazi",
+  "nav.research": "Utafiti",
+  "nav.about": "Kuhusu",
+  "nav.contact": "Mawasiliano",
+  "nav.menu": "Menyu",
+  "nav.primary": "Urambazaji mkuu",
+  "nav.quick": "Urambazaji wa haraka",
+  "nav.services": "Huduma",
+  "nav.visit": "Mahali",
+  "eyebrow": "TAASISI / MAJUKUMU RASMI",
+  "title": "Taasisi tano.<br><em>Mipaka iliyo wazi.</em>",
+  "lead": "Anwani hii ya zamani imehifadhiwa kwa mwendelezo; sasa inaonyesha taasisi tano. Muhtasari wa kina unapatikana kwenye ukurasa wa Mfumo wa FELOH.",
+  "cta": "Chunguza Mfumo wa FELOH",
+  "black": "Utafiti na Uhifadhi wa Maarifa",
+  "warena": "Uhandisi na Teknolojia",
+  "genje": "Ubunifu wa Kujieleza",
+  "ikai": "Utafiti na Majaribio",
+  "nakebusen": "Biashara na Ujielezaji wa Kitamaduni",
+  "boundary": "NAKEBUSEN pekee ndiyo hufanya miamala ya kibiashara. Gallery huunga mkono haki na asili ya mali za ubunifu; ni safu ya pamoja ya usaidizi, si taasisi ya sita.",
+  "footer": "Ninafanya kazi katika maarifa, teknolojia, utafiti na ujielezaji. Taasisi tofauti; majukumu yaliyo wazi. NAKEBUSEN pekee ndiyo hufanya miamala."
+}
