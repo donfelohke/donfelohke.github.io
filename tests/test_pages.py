@@ -204,5 +204,15 @@ class PublicPageContracts(unittest.TestCase):
             if path:
                 self.assertTrue((ROOT / path).exists(), f"Broken 404 link: {href}")
 
+    def test_kenya_africa_world_programme_is_source_linked(self):
+        research = (ROOT / "research.html").read_text(encoding="utf-8")
+        self.assertIn('id="kenya-africa-world"', research)
+        self.assertIn("CoK 2010 Verbatim", research)
+        self.assertIn("Bilateral and G2G Relations", research)
+        self.assertIn("Africa with Itself", research)
+        self.assertIn("KENYA-AFRICA-WORLD-RESEARCH-PROGRAMME-2026-12-30.md", research)
+        self.assertIn("KENYA-AFRICA-WORLD-IMPLEMENTATION-ROADMAP-2026-12-30.md", research)
+
+
 if __name__ == "__main__":
     unittest.main()
