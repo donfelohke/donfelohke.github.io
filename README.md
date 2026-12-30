@@ -217,3 +217,7 @@ This identity block is the current public-facing description for this repository
 ## Founder identity
 
 The single public founder identity is **F3L0H** · [@donfelohke](https://github.com/donfelohke) · **#HisGenjeness**. Retired aliases are not current brands or project identities. Follow the [FELOH Identity Consolidation standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-IDENTITY-CONSOLIDATION-2026-12-29.md); preserve dated historical records and legal/payment names only where required.
+
+## Subject design and knowledge progression
+
+The public platform routes learners to maintained specialist materials and does not claim to be an LMS or source of specialist truth. See [local applicability pointer](docs/SUBJECT-DESIGN-POINTER-2026-12-30.md) and the [canonical FELOH standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SUBJECT-DESIGN-AND-KNOWLEDGE-PROGRESSION-STANDARD-2026-12-30.md).
