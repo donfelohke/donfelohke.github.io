@@ -8,6 +8,9 @@
 **Identity boundary:** The public presentation layer; specialist repositories remain authoritative for their own facts.
 <!-- End canonical repository identity -->
 
+**Shared subject-design standard:** [FELOH Subject Design & Knowledge Progression Standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SUBJECT-DESIGN-AND-KNOWLEDGE-PROGRESSION-STANDARD-2026-12-30.md) · [Portfolio application audit](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SUBJECT-DESIGN-PORTFOLIO-APPLICATION-AND-COMPLETENESS-AUDIT-2026-12-30.md). Specialist authority and applicability boundaries remain local.
+
+
 ## Canonical identity baseline · 29 December 2026
 
 FELOH is an independently authored, African-centred body of work connecting research, engineering, creative practice, reflective experimentation, cultural knowledge and productive enterprise. It is not reducible to a conventional software portfolio, startup, commercial company, research institute or unrelated collection of repositories.
