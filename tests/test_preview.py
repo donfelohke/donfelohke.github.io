@@ -281,7 +281,10 @@ class FlagshipPreviewContracts(unittest.TestCase):
             "header.language.pending", "header.language.accessible",
             "header.powered.label", "header.powered.name",
             "header.identity.name", "header.identity.handle",
-            "header.identity.tag",
+            "header.identity.tag", "header.call.accessible",
+            "accessibility.headerTools", "meta.title", "meta.description",
+            "meta.ogTitle", "meta.ogDescription", "meta.twitterTitle",
+            "meta.twitterDescription",
         }
         for route in routes:
             with self.subTest(route=route["route"]):
@@ -298,6 +301,9 @@ class FlagshipPreviewContracts(unittest.TestCase):
                 self.assertEqual(data["_meta"]["source_revision"], git_blob)
                 self.assertTrue(shared_keys.issubset(data.keys()))
                 self.assertNotIn("nav.menu", data)
+                self.assertEqual(data["_meta"]["parity_audit"], "IN_PROGRESS")
+                self.assertEqual(data["_meta"]["editor"], "PENDING_FLUENT_KISWAHILI_REVIEW")
+                self.assertEqual(data["_meta"]["owner_signoff"], "PENDING")
 
     def test_translation_glossary_preserves_locked_feloh_canon(self):
         glossary_path = ROOT / "translations" / "glossary.en-sw.csv"
@@ -334,6 +340,53 @@ class FlagshipPreviewContracts(unittest.TestCase):
         self.assertNotIn("Warna", names)
         self.assertEqual(by_name["Only NAKEBUSEN transacts"]["status"], "DRAFT_REVIEW_REQUIRED")
         self.assertIn("high-risk", by_name["Only NAKEBUSEN transacts"]["usage_rule"].lower())
+
+    def test_homepage_has_two_clear_conversion_paths_and_keeps_portfolio_visible(self):
+        home = self.sources["index.html"]
+        self.assertIn("I preserve what matters.", home)
+        self.assertIn("Explore FELOH work", home)
+        self.assertIn("NAKEBUSEN · Services &amp; prices", home)
+        self.assertIn('class="commercial-quickpath"', home)
+        self.assertIn("Retouch &amp; Styling", home)
+        self.assertIn("KES 700", home)
+        self.assertIn("Sisterlocs Retie", home)
+        self.assertIn("KES 1,500", home)
+        self.assertIn("Artificial Locs Installation", home)
+        self.assertIn("KES 3,500", home)
+        self.assertLess(home.index('class="commercial-quickpath"'), home.index('class="proof-section"'))
+        self.assertLess(home.index('class="proof-section"'), home.index('class="institution-list"'))
+        for institution in ("Black-Afrika", "WARENA-Digital", "GENJE-Digital-Natives",
+                            "IKAI-Reflective-Computing", "NAKEBUSEN"):
+            with self.subTest(institution=institution):
+                self.assertIn(institution, home)
+
+    def test_nakebusen_service_prices_and_booking_sequence_are_explicit(self):
+        page = self.sources["nakebusen.html"]
+        for detail in ("Retouch &amp; Styling", "KES 700", "Sisterlocs Retie",
+                       "KES 1,500", "Artificial Locs Installation", "KES 3,500",
+                       "Three steps. No assumed booking.", "preferred day or time",
+                       "An enquiry is not an appointment.", "Payment alone does not confirm a booking.",
+                       "3511456", "FELIX LWOVA", "Never share your PIN"):
+            with self.subTest(detail=detail):
+                self.assertIn(detail, page)
+        self.assertEqual(page.count("wa.me/254719635415?text="), 5)
+
+    def test_visit_page_routes_to_services_and_marks_parent_navigation_active(self):
+        page = self.sources["visit.html"]
+        self.assertIn('href="nakebusen.html">Services &amp; prices', page)
+        self.assertIn('<a href="nakebusen.html" aria-current="page">NAKEBUSEN</a>', page)
+        self.assertIn("An enquiry is not a booking.", page)
+
+    def test_all_routes_keep_metadata_and_single_primary_heading_with_valid_lengths(self):
+        for page, source in self.sources.items():
+            with self.subTest(page=page):
+                title = re.search(r"<title>(.*?)</title>", source, re.S).group(1)
+                description = re.search(r'<meta name="description" content="([^"]*)"', source).group(1)
+                self.assertLessEqual(len(title), 60)
+                self.assertLessEqual(len(description), 155)
+                self.assertEqual(len(re.findall(r"<h1\\b", source)), 1)
+                nav = re.search(r'<nav class="nav"[^>]*>(.*?)</nav>', source, re.S).group(1)
+                self.assertEqual(nav.count('aria-current="page"'), 1)
 
     def test_preview_does_not_claim_a_translation_control_it_does_not_have(self):
         for page, source in self.sources.items():
