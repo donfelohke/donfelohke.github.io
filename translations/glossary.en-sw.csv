@@ -10,7 +10,7 @@ The Black Pearl,Lulu Nyeusi,"NAKEBUSEN brand epithet","Candidate literal renderi
 WARENA,WARENA,"Engineering and technology institution; acronym system name","Always uppercase when referring to the system; never write Warna","LOCKED_PROPER_NAME",""
 Warena Advanced Reproducible Extensible Networked Artefact/s,Warena Advanced Reproducible Extensible Networked Artefact/s,"Recursive acronym expansion","Preserve exact English expansion; explain in Kiswahili when needed, do not invent an acronym expansion","LOCKED_TECHNICAL_TERM",""
 GENJE,GENJE,"Creative expression institution and concept","Preserve spelling and uppercase institutional form","LOCKED_PROPER_NAME",""
-GENJEness,GENJEness,"Greatness / creative expression concept","Preserve exact coined form; explain meaning in context","LOCKED_COined_TERM",""
+GENJEness,GENJEness,"Greatness / creative expression concept","Preserve exact coined form; explain meaning in context","LOCKED_COINED_TERM",""
 IKAI,IKAI,"Research and experimentation institution","Preserve spelling and uppercase form","LOCKED_PROPER_NAME",""
 Black-Afrika,Black-Afrika,"Research and knowledge preservation institution","Preserve exact institutional name","LOCKED_PROPER_NAME",""
 Gallery,Gallery,"Shared creative-rights and provenance support layer","Preserve as proper institutional layer name; explain function in Kiswahili","LOCKED_PROPER_NAME","Not a sixth institution"
