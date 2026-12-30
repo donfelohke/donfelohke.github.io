@@ -1,5 +1,12 @@
 # Documentation Index
 
+
+## Subject design and knowledge progression · 30 December 2026
+
+[Local subject-design applicability pointer](SUBJECT-DESIGN-POINTER-2026-12-30.md) · [Canonical FELOH standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SUBJECT-DESIGN-AND-KNOWLEDGE-PROGRESSION-STANDARD-2026-12-30.md) · [Portfolio application audit](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SUBJECT-DESIGN-PORTFOLIO-APPLICATION-AND-COMPLETENESS-AUDIT-2026-12-30.md)
+
+The shared standard applies to substantive subject programmes within this repository. This index preserves the local domain authority and applicability boundary; it does not certify every indexed document.
+
 ## Canonical identity baseline · 29 December 2026
 
 FELOH is an independently authored, African-centred body of work connecting research, engineering, creative practice, reflective experimentation, cultural knowledge and productive enterprise. It is not reducible to a conventional software portfolio, startup, commercial company, research institute or unrelated collection of repositories.
