@@ -176,7 +176,9 @@ class SiteTests(unittest.TestCase):
             self.assertIn('class="wa-mark" aria-hidden="true"', page)
         workflow = (ROOT / ".github" / "workflows" / "pages.yml").read_text(encoding="utf-8")
         self.assertIn("cp assets/css/top-dock-2026-12-29.css _site/assets/css/top-dock-2026-12-29.css", workflow)
-        self.assertIn("test -s _site/assets/css/top-dock-2026-12-29.css", workflow)
+        staged_check = workflow.split("for stylesheet in", 1)[1].split("done", 1)[0]
+        self.assertIn('test -s "_site/assets/css/$stylesheet"', workflow)
+        self.assertIn("top-dock-2026-12-29.css", staged_check)
 
     def test_pages_build(self):
         workflow = (ROOT / ".github" / "workflows" / "pages.yml").read_text(encoding="utf-8")
