@@ -11,7 +11,7 @@ PREVIEW = ROOT / "preview"
 PAGES = (
     "index.html", "ecosystem.html", "about.html", "work.html",
     "research.html", "contact.html", "black-afrika.html", "warena.html",
-    "genje.html", "ikai.html", "nakebusen.html",
+    "genje.html", "ikai.html", "nakebusen.html", "practices.html", "visit.html",
 )
 
 
@@ -193,6 +193,29 @@ class FlagshipPreviewContracts(unittest.TestCase):
         self.assertIn("Malel", nakebusen)
         self.assertIn("iPBc4XQnNwXvuC2w8", nakebusen)
         self.assertIn("not been independently verified", nakebusen)
+
+
+    def test_legacy_routes_and_candidate_root_sitemap_are_preserved(self):
+        migration = (PREVIEW / "MIGRATION-MAP.md").read_text(encoding="utf-8")
+        sitemap = (PREVIEW / "sitemap-root-migration.xml").read_text(encoding="utf-8")
+        for route in ("/", "/about.html", "/nakebusen.html", "/practices.html",
+                      "/work.html", "/research.html", "/visit.html"):
+            with self.subTest(route=route):
+                self.assertIn(route, migration)
+                self.assertIn(f"https://donfelohke.github.io{route}", sitemap)
+        self.assertIn("ecosystem.html", migration)
+        self.assertIn("Do not publish it while the preview is under", migration)
+        self.assertNotIn("/preview/", sitemap)
+        self.assertEqual(sitemap.count("<url>"), 13)
+
+    def test_legacy_compatibility_pages_have_real_content(self):
+        practices = self.sources["practices.html"]
+        visit = self.sources["visit.html"]
+        self.assertIn("Five practices.", practices)
+        self.assertIn("Only NAKEBUSEN transacts", practices)
+        self.assertIn("Malel", visit)
+        self.assertIn("iPBc4XQnNwXvuC2w8", visit)
+        self.assertIn("+254719635415", visit)
 
     def test_preview_does_not_claim_a_translation_control_it_does_not_have(self):
         for page, source in self.sources.items():
