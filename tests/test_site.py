@@ -75,9 +75,10 @@ class SiteTests(unittest.TestCase):
         self.assertIn("https://maps.app.goo.gl/iPBc4XQnNwXvuC2w8?g_st=ac", HTML)
         self.assertIn("home visit", HTML.lower())
         self.assertIn("materials included", HTML)
-        self.assertIn("Braiding is available on demand; ask us to confirm availability and scope.", HTML)
-        self.assertIn("Huduma ya kusuka nywele hupatikana kwa maombi; tuwasiliane ili kuthibitisha upatikanaji na wigo.", HTML)
-        self.assertNotIn("NAKEBUSEN does not offer braiding", HTML)
+        self.assertIn("NAKEBUSEN does not offer braiding.", HTML)
+        self.assertIn("Nail care is a private/on-demand enquiry, not a public headline offer or published price.", HTML)
+        self.assertNotIn("Braiding is available on demand", HTML)
+        self.assertNotIn("Huduma ya kusuka nywele hupatikana kwa maombi", HTML)
 
     def test_navigation_and_portfolio(self):
         for anchor in ("home", "nakebusen", "visit", "work"):
