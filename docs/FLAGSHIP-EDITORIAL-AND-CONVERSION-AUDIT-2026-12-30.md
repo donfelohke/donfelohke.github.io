@@ -97,3 +97,54 @@ The source review does not certify natural Kiswahili, customer comprehension, sc
 - Record device/browser/AT versions, date, tester, result and defects before marking a gate passed.
 
 **Release rule:** No language toggle, Kiswahili publication, PR merge or production deployment is implied by this audit. The preview remains isolated until all required gates are evidenced.
+
+
+## Benchmark-led second design and content pass — 30 December 2026
+
+### Comparative principles adopted
+
+| Reference class | Borrow | Do not copy |
+|---|---|---|
+| L’Oréal and global beauty groups | Brand architecture, coherent divisions, consistent brand navigation and clear commercial pathways | Enterprise-scale campaign imagery, corporate language or an implied scale the practice does not have |
+| Specialist loc-care and beauty services | Service clarity, price transparency, customer reassurance, direct enquiry and booking safeguards | Generic salon templates, unsupported claims, fabricated testimonials or stock imagery |
+| Independent engineering and creative portfolios | Curated work, case-study structure, source links, contribution, status, constraints and outcomes | Decorative project grids, unverified client logos, inflated capability claims or repository links presented as outcomes |
+
+### Route-level quality criteria
+
+| Route | Primary acceptance question |
+|---|---|
+| Home | Can a new visitor understand FELOH, choose the portfolio or NAKEBUSEN path, and see credible proof without scrolling through institutional detail first? |
+| Ecosystem | Can the visitor distinguish all five institutions, their mandates and the Gallery support layer without inventing a sixth institution? |
+| Practices | Does the legacy URL preserve continuity and direct visitors to the canonical ecosystem page without creating a competing taxonomy? |
+| About | Does the first-person account explain the founder's principles without repeating the full ecosystem page? |
+| Work | Does every selected record distinguish programme, research, implemented tool, prototype and live operation, with direct source evidence? |
+| Research | Are questions, methods, evidence standards, uncertainty and research status explicit? |
+| Contact | Are professional collaboration and NAKEBUSEN customer enquiries clearly separated? |
+| Black-Afrika | Are knowledge preservation, Before Africa · Africa Today · Becoming Africa, evidence and governance boundaries clear? |
+| WARENA | Are reproducibility, local control, libre software, implementation evidence and limits clear? |
+| GENJE | Are creative expression, GENJE ZA WARENA, rights, consent and publication status distinct from technical claims? |
+| IKAI | Are research questions, privacy, consent, data minimisation and experimental status explicit? |
+| NAKEBUSEN | Can a customer compare services and prices, understand scope, enquire, receive confirmation and verify payment safeguards? |
+| Visit | Can a customer plan arrival without being misled about the exact entrance, hours or availability? |
+
+### Changes made in this pass
+
+- Strengthened visual distinction between portfolio records and surrounding explanatory copy.
+- Made project status paragraphs more scannable without converting the page into a generic card grid.
+- Increased the typographic distinction between institutional names, mandate labels and repository links.
+- Clarified service-price presentation and the appointment sequence through spacing, hierarchy and restrained surfaces.
+- Standardised long-form reading measure, heading balance and callout rhythm.
+- Kept the no-image, no-framework, no-remote-font and no-tracking constraints intact.
+- No English source strings or route markup were changed in this styling-only tranche; translation source revisions and inventory selectors therefore remain unchanged.
+
+### Devil's-advocate findings still open
+
+1. The homepage proposition is memorable but abstract. Test it with first-time visitors; do not replace it with a generic corporate slogan without evidence.
+2. The selected work page is an evidence register, not yet a complete outcome-led portfolio. Add a fuller case study only when contribution, source, status and outcome can be substantiated.
+3. The five-institution system is differentiated but cognitively demanding. Keep the homepage overview concise and route deeper explanation to the ecosystem page.
+4. NAKEBUSEN is deliberately text-first. The absence of imagery must be compensated by precise service scope, clear process and authentic evidence; never fabricate customer results.
+5. A visually active EN/Kiswahili draft control does not satisfy bilingual release. All source units, semantic equivalence, metadata, accessible names, route dictionaries and human review remain required.
+
+### Acceptance boundary
+
+This pass is a design/content refinement on the isolated preview branch. It does not authorise merge, root-site replacement, production sitemap publication or deployment. Browser, accessibility, bilingual, business-owner and migration gates remain independent.
