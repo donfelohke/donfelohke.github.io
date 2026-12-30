@@ -236,9 +236,12 @@ class SiteTests(unittest.TestCase):
         workflow = (ROOT / ".github" / "workflows" / "pages.yml").read_text(encoding="utf-8")
         self.assertIn("cp *.html _site/", workflow)
         self.assertIn("cp assets/css/multipage-2026-12-29.css", workflow)
-        for page in ("about.html", "nakebusen.html", "practices.html", "work.html", "visit.html"):
+        for page in ("nakebusen.html", "work.html", "visit.html"):
             content = (ROOT / page).read_text(encoding="utf-8")
             self.assertIn('aria-current="page"', content, page)
+        for page in ("about.html", "practices.html", "research.html"):
+            content = (ROOT / page).read_text(encoding="utf-8")
+            self.assertNotIn('aria-current="page"', content, page)
 
 
     def test_social_metadata_for_all_routes(self):
