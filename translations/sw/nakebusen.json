@@ -6,7 +6,7 @@
     "source": "preview/nakebusen.html",
     "review_required": true,
     "high_risk_review": "Required for service scope, location, appointment and payment instructions",
-    "source_revision": "61c71383098197e0fb4142de6c8b522b1d071b1c",
+    "source_revision": "e73c5f4cdd59b132cdafdf275055145930e5f0a6",
     "parity_audit": "IN_PROGRESS",
     "editor": "PENDING_FLUENT_KISWAHILI_REVIEW",
     "owner_signoff": "PENDING"
