@@ -8,6 +8,8 @@ on:
     paths:
       - index.html
       - assets/css/**
+      - preview/**
+      - translations/**
       - tests/**
       - docs/**
       - .github/workflows/site-checks.yml
