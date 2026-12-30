@@ -3,7 +3,7 @@
 **Date:** 30 December 2026  
 **Base:** `main` at `0ff66c3b7a117a9ac99bb59e7552769990a54c18`  
 **Branch:** `audit/competitive-website-reconciliation-2026-12-30`  
-**Status:** Source corrections and controlling audit proposal; review and CI required. No merge or deployment is claimed.
+**Status:** Source corrections and controlling audit proposal; CI passed on PR head `b0ed333bad6922e621b136ef370d8032176dc720`. Human review, rendered browser acceptance and production deployment remain outstanding.
 
 ## 1. Purpose and decision
 
@@ -169,5 +169,7 @@ A release is acceptable only when all applicable checks are evidenced:
 - [Google Core Web Vitals](https://web.dev/articles/vitals).
 - [MDN Web Docs](https://developer.mozilla.org/).
 - [Nielsen Norman Group](https://www.nngroup.com/).
+
+**Validation update · 30 December 2026:** Site checks, static site validation and the GitHub Pages PR build/artifact upload passed on PR #421 head `b0ed333bad6922e621b136ef370d8032176dc720`. The Pages deployment job was skipped as expected for this pull-request event. No production deployment is claimed.
 
 **Evidence boundary:** This document records a source audit and implementation decisions. It does not certify accessibility, live deployment, local entrance, competitor credentials, customer outcomes or measured conversion performance.
