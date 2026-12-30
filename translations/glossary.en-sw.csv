@@ -62,3 +62,4 @@
 "Becoming Africa","Becoming Africa","Canonical third temporal programme title.","Preserve exact programme title.","LOCKED_CANONICAL_LABEL","Translate explanatory text around the programme title."
 "GENJE ZA WARENA","GENJE ZA WARENA","Canonical expression connecting GENJE creative practice with WARENA technical practice.","Preserve exact phrase and spelling.","LOCKED_CANONICAL_LABEL","Do not replace with GENJE WORKS or translate the canonical expression."
 "NAKEBUSEN — The Black Pearl","NAKEBUSEN — The Black Pearl","Canonical public-facing NAKEBUSEN brand lockup.","Preserve exact brand lockup and punctuation.","LOCKED_BRAND_SIGNATURE","Public identity; translate surrounding service information, not the lockup."
+"WhatsApp","WhatsApp","Name of the messaging platform used for customer enquiries.","Preserve the official platform name exactly; translate the surrounding action or instruction.","LOCKED_PROPER_NAME","Brand/platform identifier, not a Kiswahili translation."
