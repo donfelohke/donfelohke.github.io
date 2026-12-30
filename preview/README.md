@@ -47,7 +47,7 @@ This directory contains a standalone redesign proposal. It is intentionally isol
 - Added homepage social metadata and a canonical preview URL.
 - Preserved explicit project-status caveats rather than implying prototypes or deployments exist.
 - Expanded NAKEBUSEN payment guidance with the Till and merchant verification safeguards already published on the current live site.
-- Improved mobile navigation close behaviour and Escape-key handling.
+- Replaced the mobile hamburger with an always-visible, horizontally scrollable native navigation row; primary routes remain keyboard reachable without JavaScript.
 - Removed the non-functional language switch pending complete EN/SW parity.
 
 These changes improve structure and content, but do not close browser, accessibility, bilingual, external-link, sitemap or owner-verification release gates. The preview canonical URLs intentionally point to the isolated `/preview/` path; they must be revised during any approved root-site migration.
