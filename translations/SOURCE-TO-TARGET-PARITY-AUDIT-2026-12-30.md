@@ -70,21 +70,21 @@ A corrected classification now links **662 / 988 source units** to existing dict
 These are **structural draft mappings, not translation approvals**. They do not prove that the Kiswahili value accurately translates the full English source string. A repeated source fragment can appear in more than one context, and some brand/accessible names have no corresponding key. The candidate text remains unreviewed. `UNMAPPED` means no explicit source-unit-to-key link has yet been recorded; it does not mean the dictionary has no possible translation.
 
 | Route | Mapped draft | Locked terms | Unmapped |
-|---|---:|---:|
-| Home | 112 | 25 | 0 |
-| Ecosystem | 53 | 16 | 3 |
-| Practices (legacy) | 40 | 17 | 2 |
-| About | 41 | 5 | 11 |
-| Work | 66 | 5 | 29 |
-| Research | 57 | 6 | 40 |
-| Contact | 44 | 9 | 8 |
-| Black-Afrika | 49 | 9 | 6 |
-| WARENA | 45 | 8 | 17 |
-| GENJE | 50 | 8 | 1 |
-| IKAI | 45 | 8 | 11 |
-| NAKEBUSEN | 61 | 16 | 5 |
-| Visit | 46 | 8 | 6 |
-| **Total** | **709 mapped** | **140 locked** | **139 unmapped** |
+|---|---:|---:|---:|
+| Home | 100 | 37 | 0 |
+| Ecosystem | 43 | 29 | 0 |
+| Practices (legacy) | 37 | 22 | 0 |
+| About | 41 | 16 | 0 |
+| Work | 75 | 13 | 12 |
+| Research | 54 | 17 | 32 |
+| Contact | 45 | 16 | 0 |
+| Black-Afrika | 45 | 19 | 0 |
+| WARENA | 40 | 13 | 17 |
+| GENJE | 45 | 14 | 0 |
+| IKAI | 40 | 13 | 11 |
+| NAKEBUSEN | 53 | 24 | 5 |
+| Visit | 44 | 16 | 0 |
+| **Total** | **662 mapped drafts** | **249 locked terms** | **77 unmapped** |
 
 A new regression test checks that every `MAPPED_DRAFT` row points to an existing key and exactly matches that dictionary value; every `LOCKED_TERM` row has no target key/candidate and includes a disposition note; every unmapped row has no target key or candidate; and all dictionaries remain `DRAFT`. This guards data integrity; it does not validate translation meaning or linguistic quality.
 
@@ -110,7 +110,7 @@ These are revision and structure controls. They do not compare each source text 
 
 ## 5. Confirmed parity gaps
 
-1. **Partial source-to-key mapping only:** 709 rows have structural draft links, 140 are explicitly classified as locked terms and 139 remain unmapped. The mapped rows are not yet a complete, source-element-level rendering specification, and the Kiswahili has not been editor-verified.
+1. **Partial source-to-key mapping only:** 662 rows have structural draft links, 249 are explicitly classified as locked terms and 77 remain unmapped. The mapped rows are not yet a complete, source-element-level rendering specification, and the Kiswahili has not been editor-verified.
 2. **First-pass extraction limits:** the inventory records visible text fragments, document title, selected metadata and explicit ARIA labels. It does not yet comprehensively inventory every link name, form/control name, image alternative, dynamically computed accessible name or other translatable attribute.
 3. **Partial runtime draft consumer:** `preview/assets/site.js` implements a preview-only EN/SW switch on all 13 routes. It loads the route dictionary and source inventory, applies mapped draft text/metadata/accessible-name entries, persists the selected preview language in local storage and displays an unapproved-draft notice. It deliberately does not claim full translation: unmapped units remain English, and the source-order selector hints are not stable DOM identifiers. The switch is a review aid, not production language parity.
 4. **Route-level keys are not proof of element coverage:** key counts and text-node counts are not directly comparable. They must not be presented as a completion percentage.
