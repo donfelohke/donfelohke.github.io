@@ -47,14 +47,7 @@ jobs:
           cp assets/css/page-refinement-2026-12-29.css _site/assets/css/page-refinement-2026-12-29.css
           cp assets/css/pro-visual-finish-2026-12-29.css _site/assets/css/pro-visual-finish-2026-12-29.css
           cp assets/css/top-dock-2026-12-29.css _site/assets/css/top-dock-2026-12-29.css
-          for stylesheet in \\
-            site.css \\
-            designcopy-2026-12-29.css \\
-            multipage-2026-12-29.css \\
-            research-atlas-2026-12-29.css \\
-            page-refinement-2026-12-29.css \\
-            pro-visual-finish-2026-12-29.css \\
-            top-dock-2026-12-29.css; do
+          for stylesheet in site.css designcopy-2026-12-29.css multipage-2026-12-29.css research-atlas-2026-12-29.css page-refinement-2026-12-29.css pro-visual-finish-2026-12-29.css top-dock-2026-12-29.css; do
             test -s "_site/assets/css/$stylesheet"
           done
           for file in robots.txt sitemap.xml CNAME .nojekyll; do
