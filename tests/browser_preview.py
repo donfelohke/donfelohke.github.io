@@ -63,29 +63,32 @@ class BrowserAcceptance(unittest.TestCase):
                     self.assertTrue(no_overflow, "Horizontal overflow at tested viewport.")
                     page.close()
 
-    def test_mobile_navigation_is_operable_by_pointer_and_keyboard(self):
+    def test_mobile_navigation_is_visible_scrollable_and_keyboard_reachable(self):
         page = self.browser.new_page(viewport={"width": 390, "height": 844})
         page.goto("http://127.0.0.1:8765/index.html", wait_until="networkidle")
-        menu = page.get_by_role("button", name="Menu")
-        self.assertTrue(menu.is_visible())
-        menu.click()
-        self.assertEqual(menu.get_attribute("aria-expanded"), "true")
-        self.assertTrue(page.get_by_role("navigation", name="Primary navigation").is_visible())
-        page.keyboard.press("Escape")
-        self.assertEqual(menu.get_attribute("aria-expanded"), "false")
-        self.assertTrue(menu.evaluate("(el) => el === document.activeElement"))
+        nav = page.get_by_role("navigation", name="Primary navigation")
+        self.assertTrue(nav.is_visible())
+        self.assertTrue(page.get_by_role("link", name="NAKEBUSEN", exact=True).is_visible())
+        self.assertTrue(page.locator(".header-call").is_visible())
+        self.assertIn("SW · IN REVIEW", page.locator(".language-status").inner_text())
+        self.assertEqual(nav.evaluate("(el) => getComputedStyle(el).overflowX"), "auto")
+        self.assertEqual(page.get_by_role("button", name="Menu").count(), 0)
+        first_link = nav.locator("a").first
+        self.assertTrue(first_link.evaluate("(el) => { el.focus(); return document.activeElement === el; }"))
         page.close()
 
     def test_desktop_navigation_and_focus_indicator(self):
         page = self.browser.new_page(viewport={"width": 1365, "height": 900})
         page.goto("http://127.0.0.1:8765/index.html", wait_until="networkidle")
         self.assertTrue(page.get_by_role("navigation", name="Primary navigation").is_visible())
-        self.assertFalse(page.get_by_role("button", name="Menu").is_visible())
+        self.assertTrue(page.locator(".header-call").is_visible())
+        self.assertTrue(page.locator(".powered").is_visible())
+        self.assertTrue(page.locator(".identity").is_visible())
+        self.assertEqual(page.get_by_role("button", name="Menu").count(), 0)
         page.keyboard.press("Tab")
         focused = page.evaluate("() => document.activeElement")
         self.assertIsNotNone(focused)
         page.close()
-
 
     def test_axe_wcag_accessibility_scan_all_routes(self):
         axe = ROOT / "node_modules" / "axe-core" / "axe.min.js"
