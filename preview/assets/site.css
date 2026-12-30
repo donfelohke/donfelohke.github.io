@@ -25,3 +25,19 @@
 .commercial-panel p:not(.eyebrow):not(.lead){max-width:620px;color:var(--muted)}
 .commercial-actions p{font-size:12px;color:var(--muted);max-width:300px;margin-top:18px}
 @media(max-width:760px){.proof-grid{grid-template-columns:1fr}.proof-item{min-height:0;padding:20px 0}.section-tail{align-items:flex-start;flex-direction:column}.institution-row{grid-template-columns:32px minmax(0,1fr);gap:12px}.institution-link{grid-column:2}.commercial-panel{grid-template-columns:1fr;gap:12px}}
+
+/* Portfolio and research editorial components. */
+.work-record{padding:4px 0 12px;max-width:820px}
+.work-record h3{font:400 clamp(25px,3vw,36px)/1.12 var(--serif);margin:4px 0 12px}
+.work-record p{max-width:780px}
+.work-record .record-meta{font-size:12px;color:var(--muted);border-left:1px solid var(--line);padding-left:14px;margin-top:18px}
+.work-record>a{display:inline-block;margin:4px 0 8px}
+.research-columns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin:28px 0}
+.research-columns>div{border-top:1px solid var(--pearl);padding-top:14px}
+.research-columns h3{font:400 25px/1.15 var(--serif);margin:4px 0 10px}
+.research-columns p{font-size:14px;margin:0}
+.content .eyebrow{margin-top:28px}
+.content .callout{margin-top:26px}
+.content ul{padding-left:22px}
+.content li{padding:3px 0}
+@media(max-width:760px){.research-columns{grid-template-columns:1fr;gap:18px}.work-record h3{font-size:28px}}
