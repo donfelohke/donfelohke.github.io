@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-only
 """Desktop and mobile Chromium acceptance for the isolated FELOH preview."""
 import os
 import socket
