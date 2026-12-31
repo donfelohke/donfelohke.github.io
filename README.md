@@ -35,7 +35,7 @@ The portfolio story must never obstruct the customer path. The customer path mus
 
 ## Technical and design constraints
 
-- Static, text-first, mobile-first experience; no framework dependency.
+- Static, text-first, mobile-first experience; small inline vanilla JavaScript supports the site-wide language control; no framework or external runtime dependency.
 - No tracking, analytics, remote fonts, CDN dependency or third-party runtime requirement.
 - No images on the public website under the current approved constraint; no fabricated gallery or testimonial.
 - No fake booking, checkout or payment integration.
@@ -46,9 +46,9 @@ The portfolio story must never obstruct the customer path. The customer path mus
 
 The production root retains a seven-route experience. A separate 13-route flagship redesign preview lives under [`preview/`](preview/README.md); it is isolated and does not replace the production root or change Pages publishing output.
 
-**Bilingual = TRUE is a production requirement.** The 13 preview route dictionaries remain DRAFT; mapped entries are review aids, unmapped source units remain visible, and fluent Kenyan Kiswahili editorial review plus route-level semantic, accessibility, device and live verification remain required. A preview or translation file is not production parity.
+**Bilingual = TRUE is a production requirement.** The site-wide EN/SW draft-preview control is deployed across all seven public pages and the 404 page. The separate 13-route redesign preview remains isolated and is not published. The 988-unit preview inventory is dispositioned as 733 MAPPED_DRAFT, 255 LOCKED_TERM and 0 UNMAPPED. All 13 dictionaries remain DRAFT; structural mapping is not human-reviewed semantic parity. Fluent Kenyan Kiswahili editorial review, owner approval, manual accessibility/device acceptance and final production sign-off remain required. A preview or translation file is not production parity.
 
-The 31 December deeper ecosystem audit records a release-blocking source/live mismatch, homepage regression against the prior verified experience and open bilingual acceptance. Do not describe the current source as release-ready or claim that a source merge proves deployment. Reconcile source, regression tests, Pages workflow and a fresh public-site fetch before release.
+The 31 December recovery restored the prior homepage structure, removed the obsolete independent-work payment route from production copy, corrected IKAI attribution, updated the controlling Land Before Kenya links, deployed the site-wide draft switch and aligned customer-facing M-PESA wording. GitHub Pages deployment and Chromium acceptance succeeded for the recovered site. This does not close the Kiswahili editorial or manual production-acceptance gates. A source merge, passing check and live deployment remain distinct states; cite the latest deployment evidence when making release claims.
 
 ## Customer information
 
