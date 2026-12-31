@@ -378,6 +378,12 @@ class FlagshipPreviewContracts(unittest.TestCase):
         dictionary = json.loads((ROOT / "translations" / "sw" / "nakebusen.json").read_text(encoding="utf-8"))
         self.assertNotIn("Buy Goods", dictionary["payment.before"])
         self.assertNotIn("Buy Goods", dictionary["unit.nakebusen-0059"])
+        self.assertNotIn("Independent-work support", page)
+        self.assertNotIn("unrelated contributions", page)
+        self.assertIn("Independent-work correspondence is non-financial", page)
+        self.assertIn("has no payment route", page)
+        self.assertNotIn("Msaada wa kazi huru", dictionary["payment.confirm"])
+        self.assertIn("hayana njia ya malipo", dictionary["payment.confirm"])
 
     def test_visit_page_routes_to_services_and_marks_parent_navigation_active(self):
         page = self.sources["visit.html"]
