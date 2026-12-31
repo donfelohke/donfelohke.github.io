@@ -4,7 +4,7 @@
 **Authority:** FELOH Corpus shared communication doctrine; this repository remains authoritative for its specialist facts, implementation, research, creative records, operations or asset decisions.  
 **Status:** Repository-specific application standard; this document does not itself assert new product maturity, policy ratification, publication approval or deployment.
 
-Canonical standard: [FELOH SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md).
+Canonical standards: [SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md) · [First-Person Voice & Authorship](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/FELOH-FIRST-PERSON-VOICE-AND-AUTHORSHIP-STANDARD.md) · [Copy Research & Validation](https://github.com/donfelohke/Black-Afrika/blob/main/research/FELOH-COPY-RESEARCH-AND-VALIDATION-PROTOCOL.md) · [Narrative Architecture](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/FELOH-NARRATIVE-AND-MESSAGING-ARCHITECTURE.md) · [Editorial Guide](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/FELOH-EDITORIAL-STYLE-AND-EXPRESSION-GUIDE.md).
 
 ## Position and purpose
 
@@ -24,7 +24,7 @@ Check audience, task, primary message/action, evidence owner, EN/SW coverage, se
 
 This is an owner-approved working application of the 29 December 2026 SHOW, DON'T TELL system. It does not change specialist authority, release maturity, legal status, institutional ratification or publication permissions.
 
-No source HTML or live website changed in this documentation-only tranche.
+The preview applies the shared standards. Its About route identifies F3L0H as the author and FELOH as the connected body of work; this correction is tracked against the route's DRAFT Kiswahili dictionary and source inventory. The preview remains isolated from the production root and is not deployed.
 
 The shared doctrine governs communication principles; specialist records govern the underlying truth. Update this application when the local source of truth or approved operating boundary changes.
 
