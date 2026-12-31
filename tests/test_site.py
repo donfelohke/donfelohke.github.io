@@ -130,7 +130,7 @@ class SiteTests(unittest.TestCase):
         self.assertIn('class="language-toggle"', HTML)
         self.assertIn('aria-pressed="false"', HTML)
         self.assertIn('data-sw-aria-label=', HTML)
-        self.assertIn('page.lang = language', HTML)
+        self.assertIn('document.documentElement.lang="sw-KE"', HTML)
         css = (ROOT / "assets" / "css" / "site.css").read_text(encoding="utf-8")
         self.assertIn('focus-visible', css)
         self.assertIn('prefers-reduced-motion', css)
