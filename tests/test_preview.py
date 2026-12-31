@@ -364,6 +364,15 @@ class FlagshipPreviewContracts(unittest.TestCase):
             with self.subTest(institution=institution):
                 self.assertIn(institution, home)
 
+    def test_about_distinguishes_f3l0h_authorship_from_feloh_identity(self):
+        page = self.sources["about.html"]
+        self.assertIn("I am F3L0H.", page)
+        self.assertIn("I author FELOH.", page)
+        self.assertNotIn("I am FELOH.", page)
+        dictionary = json.loads((ROOT / "translations" / "sw" / "about.json").read_text(encoding="utf-8"))
+        self.assertEqual(dictionary["unit.about-0025"], "Mimi ni F3L0H.")
+        self.assertEqual(dictionary["unit.about-0026"], "Mimi ndiye mwandishi wa FELOH.")
+
     def test_nakebusen_service_prices_and_booking_sequence_are_explicit(self):
         page = self.sources["nakebusen.html"]
         for detail in ("Retouch &amp; Styling", "KES 700", "Sisterlocs Retie",
