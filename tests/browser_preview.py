@@ -11,6 +11,7 @@ from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
 PREVIEW = ROOT / "preview"
+PUBLIC_ROUTES = ("index.html", "about.html", "nakebusen.html", "practices.html", "research.html", "visit.html", "work.html", "404.html")
 ROUTES = (
     "index.html", "ecosystem.html", "about.html", "work.html",
     "research.html", "contact.html", "black-afrika.html", "warena.html",
@@ -108,6 +109,26 @@ class BrowserAcceptance(unittest.TestCase):
                 page.reload(wait_until="networkidle")
                 self.assertEqual(page.locator("html").get_attribute("lang"), "en-KE")
         page.close()
+
+    def test_public_site_language_switcher_works_on_every_page(self):
+        for route in PUBLIC_ROUTES:
+            with self.subTest(route=route):
+                page = self.browser.new_page(viewport={"width": 390, "height": 844})
+                response = page.goto(f"http://127.0.0.1:8765/{route}", wait_until="networkidle")
+                self.assertIsNotNone(response)
+                self.assertEqual(response.status, 200)
+                switch = page.get_by_role("button", name="Switch page to Kiswahili (draft preview)")
+                self.assertTrue(switch.is_visible(), f"Missing language switch on {route}")
+                page.evaluate("localStorage.setItem('feloh-language-preview', 'sw')")
+                page.reload(wait_until="networkidle")
+                self.assertEqual(page.locator("html").get_attribute("lang"), "sw-KE")
+                self.assertTrue(page.locator(".language-preview-note").is_visible())
+                self.assertTrue(page.get_by_role("button", name="Switch page to English").is_visible())
+                page.get_by_role("button", name="Switch page to English").click()
+                page.wait_for_load_state("networkidle")
+                self.assertEqual(page.locator("html").get_attribute("lang"), "en-KE")
+                self.assertFalse(page.locator(".language-preview-note").count())
+                page.close()
 
     def test_desktop_navigation_and_focus_indicator(self):
         page = self.browser.new_page(viewport={"width": 1365, "height": 900})

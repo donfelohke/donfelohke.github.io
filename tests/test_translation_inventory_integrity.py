@@ -62,6 +62,10 @@ class TranslationInventoryIntegrityTests(unittest.TestCase):
                     row["unit_id"],
                 )
 
+    def test_every_source_unit_has_a_draft_or_locked_disposition(self):
+        unmapped = [row["unit_id"] for row in self.rows if row["status"] == "UNMAPPED"]
+        self.assertEqual(unmapped, [], "Every inventoried source unit needs an explicit draft or locked-term disposition.")
+
     def test_unmapped_units_are_not_given_placeholder_targets(self):
         for row in self.rows:
             if row["status"] != "UNMAPPED":

@@ -130,7 +130,7 @@ class SiteTests(unittest.TestCase):
         self.assertIn('class="language-toggle"', HTML)
         self.assertIn('aria-pressed="false"', HTML)
         self.assertIn('data-sw-aria-label=', HTML)
-        self.assertIn('page.lang = language', HTML)
+        self.assertIn('document.documentElement.lang="sw-KE"', HTML)
         css = (ROOT / "assets" / "css" / "site.css").read_text(encoding="utf-8")
         self.assertIn('focus-visible', css)
         self.assertIn('prefers-reduced-motion', css)
@@ -316,6 +316,23 @@ class SiteTests(unittest.TestCase):
         self.assertIn("FELOH-REPOSITORY-METADATA-STANDARD-2026-12-29.md", register)
         self.assertIn("ONLY NAKEBUSEN TRANSACTS", register)
         self.assertIn("Exact repository slug", register)
+
+
+    def test_site_wide_language_runtime_is_loaded_and_resources_staged(self):
+        public_pages = (
+            "index.html", "about.html", "nakebusen.html", "practices.html",
+            "research.html", "visit.html", "work.html", "404.html",
+        )
+        for filename in public_pages:
+            page = (ROOT / filename).read_text(encoding="utf-8")
+            with self.subTest(page=filename):
+                self.assertIn('class="language-toggle"', page)
+                self.assertIn('const LANGUAGE_KEY = "feloh-language-preview"', page)
+                self.assertIn('dictionary._meta?.status!=="DRAFT"', page)
+                self.assertIn("editorial review", page)
+                self.assertNotRegex(page, r"<script[^>]+src=")
+        workflow = (ROOT / ".github/workflows/pages.yml").read_text(encoding="utf-8")
+        self.assertIn("cp -R translations/. _site/translations/", workflow)
 
 if __name__ == "__main__":
     unittest.main()

@@ -7,7 +7,7 @@
 
 ## 1. Executive result
 
-> **155-unit release-gate reconciliation:** The 155-unit release-gate gap was **102 genuinely UNMAPPED units** plus **53 visible-text units previously labelled MAPPED_DRAFT despite an unchanged English candidate and no exact glossary entry**. The 53 are now glossary-backed LOCKED_TERM dispositions, not translations. Of the original 102 unmapped units, 25 have since been mapped to source-matched draft dictionary entries and 77 remain UNMAPPED. The 155-unit set therefore now reconciles as 53 locked + 25 mapped drafts + 77 unmapped. A further 40 source-equal rows already had exact locked glossary terms and four unchanged metadata lockups lacked exact composite entries; these 44 additional misclassifications were also corrected. Seven further inaccurate mappings (four WhatsApp labels and three canonical programme titles) were corrected as locked terms. The corrected inventory now records 662 mapped drafts, 249 locked terms and 77 unmapped units. Do not report locked items as translated or drafts as approved.
+> **31 December 2026 current disposition:** The 988-row source inventory now records **733 MAPPED_DRAFT**, **255 LOCKED_TERM** and **0 UNMAPPED** units. The 77 units previously unmapped have been dispositioned: 71 machine-drafted Kiswahili candidates were added to their route dictionaries, and six proper names/tool titles were classified as locked glossary terms. The 71 new candidates remain unreviewed. This completes inventory disposition, not source-to-target semantic parity or production approval. The original 155-unit release-gate gap remains historically reconciled as 102 genuinely unmapped units plus 53 false-coverage visible-text units; the 31 December work has now closed the remaining 77 dispositions. Never count locked items as translated or drafts as approved.
 
 | Control | Result | Meaning |
 |---|---:|---|
@@ -15,12 +15,16 @@
 | Source revision integrity | 13 / 13 | Each dictionary and route-register source SHA matches the current English HTML Git blob SHA. |
 | Shared metadata/accessibility keys | 13 / 13 | All dictionaries contain the eight required shared keys checked by the existing test. |
 | Draft-state controls | 13 / 13 | All route dictionaries remain `DRAFT`; editor and owner approval remain pending. |
-| Source-string-to-target-key mapping | 0 / 13 routes fully complete | A source-unit inventory exists, but 77 units remain genuinely unmapped; 53 units from the owner’s 155-unit release-gate gap have been correctly classified as locked terms rather than translations, and 25 formerly unmapped units now have source-matched draft mappings. Mappings are drafts, source-order hints are not stable selectors, and full attribute coverage is not demonstrated. |
+| Source-string-to-target-key mapping | 0 / 13 routes fully complete | All 988 inventoried units now have a disposition: 733 draft dictionary mappings and 255 locked terms; no `UNMAPPED` rows remain. However, source-order hints are not stable selectors, not every translatable attribute is inventoried, and the candidate Kiswahili remains unreviewed. |
 | Human editorial review | 0 / 13 routes complete | No fluent Kenyan Kiswahili review or owner sign-off is recorded. |
-| Runtime language implementation | Preview-only toggle implemented on 13 / 13 routes | A persistent EN/SW draft-preview toggle loads route dictionaries and marks Kiswahili as draft; this does not authorize production publication. |
+| Runtime language implementation | Draft toggle implemented on 13 preview routes and 7 public pages + 404 | Shared persistent EN/SW draft-preview control loads route dictionaries and marks Kiswahili as draft; this does not authorize production publication. |
 | Publication readiness | BLOCKED | Do not publish Kiswahili as approved production content or enable production `hreflang` until parity, fluent editorial review and owner sign-off pass. The preview-only draft toggle is enabled for testing. |
 
 The existing test suite correctly protects source revisions, route coverage, shared keys, draft state and canonical glossary terms. Those controls are valuable, but they do not prove that every English source string has a corresponding target entry.
+
+### 31 December 2026 execution update
+
+The source inventory and route dictionaries were reconciled after the 30 December audit: 71 previously unmapped units now point to exact new Kiswahili draft keys, and six proper names/tool titles now have explicit glossary-backed locked dispositions. The inventory now has 733 mapped drafts, 255 locked terms and zero unmapped rows. The shared language switch has also been implemented across all seven public pages and the 404 page, in addition to the existing 13-route preview. These changes close structural inventory disposition and site-wide switching work only. They do not establish linguistic equivalence, complete translatable-attribute coverage, human editorial review or production approval.
 
 ## 2. Route inventory
 
@@ -65,9 +69,9 @@ Created `translations/source-inventory.csv` with **988 source units across all 1
 | Visit | 60 |
 | **Total** | **988** |
 
-A corrected classification now links **662 / 988 source units** to existing dictionary entries as MAPPED_DRAFT; **249 / 988** are explicitly classified as locked terms; and **77 / 988 remain UNMAPPED**. The 97 source-equal rows previously mislabelled as mapped have been moved to LOCKED_TERM only where an exact glossary entry and preservation rule now exist. This includes the 53 visible-text units that explain the 155-unit owner release-gate gap, 40 further source-equal units already covered by locked glossary entries, and four unchanged metadata lockups. Seven further inaccurate mappings were corrected: WhatsApp-only labels and three canonical programme titles are now locked, while their explanatory programme descriptions are mapped separately. Portfolio and research status paragraphs were split into label/body mappings, and the research aerospace description was split across its two actual source units. Locked items are not translations and do not increase Kiswahili coverage. The homepage has no UNMAPPED inventory rows; its mapped candidates remain drafts.
+A corrected classification now links **733 / 988 source units** to route dictionary entries as MAPPED_DRAFT; **255 / 988** are explicitly classified as locked terms; and **0 / 988 remain UNMAPPED**. The 97 source-equal rows previously mislabelled as mapped were moved to LOCKED_TERM only where an exact glossary entry and preservation rule existed. This includes the 53 visible-text units in the original 155-unit owner release-gate gap, 40 further source-equal units already covered by locked glossary entries, and four unchanged metadata lockups. Seven further inaccurate mappings were corrected: WhatsApp-only labels and three canonical programme titles were locked, while their explanatory programme descriptions were mapped separately. On 31 December, 71 remaining source units received new machine-drafted dictionary entries and six proper names/tool titles received explicit glossary-backed locked-term dispositions. Portfolio and research status paragraphs remain split into label/body mappings. Locked items are not translations and do not increase Kiswahili coverage. All 13 routes now have zero UNMAPPED inventory rows; all candidates remain drafts.
 
-These are **structural draft mappings, not translation approvals**. They do not prove that the Kiswahili value accurately translates the full English source string. A repeated source fragment can appear in more than one context, and some brand/accessible names have no corresponding key. The candidate text remains unreviewed. `UNMAPPED` means no explicit source-unit-to-key link has yet been recorded; it does not mean the dictionary has no possible translation.
+These are **structural draft mappings, not translation approvals**. They do not prove that the Kiswahili value accurately translates the full English source string. A repeated source fragment can appear in more than one context; locked names intentionally have no translation target. The candidate text remains unreviewed. `UNMAPPED` is now zero in the inventory, but the first-pass extraction may still omit translatable attributes or visible source text not yet represented as inventory units.
 
 | Route | Mapped draft | Locked terms | Unmapped |
 |---|---:|---:|---:|
@@ -75,16 +79,16 @@ These are **structural draft mappings, not translation approvals**. They do not 
 | Ecosystem | 43 | 29 | 0 |
 | Practices (legacy) | 37 | 22 | 0 |
 | About | 41 | 16 | 0 |
-| Work | 75 | 13 | 12 |
-| Research | 54 | 17 | 32 |
+| Work | 85 | 15 | 0 |
+| Research | 83 | 20 | 0 |
 | Contact | 45 | 16 | 0 |
 | Black-Afrika | 45 | 19 | 0 |
-| WARENA | 40 | 13 | 17 |
+| WARENA | 56 | 14 | 0 |
 | GENJE | 45 | 14 | 0 |
-| IKAI | 40 | 13 | 11 |
-| NAKEBUSEN | 53 | 24 | 5 |
+| IKAI | 51 | 13 | 0 |
+| NAKEBUSEN | 58 | 24 | 0 |
 | Visit | 44 | 16 | 0 |
-| **Total** | **662 mapped drafts** | **249 locked terms** | **77 unmapped** |
+| **Total** | **733 mapped drafts** | **255 locked terms** | **0 unmapped** |
 
 A new regression test checks that every `MAPPED_DRAFT` row points to an existing key and exactly matches that dictionary value; every `LOCKED_TERM` row has no target key/candidate and includes a disposition note; every unmapped row has no target key or candidate; and all dictionaries remain `DRAFT`. This guards data integrity; it does not validate translation meaning or linguistic quality.
 
@@ -110,9 +114,9 @@ These are revision and structure controls. They do not compare each source text 
 
 ## 5. Confirmed parity gaps
 
-1. **Partial source-to-key mapping only:** 662 rows have structural draft links, 249 are explicitly classified as locked terms and 77 remain unmapped. The mapped rows are not yet a complete, source-element-level rendering specification, and the Kiswahili has not been editor-verified.
+1. **Inventory disposition complete; source-to-element parity not yet proven:** 733 rows have structural draft links, 255 are explicitly classified as locked terms and no rows remain unmapped. The mapped rows are not yet a complete, stable source-element rendering specification, and the Kiswahili has not been editor-verified.
 2. **First-pass extraction limits:** the inventory records visible text fragments, document title, selected metadata and explicit ARIA labels. It does not yet comprehensively inventory every link name, form/control name, image alternative, dynamically computed accessible name or other translatable attribute.
-3. **Partial runtime draft consumer:** `preview/assets/site.js` implements a preview-only EN/SW switch on all 13 routes. It loads the route dictionary and source inventory, applies mapped draft text/metadata/accessible-name entries, persists the selected preview language in local storage and displays an unapproved-draft notice. It deliberately does not claim full translation: unmapped units remain English, and the source-order selector hints are not stable DOM identifiers. The switch is a review aid, not production language parity.
+3. **Draft runtime implemented across public routes:** `preview/assets/site.js` provides the EN/SW draft switch on all 13 preview routes, and the shared inline runtime provides the same persistent control on the seven public pages plus 404. Both use the same language preference, load the route dictionary/source inventory where applicable, apply mapped draft text and metadata, and display an unapproved-draft notice. The runtime is a review aid, not production language parity; unmatched source text can remain English, and source-order selector hints are not stable DOM identifiers.
 4. **Route-level keys are not proof of element coverage:** key counts and text-node counts are not directly comparable. They must not be presented as a completion percentage.
 5. **Human quality remains unverified:** grammar, idiom, register, terminology, meaning equivalence and customer comprehension have not been reviewed by a fluent Kenyan Kiswahili editor.
 6. **High-risk content needs dual review:** NAKEBUSEN service scope, prices, Eldoret location, availability, appointment confirmation, merchant identity, Till number and payment safeguards require editor and owner verification.
@@ -154,12 +158,12 @@ Do not silently classify an English sentence as a locked term. Lock only proper 
 | WARENA technical terminology review | PENDING | Technical editor sign-off |
 | NAKEBUSEN high-risk review | PENDING | Editor and owner verification of commercial instructions |
 | Owner terminology/sign-off | PENDING | Recorded owner approval |
-| Runtime language switch and translated rendering | NOT IMPLEMENTED | Separate implementation and browser acceptance after approval |
+| Runtime language switch and translated rendering | IMPLEMENTED AS DRAFT PREVIEW | Shared persistent control across 13 preview routes and seven public pages plus 404; browser acceptance must pass; all translations remain DRAFT |
 | Kiswahili metadata and `hreflang` publication | BLOCKED | All preceding gates passed |
 
 ## 8. Release decision
 
-**Do not publish Kiswahili yet.** Keep English as the authoritative preview language and retain the current informational “SW · IN REVIEW” indicator. Do not add `lang="sw-KE"` routes, alternate-language links or a functioning switch until source mapping, editor review, owner approval and browser acceptance are complete.
+**Do not publish Kiswahili as approved production content yet.** The persistent switch is now available as an explicitly labelled draft preview across public and preview routes; it may set the document language to `sw-KE` only while the draft notice is visible. Keep English authoritative for production, do not enable production `hreflang` or claim parity, and do not remove the draft label until fluent Kenyan Kiswahili review, owner approval and browser acceptance are complete.
 
 This audit records what has been verified and what remains unproven. It does not certify translation completeness or linguistic quality.
 
@@ -175,10 +179,10 @@ The initial raw status count understated the gap because 53 visible-text rows ha
 - Added exact glossary entries and preservation rules for language codes, public identity identifiers, published KES prices, official repository names, canonical triad/programme labels, the MAVERIK tool name and brand lockups.
 - Corrected the The Black Pearl termbase entry: the earlier literal candidate Lulu Nyeusi is not approved. The English public epithet remains locked until a separately approved Kiswahili rendering exists.
 - Reclassified all 97 source-equal MAPPED_DRAFT rows as LOCKED_TERM (53 visible-text units in the 155-gap reconciliation, 40 rows already covered by exact locked terms, and four unchanged metadata lockups). Cleared target keys and candidate translations on those rows.
-- The corrected 988-row inventory is now 662 MAPPED_DRAFT, 249 LOCKED_TERM, and 77 UNMAPPED.
+- At the 30 December baseline, the corrected 988-row inventory was 662 MAPPED_DRAFT, 249 LOCKED_TERM, and 77 UNMAPPED. On 31 December, 71 of the remaining units were mapped to new DRAFT dictionary values and six proper names/tool titles were classified as glossary-backed LOCKED_TERM entries. The current inventory is 733 MAPPED_DRAFT, 255 LOCKED_TERM and 0 UNMAPPED.
 
 ### Coverage accounting rule
 
 A source unit is not translation coverage merely because a dictionary key exists or a candidate has been copied into the inventory. A MAPPED_DRAFT candidate must differ from the English source where translation is required, point to an existing route dictionary key, and match that dictionary value exactly. An unchanged source string is LOCKED_TERM only when the exact term has a controlled glossary entry and a clear preservation rule; otherwise it remains UNMAPPED. Neither locked terms nor draft mappings count as editorial approval.
 
-The 77 remaining UNMAPPED units require source-context reconciliation, translation or explicit locked-term disposition. No route is parity-complete. All 13 route dictionaries remain DRAFT; fluent Kenyan Kiswahili review and owner sign-off are still pending.
+No UNMAPPED units remain in the 988-row inventory. The 71 new machine-drafted values and six locked-term dispositions still require context and glossary review. No route is parity-complete: all 13 route dictionaries remain DRAFT; fluent Kenyan Kiswahili review and owner sign-off are still pending.
