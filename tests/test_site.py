@@ -317,5 +317,24 @@ class SiteTests(unittest.TestCase):
         self.assertIn("ONLY NAKEBUSEN TRANSACTS", register)
         self.assertIn("Exact repository slug", register)
 
+
+    def test_site_wide_language_runtime_is_loaded_and_resources_staged(self):
+        public_pages = (
+            "index.html", "about.html", "nakebusen.html", "practices.html",
+            "research.html", "visit.html", "work.html", "404.html",
+        )
+        for filename in public_pages:
+            page = (ROOT / filename).read_text(encoding="utf-8")
+            with self.subTest(page=filename):
+                self.assertIn('class="language-toggle"', page)
+                self.assertIn('assets/js/site-language.js', page)
+        workflow = (ROOT / ".github/workflows/pages.yml").read_text(encoding="utf-8")
+        self.assertIn("cp assets/js/site-language.js _site/assets/js/site-language.js", workflow)
+        self.assertIn("cp -R translations/. _site/translations/", workflow)
+        runtime = (ROOT / "assets/js/site-language.js").read_text(encoding="utf-8")
+        self.assertIn('const LANGUAGE_KEY = "feloh-language-preview"', runtime)
+        self.assertIn('status: "DRAFT"', runtime)
+        self.assertIn("editorial review", runtime)
+
 if __name__ == "__main__":
     unittest.main()
