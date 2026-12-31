@@ -29,7 +29,7 @@ Do not translate proper names, service labels, payment labels, identifiers, URLs
 - Only NAKEBUSEN transacts.
 - An enquiry is not an appointment. Payment does not confirm an appointment.
 - Preserve Retouch & Styling — KES 700; Sisterlocs Retie — KES 1,500; Artificial Locs Installation — KES 3,500.
-- Preserve M-PESA Buy Goods, merchant FELIX LWOVA and Till 3511456 exactly.
+- Preserve the approved customer-facing wording exactly: M-PESA Till payment option, merchant FELIX LWOVA and Till 3511456. Do not use “Buy Goods” in customer-facing copy; that wording is a provider-interface label, not approved public copy.
 - Preserve Eldoret as current operating location. Lodwar/Kanamkemer are heritage/origin references, not current operating locations.
 - Do not invent opening hours, entrance details, availability or guaranteed home visits.
 - IKAI's Akai/Ikai/Ekai naming context is founder-provided and remains unverified; do not strengthen its linguistic certainty.
