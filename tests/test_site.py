@@ -327,9 +327,9 @@ class SiteTests(unittest.TestCase):
             page = (ROOT / filename).read_text(encoding="utf-8")
             with self.subTest(page=filename):
                 self.assertIn('class="language-toggle"', page)
-                self.assertIn('assets/js/site-language.js', page)
+                self.assertIn('const LANGUAGE_KEY = "feloh-language-preview"', page)
+                self.assertNotRegex(page, r"<script[^>]+src=")
         workflow = (ROOT / ".github/workflows/pages.yml").read_text(encoding="utf-8")
-        self.assertIn("cp assets/js/site-language.js _site/assets/js/site-language.js", workflow)
         self.assertIn("cp -R translations/. _site/translations/", workflow)
         runtime = (ROOT / "assets/js/site-language.js").read_text(encoding="utf-8")
         self.assertIn('const LANGUAGE_KEY = "feloh-language-preview"', runtime)
