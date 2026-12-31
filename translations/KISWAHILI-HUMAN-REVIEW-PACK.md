@@ -16,7 +16,7 @@
 
 ## Editorial brief
 
-Review for natural, contemporary Kenyan Kiswahili, not literal English syntax. Preserve the founder's first-person voice, institutional distinctions, commercial safeguards and source-evidence qualifications. Challenge awkward or ambiguous language. Suggest a better Kiswahili phrase where needed and explain any meaning shift.
+Review for natural, contemporary Kenyan Kiswahili, not literal English syntax. Preserve the founder's first-person voice, institutional distinctions, commercial safeguards and source-evidence qualifications. F3L0H is the human author; FELOH names the connected body of work and canon. Do not translate or conflate those identities. Challenge awkward or ambiguous language. Suggest a better Kiswahili phrase where needed and explain any meaning shift.
 
 Do not translate proper names, service labels, payment labels, identifiers, URLs, telephone numbers, prices or canonical coined terms without an explicit approved glossary change.
 
@@ -41,7 +41,7 @@ Do not translate proper names, service labels, payment labels, identifiers, URLs
 | Home | Founder voice, portfolio/commercial balance, five-institution structure | PENDING | [name / date] |
 | Ecosystem | Five mandates, Gallery support layer, transaction boundary | PENDING | [name / date] |
 | Practices (legacy) | Compatibility wording; avoid a competing taxonomy | PENDING | [name / date] |
-| About | First-person voice; Grace/Grit/Glory semantics | PENDING | [name / date] |
+| About | F3L0H as author; FELOH as connected body of work; first-person voice; Grace/Grit/Glory semantics | PENDING | [name / date] |
 | Work | Project status, implementation evidence and limitations | PENDING | [name / date] |
 | Research | Evidence, uncertainty, programme status and community authority | PENDING | [name / date] |
 | Contact | Professional versus commercial contact paths | PENDING | [name / date] |
