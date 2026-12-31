@@ -56,7 +56,7 @@ These changes improve structure and content, but do not close browser, accessibi
 ## Release-gate work added
 
 - Preserved `practices.html` and `visit.html` in the preview so existing public routes have real content rather than becoming 404s.
-- Reconciled NAKEBUSEN contact and business details against the current root-site source: phone/WhatsApp, email, owner-supplied map pin, Malel / Eldoret–Kapsabet / Kisumu Road (C39) locality wording, three prices, Buy Goods Till and merchant.
+- Reconciled NAKEBUSEN contact and business details against the current root-site source: phone/WhatsApp, email, owner-supplied map pin, Malel / Eldoret–Kapsabet / Kisumu Road (C39) locality wording, three prices, M-PESA Till payment details (merchant FELIX LWOVA; Till 3511456). Customer-facing copy must not use “Buy Goods”.
 - Kept the exact shop entrance, opening hours and immediate availability explicitly unverified.
 - Added WebSite structured data to the FELOH homepage and HairSalon structured data only to NAKEBUSEN, without invented street address, opening hours, ratings or coordinates.
 - Added a candidate root sitemap and a route-by-route migration map. Neither is published to production.
