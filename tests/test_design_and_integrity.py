@@ -72,6 +72,12 @@ class DesignAndIntegrityContracts(unittest.TestCase):
                 self.assertNotIn("fonts.googleapis.com", css)
                 self.assertNotIn("cdn.", css.lower())
 
+    def test_first_party_python_tests_declare_the_repository_license(self):
+        for path in sorted((ROOT / "tests").glob("*.py")):
+            with self.subTest(path=path.name):
+                lines = path.read_text(encoding="utf-8").splitlines()[:3]
+                self.assertIn("# SPDX-License-Identifier: GPL-3.0-only", lines)
+
     def test_sitemap_and_robots_match_the_seven_public_routes(self):
         sitemap = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
         for route in ROUTES:
