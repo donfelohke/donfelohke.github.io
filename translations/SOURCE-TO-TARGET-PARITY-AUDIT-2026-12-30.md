@@ -43,7 +43,7 @@ The following preliminary counts were extracted from the current HTML body and J
 | WARENA | 45 | 8 | 17 | 54 | `555118cfa39edb11d129da159f9a03e906911fb4` |
 | GENJE | 50 | 8 | 1 | 52 | `92d24eac1fcccf1beee5eaae6322e58ca804f84d` |
 | IKAI | 45 | 8 | 11 | 52 | `be0820663e13c3a0bcc0eb76f8f2d0ca16719e62` |
-| NAKEBUSEN | 61 | 16 | 5 | 66 | `e6f2e7abf0d542b9174eca6f52bb761b0d12d2ed` |
+| NAKEBUSEN | 61 | 16 | 5 | 66 | `78a31886bed472eea69dab015a84556106b7f6c5` |
 | Visit | 46 | 8 | 6 | 50 | `ac2d0294355c73f0d93cd80cc0c188b9a203d713` |
 
 The source hashes above match the current route-register entries and each dictionary's `_meta.source_revision`. Re-run the hash check whenever English source HTML changes.
