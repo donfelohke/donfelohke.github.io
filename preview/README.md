@@ -13,6 +13,7 @@ This directory contains a standalone redesign proposal. It is intentionally isol
 - `nakebusen.html` — commercial loc-care practice
 - `about.html`, `work.html`, `research.html`, `contact.html`
 - `practices.html`, `visit.html` — preserved legacy route paths; `practices.html` presents the five institutions, not a competing taxonomy
+- `assets/site.css`, `assets/site.js` — shared presentation and navigation
 
 ## Authorship and communication standards
 
@@ -24,9 +25,7 @@ The preview applies the shared FELOH communication standards:
 - [Editorial Style & Expression](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/FELOH-EDITORIAL-STYLE-AND-EXPRESSION-GUIDE.md) — language, terminology, accessibility and bilingual review.
 - [Copy Patterns & Exemplars](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/FELOH-COPY-PATTERNS-AND-EXEMPLARS.md) — reusable page and message patterns.
 
-The About route distinguishes the author (F3L0H) from the authored body of work (FELOH). Kiswahili candidate wording remains DRAFT and must be reviewed by a fluent Kenyan Kiswahili editor.
-
-- `assets/site.css`, `assets/site.js` — shared presentation and navigation
+The About route explicitly distinguishes the author (F3L0H) from the authored body of work (FELOH). Kiswahili candidate wording remains DRAFT and must be reviewed by a fluent Kenyan Kiswahili editor.
 
 ## Boundaries
 
