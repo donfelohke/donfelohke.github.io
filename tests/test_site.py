@@ -328,11 +328,11 @@ class SiteTests(unittest.TestCase):
             with self.subTest(page=filename):
                 self.assertIn('class="language-toggle"', page)
                 self.assertIn('const LANGUAGE_KEY = "feloh-language-preview"', page)
+                self.assertIn('dictionary._meta?.status!=="DRAFT"', page)
+                self.assertIn("editorial review", page)
                 self.assertNotRegex(page, r"<script[^>]+src=")
         workflow = (ROOT / ".github/workflows/pages.yml").read_text(encoding="utf-8")
         self.assertIn("cp -R translations/. _site/translations/", workflow)
-            self.assertIn('dictionary._meta?.status!=="DRAFT"', page)
-            self.assertIn("editorial review", page)
 
 if __name__ == "__main__":
     unittest.main()
