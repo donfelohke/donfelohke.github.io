@@ -1,227 +1,78 @@
-# FELOH — Public Platform
+# FELOH Public Platform
 
+**Public presentation · portfolio discovery · NAKEBUSEN customer pathway**
 
-<!-- Canonical repository identity -->
 **Canonical repository:** `donfelohke/donfelohke.github.io`  
-**Project identity:** FELOH Public Platform  
-**Repository function:** Public website and seven-page ecosystem experience  
-**Identity boundary:** The public presentation layer; specialist repositories remain authoritative for their own facts.
-<!-- End canonical repository identity -->
+**Commercial boundary:** ONLY NAKEBUSEN TRANSACTS commercially.  
+**Live destination:** [donfelohke.github.io](https://donfelohke.github.io/)  
+**Role:** Public presentation and navigation layer; specialist repositories remain authoritative for their facts, evidence and release status.
 
-## Research pathway · African Civilisational Knowledge
+The website connects F3L0H's authored work without collapsing the practices into one product or institution. It must make the NAKEBUSEN customer journey direct while giving researchers, developers and collaborators a clear route into the wider FELOH body of work.
 
-The Research Atlas introduces the African Civilisational Knowledge Programme: African memory and intellectual traditions; living folklore and multilingual cultures; nganya/matatu and urban creative economies; digital folklore; and African futurisms. The [canonical programme and staged curriculum](https://github.com/donfelohke/Black-Afrika/tree/main/programmes/african-civilisational-knowledge) live in Black-Afrika. Regional coverage, source-backed studies and course delivery remain in progress.
+## Two distinct visitor journeys
 
-[Public pathway scope and acceptance checks](docs/AFRICAN-CIVILISATIONAL-KNOWLEDGE-PUBLIC-PATHWAY-2026-12-30.md).
+### NAKEBUSEN customer journey
 
+Discover services → review scope and published prices → enquire → agree suitability, scope and total → receive direct human appointment confirmation → pay through the approved NAKEBUSEN route.
 
+**An enquiry is not a booking. Payment does not confirm an appointment. ONLY NAKEBUSEN TRANSACTS.**
 
-## Research pathway · African Spiritual & Intellectual Inheritance
+### FELOH discovery journey
 
-The Research Atlas now points to the [African Spiritual & Intellectual Inheritance Programme](https://github.com/donfelohke/Black-Afrika/blob/main/programmes/african-spiritual-intellectual-inheritance/README.md) in Before Africa. The programme includes eight schools, a working curriculum, research and community-ethics protocol, and three pilot specifications. It is a developing learning and research programme, not an accredited qualification or completed course catalogue. Specialist repositories remain authoritative for their own work.
+Understand F3L0H and the connecting philosophy → explore the distinct practices → inspect selected work and research records → continue to the specialist repository.
 
+The portfolio story must never obstruct the customer path. The customer path must not turn the whole ecosystem into a salon landing page.
 
-## Canonical identity baseline · 29 December 2026
+## Public identity and boundaries
 
-FELOH is an independently authored, African-centred body of work connecting research, engineering, creative practice, reflective experimentation, cultural knowledge and productive enterprise. It is not reducible to a conventional software portfolio, startup, commercial company, research institute or unrelated collection of repositories.
+- **F3L0H / FELOH:** human authorship and connected public identity.
+- **NAKEBUSEN / GRACE:** loc-care enterprise and sole commercial transaction authority.
+- **WARENA / GRIT:** systems engineering and technical capability.
+- **GENJE / GLORY:** independent creative expression.
+- **IKAI:** reflective-computing research; not a released product.
+- **Black-Afrika / FELOH Corpus:** research, knowledge preservation and shared governance.
+- **Gallery:** asset rights, consent, provenance and publication approval.
 
-| Canonical repository identity | Domain |
-|---|---|
-| **Black-Afrika** | Research & Knowledge Preservation |
-| **WARENA-Digital** | Engineering & Technology |
-| **GENJE-Digital-Natives** | Creative Expression |
-| **IKAI-Reflective-Computing** | Research & Experimentation |
-| **NAKEBUSEN-The-Black-Pearl** | Commercial & Cultural Expression |
+## Technical and design constraints
 
-**FELOH** is the overarching authorship, research direction and shared governance identity—not a sixth specialist practice or transaction channel. **FELOH Corpus** carries shared doctrine, terminology, evidence and governance. **Gallery** governs creative-asset provenance, rights, consent, attribution and publication approval.
+- Static, text-first, mobile-first experience; small inline vanilla JavaScript supports the site-wide language control; no framework or external runtime dependency.
+- No tracking, analytics, remote fonts, CDN dependency or third-party runtime requirement.
+- No images on the public website under the current approved constraint; no fabricated gallery or testimonial.
+- No fake booking, checkout or payment integration.
+- Keep the interface accessible, semantic, keyboard-operable and responsive; support reduced motion.
+- Keep language switching explicit and functional; English and Kiswahili must have equivalent production journeys.
 
-**GRACE = NAKEBUSEN · GRIT = WARENA · GLORY = GENJE.** The triad describes three central expressions; it does not replace the five-repository architecture.
+## Current source and release status
 
-**Operating relationship:** WARENA enables. GENJE embodies. NAKEBUSEN grounds. FELOH generates. IKAI reflects. Black-Afrika researches and preserves knowledge.
+The production root retains a seven-route experience. A separate 13-route flagship redesign preview lives under [`preview/`](preview/README.md); it is isolated and does not replace the production root or change Pages publishing output.
 
-**Commercial boundary:** ONLY NAKEBUSEN TRANSACTS commercially. Research, engineering and creative correspondence is not a payment or booking route.
+**Bilingual = TRUE is a production requirement.** The site-wide EN/SW draft-preview control is deployed across all seven public pages and the 404 page. The separate 13-route redesign preview remains isolated and is not published. The 988-unit preview inventory is dispositioned as 733 MAPPED_DRAFT, 255 LOCKED_TERM and 0 UNMAPPED. All 13 dictionaries remain DRAFT; structural mapping is not human-reviewed semantic parity. Fluent Kenyan Kiswahili editorial review, owner approval, manual accessibility/device acceptance and final production sign-off remain required. A preview or translation file is not production parity.
 
-## Identity and public hierarchy
+The 31 December recovery restored the prior homepage structure, removed the obsolete independent-work payment route from production copy, corrected IKAI attribution, updated the controlling Land Before Kenya links, deployed the site-wide draft switch and aligned customer-facing M-PESA wording. GitHub Pages deployment and Chromium acceptance succeeded for the recovered site. This does not close the Kiswahili editorial or manual production-acceptance gates. A source merge, passing check and live deployment remain distinct states; cite the latest deployment evidence when making release claims.
 
-FELOH is the connecting authorship and governance identity. The five canonical repositories retain distinct subject areas and specialist authority. Grace · Grit · Glory expresses NAKEBUSEN, WARENA and GENJE; it does not absorb Black-Afrika or IKAI.
+## Customer information
 
-**ONLY NAKEBUSEN TRANSACTS commercially.** WARENA enables technical capability; GENJE embodies creative expression; IKAI investigates reflective computing; Black-Afrika researches and preserves knowledge. The FELOH Corpus provides shared governance and Gallery governs asset rights and publication provenance. Independent-work correspondence remains non-financial.
+NAKEBUSEN's current published service scope and prices are controlled by the [NAKEBUSEN repository](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) and its [service catalogue](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl/blob/main/docs/service-catalogue.md). The public website must retain:
+- Retouch & Styling — KES 700.
+- Sisterlocs Retie — KES 1,500.
+- Artificial Locs Installation — KES 3,500; mid-back length, required materials included.
+- Merchant name FELIX LWOVA; M-PESA Till 3511456, with verify-before-payment safeguards.
+- Eldoret as current operating location; Lodwar/Kanamkemer as heritage/origin, not a current branch.
+- Exact shop entrance and immediate availability remain unverified; an enquiry is not a booking.
 
+Do not use “Buy Goods” in customer-facing payment wording. Do not create a separate independent-work donation/payment route.
 
-## Current release state
+## Work and governance
 
-The production root retains the existing seven-route experience and its current customer safeguards. A separate **13-route flagship redesign preview** is now maintained under [`preview/`](preview/README.md), with its own shared CSS/JavaScript, route-specific metadata, translation governance, draft Kiswahili dictionaries and browser-acceptance workflow. The preview is isolated: it does not replace root files or change the GitHub Pages publishing output.
+- [Website content redundancy audit and consolidation plan](docs/WEBSITE-CONTENT-REDUNDANCY-AUDIT-AND-CONSOLIDATION-PLAN-2026-12-31.md) — current content ownership and duplication analysis.
+- [Flagship preview](preview/README.md) — routes, migration and acceptance status.
+- [Documentation tree](docs/DOCUMENTATION-TREE.md).
+- [Deployment guidance](docs/deployment.md) · [Migration plan](docs/MIGRATION.md).
+- [Publication register](docs/PUBLICATION-REGISTER.md).
+- [FELOH Copy Research Master Bibliography](https://github.com/donfelohke/Black-Afrika/blob/main/research/FELOH-COPY-RESEARCH-MASTER-BIBLIOGRAPHY-2026-12-29.md).
+- [SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md).
 
-All 13 preview route dictionaries remain **DRAFT**. Mapped Kiswahili entries are a review aid; unmapped English source units remain visible. Fluent Kenyan Kiswahili editorial review, complete semantic parity, owner approval, manual accessibility/device acceptance, final SEO/migration review and release-gate sign-off remain outstanding. **Bilingual = TRUE is a production requirement, not a claim that the preview is already bilingual or approved.**
+A source change, passing check, merged PR, Pages workflow and live deployment are separate states. Record each independently.
 
-The superseded independent-work payment route is retained only as a redacted historical record in [Independent Works — Superseded Payment Route](docs/INDEPENDENT-WORKS-PAYMENTS-AND-SUPPORT-2026-12-21.md).
-
-**Deployment status must be checked against the latest successful GitHub Pages run and a fresh public-site fetch.** A source merge alone is not proof that the live URL has updated.
-
-## Editorial model
-
-The production seven-route experience serves two parallel journeys:
-
-- **Customer journey:** discover → enquire → agree scope and price → direct human appointment confirmation.
-- **Discovery journey:** FELOH and worldview → distinct practices → ideas and selected research records → repository directory → ecosystem → participation.
-
-The NAKEBUSEN customer route remains immediately discoverable. The editorial path must not become a barrier to loc-care conversion.
-
-Editorial standard: **BEAUTY × TECH × CREATIVE — SHOW, DON'T TELL.** The six production disciplines are Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy and Creative Copy; Copy Research / Researchcopy is the cross-cutting evidence discipline. Copy is composed as part of the interface: concise, sensory where truthful, technically precise and evidence-led. The shared [FELOH Communication & Design Doctrine](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/COMMUNICATION-AND-DESIGN-DOCTRINE.md) governs cross-practice principles; this repository's [website application](docs/COMMUNICATION-DOCTRINE-APPLICATION-2026-12-27.md) and page blueprint govern local execution. The [29 December production system](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md) supersedes earlier dated editorial playbooks as the current working standard; older records are retained for provenance. The owner-approved working standard is the [FELOH SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md). Historical playbooks remain source lineage, not competing authorities.
-
-Distinguish personal opinion, research findings, established practice positions, proposals, implementation evidence and unknowns. Do not present research as a released product or a repository as proof of deployment. Specialist repositories remain authoritative for their own work.
-
-## Public repository directory
-
-The verified public ecosystem contains eight repositories:
-
-1. [`donfelohke.github.io`](https://github.com/donfelohke/donfelohke.github.io) — public website and ecosystem entry point.
-2. [`Black-Afrika`](https://github.com/donfelohke/Black-Afrika) — Research & Knowledge Preservation.
-3. [`WARENA-Digital`](https://github.com/donfelohke/WARENA-Digital) — Engineering & Technology.
-4. [`GENJE-Digital-Natives`](https://github.com/donfelohke/GENJE-Digital-Natives) — Creative Expression.
-5. [`IKAI-Reflective-Computing`](https://github.com/donfelohke/IKAI-Reflective-Computing) — Research & Experimentation.
-6. [`NAKEBUSEN-The-Black-Pearl`](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) — Commercial & Cultural Expression.
-7. [`Gallery`](https://github.com/donfelohke/Gallery) — asset governance and publication provenance.
-8. [`donfelohke`](https://github.com/donfelohke/donfelohke) — founder profile.
-
-FELOH Corpus is the shared governance framework, not an additional specialist practice or separate repository identity. Repository presence does not imply release maturity.
-
-## NAKEBUSEN customer information
-
-**NAKEBUSEN · LOCS · ELDORET, KENYA**  
-**Beautiful Roots. Considered Loc Care.**
-
-- Retouch & Styling — **KES 700 fixed**.
-- Sisterlocs Retie — **KES 1,500 fixed**.
-- Artificial Locs Installation — **KES 3,500 fixed**; finished mid-back length with required materials included.
-- NAKEBUSEN does not offer braiding. Nail care and other extras are not public headline offers or published prices.
-- Eldoret Town, Uasin Gishu County, Kenya is the sole current operating base. Lodwar/Kanamkemer is provenance, not a second branch.
-- Destination reference: F743+R35 · Malel · Eldoret–Kapsabet / Kisumu Road (C39). King's Square Apartments, OLVHT House and Rift Valley Feed & Care are local orientation names; the exact shop entrance is not independently verified.
-- Visitor access: walk in, call or WhatsApp for final directions. Home-visit requests are enquiries only and require case-by-case confirmation of location, availability and terms.
-- Local access research and walk-in directory: [Malel local-area access dossier](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl/blob/main/docs/MALEL-LOCAL-AREA-ACCESS-AND-WALK-IN-DIRECTORY-2026-12-27.md).
-- Call / WhatsApp: **+254 719 635 415**.
-- Email: **mela9ine@proton.me**.
-- An enquiry is not a booking. A person confirms suitability, scope, availability, timing and price.
-- NAKEBUSEN publishes merchant name FELIX LWOVA and Till number 3511456; payment is manual after service scope and total are agreed. Customer-facing copy does not use “Buy Goods”. No independent-work payment route exists on the public portfolio.
-- **Independent work & collaboration:** correspondence only. No independent-work payment route, donation request, merchant identifier or payment instruction is published. **ONLY NAKEBUSEN TRANSACTS commercially.**
-
-The NAKEBUSEN service catalogue in the enterprise repository is the controlling source for service names, prices and scope.
-
-## Design and technical constraints
-
-- Static HTML, CSS and Markdown; no framework or application runtime.
-- No decorative graphics, photos, illustrations or embedded media unless separately approved.
-- Expressive typography, colour, editorial composition, CSS layout and functional glassmorphism.
-- English/Kiswahili: the homepage currently has the EN/SW toggle and translated strings; the six subpages remain English-only. Portfolio-wide bilingual parity is incomplete and is a release gap. Do not present the entire site as bilingual until every route is translated and reviewed.
-- Mobile-first, responsive, keyboard-operable and reduced-motion aware. WCAG 2.2 conformance is a target, not a certified result; complete real-browser and assistive-technology checks before claiming conformance.
-- No analytics, tracking, profiling, remote fonts, CDN dependency or unnecessary JavaScript.
-- No fake forms, fake dashboards, placeholder controls or unimplemented search.
-- No booking engine, checkout, QR code, M-PESA API, STK push or automated payment-success claim.
-- Preserve GPL-3.0 and all existing customer safeguards.
-- Do not invent testimonials, opening hours, availability, credentials, outcomes or exact entrance directions.
-- Do not publish private research or unapproved creative/client assets.
-
-## Source and governance
-
-- [Public website source](index.html) · [Documentation index](docs/README.md).
-- [Current site architecture](docs/SITE-ARCHITECTURE.md).
-- [SHOW, DON'T TELL implementation record](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SHOW-DONT-TELL-IMPLEMENTATION-RECORD-2026-12-29.md) — cross-repository change record and release gates.
-- [Navigation and content hierarchy](docs/NAV-STRUCTURE.md).
-- [Content governance](docs/CONTENT-GOVERNANCE.md).
-- [Independent Works — Superseded Payment Route](docs/INDEPENDENT-WORKS-PAYMENTS-AND-SUPPORT-2026-12-21.md) — redacted historical record; not payment instructions.
-- [Current-state audit](docs/FELOH-PUBLIC-PLATFORM-CURRENT-STATE-AUDIT-2026-12-19.md).
-- [Final-state record](docs/FELOH-PUBLIC-PLATFORM-FINAL-STATE-2026-12-19.md).
-- [Current quality review](docs/FELOH-PUBLIC-PLATFORM-QUALITY-REVIEW-AND-REDESIGN-2026-12-19.md).
-- [NAKEBUSEN enterprise](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl).
-- [`WARENA-Digital`](https://github.com/donfelohke/WARENA-Digital).
-- [`GENJE-Digital-Natives`](https://github.com/donfelohke/GENJE-Digital-Natives).
-- [`Black-Afrika` — FELOH Corpus](https://github.com/donfelohke/Black-Afrika).
-- [GitHub profile](https://github.com/donfelohke).
-
-The website is the primary public front door. GitHub remains the source-code and developer-discovery environment. FELOH Corpus governs shared identity and cross-project relationships; specialist repositories retain authority over their own subject matter.
-
-Substantive changes use a feature branch and pull request. Do not bypass protected `main`, force-push, merge or deploy without required checks and explicit authorisation.
-
-
-## Portfolio operating guide
-
-[Scope, evidence and review boundaries](docs/PORTFOLIO-OPERATING-GUIDE.md).
-
-
-## Portfolio system and design research
-
-- [Public Website Design Research & Implementation Record](docs/PORTFOLIO-DESIGN-RESEARCH-AND-IMPLEMENTATION-2026-12-21.md) — the editorial art direction, motion and accessibility decisions for this iteration.
-- [FELOH Portfolio System & Public Presentation](https://github.com/donfelohke/donfelohke/blob/main/docs/PORTFOLIO-SYSTEM-AND-PUBLIC-PRESENTATION-2026-12-21.md) — canonical ownership, audience journeys, project maturity and evidence rules.
-
-
-## Public presentation alignment
-
-The [public page](https://donfelohke.github.io/) leads with NAKEBUSEN loc-care conversion in Eldoret and provides a source-linked F3L0H portfolio. The editorial direction is **Beauty × Tech × Creative**: concise display typography, tactile but truthful language, precise technical vocabulary and evidence-led project captions. Show the service scope, source record and actual maturity rather than unsupported claims. The website is a presentation surface, not the authority for specialist records. The 23 December Eye-Candy Copy & Editorial System is retained as a historical source record; the current owner-approved production standard is the [29 December SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md). Grace = NAKEBUSEN; Grit = WARENA; Glory = GENJE. Only NAKEBUSEN transacts. WARENA enables; GENJE expresses; IKAI researches; Gallery governs assets; the corpus governs shared records. Distinguish live work, prototypes and research; verify source links and status before publication. See the [public page source](https://github.com/donfelohke/donfelohke.github.io) and [corpus](https://github.com/donfelohke/Black-Afrika).
-
-
-## SHOW, DON'T TELL — evidence in practice
-
-The interface demonstrates its purpose through the actual customer path, readable service information, working navigation, bilingual content and verified public links. Keep the site static, text-first and image-free; do not substitute decorative claims, fabricated testimonials or unapproved media for evidence.
-
-
-## SHOW, DON'T TELL — owner-approved communication system
-
-[FELOH SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md) governs six production disciplines—BRANDCOPY, DESIGNCOPY, TECHCOPY, WEBCOPY, ADCOPY and CREATIVE COPY—across the portfolio. COPY RESEARCH / RESEARCHCOPY is the cross-cutting evidence discipline informing all six, not a seventh production channel. Apply outcome → mechanism → evidence → boundary → next action. Demonstrate real work, interfaces, service terms, source records and validation; label research and proposals honestly. This repository remains authoritative for its specialist facts, evidence and release status.
-
-
-## SHOW, DON'T TELL
-
-This public platform applies **BRANDCOPY · DESIGNCOPY · TECHCOPY · WEBCOPY · ADCOPY · CREATIVE COPY** under the shared [FELOH production system](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md). The [website application](docs/SHOW-DONT-TELL-APPLICATION-2026-12-29.md) defines audience journeys, conversion and channel boundaries. The [website design and integration record](docs/FELOH-WEBSITE-DESIGN-SYSTEM-AND-INTEGRATION-2026-12-29.md) defines visual intent and release gates. The interface must show real service scope, evidence and actions; **OUTCOME → MECHANISM → EVIDENCE → BOUNDARY → NEXT ACTION**.
-
-## Shared communication and copy research
-
-The cross-project source library and method are maintained in the [FELOH Copy Research Master Bibliography](https://github.com/donfelohke/Black-Afrika/blob/9be8c3bb6064761247d45154b88652ed540436f8/research/FELOH-COPY-RESEARCH-MASTER-BIBLIOGRAPHY-2026-12-29.md). **Research focus for this repository:** Public platform: audience journeys, search intent, page hierarchy, interface language, accessibility, customer conversion and research discovery. Copy research informs BRANDCOPY, DESIGNCOPY, TECHCOPY, WEBCOPY, ADCOPY and CREATIVE COPY; Researchcopy is the cross-cutting evidence discipline. This repository remains authoritative for its own project facts, source evidence, operations and release status.
-
-## Portfolio documentation reconciliation
-
-The shared eight-repository documentation audit, canonical ownership boundaries, open verification work and completion criteria are tracked in the [FELOH Portfolio Documentation Reconciliation · 29 December 2026](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-PORTFOLIO-DOCUMENTATION-RECONCILIATION-2026-12-29.md). This is a coordination record, not a replacement for this repository's specialist documentation or a claim that all audit work is complete.
-
-
-## Live portfolio reconciliation · 29 December 2026
-
-The current eight-repository inventory, source-level website inspection, confirmed release gaps and remaining cross-project acceptance work are recorded in the [FELOH Portfolio Reconciliation — Live Checkpoint](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-PORTFOLIO-RECONCILIATION-LIVE-CHECKPOINT-2026-12-29.md). This is a partially verified checkpoint, not a completion certificate. Specialist repositories remain authoritative for their own facts and evidence. **ONLY NAKEBUSEN TRANSACTS COMMERCIALLY.**
-
-
-## Active release gates · 29 December 2026
-
-- **Language parity:** [Issue #391](https://github.com/donfelohke/donfelohke.github.io/issues/391) tracks reviewed English/Kiswahili parity across all six secondary routes. The homepage toggle is not evidence that the entire seven-route site is bilingual.
-- **Deployment and browser acceptance:** [Issue #187](https://github.com/donfelohke/donfelohke.github.io/issues/187) remains the release gate for deployed-commit confirmation, clean-browser desktop/mobile review, keyboard and assistive-technology checks, contrast, reduced motion/transparency and real link handoffs.
-- **Architecture and ecosystem alignment:** [Issue #35](https://github.com/donfelohke/donfelohke.github.io/issues/35) tracks the public-site relationship to the eight-repository FELOH architecture. The current-source reconciliation comment supersedes older PR-state notes in its history.
-
-The latest Pages-validated website source commit `341430f277639784409384d09835a5c2df84eccc` passed GitHub Pages, Site checks and Static site validation. The later documentation-only README update merged as `3ebd1bc10c8be27d49aecc375b6d63d2c2d5ab32`; no workflow run was returned for that docs-only commit. These workflow results do not close the language or browser gates. No accessibility conformance or complete production acceptance is claimed.
-
-
-## Shared copy, design and technical authority
-
-Apply the [FELOH Ecosystem Copy, Design & Technical Alignment · 29 December 2026](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-ECOSYSTEM-COPY-DESIGN-AND-TECHNICAL-ALIGNMENT-2026-12-29.md) for cross-project identity, brandcopy, designcopy, techcopy, webcopy, adcopy, creative copy, website presentation and ownership boundaries. This shared standard does not replace this repository's specialist facts, evidence, implementation or release authority.
-
-
-## Final website proposal
-
-The [Final FELOH Public Website Proposal · 29 December 2026](docs/FINAL-FELOH-WEBPAGE-PROPOSAL-2026-12-29.md) defines the seven-page information architecture, customer and portfolio journeys, canonical identity model, page-by-page copy, global navigation, visual constraints, accessibility and translation requirements, content ownership and release gates. It is a proposal and does not imply that all specified work is implemented or deployed.
-
-## Canonical dictionary and metadata vocabulary
-
-Use the local [FELOH dictionary authority pointer](docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md) to reach the single shared master maintained in [Black-Afrika / FELOH Corpus](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md). For term-level definitions, use the [canonical glossary](https://github.com/donfelohke/Black-Afrika/blob/main/docs/glossary.md), the [terminology and translation register](https://github.com/donfelohke/Black-Afrika/blob/main/docs/TERMINOLOGY-AND-TRANSLATION-REGISTER.md), and the [canonical authority register](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-AUTHORITY-REGISTER-2026-12-30.md). This repository remains authoritative for its specialist facts, evidence, implementation and release status; shared identity and terminology are not maintained in a local duplicate.
-
-## Canonical repository identity and public description
-
-**Repository:** `donfelohke/donfelohke.github.io`  
-**Public identity:** FELOH Public Platform — the public, seven-page orientation and navigation layer connecting the specialist repositories and presenting NAKEBUSEN customer pathways. ONLY NAKEBUSEN TRANSACTS.  
-**Canonical public platform:** https://donfelohke.github.io/  
-**Cross-repository authority:** [FELOH Canonical Dictionary and Metadata Vocabulary](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md).
-
-This identity block is the current public-facing description for this repository. Older dated planning and audit documents remain historical records; they must not be treated as alternate current names, descriptions or repository roles.
-
-## Founder identity
-
-The single public founder identity is **F3L0H** · [@donfelohke](https://github.com/donfelohke) · **#HisGenjeness**. Retired aliases are not current brands or project identities. Follow the [FELOH Identity Consolidation standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-IDENTITY-CONSOLIDATION-2026-12-29.md); preserve dated historical records and legal/payment names only where required.
-
-## Subject design and knowledge progression
-
-The public platform routes learners to maintained specialist materials and does not claim to be an LMS or source of specialist truth. See [local applicability pointer](docs/SUBJECT-DESIGN-POINTER-2026-12-30.md) and the [canonical FELOH standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SUBJECT-DESIGN-AND-KNOWLEDGE-PROGRESSION-STANDARD-2026-12-30.md).
+**BEAUTIFUL ROOTS. SOVEREIGN SYSTEMS.**  
+**SHOW, DON'T TELL. PROVE, DON'T PROMISE.**
