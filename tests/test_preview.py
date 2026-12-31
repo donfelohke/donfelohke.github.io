@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-only
 """Release-gate contracts for the isolated FELOH flagship preview."""
 from html.parser import HTMLParser
 from pathlib import Path
