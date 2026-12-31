@@ -333,7 +333,7 @@ class SiteTests(unittest.TestCase):
         self.assertIn("cp -R translations/. _site/translations/", workflow)
         runtime = (ROOT / "assets/js/site-language.js").read_text(encoding="utf-8")
         self.assertIn('const LANGUAGE_KEY = "feloh-language-preview"', runtime)
-        self.assertIn('status: "DRAFT"', runtime)
+        self.assertIn('dictionary._meta?.status !== "DRAFT"', runtime)
         self.assertIn("editorial review", runtime)
 
 if __name__ == "__main__":
