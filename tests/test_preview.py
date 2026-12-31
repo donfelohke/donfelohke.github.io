@@ -375,7 +375,7 @@ class FlagshipPreviewContracts(unittest.TestCase):
         self.assertGreaterEqual(page.count("wa.me/254719635415?text="), 5)
         self.assertNotIn("Buy Goods", page)
         self.assertIn("M-PESA Till payment option", page)
-        dictionary = self.dictionaries["nakebusen"]
+        dictionary = json.loads((ROOT / "translations" / "sw" / "nakebusen.json").read_text(encoding="utf-8"))
         self.assertNotIn("Buy Goods", dictionary["payment.before"])
         self.assertNotIn("Buy Goods", dictionary["unit.nakebusen-0059"])
 
