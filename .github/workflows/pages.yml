@@ -39,8 +39,7 @@ jobs:
         run: |
           mkdir -p _site
           cp *.html _site/
-          mkdir -p _site/assets/js _site/translations
-          cp assets/js/site-language.js _site/assets/js/site-language.js
+          mkdir -p _site/translations
           cp -R translations/. _site/translations/
           mkdir -p _site/assets/css
           cp assets/css/site.css _site/assets/css/site.css
