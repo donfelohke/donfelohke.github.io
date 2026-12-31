@@ -6,7 +6,7 @@
     "source": "preview/nakebusen.html",
     "review_required": true,
     "high_risk_review": "Required for service scope, location, appointment and payment instructions",
-    "source_revision": "e6f2e7abf0d542b9174eca6f52bb761b0d12d2ed",
+    "source_revision": "78a31886bed472eea69dab015a84556106b7f6c5",
     "parity_audit": "IN_PROGRESS",
     "editor": "PENDING_FLUENT_KISWAHILI_REVIEW",
     "owner_signoff": "PENDING"
@@ -41,7 +41,7 @@
   "payment.title": "Tahadhari za malipo",
   "payment.before": "Kabla ya kulipa, kubaliana kuhusu huduma, wigo wa kazi na jumla ya gharama. Tumia chaguo la malipo la M-PESA na uweke nambari ya Till 3511456. Kabla ya kuthibitisha malipo, hakikisha jina la mfanyabiashara linaloonyeshwa ni FELIX LWOVA na kiasi ni sahihi. Hifadhi ujumbe wa uthibitisho. Usishiriki PIN yako wala msimbo wa matumizi ya mara moja.",
   "payment.no_booking": "Malipo hayathibitishi miadi.",
-  "payment.confirm": "NAKEBUSEN lazima ithibitishe miadi moja kwa moja. Msaada wa kazi huru ni tofauti na malipo ya huduma za NAKEBUSEN; usitumie Till hii kwa michango au malipo yasiyohusiana na huduma za NAKEBUSEN.",
+  "payment.confirm": "NAKEBUSEN lazima ithibitishe miadi moja kwa moja. Mawasiliano kuhusu kazi huru si ya kifedha na hayana njia ya malipo. Tumia Till ya NAKEBUSEN kwa huduma za NAKEBUSEN zilizokubaliwa pekee.",
   "payment.boundary": "NAKEBUSEN pekee ndiyo hufanya miamala ndani ya mfumo wa FELOH.",
   "repo": "Fungua hazina ya NAKEBUSEN",
   "footer.note": "Ninafanya kazi katika maarifa, teknolojia, utafiti na ubunifu wa kujieleza. Taasisi tofauti; majukumu yaliyo wazi. NAKEBUSEN pekee ndiyo hufanya miamala.",
