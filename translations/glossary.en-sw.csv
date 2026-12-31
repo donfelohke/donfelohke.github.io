@@ -35,7 +35,7 @@
 "availability","upatikanaji","Whether a service slot is available","Never imply real-time availability without confirmation","DRAFT_REVIEW_REQUIRED",""
 "payment","malipo","Payment for an agreed NAKEBUSEN service","Keep payment separate from enquiry and appointment confirmation","DRAFT_REVIEW_REQUIRED",""
 "payment does not confirm an appointment","Malipo hayathibitishi miadi,Payment and appointment confirmation are separate,Critical customer safeguard; exact meaning must be human-reviewed,DRAFT_REVIEW_REQUIRED,""","","","",""
-"Buy Goods","Buy Goods","M-PESA merchant payment method","Preserve product label exactly","LOCKED_PAYMENT_LABEL",""
+"Buy Goods","Buy Goods","M-PESA provider-interface product label","Recognise only as provider-interface wording; do not use in customer-facing copy. Customer-facing wording is “M-PESA Till payment option”.","LOCKED_PAYMENT_LABEL",""
 "Till","Till","Merchant payment identifier","Preserve label and number exactly","LOCKED_PAYMENT_LABEL",""
 "FELIX LWOVA","FELIX LWOVA","Merchant name to verify before payment","Preserve exact uppercase spelling","LOCKED_PAYMENT_DETAIL",""
 "Eldoret","Eldoret","Current operating town","Preserve proper place name","LOCKED_PLACE_NAME",""
