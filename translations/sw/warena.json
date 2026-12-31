@@ -65,5 +65,21 @@
   "accessibility.headerTools": "Mawasiliano, lugha na uhandisi",
   "header.call.accessible": "Piga NAKEBUSEN kwa simu kupitia nambari +254 719 635 415",
   "accessibility.homeLink": "Fungua ukurasa wa mwanzo wa NAKEBUSEN — The Black Pearl",
-  "accessibility.whatsappLink": "Wasiliana na NAKEBUSEN kupitia WhatsApp"
+  "accessibility.whatsappLink": "Wasiliana na NAKEBUSEN kupitia WhatsApp",
+  "unit.warena-0026": "Jenga mifumo huru.",
+  "unit.warena-0032": "Umiliki wa mtumiaji:",
+  "unit.warena-0033": "watu hubaki na udhibiti wa msimbo, usanidi na data zao.",
+  "unit.warena-0034": "Kipaumbele cha ndani:",
+  "unit.warena-0035": "hifadhi uwezo wa kufanya kazi bila kutegemea huduma za mbali kila wakati.",
+  "unit.warena-0036": "Uwezo wa kurudia matokeo:",
+  "unit.warena-0037": "fanya maelezo ya mfumo, viingizo na taratibu za ujenzi ziweze kukaguliwa.",
+  "unit.warena-0038": "Ushirikiano wa mifumo:",
+  "unit.warena-0039": "pendelea violesura vilivyo wazi, miundo ya data inayodumu na itifaki zilizothibitishwa.",
+  "unit.warena-0040": "Uwezo wa kutengeneza:",
+  "unit.warena-0041": "sanifu kwa ajili ya urejeshaji, uhamishaji, matengenezo na kurudisha hali ya awali.",
+  "unit.warena-0042": "Kipaumbele cha uhuru wa programu:",
+  "unit.warena-0043": "pendelea uhuru wa programu na kutumia tena kazi za upstream; andika sababu za tofauti zozote.",
+  "unit.warena-0044": "Ushahidi:",
+  "unit.warena-0045": "tofautisha utafiti, dhana, mfano wa majaribio, uendeshaji hai na huduma inayoungwa mkono.",
+  "unit.warena-0048": "zana iliyotekelezwa, ya kusoma pekee na inayotumia maktaba ya kawaida ya Python, inayoorodhesha metadata ya kumbukumbu na kukokotoa SHA-256 bila kutoa au kutekeleza maudhui yaliyohifadhiwa. Majaribio ya urejeshaji hutumia vielelezo bandia. Hii haithibitishi uhalisi wala kutekeleza chanzo asilia cha GNU/MAVERIK."
 }
