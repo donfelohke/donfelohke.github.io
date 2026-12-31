@@ -96,7 +96,7 @@
       button.title=active?"Switch to English":"Kiswahili draft preview";
       if(button.dataset.languageBound==="true")return;
       button.addEventListener("click",()=>{
-        const next=document.documentElement.lang==="sw-KE"?"en":"sw";
+        let current="en";try{current=localStorage.getItem(LANGUAGE_KEY)||localStorage.getItem("nakebusen-language")||"en";}catch(_){}const next=current==="sw"?"en":"sw";
         try{localStorage.setItem(LANGUAGE_KEY,next);}catch(_){}
         location.reload();
       });
