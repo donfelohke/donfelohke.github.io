@@ -17,7 +17,7 @@
 | Draft-state controls | 13 / 13 | All route dictionaries remain `DRAFT`; editor and owner approval remain pending. |
 | Source-string-to-target-key mapping | 0 / 13 routes fully complete | All 988 inventoried units now have a disposition: 733 draft dictionary mappings and 255 locked terms; no `UNMAPPED` rows remain. However, source-order hints are not stable selectors, not every translatable attribute is inventoried, and the candidate Kiswahili remains unreviewed. |
 | Human editorial review | 0 / 13 routes complete | No fluent Kenyan Kiswahili review or owner sign-off is recorded. |
-| Runtime language implementation | Preview-only toggle implemented on 13 / 13 routes | A persistent EN/SW draft-preview toggle loads route dictionaries and marks Kiswahili as draft; this does not authorize production publication. |
+| Runtime language implementation | Draft toggle implemented on 13 preview routes and 7 public pages + 404 | Shared persistent EN/SW draft-preview control loads route dictionaries and marks Kiswahili as draft; this does not authorize production publication. |
 | Publication readiness | BLOCKED | Do not publish Kiswahili as approved production content or enable production `hreflang` until parity, fluent editorial review and owner sign-off pass. The preview-only draft toggle is enabled for testing. |
 
 The existing test suite correctly protects source revisions, route coverage, shared keys, draft state and canonical glossary terms. Those controls are valuable, but they do not prove that every English source string has a corresponding target entry.
