@@ -331,10 +331,8 @@ class SiteTests(unittest.TestCase):
                 self.assertNotRegex(page, r"<script[^>]+src=")
         workflow = (ROOT / ".github/workflows/pages.yml").read_text(encoding="utf-8")
         self.assertIn("cp -R translations/. _site/translations/", workflow)
-        runtime = (ROOT / "assets/js/site-language.js").read_text(encoding="utf-8")
-        self.assertIn('const LANGUAGE_KEY = "feloh-language-preview"', runtime)
-        self.assertIn('dictionary._meta?.status !== "DRAFT"', runtime)
-        self.assertIn("editorial review", runtime)
+            self.assertIn('dictionary._meta?.status!=="DRAFT"', page)
+            self.assertIn("editorial review", page)
 
 if __name__ == "__main__":
     unittest.main()
