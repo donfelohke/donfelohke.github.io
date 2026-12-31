@@ -3,6 +3,7 @@
 **Public presentation · portfolio discovery · NAKEBUSEN customer pathway**
 
 **Canonical repository:** `donfelohke/donfelohke.github.io`  
+**Commercial boundary:** ONLY NAKEBUSEN TRANSACTS commercially.  
 **Live destination:** [donfelohke.github.io](https://donfelohke.github.io/)  
 **Role:** Public presentation and navigation layer; specialist repositories remain authoritative for their facts, evidence and release status.
 
